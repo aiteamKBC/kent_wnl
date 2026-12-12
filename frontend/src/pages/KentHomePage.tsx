@@ -16,8 +16,8 @@ import { Link, useNavigate } from 'react-router-dom'
 import { Availability } from '@/components/home/ShopBits'
 import { HomeSetCard } from '@/components/home/HomeSetCard'
 import { HomeFaq } from '@/components/home/HomeFaq'
+import { HeroSlides } from '@/components/home/HeroSlides'
 import { NameplatePhoto } from '@/components/product/NameplatePhoto'
-import { highPriority } from '@/lib/priority'
 import { useProducts, useProductTypes, useSettings } from '@/lib/queries'
 import { SETS_TYPE } from '@/lib/sets'
 import { setImage, setTitle } from '@/lib/shop'
@@ -106,28 +106,35 @@ export default function KentHomePage() {
       copy: tr('لمسات معدنية أنيقة تكمل التصميم.', 'Elegant metal accents complete the design.'),
     },
   ]
+  const hero = block('hero')
+  const heroFromAdmin = !!(
+    hero?.image ||
+    hero?.video ||
+    hero?.items?.some((i) => i.visible && (i.image || i.video))
+  )
   return (
     <HomeLayout>
       <HomeBlock blockKey="hero" className="kh-hero" aria-labelledby="kh-title">
-        <img
-          src={block('hero')?.image || slot('HERO_MAIN', '/images/ref/hero-dark.webp')}
-          alt=""
-          {...highPriority}
-          width="1536"
-          height="744"
+        <HeroSlides
+          items={block('hero')?.items ?? []}
+          video={block('hero')?.video}
+          fallback={block('hero')?.image || slot('HERO_MAIN', '/images/ref/hero-dark.webp')}
         />
-        {/* Looping hero film; sits over the image, which stays as the poster/fallback. */}
-        <video
-          className="kh-hero-video"
-          autoPlay
-          loop
-          muted
-          playsInline
-          preload="auto"
-          aria-hidden="true"
-        >
-          <source src="/images/hero-kent.webm" type="video/webm" />
-        </video>
+        {/* The built-in looping film is the default hero. It steps aside as soon as the admin
+            sets a hero photo, video or slides (Admin → Home sections → Hero). */}
+        {!heroFromAdmin && (
+          <video
+            className="kh-hero-video"
+            autoPlay
+            loop
+            muted
+            playsInline
+            preload="auto"
+            aria-hidden="true"
+          >
+            <source src="/images/hero-kent.webm" type="video/webm" />
+          </video>
+        )}
         <div className="kh-wrap kh-hero-inner">
           <div className="kh-hero-copy">
             <span className="kh-rule" />

@@ -56,7 +56,14 @@ def site_settings_payload(site: SiteSettings) -> dict:
         "currency": "EGP",
         "default_og_image": site.default_og_image.url if site.default_og_image else None,
         "analytics": {"ga4_id": settings.GA4_ID, "meta_pixel_id": settings.META_PIXEL_ID},
+        "features": {"try_on": _try_on_enabled()},
     }
+
+
+def _try_on_enabled() -> bool:
+    from apps.tryon.tasks import try_on_enabled
+
+    return try_on_enabled()
 
 
 def home_payload(home: HomePage) -> dict:
@@ -95,6 +102,7 @@ def home_sections_payload():
             "subtitle": s.subtitle,
             "eyebrow": s.eyebrow,
             "image": s.image.url if s.image else None,
+            "video": s.video.url if s.video else None,
             "button_text": s.button_text,
             "button_url": s.button_url,
             "secondary_text": s.secondary_text,
@@ -109,6 +117,7 @@ def home_sections_payload():
                     "title": i.title,
                     "body": i.body,
                     "image": i.image.url if i.image else None,
+                    "video": i.video.url if i.video else None,
                     "url": i.url,
                     "group": i.group,
                     "visible": i.is_visible,
