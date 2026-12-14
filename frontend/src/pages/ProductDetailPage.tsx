@@ -1,5 +1,5 @@
 import { BackButton } from '@/components/layout/BackButton'
-import { Box, Gift, Lock, ShieldCheck, ShoppingBag, Trash2 } from 'lucide-react'
+import { Box, CreditCard, Gift, Lock, ShieldCheck, ShoppingCart, Trash2 } from 'lucide-react'
 import { useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link, useParams, useNavigate, useSearchParams } from 'react-router-dom'
@@ -13,16 +13,12 @@ import { TryOnDeskButton } from '@/components/product/TryOnDesk'
 import { ProductGrid } from '@/components/product/ProductGrid'
 import { SetDetail } from '@/components/product/SetDetail'
 import { AccordionItem } from '@/components/ui/Accordion'
-import { Button, ButtonAnchor } from '@/components/ui/Button'
-import { WhatsappIcon } from '@/components/ui/Icons'
 import { ErrorState } from '@/components/ui/States'
 import { ApiError } from '@/lib/api'
-import { useProduct, useSettings } from '@/lib/queries'
+import { useProduct } from '@/lib/queries'
 import { lp, useLang } from '@/lib/useLang'
-import { whatsappLink } from '@/lib/whatsapp'
 import { QtyStepper } from '@/components/ui/QtyStepper'
 import { useCart } from '@/stores/cart'
-import { useQuote } from '@/stores/quote'
 import NotFoundPage from './NotFoundPage'
 
 /** Product detail (spec §9.4). */
@@ -32,9 +28,7 @@ export default function ProductDetailPage() {
   const { slug } = useParams()
   const { t } = useTranslation()
   const lang = useLang()
-  const openQuote = useQuote((s) => s.openQuote)
   const { data: product, isError, error, refetch } = useProduct(slug)
-  const { data: settings } = useSettings()
   const [picked, setPicked] = useState<string | null>(null)
   const [qty, setQty] = useState(1)
   const addToCart = useCart((s) => s.add)
@@ -93,16 +87,8 @@ export default function ProductDetailPage() {
   if (!product) return <div className="min-h-screen" aria-busy="true" />
 
   const selectedFinish = product.finishes.find((f) => f.slug === finish)
-  const whatsapp = whatsappLink(
-    settings?.site.whatsapp,
-    `${t('product.whatsappText', { name: product.name })}${selectedFinish ? ` (${selectedFinish.name})` : ''}\n${window.location.href}`,
-  )
-  const quoteContext = {
-    product: { slug: product.slug, name: product.name },
-    collection: product.collection,
-    finish: selectedFinish ? { slug: selectedFinish.slug, name: selectedFinish.name } : undefined,
-    source: 'product',
-  }
+  const tr = (ar: string, en: string) => (lang === 'ar' ? ar : en)
+  const line = cartLineFor(product, finish)
 
   // Complete desk sets have their own layout (design 22): the set, then its pieces.
   if (product.is_full_set)
@@ -176,83 +162,85 @@ export default function ProductDetailPage() {
                 <FinishPicker finishes={product.finishes} value={finish} onChange={setPicked} />
               </div>
 
-              <div className="mt-8 border-y border-line">
-                <AccordionItem title={lang === 'ar' ? 'إضافة تخصيص' : 'Make it personal'}>
-                  <p className="mb-4 text-sm text-fg-muted">
-                    {lang === 'ar'
-                      ? 'تفاصيل تحمل اسمكم. اختاروا النقش والخامة وعاينوا لوحة الاسم قبل إرسال الطلب.'
-                      : 'An unmistakably personal detail. Choose a finish and preview your engraved nameplate.'}
-                  </p>
-                  <Link
-                    className="link-quiet"
-                    to={lp(lang, `/personalization?product=${product.slug}`)}
-                  >
-                    {t('cta.designNameplate')}
-                  </Link>
-                </AccordionItem>
-              </div>
-
-              {product.in_stock !== false && product.is_purchasable && product.price !== null && (
-                <div className="mt-8 flex flex-wrap items-center gap-3">
+              {/* ── Action buttons (matches the set-detail layout) ── */}
+              {line && (
+                <div className="mt-8 flex items-center gap-3">
+                  <span className="text-sm text-fg-muted">
+                    {tr('الكمية', 'Quantity')}
+                  </span>
                   <QtyStepper value={qty} onChange={setQty} max={product.stock_left ?? 20} />
-                  <Button
-                    onClick={() => {
-                      const line = cartLineFor(product, finish)
-                      if (!line) return
-                      if (!cart.inCart)
-                        addToCart(line, Math.min(qty, product.stock_left ?? 20), { silent: true })
-                      useCart.getState().closeDrawer()
-                      navigate(lp(lang, '/checkout'))
-                    }}
-                  >
-                    {lang === 'ar' ? 'اشترِ الآن' : 'Buy now'}
-                  </Button>
-                  <Button
-                    variant="secondary"
-                    className="flex-1"
+                </div>
+              )}
+              <div className="set-detail-actions mt-6">
+                <button
+                  type="button"
+                  className="k-btn k-btn-primary set-detail-buy"
+                  disabled={!line}
+                  onClick={() => {
+                    if (!line) return
+                    if (!cart.inCart)
+                      addToCart(line, Math.min(qty, product.stock_left ?? 20), { silent: true })
+                    useCart.getState().closeDrawer()
+                    navigate(lp(lang, '/checkout'))
+                  }}
+                >
+                  <CreditCard size={18} strokeWidth={1.5} aria-hidden="true" />
+                  {tr('اشترِ الآن', 'Buy now')}
+                </button>
+                {line && (
+                  <button
+                    type="button"
+                    className="k-btn k-btn-outline"
                     onClick={() => cart.toggle(Math.min(qty, product.stock_left ?? 20))}
                   >
                     {cart.inCart ? (
                       <Trash2 size={18} strokeWidth={1.4} aria-hidden="true" />
                     ) : (
-                      <ShoppingBag size={18} strokeWidth={1.4} aria-hidden="true" />
+                      <ShoppingCart size={18} strokeWidth={1.4} aria-hidden="true" />
                     )}
                     {cart.inCart
-                      ? lang === 'ar'
-                        ? 'إزالة من السلة'
-                        : 'Remove from cart'
-                      : t('cta.addToCart')}
-                  </Button>
-                </div>
-              )}
-
-              <div className="mt-10 flex flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row">
-                <Button className="flex-1" onClick={() => openQuote(quoteContext)}>
-                  {t('cta.requestQuote')}
-                </Button>
-                {whatsapp && (
-                  <ButtonAnchor
-                    href={whatsapp}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex-1"
-                  >
-                    <WhatsappIcon size={18} />
-                    {t('cta.whatsapp')}
-                  </ButtonAnchor>
+                      ? tr('إزالة من السلة', 'Remove from cart')
+                      : tr('أضف إلى السلة', 'Add to cart')}
+                  </button>
                 )}
+                <div className="set-detail-extras">
+                  <Link
+                    className="k-btn k-btn-outline"
+                    to={lp(
+                      lang,
+                      `/personalization?${new URLSearchParams({
+                        product: product.slug,
+                        ...(finish ? { finish } : {}),
+                        qty: String(qty),
+                      })}`,
+                    )}
+                  >
+                    {tr('خصص قطعتك', 'Personalize')}
+                  </Link>
+                  <button
+                    type="button"
+                    className="k-btn k-btn-outline set-detail-3d"
+                    onClick={show3d}
+                    disabled={!product.model_3d}
+                    title={
+                      product.model_3d
+                        ? undefined
+                        : tr(
+                            'النموذج ثلاثي الأبعاد قريبًا',
+                            '3D model coming soon',
+                          )
+                    }
+                  >
+                    <Box size={18} strokeWidth={1.5} aria-hidden="true" />
+                    {tr('شاهد القطعة ثلاثية الأبعاد', 'View in 3D')}
+                  </button>
+                  <TryOnDeskButton
+                    product={product}
+                    finish={selectedFinish ?? null}
+                    className="k-btn k-btn-outline set-detail-3d"
+                  />
+                </div>
               </div>
-              {product.model_3d && (
-                <Button variant="secondary" className="mt-3 w-full" onClick={show3d}>
-                  <Box size={18} strokeWidth={1.4} aria-hidden="true" />
-                  {lang === 'ar' ? 'شاهد القطعة ثلاثية الأبعاد' : 'View the piece in 3D'}
-                </Button>
-              )}
-              <TryOnDeskButton
-                product={product}
-                finish={selectedFinish ?? null}
-                className="btn btn-secondary mt-3 w-full"
-              />
 
               {product.description && <p className="mt-10 text-fg-muted">{product.description}</p>}
 

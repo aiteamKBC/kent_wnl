@@ -218,7 +218,8 @@ export type CatalogueSummary = {
   highlights: string[]
   showcase_image: ImagePayload | null
   cover_image: ImagePayload | null
-  /** URL of the uploaded PDF; null = no PDF, the download button stays hidden. */
+  /** Download endpoint; null when disabled or no file is uploaded. */
+  show_download: boolean
   pdf: string | null
   page_count: number
 }

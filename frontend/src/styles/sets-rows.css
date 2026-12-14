@@ -1,6 +1,6 @@
 /*
- * All sets page (approved design 2026-12-07): centred heading, one filter row, underlined
- * collection tabs, two columns of row cards and a corporate band. Scoped to .kset-page.
+ * All sets page (approved design 2026-12-07): centred heading, one filter row,
+ * collection dropdown, three columns of cards and a corporate band. Scoped to .kset-page.
  */
 .kset-page {
   --kset-card: color-mix(in srgb, var(--surface) 70%, var(--bg));
@@ -46,11 +46,12 @@
   justify-content: center;
   gap: clamp(16px, 2.4vw, 32px);
   margin: 0;
-  font: var(--display-weight, 400) clamp(2rem, 3.6vw, 3.25rem) / 1.45 var(--font-display);
+  font: var(--display-weight, 400) clamp(2rem, 3.6vw, 3.25rem) / 1.45
+    var(--font-display);
 }
 .kset-heading h1::before,
 .kset-heading h1::after {
-  content: '';
+  content: "";
   flex: 0 0 clamp(28px, 3.6vw, 48px);
   height: 2px;
   background: var(--gold);
@@ -61,10 +62,11 @@
   font-size: clamp(0.9375rem, 1.2vw, 1.125rem);
 }
 
-/* Search · finish · sort */
+/* Search · collection · finish · sort */
 .kset-filters {
   display: grid;
-  grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr) minmax(0, 0.95fr);
+  grid-template-columns: minmax(0, 1.7fr) repeat(3, minmax(0, 1fr));
+  align-items: center;
   gap: clamp(14px, 2vw, 24px);
   margin-bottom: clamp(28px, 3vw, 40px);
 }
@@ -112,65 +114,10 @@
 html:root .kset-select button.kent-select-trigger {
   width: 100%;
   min-height: 48px;
-  border: none;
+  border: 1px solid var(--kset-border);
   border-radius: 7px;
   background: transparent;
   font-size: 1rem;
-}
-
-/* Collection tabs: centred, the active one underlined, rules running out to both sides */
-.kset-tabs-row {
-  display: flex;
-  align-items: flex-end;
-  gap: clamp(16px, 3vw, 56px);
-  margin-bottom: clamp(32px, 3.6vw, 48px);
-}
-.kset-tabs-row::before,
-.kset-tabs-row::after {
-  content: '';
-  flex: 1 1 40px;
-  height: 1px;
-  margin-bottom: 14px;
-  background: var(--kset-border);
-}
-.kset-tabs {
-  display: flex;
-  flex: 0 1 auto;
-  min-width: 0;
-  gap: clamp(20px, 3.4vw, 60px);
-  overflow-x: auto;
-  scrollbar-width: none;
-}
-.kset-tabs::-webkit-scrollbar {
-  display: none;
-}
-.kset-tabs button {
-  position: relative;
-  flex: none;
-  min-height: 44px;
-  padding: 0 4px 10px;
-  color: var(--fg);
-  font-family: var(--font-display);
-  font-size: clamp(1.125rem, 1.6vw, 1.375rem);
-  transition: color 160ms ease;
-}
-.kset-tabs button:lang(en) {
-  font-family: var(--font-body);
-}
-.kset-tabs button:hover {
-  color: var(--gold-text);
-}
-.kset-tabs button[aria-pressed='true'] {
-  color: var(--gold-text);
-}
-.kset-tabs button[aria-pressed='true']::after {
-  content: '';
-  position: absolute;
-  inset-inline: -10px;
-  bottom: 0;
-  height: 3px;
-  border-radius: 2px;
-  background: var(--kset-accent);
 }
 
 /* Cards – 3 per row, vertical (image on top, text below) */
@@ -250,6 +197,30 @@ html:root .kset-select button.kent-select-trigger {
   color: var(--fg-muted);
   font-size: 0.9375rem;
   line-height: 1.5;
+}
+/* The colours the set comes in: one row of dots, the same height on every card. */
+.kset-colors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.kset-colors li {
+  display: flex;
+}
+.kset-color {
+  display: block;
+  width: 18px;
+  height: 18px;
+  border: 1px solid var(--line-strong, rgb(127 127 127 / 45%));
+  border-radius: 50%;
+}
+a.kset-color:hover,
+a.kset-color:focus-visible {
+  outline: 2px solid var(--gold-text, currentColor);
+  outline-offset: 2px;
 }
 .kset-price.kset-price {
   margin: 0;
@@ -346,9 +317,6 @@ html:root .kset-select button.kent-select-trigger {
   .kset-filters {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .kset-search {
-    grid-column: 1 / -1;
-  }
   .kset-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -373,16 +341,6 @@ html:root .kset-select button.kent-select-trigger {
   .kset-heading h1::after {
     flex-basis: 20px;
   }
-  .kset-tabs-row::before,
-  .kset-tabs-row::after {
-    display: none;
-  }
-  .kset-tabs-row {
-    border-bottom: 1px solid var(--kset-border);
-  }
-  .kset-tabs button {
-    padding-bottom: 8px;
-  }
   .kset-grid {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -390,5 +348,80 @@ html:root .kset-select button.kent-select-trigger {
 @media (max-width: 459px) {
   .kset-filters {
     grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Six equal slots keep the surrounding page stationary when turning pages. */
+.kset-page .kset-grid .kset-body {
+  height: 190px;
+  flex: none;
+  grid-template-rows: minmax(0, 1fr) auto;
+}
+.kset-page .kset-grid .kset-media {
+  flex: none;
+}
+.kset-page .kset-grid .kset-title,
+.kset-page .kset-grid .kset-subtitle {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+.kset-slot::before {
+  content: "";
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  flex: none;
+}
+.kset-slot::after {
+  content: "";
+  height: 190px;
+  flex: none;
+}
+.kset-slot.is-empty {
+  visibility: hidden;
+}
+.kset-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(12px, 3vw, 32px);
+  margin-top: 24px;
+  min-height: 48px;
+}
+.kset-pagination button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 1px solid var(--kset-border);
+  border-radius: 7px;
+  color: var(--fg);
+}
+.kset-pagination button:hover:not(:disabled) {
+  background: var(--kset-card);
+}
+.kset-pagination button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.kset-pagination button:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+.kset-page-status {
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+@media (max-width: 459px) {
+  .kset-pagination {
+    gap: 8px;
+  }
+  .kset-pagination button {
+    padding-inline: 10px;
   }
 }

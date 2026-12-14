@@ -934,9 +934,31 @@
   min-height: 48px;
   font-size: 1.0625rem;
 }
-.set-detail-actions .set-detail-personalize,
-.set-detail-actions .set-detail-3d {
+/* Personalize, try-on and 3D share one row; they wrap only when there is no room. */
+.set-detail-extras {
   grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.set-detail-extras > .k-btn {
+  flex: 1 1 150px;
+  min-width: 0;
+}
+.set-detail-buy {
+  gap: 8px;
+}
+/* Until the set can be bought the button stays visible, full width, with a note under it. */
+.set-detail-buy:disabled {
+  grid-column: 1 / -1;
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+.set-detail-buy-note {
+  grid-column: 1 / -1;
+  margin: -4px 0 0;
+  font-size: 0.9375rem;
+  opacity: 0.75;
 }
 .set-detail-3d {
   gap: 8px;
@@ -1552,7 +1574,7 @@
   aspect-ratio: 2.2 / 1;
   border-radius: 4px;
   overflow: hidden;
-  background: radial-gradient(ellipse at 50% 35%, #f3e8d9, #dcc9b0);
+  background: var(--kent-product-media-bg);
 }
 .order-v2-thumb img {
   width: 100%;

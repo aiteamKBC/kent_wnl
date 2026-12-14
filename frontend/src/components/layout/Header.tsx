@@ -34,13 +34,13 @@ export function Header({ home = false }: { home?: boolean }) {
     {
       id: 'sets',
       label: t('nav.sets'),
-      to: lp(lang, '/sets'),
+      to: lp(lang) + '#home-sets',
       section: ['/sets', '/collections'],
     },
     {
       id: 'pieces',
       label: t('nav.byPiece'),
-      to: lp(lang, '/products'),
+      to: lp(lang) + '#home-pieces',
       section: ['/products'],
     },
     {
@@ -50,12 +50,13 @@ export function Header({ home = false }: { home?: boolean }) {
       to: lp(lang) + '#home-catalogue',
       section: [],
     },
+    { id: 'crystal', label: tr('الكريستال', 'Crystal'), to: lp(lang) + '#home-crystal', section: ['/crystal'] },
     // Services stay in the services band, corporate banner and footer (spec §7), not the top nav.
     { id: 'about', label: t('nav.about'), to: lp(lang, '/about'), section: ['/about'] },
     { id: 'contact', label: t('nav.contact'), to: lp(lang, '/contact'), section: ['/contact'] },
   ]
   const count = useCart((s) => cartCount(s.lines))
-  const { pathname, search } = useLocation()
+  const { pathname, search, hash } = useLocation()
   const [menu, setMenu] = useState(false)
   const menuButton = useRef<HTMLButtonElement>(null)
   // Once the page moves, the bar (which follows the visitor on every page) gets a solid
@@ -66,7 +67,7 @@ export function Header({ home = false }: { home?: boolean }) {
     window.addEventListener('scroll', onScroll, { passive: true })
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
-  const route = pathname + search
+  const route = pathname + search + hash
   const [menuPath, setMenuPath] = useState(route)
   if (menuPath !== route) {
     setMenuPath(route)
@@ -97,6 +98,11 @@ export function Header({ home = false }: { home?: boolean }) {
     return () => document.removeEventListener('keydown', onKey)
   }, [menu])
   // Path without the language prefix, e.g. "/collections/filora".
+  const homeSectionLink = (to: string) => {
+    const path = to.replace(/^\/(ar|en)(?=\/|$)/, '').replace(/\/$/, '')
+    const targets: Record<string, string> = { '/sets': 'home-sets', '/products': 'home-pieces', '/catalogue': 'home-catalogue', '/crystal': 'home-crystal' }
+    return targets[path] ? `${lp(lang)}#${targets[path]}` : to
+  }
   const customNav = block('navigation')
   const items: NavItem[] = customNav?.items.length
     ? customNav.items
@@ -104,7 +110,7 @@ export function Header({ home = false }: { home?: boolean }) {
         .map((i) => ({
           id: String(i.id),
           label: i.title,
-          to: url(i.url, lp(lang)),
+          to: homeSectionLink(url(i.url, lp(lang))),
           section: [i.url],
         }))
     : defaultItems
@@ -116,6 +122,7 @@ export function Header({ home = false }: { home?: boolean }) {
   const { data: detailProduct } = useProduct(detailSlug)
   const onSetDetail = Boolean(detailSlug) && detailProduct?.is_full_set === true
   const inSection = (item: NavItem) => {
+    if (current === '/' && hash) return item.to.endsWith(hash)
     if (onSetDetail && item.section) {
       // The set belongs to the Sets section, not Pieces, though both share /products.
       if (item.section.includes('/sets')) return true

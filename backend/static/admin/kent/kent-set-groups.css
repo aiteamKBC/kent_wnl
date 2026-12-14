@@ -238,3 +238,22 @@ body.model-deskset th[class*="column-components_embed"] { display: none; }
   }
   .kent-group-table tbody tr:last-child { border-bottom: 0; }
 }
+
+/* Scoped row numbers remain visible in grouped, table and card views. */
+body.model-piece .kent-row-number,
+body.model-deskset .kent-row-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  height: 28px;
+  margin-inline-end: 10px;
+  padding-inline: 5px;
+  border-radius: 6px;
+  background: var(--kent-panel-head, #efe5d4);
+  color: var(--kent-walnut, #6c4a2c);
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  vertical-align: middle;
+}

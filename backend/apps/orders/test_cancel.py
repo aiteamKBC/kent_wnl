@@ -164,7 +164,9 @@ class CustomerCancelTests(OrderFixtures, TestCase):
         page = self.client.get(reverse("admin:orders_order_change", args=[order.pk]))
         self.assertEqual(page.status_code, 200)
         self.assertContains(page, "2,845.00 EGP")
-        self.assertContains(page, "?refund=pending")  # the header notification
+        self.assertContains(page, 'data-notifications-url=')
+        inbox = self.client.get(reverse("admin-notifications")).json()
+        self.assertTrue(any(item["url"] == reverse("admin:orders_order_change", args=[order.pk]) for item in inbox["items"]))
 
         url = reverse("admin:orders_order_confirm_refund_action", args=[order.pk])
         self.assertEqual(self.client.get(url).status_code, 302)

@@ -51,7 +51,15 @@ class ActiveQuerySet(models.QuerySet):
         return self.filter(is_active=True)
 
 
+class CurrentCatalogManager(models.Manager.from_queryset(ActiveQuerySet)):
+    """Keep retired inventory out of normal lists; retain records for historic relations."""
+
+    def get_queryset(self):
+        return super().get_queryset().filter(is_archived=False)
+
+
 class Collection(TimeStampedModel):
+    is_archived = models.BooleanField(default=False, editable=False, db_index=True)
     slug = models.SlugField(_("slug"), max_length=80, unique=True)
     name = models.CharField(_("name"), max_length=120)
     descriptor = models.CharField(_("descriptor"), max_length=200, blank=True)
@@ -66,7 +74,8 @@ class Collection(TimeStampedModel):
     seo_title = models.CharField(_("SEO title"), max_length=70, blank=True)
     seo_description = models.CharField(_("SEO description"), max_length=170, blank=True)
 
-    objects = ActiveQuerySet.as_manager()
+    objects = CurrentCatalogManager()
+    all_objects = ActiveQuerySet.as_manager()
 
     class Meta:
         ordering = ["order", "id"]
@@ -144,6 +153,7 @@ def _cm_field(label):
 
 
 class Product(TimeStampedModel):
+    is_archived = models.BooleanField(default=False, editable=False, db_index=True)
     slug = models.SlugField(_("slug"), max_length=120, unique=True)
     code = models.CharField(
         _("product code"), max_length=40, blank=True, db_index=True, help_text=_("Internal SKU.")
@@ -263,7 +273,8 @@ class Product(TimeStampedModel):
         ),
     )
 
-    objects = ActiveQuerySet.as_manager()
+    objects = CurrentCatalogManager()
+    all_objects = ActiveQuerySet.as_manager()
 
     class Meta:
         ordering = ["order", "id"]
@@ -428,6 +439,7 @@ class ProductImage(TimeStampedModel):
     )
     alt = models.CharField(_("alt text"), max_length=200, blank=True)
     order = models.PositiveIntegerField(_("order"), default=0, db_index=True)
+    is_visible = models.BooleanField("عرض الصورة في الموقع", default=True)
     is_primary = models.BooleanField(_("primary"), default=False)
 
     class Meta:
@@ -504,3 +516,41 @@ class ProductHotspot(TimeStampedModel):
 
 add_renditions(ProductImage, "image")
 add_renditions(Product, "card_image", ("card", "large"))
+
+
+class CrystalProduct(TimeStampedModel):
+    name_ar = models.CharField("الاسم بالعربية", max_length=200)
+    name_en = models.CharField("الاسم بالإنجليزية", max_length=200, blank=True)
+    slug = models.SlugField("رابط القطعة", unique=True)
+    description_ar = models.TextField("الوصف بالعربية", blank=True)
+    description_en = models.TextField("الوصف بالإنجليزية", blank=True)
+    color = models.CharField("اللون", max_length=10, choices=[("gold", "ذهبي"), ("silver", "فضي")])
+    price = models.DecimalField("السعر بالجنيه", max_digits=12, decimal_places=2, null=True, blank=True, validators=[MinValueValidator(0)], help_text="اتركيه فارغًا لعرض السعر عند الطلب.")
+    cover = models.ImageField("صورة الكارت — المنتج كامل", upload_to="crystal/covers/", max_length=255)
+    is_active = models.BooleanField("ظاهر في الموقع", default=True)
+    is_featured = models.BooleanField("ظاهر في سكشن الرئيسية", default=False)
+    order = models.PositiveIntegerField("ترتيب العرض", default=0)
+
+    class Meta:
+        ordering = ["order", "id"]
+        verbose_name = "قطعة كريستال وحوامل وأقلام"
+        verbose_name_plural = "الكريستال والحوامل والأقلام"
+
+    def __str__(self):
+        return self.name_ar
+
+
+class CrystalImage(models.Model):
+    product = models.ForeignKey(CrystalProduct, on_delete=models.CASCADE, related_name="images")
+    image = models.ImageField("الصورة", upload_to="crystal/gallery/", max_length=255)
+    caption = models.CharField("وصف الصورة", max_length=200, blank=True)
+    is_visible = models.BooleanField("إظهار الصورة", default=True)
+    order = models.PositiveIntegerField("ترتيب الصورة", default=0)
+
+    class Meta:
+        ordering = ["order", "id"]
+        verbose_name = "صورة القطعة"
+        verbose_name_plural = "صور القطعة والعلبة والأقلام"
+
+    def __str__(self):
+        return self.caption or self.image.name

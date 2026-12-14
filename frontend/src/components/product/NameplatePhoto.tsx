@@ -16,6 +16,8 @@ export function NameplatePhoto({
   className,
   compact = false,
   src = NAMEPLATE_PHOTO.src,
+  productPhoto = false,
+  alt = '',
 }: {
   name: string
   title?: string
@@ -23,22 +25,24 @@ export function NameplatePhoto({
   className?: string
   compact?: boolean
   src?: string
+  productPhoto?: boolean
+  alt?: string
 }) {
   const nameFont = fontFor(style, name)
   const titleFont = fontFor(style, title ?? '', 400)
   return (
-    <figure className={cx('nameplate-photo', compact && 'is-compact', className)}>
+    <figure className={cx('nameplate-photo', compact && 'is-compact', productPhoto && 'is-product-photo', className)}>
       <img
         src={src}
         width={NAMEPLATE_PHOTO.width}
         height={NAMEPLATE_PHOTO.height}
-        alt=""
+        alt={alt}
         loading="lazy"
         decoding="async"
       />
       <div
         className="nameplate-photo-panel"
-        style={{
+        style={productPhoto ? undefined : {
           left: `${PANEL.left * 100}%`,
           top: `${PANEL.top * 100}%`,
           width: `${(PANEL.right - PANEL.left) * 100}%`,

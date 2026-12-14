@@ -1,0 +1,35 @@
+{
+  "products": [],
+  "collections": [
+    {
+      "id": 32,
+      "slug": "lenda-cherry",
+      "is_active": true
+    },
+    {
+      "id": 38,
+      "slug": "refinado-black",
+      "is_active": true
+    },
+    {
+      "id": 33,
+      "slug": "marron-brown",
+      "is_active": true
+    },
+    {
+      "id": 37,
+      "slug": "marron-cherry",
+      "is_active": true
+    },
+    {
+      "id": 31,
+      "slug": "dubh",
+      "is_active": true
+    },
+    {
+      "id": 39,
+      "slug": "rohosy",
+      "is_active": true
+    }
+  ]
+}

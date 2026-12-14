@@ -318,3 +318,6 @@ html:root body .kent-delivery-list .kent-delivery-muted .material-symbols-outlin
   .kent-stock-card { min-width: 0; }
   .kent-demo-badge { display: none; }
 }
+
+/* The primary column flows independently of the taller delivery/attention sidebar. */
+html:root body .kent-overview-primary > .kent-overview-bottom { display: flex; flex-direction: column; gap: 16px; width: 100%; }

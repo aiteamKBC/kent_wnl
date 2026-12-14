@@ -33,7 +33,7 @@ export function TryOnDeskButton({
   const { data: settings } = useSettings()
   const [open, setOpen] = useState(false)
   const enabled = settings?.site.features?.try_on || import.meta.env.DEV
-  if (!product.model_3d || !enabled) return null
+  if (!enabled) return null
   return (
     <>
       <button type="button" className={className} onClick={() => setOpen(true)}>

@@ -1,10 +1,12 @@
 from django.urls import path
 
 from . import views
+from .crystal_api import CrystalListView
 
 app_name = "catalog"
 
 urlpatterns = [
+    path("crystal/", CrystalListView.as_view(), name="crystal-list"),
     path("collections/", views.CollectionListView.as_view(), name="collection-list"),
     path(
         "collections/<slug:slug>/",

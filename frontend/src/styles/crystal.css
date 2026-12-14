@@ -1,0 +1,283 @@
+/* Crystal page — consistent with sets-rows and home-final design language */
+.kc-page {
+  padding-top: 24px;
+  padding-bottom: 80px;
+}
+.kc-top {
+  margin-bottom: 32px;
+}
+.kc-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+.kc-crumb {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.875rem;
+  color: var(--fg-muted);
+}
+.kc-crumb a {
+  color: var(--fg-muted);
+  text-decoration: none;
+}
+.kc-crumb a:hover {
+  text-decoration: underline;
+}
+.kc-crumb [aria-current] {
+  color: var(--fg);
+}
+.kc-heading {
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto;
+}
+.kc-heading h1 {
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  font-family: var(--font-display);
+  margin-bottom: 10px;
+}
+.kc-heading p {
+  color: var(--fg-muted);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+/* Filters */
+.kc-filters {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 36px;
+}
+.kc-filter {
+  padding: 8px 22px;
+  border-radius: 24px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--fg-muted);
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.kc-filter:hover {
+  border-color: var(--fg);
+  color: var(--fg);
+}
+.kc-filter.is-active {
+  background: var(--btn-primary-bg);
+  color: var(--btn-primary-fg);
+  border-color: var(--btn-primary-bg);
+}
+
+/* Grid */
+.kc-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+/* Card */
+.kc-card {
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  transition: box-shadow 0.25s, transform 0.25s;
+}
+.kc-card:hover {
+  box-shadow: 0 8px 28px rgb(0 0 0 / 0.1);
+  transform: translateY(-3px);
+}
+.kc-card-media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #f8f5f0;
+}
+[data-theme='dark'] .kc-card-media {
+  background: #2a2420;
+}
+.kc-card-media > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 16px;
+  transition: transform 0.4s ease;
+}
+.kc-card:hover .kc-card-media > img {
+  transform: scale(1.04);
+}
+.kc-card-dots {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 6px;
+}
+.kc-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: none;
+  padding: 0;
+  background: rgba(0,0,0,0.2);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.kc-dot.is-active {
+  background: var(--gold, #b59a6a);
+}
+.kc-card-reveal {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: rgba(0,0,0,0.45);
+  color: #fff;
+  font-size: 0.875rem;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.kc-card:hover .kc-card-reveal {
+  opacity: 1;
+}
+.kc-card-body {
+  padding: 18px 20px 22px;
+}
+.kc-card-body h3 {
+  font-size: 1.0625rem;
+  margin-bottom: 6px;
+  font-family: var(--font-display);
+}
+.kc-card-body p {
+  color: var(--fg-muted);
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+.kc-color-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  padding: 3px 12px;
+  border-radius: 12px;
+}
+.kc-gold {
+  background: linear-gradient(135deg, #f5e6c8, #d4b87a);
+  color: #4a3528;
+}
+.kc-silver {
+  background: linear-gradient(135deg, #e8e8e8, #c0c0c0);
+  color: #333;
+}
+
+/* Homepage crystal section */
+.kh-crystal {
+  margin-block-start: 0;
+  padding: 0;
+}
+.kh-crystal-all {
+  flex-shrink: 0;
+  min-width: 190px;
+}
+.kh-crystal-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+@media (max-width: 1024px) {
+  .kc-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+  .kh-crystal-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+@media (max-width: 600px) {
+  .kc-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .kh-crystal-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .kc-heading h1 {
+    font-size: 1.75rem;
+  }
+}
+
+/* A single, complete product cover on both the home and catalogue cards. */
+a.kc-card { display: flex; flex-direction: column; color: inherit; text-decoration: none; }
+.kc-card-media { margin: 12px 12px 0; border-radius: 8px; }
+.kc-card-media,
+[data-theme='dark'] .kc-card-media { background: #fff; }
+.kc-card-body { flex: 1; display: flex; flex-direction: column; }
+.kc-grid .kc-card-body h3 { height: 4.5em; line-height: 1.5; }
+.kc-grid .kc-card-body p { height: 5.1em; overflow: hidden; }
+.kc-card-meta { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: .8rem; margin-top: auto; }
+.kc-details-link { display: flex; align-items: center; justify-content: center; gap: 8px; border: 1px solid var(--line); border-radius: 5px; padding: 8px; margin-top: 14px; }
+.kc-empty-slot { visibility: hidden; pointer-events: none; }
+.kc-pagination { display: flex; align-items: center; justify-content: center; gap: 24px; margin-top: 28px; }
+.kc-pagination button, .kc-back { display: inline-flex; align-items: center; justify-content: center; gap: 8px; }
+.kc-pagination button { border: 1px solid var(--line); border-radius: 6px; padding: 10px 20px; color: var(--fg); background: var(--surface); }
+.kc-pagination button:disabled { opacity: .4; cursor: default; }
+.kc-pagination span { min-width: 170px; text-align: center; font-size: .9rem; }
+.kc-card:focus-visible, .kc-pagination button:focus-visible, .kc-thumbnails button:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+.kc-back { margin-bottom: 24px; }
+.kc-detail { display: grid; grid-template-columns: 1fr 1.2fr; align-items: start; gap: 36px; }
+.kc-detail-copy { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 28px; }
+.kc-detail-copy h1 { font-family: var(--font-display); font-size: clamp(1.6rem, 3vw, 2.4rem); margin: 18px 0; }
+.kc-detail-copy p { line-height: 1.9; color: var(--fg-muted); }
+.kc-price { display: flex; flex-direction: column; gap: 10px; border-block: 1px solid var(--line); margin: 24px 0; padding: 18px 0; }
+.kc-inquiry { display: block; text-align: center; padding: 12px; border-radius: 6px; background: var(--btn-primary-bg); color: var(--btn-primary-fg); }
+.kc-detail-image { aspect-ratio: 4 / 3; background: white; border-radius: 12px; overflow: hidden; }
+.kc-detail-image img { width: 100%; height: 100%; object-fit: contain; padding: 24px; }
+.kc-thumbnails { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
+.kc-thumbnails button { background: #fff; border: 2px solid transparent; border-radius: 8px; overflow: hidden; aspect-ratio: 4 / 3; }
+.kc-thumbnails button[aria-pressed='true'] { border-color: var(--gold, #b59a6a); }
+.kc-thumbnails img { width: 100%; height: 100%; object-fit: contain; padding: 4px; }
+@media (max-width: 700px) {
+  .kc-detail { grid-template-columns: 1fr; gap: 24px; }
+  .kc-gallery { grid-row: 1; }
+  .kc-pagination { gap: 8px; }
+  .kc-pagination button { padding: 9px; font-size: .8rem; }
+  .kc-pagination span { min-width: 0; font-size: .75rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .kc-card, .kc-card-media > img { transition: none; }
+  .kc-card:hover, .kc-card:hover .kc-card-media > img { transform: none; }
+}
+/* Leave room for the fixed navbar, including the detail-page back link. */
+.kc-page { padding-top: 104px; }
+@media (max-width: 700px) { .kc-page { padding-top: 88px; } }
+/* One shared gap between the pieces CTA and the crystal heading. */
+.kent-home > [data-home-section='pieces']:has(+ .kh-crystal) {
+  margin-block-end: 48px;
+}
+html:root .kent-home > .kh-crystal {
+  margin-block-start: 0;
+}
+
+/* Product photography uses the same backdrop as sets, pieces and the catalogue. */
+html:root .kc-card-media,
+html:root .kc-detail-image,
+html:root .kc-thumbnails button {
+  background: var(--kent-product-media-bg);
+  isolation: isolate;
+}
+.kc-card-media > img,
+.kc-detail-image > img,
+.kc-thumbnails img { mix-blend-mode: multiply; }
+
+/* Compact finish labels share the bottom baseline without resizing product cards. */
+.kc-color-tag { width: fit-content; flex: 0 0 auto; white-space: nowrap; }
+.kh-crystal-grid .kc-card-body > .kc-color-tag { align-self: flex-start; margin-top: auto; }

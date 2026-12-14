@@ -51,7 +51,10 @@ export default function CheckoutPage() {
   const lines = useCart((s) => s.lines)
   const { data: settings } = useSettings()
   const [zoneId, setZoneId] = useState('')
-  const [method, setMethod] = useState<'COD' | 'PAYMOB'>('COD')
+  // «اشترِ الآن» on a set page links here with ?pay=card to start on card payment.
+  const [method, setMethod] = useState<'COD' | 'PAYMOB'>(() =>
+    new URLSearchParams(window.location.search).get('pay') === 'card' ? 'PAYMOB' : 'COD',
+  )
   const zones = useQuery({
     queryKey: ['shipping-zones', lang],
     queryFn: () => apiGet<Zone[]>('shipping-zones/', lang),
@@ -143,16 +146,10 @@ export default function CheckoutPage() {
 
   return (
     <div className="checkout-reference">
-      <header className="checkout-hero">
-        <img src={settings?.media_slots.HERO_MAIN?.src ?? '/images/ref/hero-dark.webp'} alt="" />
-        <div className="container-k">
-          <span />
-          <h1>{tr('إتمام الطلب', 'Complete your order')}</h1>
-          <p>
-            {tr('أكمل بيانات طلبك لإتمام الشراء.', 'Enter your details to complete your purchase.')}
-          </p>
-        </div>
-      </header>
+      {/* Page title without the hero banner */}
+      <div className="container-k pt-28 lg:pt-32">
+        <h1 className="t-h1">{tr('إتمام الطلب', 'Complete your order')}</h1>
+      </div>
       <div className="container-k checkout-content">
         <BackButton />
         <ol className="checkout-progress">

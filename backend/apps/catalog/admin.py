@@ -3,7 +3,7 @@ import json
 from django import forms
 from django.conf import settings
 from django.contrib import admin, messages
-from django.db.models import Count, Prefetch
+from django.db.models import Count, Prefetch, Q
 from django.shortcuts import redirect
 from django.urls import reverse
 from django.utils.formats import number_format
@@ -18,6 +18,8 @@ from unfold.widgets import UnfoldAdminCheckboxSelectMultipleWidget
 from .models import (
     MISSING,
     Collection,
+    CrystalImage,
+    CrystalProduct,
     DeskSet,
     Finish,
     Piece,
@@ -107,7 +109,9 @@ class CollectionAdmin(ModelAdmin):
     ]
 
     def get_queryset(self, request):
-        return super().get_queryset(request).annotate(n_products=Count("products"))
+        return super().get_queryset(request).annotate(
+            n_products=Count("products", filter=Q(products__is_archived=False))
+        )
 
     @display(description="")
     def cover(self, obj):
@@ -164,7 +168,7 @@ class ProductImageInline(TabularInline):
     extra = 0
     ordering_field = "order"
     hide_ordering_field = True
-    fields = ["preview", "image", "image_url", "finish", "alt_ar", "alt_en", "is_primary", "order"]
+    fields = ["preview", "image", "image_url", "finish", "alt_ar", "alt_en", "is_visible", "is_primary", "order"]
     readonly_fields = ["preview"]
 
     @display(description=_("preview"))
@@ -790,7 +794,7 @@ class DeskSetAdmin(Model3DAdminMixin, BaseProductAdmin):
     ]
 
     def get_queryset(self, request):
-        return (
+        queryset = (
             super()
             .get_queryset(request)
             .filter(is_full_set=True)
@@ -811,6 +815,14 @@ class DeskSetAdmin(Model3DAdminMixin, BaseProductAdmin):
                 ),
             )
         )
+
+        if (
+            request.resolver_match
+            and request.resolver_match.url_name == "catalog_deskset_changelist"
+            and not request.GET.get("status")
+        ):
+            queryset = queryset.filter(is_active=True, collection__is_active=True)
+        return queryset
 
     def get_changeform_initial_data(self, request):
         initial = super().get_changeform_initial_data(request)
@@ -911,6 +923,8 @@ class PieceAdmin(Model3DAdminMixin, BaseProductAdmin):
     kent_head_count_label = _("piece(s)")
     kent_head_add_url = "admin:catalog_piece_add"
     kent_head_add_label = _("Add a piece")
+    # Grouping operates on the rendered rows: include every piece of the current sets.
+    list_per_page = 500
     list_before_template = "admin/kent/page_head.html"
     ordering = ["collection__order", "collection__id", "order", "id"]
 
@@ -977,7 +991,42 @@ class PieceAdmin(Model3DAdminMixin, BaseProductAdmin):
     ]
 
     def get_queryset(self, request):
-        return super().get_queryset(request).filter(is_full_set=False)
+        queryset = super().get_queryset(request).filter(is_full_set=False)
+        if request.resolver_match and request.resolver_match.url_name == "catalog_piece_changelist":
+            # Membership, not collection alone, determines which pieces belong to live sets.
+            queryset = queryset.filter(
+                used_in_sets__set__is_full_set=True,
+                used_in_sets__set__is_active=True,
+                used_in_sets__set__collection__is_active=True,
+            ).distinct()
+        return queryset.prefetch_related(
+            Prefetch(
+                "collection__products",
+                queryset=Product.objects.filter(is_full_set=True, is_active=True)
+                .prefetch_related("images")
+                .order_by("order", "id"),
+                to_attr="admin_live_sets",
+            )
+        )
+
+    @display(description=_("collection"), ordering="collection__order")
+    def collection_display(self, obj):
+        collection = obj.collection
+        sets = getattr(collection, "admin_live_sets", [])
+        if not sets:
+            return super().collection_display(obj)
+        desk_set = sets[0]
+        return format_html(
+            '<span class="kent-row-collection" data-collection-id="{}" '
+            'data-collection-name-ar="{}" data-collection-name-en="{}" '
+            'data-collection-cover="{}" data-collection-url="{}">{}</span>',
+            collection.pk,
+            collection.name_ar or desk_set.name_ar or "",
+            collection.name_en or desk_set.name_en or "",
+            primary_image_url(desk_set) or "",
+            reverse("admin:catalog_collection_change", args=[collection.pk]),
+            collection.name_en or collection.name,
+        )
 
     def save_model(self, request, obj, form, change):
         obj.is_full_set = False
@@ -1071,3 +1120,62 @@ class PriceStockAdmin(BaseProductAdmin):
 def _product_change_url(obj):
     name = "deskset" if obj.is_full_set else "piece"
     return reverse(f"admin:catalog_{name}_change", args=[obj.pk])
+
+
+class CrystalImageInline(TabularInline):
+    model = CrystalImage
+    fields = ("preview", "image", "caption", "is_visible", "order")
+    readonly_fields = ("preview",)
+    extra = 1
+
+    @admin.display(description="الصورة")
+    def preview(self, obj):
+        return thumb(obj.image.url, 80) if obj.image else "—"
+
+
+@admin.register(CrystalProduct)
+class CrystalProductAdmin(ModelAdmin):
+    list_display = ("number", "preview", "name_ar", "color", "price", "photo_count", "is_active", "is_featured", "order", "edit_images")
+    list_display_links = ("preview", "name_ar")
+    list_editable = ("price", "is_active", "is_featured", "order")
+    list_filter = ("is_active", "is_featured", "color")
+    search_fields = ("name_ar", "name_en", "slug")
+    ordering = ("order", "id")
+    list_per_page = 50
+    prepopulated_fields = {"slug": ("name_en",)}
+    inlines = (CrystalImageInline,)
+    fieldsets = (
+        ("بيانات القطعة", {"fields": ("name_ar", "name_en", "slug", "color")}),
+        ("الوصف", {"fields": ("description_ar", "description_en")}),
+        ("السعر والعرض", {"fields": ("price", "is_active", "is_featured", "order")}),
+        ("صورة الكارت", {"fields": ("cover",), "description": "اختاري صورة المنتج كاملًا؛ باقي الصور تضاف في معرض الصور أدناه."}),
+    )
+
+    def get_queryset(self, request):
+        qs = super().get_queryset(request).annotate(image_total=Count("images"))
+        self_ids = list(CrystalProduct.objects.order_by("order", "id").values_list("id", flat=True))
+        request._crystal_numbers = {pk: i + 1 for i, pk in enumerate(self_ids)}
+        return qs
+
+    def get_list_display(self, request):
+        # The queryset is built after list_display; the closure reads this request at render time.
+        @admin.display(description="#")
+        def number(obj):
+            return getattr(request, "_crystal_numbers", {}).get(obj.pk, "—")
+        return (number, *self.list_display[1:])
+
+    @admin.display(description="#")
+    def number(self, obj):
+        return obj.pk
+
+    @admin.display(description="صورة القطعة")
+    def preview(self, obj):
+        return thumb(obj.cover.url, 70) if obj.cover else "—"
+
+    @admin.display(description="عدد الصور", ordering="image_total")
+    def photo_count(self, obj):
+        return obj.image_total
+
+    @admin.display(description="إدارة القطعة")
+    def edit_images(self, obj):
+        return format_html('<a class="kent-crystal-edit" href="{}">تعديل القطعة والصور</a>', reverse("admin:catalog_crystalproduct_change", args=[obj.pk]))

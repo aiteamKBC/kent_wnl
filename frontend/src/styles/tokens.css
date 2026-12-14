@@ -67,7 +67,7 @@
 
 /* Product-media backdrop — fixed across both themes (spec §unified). */
 :root {
-  --kent-product-media-bg: #E5D8CA;
+  --kent-product-media-bg: #E5D6C8;
 }
 
 /* Site typefaces (type system 2026-12-07). Families follow the language of the text:

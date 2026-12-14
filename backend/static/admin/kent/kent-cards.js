@@ -36,6 +36,24 @@
     var key = "kentView:" + model;
     var labelled = LABELLED[model] || [];
 
+    if (model === "piece" || model === "deskset") {
+      var pageMeta = document.querySelector('meta[name="kent-list-page"]');
+      var sizeMeta = document.querySelector('meta[name="kent-list-size"]');
+      var pageNumber = pageMeta ? Number(pageMeta.content) : 1;
+      var pageSize = sizeMeta ? Number(sizeMeta.content) : 0;
+      var offset = new URLSearchParams(location.search).has("all") ? 0 : Math.max(0, pageNumber - 1) * pageSize;
+      window.kentAdminRowOffset = offset;
+      [].forEach.call(table.querySelectorAll("tbody tr.data-row"), function (tr, i) {
+        var name = tr.querySelector(".field-name_display .kent-name");
+        if (!name) return;
+        var badge = document.createElement("span");
+        badge.className = "kent-row-number";
+        badge.dataset.globalNumber = String(offset + i + 1);
+        badge.textContent = String(offset + i + 1).padStart(2, "0");
+        name.insertBefore(badge, name.firstChild);
+      });
+    }
+
     var heads = [].map.call(table.querySelectorAll("thead th"), headText);
 
     [].forEach.call(table.querySelectorAll("tbody tr"), function (tr) {

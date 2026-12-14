@@ -402,6 +402,20 @@ def validate_pdf(file):
         raise ValidationError(_("This file is not a PDF."))
 
 
+def validate_catalogue_file(file):
+    from django.core.exceptions import ValidationError
+    from django.core.validators import FileExtensionValidator
+
+    FileExtensionValidator([
+        "pdf", "doc", "docx", "xls", "xlsx", "ppt", "pptx", "csv", "txt",
+        "zip", "jpg", "jpeg", "png", "webp",
+    ])(file)
+    if file.size > Catalogue.PDF_MAX_MB * 1024 * 1024:
+        raise ValidationError("حجم الملف يجب ألا يتجاوز 100 ميجابايت.")
+    if file.name.lower().endswith(".pdf"):
+        validate_pdf(file)
+
+
 class Catalogue(TimeStampedModel, SingletonModel):
     """Kent catalogue: the home section (texts, book photo, PDF) and the online catalogue.
 
@@ -409,7 +423,9 @@ class Catalogue(TimeStampedModel, SingletonModel):
     wording.
     """
 
-    PDF_MAX_MB = 50
+    PDF_MAX_MB = 100
+
+    show_download = models.BooleanField("إظهار زر تحميل الكتالوج", default=True)
 
     is_visible = models.BooleanField(_("Show the catalogue section on the home page"), default=True)
     eyebrow = models.CharField(
@@ -448,11 +464,11 @@ class Catalogue(TimeStampedModel, SingletonModel):
         help_text=_("Portrait, about 1200×1600. Empty = a cover with the Kent logo and the title."),
     )
     pdf = models.FileField(
-        _("Catalogue PDF"),
+        "ملف الكتالوج للتحميل",
         upload_to="catalogue/pdf/",
         blank=True,
-        validators=[validate_pdf],
-        help_text=_("Shown as “Download PDF”. Empty = the download button is hidden."),
+        validators=[validate_catalogue_file],
+        help_text="PDF أو Word أو Excel أو PowerPoint أو ZIP أو صورة أو ملف نصي، حتى 100 ميجابايت. يلزم رفع ملف وتفعيل إظهار الزر.",
     )
 
     class Meta:
@@ -520,3 +536,28 @@ class CataloguePhoto(TimeStampedModel):
 
 
 add_renditions(CataloguePhoto, "image", ("thumb", "card"))
+
+
+class AdminEvent(models.Model):
+    created_at = models.DateTimeField(auto_now_add=True)
+    source = models.CharField(max_length=80)
+    object_id = models.CharField(max_length=80)
+    label_ar = models.CharField(max_length=200)
+    label_en = models.CharField(max_length=200)
+    url = models.CharField(max_length=300)
+    permission = models.CharField(max_length=100)
+    admin_only = models.BooleanField(default=False)
+
+    class Meta:
+        ordering = ["-id"]
+
+    def __str__(self):
+        return self.label_ar
+
+
+class AdminNotificationState(models.Model):
+    user = models.OneToOneField("auth.User", on_delete=models.CASCADE)
+    last_seen_id = models.PositiveBigIntegerField(default=0)
+
+    def __str__(self):
+        return str(self.user_id)

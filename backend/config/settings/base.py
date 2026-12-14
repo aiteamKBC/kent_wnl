@@ -307,6 +307,7 @@ UNFOLD_NAVIGATION = [
         "title": _("Products"),
         "separator": True,
         "items": [
+            _nav("الكريستال والحوامل والأقلام", "admin:catalog_crystalproduct_changelist", "diamond", "catalog.view_crystalproduct"),
             _nav(_("Sets"), "admin:catalog_deskset_changelist", "layers", "catalog.view_deskset"),
             _nav(
                 _("Pieces"), "admin:catalog_piece_changelist", "deployed_code", "catalog.view_piece"

@@ -1,10 +1,11 @@
 # Claude Code — project context
 
+
 <!-- cloude-code-toolbox:mcp-skills-awareness-begin -->
 
 ### MCP & Skills awareness (Claude Code ToolBox)
 
-_Last synced: 2026-12-05T12:08:06.194Z._
+_Last synced: 2026-12-14T14:18:58.512Z._
 
 - **Full report:** `.claude/cloude-code-toolbox-mcp-skills-awareness.md` in this workspace (auto-overwritten on each scan). Use it as ground truth for configured servers and skill folders.
 - **MCP:** For **live tools** in Claude Code, enable the matching server via `/mcp`. Servers are configured in `~/.claude.json` (user) and `.mcp.json` (project).
@@ -13,7 +14,7 @@ _Last synced: 2026-12-05T12:08:06.194Z._
 
 #### Workspace MCP
 
-- `d:\fine touch\.mcp.json` _(workspace: fine touch)_ — _file missing_
+- `g:\kent_fine\fine_touch_kent\.mcp.json` _(workspace: fine_touch_kent)_ — _file missing_
 
 _No active workspace servers in mcp.json._
 

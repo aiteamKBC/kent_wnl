@@ -38,7 +38,7 @@
   --kh-qa-surface: #f5efe5;
   --kh-qa-input: #fffcf7;
 }
-:root.kent-home-route[data-theme='dark'] {
+:root.kent-home-route[data-theme="dark"] {
   --bg: #241d18;
   --surface: #2d251f;
   --surface-2: #352c24;
@@ -208,7 +208,7 @@ html.kent-home-route:root .kh-hero {
 }
 .kh-heading-center h2::before,
 .kh-heading-center h2::after {
-  content: '';
+  content: "";
   flex: none;
   width: clamp(28px, 6vw, 72px);
   height: 1px;
@@ -329,7 +329,8 @@ html.kent-home-route:root .kh-hero {
   height: 24px; /* tap target; the visible bar is 3px */
   padding: 0;
   border: 0;
-  background: linear-gradient(var(--dot), var(--dot)) center / 100% 3px no-repeat;
+  background: linear-gradient(var(--dot), var(--dot)) center / 100% 3px
+    no-repeat;
   cursor: pointer;
 }
 .kh-hero-dot.is-active {
@@ -381,18 +382,28 @@ html.kent-home-route:root .kh-hero {
   }
 }
 .kh-hero::after {
-  content: '';
+  content: "";
   position: absolute;
   inset: 0;
   /* Top layer: the directional gradient that keeps the headline side readable.
      Bottom layer: a light, even veil across the whole section. */
   background:
-    linear-gradient(270deg, rgba(28, 25, 22, 0.9), rgba(28, 25, 22, 0.08) 60%, transparent),
+    linear-gradient(
+      270deg,
+      rgba(28, 25, 22, 0.9),
+      rgba(28, 25, 22, 0.08) 60%,
+      transparent
+    ),
     rgba(28, 25, 22, 0.3);
 }
-[dir='ltr'] .kh-hero::after {
+[dir="ltr"] .kh-hero::after {
   background:
-    linear-gradient(90deg, rgba(28, 25, 22, 0.9), rgba(28, 25, 22, 0.08) 60%, transparent),
+    linear-gradient(
+      90deg,
+      rgba(28, 25, 22, 0.9),
+      rgba(28, 25, 22, 0.08) 60%,
+      transparent
+    ),
     rgba(28, 25, 22, 0.3);
 }
 .kh-hero-inner {
@@ -592,7 +603,12 @@ html.kent-home-route:root .kh-hero {
   align-items: flex-end;
   justify-content: center;
   padding: 16px;
-  background: linear-gradient(0deg, rgb(43 36 31 / 80%), rgb(43 36 31 / 18%) 65%, transparent);
+  background: linear-gradient(
+    0deg,
+    rgb(43 36 31 / 80%),
+    rgb(43 36 31 / 18%) 65%,
+    transparent
+  );
   opacity: 0;
   pointer-events: none;
   transition: opacity 220ms ease;
@@ -654,7 +670,7 @@ html.kent-home-route:root .kh-hero {
   border-radius: 50%;
   border: 1px solid var(--line-strong);
 }
-.kh-swatch[aria-pressed='true'] {
+.kh-swatch[aria-pressed="true"] {
   outline: 2px solid var(--gold-text);
   outline-offset: 2px;
 }
@@ -869,7 +885,7 @@ html.kent-home-route:root .kh-hero {
 .kh-materials {
   background:
     linear-gradient(110deg, #1c1916d9, #1c1916ed),
-    url('/images/ref/craft-wood.webp') center/cover;
+    url("/images/ref/craft-wood.webp") center/cover;
   color: #f4eee4;
   padding-block: 32px;
   /* Not full-bleed: a centred band the width of a section, so the wood shows on both sides. */
@@ -963,13 +979,13 @@ html.kent-home-route:root .kh-hero {
 .kh-contact .contact-card.is-home .contact-grid {
   grid-template-columns: 1fr 1fr;
 }
-.kh-contact .contact-field:has([name='name']) {
+.kh-contact .contact-field:has([name="name"]) {
   order: 0;
 }
-.kh-contact .contact-field:has([name='phone']) {
+.kh-contact .contact-field:has([name="phone"]) {
   order: 1;
 }
-.kh-contact .contact-field:has([name='email']) {
+.kh-contact .contact-field:has([name="email"]) {
   order: 2;
   grid-column: 1/-1;
 }
@@ -1065,7 +1081,7 @@ html.kent-home-route:root .kh-hero {
     object-position: center center;
   }
   .kh-hero::after,
-  [dir='ltr'] .kh-hero::after {
+  [dir="ltr"] .kh-hero::after {
     display: block;
     background:
       linear-gradient(180deg, rgb(28 25 22 / 20%), rgb(28 25 22 / 90%)),
@@ -1435,7 +1451,7 @@ html.kent-home-route:root .kh-hero {
   padding-inline-start: clamp(28px, 4vw, 56px);
 }
 .kh-help-intro::before {
-  content: '';
+  content: "";
   position: absolute;
   inset-block: 0;
   inset-inline-start: 0;
@@ -1457,7 +1473,7 @@ html.kent-home-route:root .kh-hero {
   font-size: 1.25rem;
 }
 .kh-help-eyebrow::after {
-  content: '';
+  content: "";
   width: 56px;
   height: 1px;
   background: currentColor;
@@ -1498,7 +1514,7 @@ html.kent-home-route:root .kh-hero {
     background-color 0.2s ease,
     color 0.2s ease;
 }
-:root[data-theme='dark'] .kh-help-button {
+:root[data-theme="dark"] .kh-help-button {
   border-color: var(--gold);
 }
 .kh-help-button:hover {
@@ -1591,6 +1607,93 @@ html.kent-home-route:root .kh-hero {
 .kent-home .kh-piece {
   box-shadow: 0 2px 10px rgb(43 33 27 / 5%);
 }
-:root.kent-home-route[data-theme='dark'] .kent-home :is(.kh-set, .kh-piece, .kh-categories a) {
+:root.kent-home-route[data-theme="dark"]
+  .kent-home
+  :is(.kh-set, .kh-piece, .kh-categories a) {
   box-shadow: 0 6px 20px rgb(0 0 0 / 28%);
+}
+
+/* Only the three home covers: equal medium-sized product bounds, unchanged card frames. */
+.kh-set-media > .kh-set-normalized {
+  position: absolute;
+  inset: 12% 14%;
+  width: 72%;
+  height: 76%;
+  mix-blend-mode: multiply;
+  transition: transform 400ms ease;
+}
+.kh-set-media:hover > .kh-set-normalized {
+  transform: scale(1.03);
+}
+@media (prefers-reduced-motion: reduce) {
+  .kh-set-media > .kh-set-normalized {
+    transition: none;
+  }
+  .kh-set-media:hover > .kh-set-normalized {
+    transform: none;
+  }
+}
+
+/* Promo video → cards transition */
+.kh-promo-video-wrap {
+  position: relative;
+  grid-column: 1 / -1;
+}
+.kh-promo-video {
+  width: 100%;
+  border-radius: 14px;
+  display: block;
+}
+.kh-promo-video-controls {
+  position: absolute;
+  bottom: 14px;
+  left: 14px;
+  display: flex;
+  gap: 8px;
+}
+.kh-promo-vbtn {
+  height: 34px;
+  min-width: 34px;
+  border-radius: 20px;
+  border: none;
+  background: rgba(0,0,0,0.55);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 0 10px;
+  cursor: pointer;
+  backdrop-filter: blur(4px);
+  font-size: 0.75rem;
+  transition: background 0.2s;
+}
+.kh-promo-vbtn:hover { background: rgba(0,0,0,0.75); }
+.kh-promo-skip span {
+  font-variant-numeric: tabular-nums;
+}
+.kh-replay-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: 1px solid var(--kh-new-accent, #d8c3a5);
+  background: transparent;
+  color: inherit;
+  font-size: 0.8125rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.kh-replay-btn:hover { background: rgba(255,255,255,0.08); }
+@keyframes kh-fadein {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.kh-promo-fadein {
+  animation: kh-fadein 0.6s ease both;
+}
+.kh-promo-fadein:nth-child(2) {
+  animation-delay: 0.15s;
 }

@@ -1,6 +1,7 @@
 import { ArrowLeft, ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { formatPrice } from '@/lib/format'
+import { useSetColors } from '@/lib/setColors'
 import { setTitle } from '@/lib/shop'
 import type { ProductTile } from '@/lib/types'
 import { lp, useLang } from '@/lib/useLang'
@@ -13,6 +14,7 @@ export function SetRowCard({ product }: { product: ProductTile }) {
   const to = lp(lang, `/products/${product.slug}`)
   const image = product.image ?? product.card_image ?? null
   const title = setTitle(product, lang)
+  const colors = useSetColors(product)
 
   return (
     <article className="kset-card">
@@ -36,6 +38,38 @@ export function SetRowCard({ product }: { product: ProductTile }) {
             </Link>
           </h2>
           <p className="kset-subtitle">{product.subtitle || product.name}</p>
+          {colors.length > 0 && (
+            <ul
+              className="kset-colors"
+              aria-label={tr(`الألوان المتاحة لـ ${title}`, `${title}: available colours`)}
+            >
+              {colors.map((c) => {
+                const style = {
+                  background: c.finish.swatch_image
+                    ? `center / cover url(${c.finish.swatch_image})`
+                    : c.finish.swatch_hex,
+                }
+                return (
+                  <li key={`${c.slug}-${c.finish.slug}`}>
+                    {c.current ? (
+                      <span className="kset-color" title={c.finish.name} style={style}>
+                        <span className="sr-only">{c.finish.name}</span>
+                      </span>
+                    ) : (
+                      // Another colour of the same set opens that colour's page.
+                      <Link
+                        className="kset-color"
+                        to={lp(lang, `/products/${c.slug}`)}
+                        title={c.finish.name}
+                        aria-label={c.finish.name}
+                        style={style}
+                      />
+                    )}
+                  </li>
+                )
+              })}
+            </ul>
+          )}
         </div>
         <p className="kset-price">
           {product.price !== null ? (

@@ -10,8 +10,12 @@ import {
   ArrowLeft,
   ArrowRight,
   MessageCircle,
+  Volume2,
+  VolumeX,
+  SkipForward,
+  Play,
 } from 'lucide-react'
-import { useId, useState } from 'react'
+import { useCallback, useEffect, useId, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { Availability } from '@/components/home/ShopBits'
 import { HomeSetCard } from '@/components/home/HomeSetCard'
@@ -19,19 +23,23 @@ import { HomeFaq } from '@/components/home/HomeFaq'
 import { HeroSlides } from '@/components/home/HeroSlides'
 import { NameplatePhoto } from '@/components/product/NameplatePhoto'
 import { useProducts, useProductTypes, useSettings } from '@/lib/queries'
+import { useCrystalProducts } from '@/lib/crystal'
 import { SETS_TYPE } from '@/lib/sets'
 import { setImage, setTitle } from '@/lib/shop'
 import { useAssistant } from '@/stores/assistant'
 import { lp, useLang } from '@/lib/useLang'
 import '@/styles/home-final.css'
+import '@/styles/crystal.css'
 import '@/styles/catalogue.css'
+import '@/styles/hero-reference.css'
 
 export default function KentHomePage() {
-  const { block, text: copy, url } = useHomeContent()
+  const { block, text: copy } = useHomeContent()
   const lang = useLang()
   const tr = (ar: string, en: string) => (lang === 'ar' ? ar : en)
   const Arrow = lang === 'ar' ? ArrowLeft : ArrowRight
   const { data: settings } = useSettings()
+  const { data: crystalProducts = [] } = useCrystalProducts()
   const { data: types } = useProductTypes()
   const newest = useProducts({ type: SETS_TYPE, sort: 'newest', pageSize: 1 })
   const sets = useProducts({ type: SETS_TYPE, sort: 'position', pageSize: 12 })
@@ -80,6 +88,50 @@ export default function KentHomePage() {
   const catalogueHighlights = catalogue?.highlights.length
     ? catalogue.highlights
     : [tr('الأطقم', 'Sets'), tr('التشطيبات', 'Finishes'), tr('تفاصيل القطع', 'Piece details')]
+  const [promoVideo, setPromoVideo] = useState(true)
+  const [videoMuted, setVideoMuted] = useState(true)
+  const [videoRemaining, setVideoRemaining] = useState(0)
+  const videoRef = useRef<HTMLVideoElement | null>(null)
+  const videoContainerRef = useCallback(
+    (node: HTMLVideoElement | null) => {
+      videoRef.current = node
+      if (!node) return
+      const obs = new IntersectionObserver(
+        ([entry]) => {
+          if (entry.isIntersecting) {
+            node.muted = false
+            node.play().catch(() => {
+              node.muted = true
+              setVideoMuted(true)
+              node.play().catch(() => setPromoVideo(false))
+            })
+            setVideoMuted(false)
+            obs.disconnect()
+          }
+        },
+        { threshold: 0.3 },
+      )
+      obs.observe(node)
+    },
+    [],
+  )
+  useEffect(() => {
+    if (!promoVideo) return
+    const iv = setInterval(() => {
+      const v = videoRef.current
+      if (v && v.duration) setVideoRemaining(Math.ceil(v.duration - v.currentTime))
+    }, 500)
+    return () => clearInterval(iv)
+  }, [promoVideo])
+  const toggleMute = () => {
+    if (!videoRef.current) return
+    videoRef.current.muted = !videoRef.current.muted
+    setVideoMuted(videoRef.current.muted)
+  }
+  const replayVideo = () => {
+    setPromoVideo(true)
+    setVideoMuted(true)
+  }
   const [name, setName] = useState('')
   const inputId = useId()
   const navigate = useNavigate()
@@ -106,6 +158,8 @@ export default function KentHomePage() {
       copy: tr('لمسات معدنية أنيقة تكمل التصميم.', 'Elegant metal accents complete the design.'),
     },
   ]
+  const [heroIntro, setHeroIntro] = useState(true)
+  const heroTitle = copy('hero', 'title', tr('حضور يليق بمقامكم', 'A presence worthy of you'))
   const hero = block('hero')
   const heroFromAdmin = !!(
     hero?.image ||
@@ -114,32 +168,18 @@ export default function KentHomePage() {
   )
   return (
     <HomeLayout>
-      <HomeBlock blockKey="hero" className="kh-hero" aria-labelledby="kh-title">
+      <HomeBlock blockKey="hero" className={`kh-hero${heroIntro ? ' is-introducing' : ''}`} aria-labelledby="kh-title">
         <HeroSlides
+          onIntroChange={setHeroIntro}
           items={block('hero')?.items ?? []}
-          video={block('hero')?.video}
+          video={heroFromAdmin ? hero?.video : '/images/hero-kent.webm'}
           fallback={block('hero')?.image || slot('HERO_MAIN', '/images/ref/hero-dark.webp')}
         />
-        {/* The built-in looping film is the default hero. It steps aside as soon as the admin
-            sets a hero photo, video or slides (Admin → Home sections → Hero). */}
-        {!heroFromAdmin && (
-          <video
-            className="kh-hero-video"
-            autoPlay
-            loop
-            muted
-            playsInline
-            preload="auto"
-            aria-hidden="true"
-          >
-            <source src="/images/hero-kent.webm" type="video/webm" />
-          </video>
-        )}
         <div className="kh-wrap kh-hero-inner">
           <div className="kh-hero-copy">
             <span className="kh-rule" />
             <h1 id="kh-title">
-              {copy('hero', 'title', tr('حضور يليق بمقامكم', 'A presence worthy of you'))}
+              {heroTitle.endsWith('بمقامكم') ? <>{heroTitle.slice(0, -7).trim()}<br /><span className="kh-hero-title-accent">بمقامكم</span></> : heroTitle}
             </h1>
             <p>
               {tr(
@@ -147,22 +187,17 @@ export default function KentHomePage() {
                 'Desk sets bringing together wood, leather and refined details.',
               )}
             </p>
-            <div className="kh-actions">
-              <a
-                className="kh-button kh-champagne"
-                href={url(block('hero')?.button_url, '#home-sets')}
-              >
-                {tr('اكتشف الأطقم', 'Discover the sets')}
-              </a>
-              <a
-                className="kh-button kh-outline"
-                href={url(block('hero')?.secondary_url, '#home-signature')}
-              >
-                {tr('صمم توقيعك', 'Design your signature')}
-              </a>
+            <div className="kh-actions kh-hero-actions">
+              <Link className="kh-button kh-champagne kh-hero-browse" to={lp(lang, '/sets')}>
+                <span>{tr('تصفّح جميع الأطقم', 'Browse all desk sets')}</span><Arrow size={32} strokeWidth={1.5} />
+              </Link>
+              <Link className="kh-hero-personalize" to={lp(lang, '/personalization')}>
+                <PenLine size={28} strokeWidth={1.3} /><span>{tr('خصّص اسمك وشعارك', 'Personalize your name & logo')}</span>
+              </Link>
             </div>
           </div>
         </div>
+        <Link className="kh-hero-hint" to={lp(lang, '/sets')}>{tr('اضغط لتصفّح الأطقم', 'Explore the desk sets')}</Link>
       </HomeBlock>
       <HomeBlock blockKey="services" className="kh-service-band">
         <ul className="kh-wrap kh-services">
@@ -225,51 +260,88 @@ export default function KentHomePage() {
         className="kh-wrap kh-promos kh-section"
         aria-label={tr('جديد كنت وحلول المؤسسات', 'New at Kent and corporate solutions')}
       >
-        <HomeItems blockKey="promos">
-          {lead && (
-            <article className="kh-promo kh-new">
-              <div>
-                <span className="kh-eyebrow">{tr('جديد كنت', 'New from Kent')}</span>
-                <h2 className="kh-latin">{setTitle(lead, lang)}</h2>
-                <p>
-                  {lead.subtitle ||
-                    tr('طقم جديد، تفاصيل متكاملة.', 'A new set, considered details.')}
-                </p>
-                <Link className="kh-text-link" to={lp(lang, `/products/${lead.slug}`)}>
-                  {tr('اكتشف الطقم', 'Discover the set')} <Arrow size={17} />
-                </Link>
-              </div>
-              <img
-                src={setImage(lead)?.renditions.card ?? setImage(lead)?.src}
-                alt={lead.name}
-                loading="lazy"
-              />
-            </article>
-          )}
-          {corporate?.show !== false && (
-            <article className="kh-promo kh-corporate">
-              <div>
-                <h2>
-                  {corporate?.title || tr('تجهيز يليق بجهتكم', 'Worthy of your organization')}
-                </h2>
-                <p>
-                  {tr(
-                    'حلول مكتبية متكاملة للجهات والشركات، بتصميم متناسق وتفاصيل راقية.',
-                    'Complete desk solutions for organizations, with considered design and refined details.',
-                  )}
-                </p>
-                <Link className="kh-text-link" to={lp(lang, '/corporate')}>
-                  {corporate?.button || tr('طلب مؤسسي', 'Corporate request')} <Arrow size={17} />
-                </Link>
-              </div>
-              <img
-                src={corporate?.image || slot('CORPORATE_HERO', '/images/ref/corporate-hero.webp')}
-                alt=""
-                loading="lazy"
-              />
-            </article>
-          )}
-        </HomeItems>
+        {promoVideo ? (
+          <div className="kh-promo-video-wrap">
+            <video
+              ref={videoContainerRef}
+              className="kh-promo-video"
+              src="https://ik.imagekit.io/bmjbddbgyi/WhatsApp%20Video%202026-12-13%20at%2012.58.53%20PM.webm"
+              muted
+              playsInline
+              preload="auto"
+              onEnded={() => setPromoVideo(false)}
+              onError={() => setPromoVideo(false)}
+            />
+            <div className="kh-promo-video-controls">
+              <button
+                type="button"
+                className="kh-promo-vbtn"
+                onClick={toggleMute}
+                aria-label={videoMuted ? 'Unmute' : 'Mute'}
+              >
+                {videoMuted ? <VolumeX size={18} /> : <Volume2 size={18} />}
+              </button>
+              <button
+                type="button"
+                className="kh-promo-vbtn kh-promo-skip"
+                onClick={() => setPromoVideo(false)}
+              >
+                <SkipForward size={14} />
+                {videoRemaining > 0 && <span>{videoRemaining}</span>}
+              </button>
+            </div>
+          </div>
+        ) : (
+          <HomeItems blockKey="promos">
+            {lead && (
+              <article className="kh-promo kh-new kh-promo-fadein">
+                <div>
+                  <span className="kh-eyebrow">{tr('جديد كنت', 'New from Kent')}</span>
+                  <h2 className="kh-latin">{setTitle(lead, lang)}</h2>
+                  <p>
+                    {lead.subtitle ||
+                      tr('طقم جديد، تفاصيل متكاملة.', 'A new set, considered details.')}
+                  </p>
+                  <Link className="kh-text-link" to={lp(lang, `/products/${lead.slug}`)}>
+                    {tr('اكتشف الطقم', 'Discover the set')} <Arrow size={17} />
+                  </Link>
+                  <button type="button" className="kh-replay-btn" onClick={replayVideo}>
+                    <Play size={16} />
+                    {tr('شاهد حكاية كنت', "Watch Kent's story")}
+                  </button>
+                </div>
+                <img
+                  src={setImage(lead)?.renditions.card ?? setImage(lead)?.src}
+                  alt={lead.name}
+                  loading="lazy"
+                />
+              </article>
+            )}
+            {corporate?.show !== false && (
+              <article className="kh-promo kh-corporate kh-promo-fadein">
+                <div>
+                  <h2>
+                    {corporate?.title || tr('تجهيز يليق بجهتكم', 'Worthy of your organization')}
+                  </h2>
+                  <p>
+                    {tr(
+                      'حلول مكتبية متكاملة للجهات والشركات، بتصميم متناسق وتفاصيل راقية.',
+                      'Complete desk solutions for organizations, with considered design and refined details.',
+                    )}
+                  </p>
+                  <Link className="kh-text-link" to={lp(lang, '/corporate')}>
+                    {corporate?.button || tr('طلب مؤسسي', 'Corporate request')} <Arrow size={17} />
+                  </Link>
+                </div>
+                <img
+                  src={corporate?.image || slot('CORPORATE_HERO', '/images/ref/corporate-hero.webp')}
+                  alt=""
+                  loading="lazy"
+                />
+              </article>
+            )}
+          </HomeItems>
+        )}
       </HomeBlock>
       <HomeBlock
         blockKey="signature"
@@ -340,7 +412,7 @@ export default function KentHomePage() {
           </HomeItems>
         </ul>
       </HomeBlock>
-      <HomeBlock blockKey="pieces" className="kh-wrap kh-section" aria-labelledby="kh-pieces-title">
+      <HomeBlock id="home-pieces" blockKey="pieces" className="kh-wrap kh-section" aria-labelledby="kh-pieces-title">
         <div className="kh-heading kh-heading-center">
           <h2 id="kh-pieces-title">
             {copy('pieces', 'title', tr('قطع تكمل مكتبكم', 'Complete your desk'))}
@@ -382,6 +454,43 @@ export default function KentHomePage() {
           </Link>
         </div>
       </HomeBlock>
+      <HomeBlock id="home-crystal" blockKey="crystal" className="kh-wrap kh-section kh-crystal" aria-labelledby="kh-crystal-title">
+        <div className="kh-heading">
+          <div>
+            <h2 id="kh-crystal-title">{tr('كريستال كنت', 'Kent Crystal')}</h2>
+            <p>
+              {tr(
+                'ساعات كريستال مع حوامل أقلام وبطاقات، تصميم أنيق يضيف لمسة راقية لمكتبكم.',
+                'Crystal clocks with pen and card holders, a refined touch for your desk.',
+              )}
+            </p>
+          </div>
+        </div>
+        <div className="kh-crystal-grid">
+          {crystalProducts.filter((p) => p.featured).map((p) => (
+            <Link
+              key={p.slug}
+              to={lp(lang, `/crystal/${p.slug}`)}
+              className="kc-card"
+            >
+              <div className="kc-card-media">
+                <img src={p.cover} alt={lang === 'ar' ? p.name.ar : p.name.en} loading="lazy" />
+              </div>
+              <div className="kc-card-body">
+                <h3>{lang === 'ar' ? p.name.ar : p.name.en}</h3>
+                <span className={`kc-color-tag kc-${p.color}`}>
+                  {p.color === 'gold' ? tr('ذهبي', 'Gold') : tr('فضي', 'Silver')}
+                </span>
+              </div>
+            </Link>
+          ))}
+        </div>
+        <div className="kh-section-cta">
+          <Link className="kh-button kh-outline" to={lp(lang, '/crystal')}>
+            {tr('عرض جميع الكريستال', 'View all crystal')} <Arrow size={17} />
+          </Link>
+        </div>
+      </HomeBlock>
       {/* Kent catalogue (approved design 2026-12-07); content in Admin → Catalogue. */}
       {catalogue?.visible && (
         <HomeBlock
@@ -417,7 +526,7 @@ export default function KentHomePage() {
                   {catalogue.pdf && (
                     <a className="kh-button kh-catalogue-download" href={catalogue.pdf} download>
                       <Download size={22} strokeWidth={1.5} aria-hidden="true" />
-                      {catalogue.download_label || tr('تحميل PDF', 'Download PDF')}
+                      {catalogue.download_label || tr('تحميل الكتالوج', 'Download catalogue')}
                     </a>
                   )}
                 </div>

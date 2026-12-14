@@ -186,11 +186,13 @@ export async function nameplateSnapshot(
   name: string,
   title: string,
   style: EngravingStyle,
+  productPhoto?: string,
 ): Promise<File | null> {
   try {
     await document.fonts.ready
     const img = new Image()
-    img.src = NAMEPLATE_PHOTO.src
+    img.crossOrigin = 'anonymous'
+    img.src = productPhoto ?? NAMEPLATE_PHOTO.src
     await img.decode()
     const scale = 2
     const w = NAMEPLATE_PHOTO.width * scale
@@ -200,8 +202,18 @@ export async function nameplateSnapshot(
     canvas.height = h
     const ctx = canvas.getContext('2d')
     if (!ctx) return null
-    ctx.drawImage(img, 0, 0, w, h)
-    const panel = {
+    if (productPhoto) {
+      ctx.fillStyle = '#E5D6C8'
+      ctx.fillRect(0, 0, w, h * 0.78)
+      const fit = Math.min(w / img.naturalWidth, (h * 0.78) / img.naturalHeight)
+      const iw = img.naturalWidth * fit, ih = img.naturalHeight * fit
+      ctx.globalCompositeOperation = 'multiply'
+      ctx.drawImage(img, (w - iw) / 2, (h * 0.78 - ih) / 2, iw, ih)
+      ctx.globalCompositeOperation = 'source-over'
+      ctx.fillStyle = '#291e16'
+      ctx.fillRect(0, h * 0.78, w, h * 0.22)
+    } else ctx.drawImage(img, 0, 0, w, h)
+    const panel = productPhoto ? { x: 0, y: h * 0.78, w, h: h * 0.22 } : {
       x: PANEL.left * w,
       y: PANEL.top * h,
       w: (PANEL.right - PANEL.left) * w,
@@ -209,7 +221,7 @@ export async function nameplateSnapshot(
     }
     ctx.save()
     ctx.translate(panel.x + panel.w / 2, panel.y + panel.h / 2)
-    ctx.rotate((TILT_DEG * Math.PI) / 180)
+    ctx.rotate(productPhoto ? 0 : (TILT_DEG * Math.PI) / 180)
     const gold = ctx.createLinearGradient(0, -panel.h / 2, 0, panel.h / 2)
     gold.addColorStop(0, '#f0d9a6')
     gold.addColorStop(0.5, '#d2ad6a')

@@ -1,6 +1,6 @@
 from django.conf import settings
 from django.db import connection
-from django.http import JsonResponse
+from django.http import FileResponse, Http404, JsonResponse
 from django.shortcuts import get_object_or_404
 from django.urls import reverse
 from django.utils.cache import add_never_cache_headers
@@ -83,5 +83,21 @@ def session_view(request):
             "admin_url": admin_url,
         }
     )
+    add_never_cache_headers(response)
+    return response
+
+
+@require_GET
+def catalogue_download(request):
+    catalogue = Catalogue.get_solo()
+    if not catalogue.show_download or not catalogue.pdf:
+        raise Http404
+    try:
+        response = FileResponse(
+            catalogue.pdf.open("rb"), as_attachment=True,
+            filename=catalogue.pdf.name.rsplit("/", 1)[-1],
+        )
+    except FileNotFoundError as exc:
+        raise Http404 from exc
     add_never_cache_headers(response)
     return response

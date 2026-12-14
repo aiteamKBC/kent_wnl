@@ -1,0 +1,259 @@
+[
+  {
+    "slug": "gold-crystal-watch",
+    "name": {
+      "ar": "ساعة كريستال ذهبي",
+      "en": "Gold Crystal Clock"
+    },
+    "description": {
+      "ar": "ساعة كريستال بإطار ذهبي على قاعدة سوداء أنيقة.",
+      "en": "Crystal clock with a gold bezel on an elegant black base."
+    },
+    "color": "gold",
+    "images": [
+      "/images/crystal/gold-crystal-watch-1.jpg",
+      "/images/crystal/gold-crystal-watch-2.jpg",
+      "/images/crystal/gold-crystal-watch-3.jpg",
+      "/images/crystal/gold-crystal-watch-4.jpg"
+    ],
+    "cover": "/images/crystal/gold-crystal-watch-1.jpg",
+    "featured": true,
+    "price": null
+  },
+  {
+    "slug": "gold-watch-cards-thick-pen",
+    "name": {
+      "ar": "ساعة ذهبية مع حامل بطاقات وقلم سميك",
+      "en": "Gold Clock with Card Holder & Thick Pen"
+    },
+    "description": {
+      "ar": "ساعة كريستال ذهبية مع حامل بطاقات وقلمين ذهبيين.",
+      "en": "Gold crystal clock with card holder and two gold pens."
+    },
+    "color": "gold",
+    "images": [
+      "/images/crystal/gold-watch-cards-thick-pen-1.jpg",
+      "/images/crystal/gold-watch-cards-thick-pen-2.jpg",
+      "/images/crystal/gold-watch-cards-thick-pen-3.jpg",
+      "/images/crystal/gold-watch-cards-thick-pen-4.jpg"
+    ],
+    "cover": "/images/crystal/gold-watch-cards-thick-pen-3.jpg",
+    "featured": true,
+    "price": null
+  },
+  {
+    "slug": "gold-watch-black-base-2pens",
+    "name": {
+      "ar": "ساعة ذهبية بقاعدة سوداء وحاملين أقلام",
+      "en": "Gold Clock with Black Base & 2 Pen Holders"
+    },
+    "description": {
+      "ar": "ساعة كريستال ذهبية على قاعدة سوداء مع حاملين أقلام وحامل بطاقات.",
+      "en": "Gold crystal clock on a black base with two pen holders and a card holder."
+    },
+    "color": "gold",
+    "images": [
+      "/images/crystal/gold-watch-black-base-2pens-1.jpg",
+      "/images/crystal/gold-watch-black-base-2pens-2.jpg",
+      "/images/crystal/gold-watch-black-base-2pens-3.jpg",
+      "/images/crystal/gold-watch-black-base-2pens-4.jpg",
+      "/images/crystal/gold-watch-black-base-2pens-5.jpg"
+    ],
+    "cover": "/images/crystal/gold-watch-black-base-2pens-2.jpg",
+    "featured": true,
+    "price": null
+  },
+  {
+    "slug": "silver-watch-black-base-2pens",
+    "name": {
+      "ar": "ساعة فضية بقاعدة سوداء وحاملين أقلام",
+      "en": "Silver Clock with Black Base & 2 Pen Holders"
+    },
+    "description": {
+      "ar": "ساعة كريستال فضية على قاعدة سوداء مع حاملين أقلام وحامل بطاقات.",
+      "en": "Silver crystal clock on a black base with two pen holders and a card holder."
+    },
+    "color": "silver",
+    "images": [
+      "/images/crystal/silver-watch-black-base-2pens-1.jpg",
+      "/images/crystal/silver-watch-black-base-2pens-2.jpg",
+      "/images/crystal/silver-watch-black-base-2pens-3.jpg",
+      "/images/crystal/silver-watch-black-base-2pens-4.jpg",
+      "/images/crystal/silver-watch-black-base-2pens-5.jpg"
+    ],
+    "cover": "/images/crystal/silver-watch-black-base-2pens-2.jpg",
+    "featured": true,
+    "price": null
+  },
+  {
+    "slug": "gold-watch-cards-thin-pen",
+    "name": {
+      "ar": "ساعة ذهبية مع حامل بطاقات وقلم رفيع",
+      "en": "Gold Clock with Card Holder & Thin Pen"
+    },
+    "description": {
+      "ar": "ساعة كريستال ذهبية على قاعدة شفافة مع حامل بطاقات وحاملين للأقلام وقلمين ذهبيين رفيعين.",
+      "en": "Gold crystal clock on a clear base with a card holder, two pen holders and two slim gold pens."
+    },
+    "color": "gold",
+    "images": [
+      "/images/crystal/gold-watch-cards-thin-pen-1.jpg",
+      "/images/crystal/gold-watch-cards-thin-pen-2.jpg",
+      "/images/crystal/gold-watch-cards-thin-pen-3.jpg",
+      "/images/crystal/gold-watch-cards-thin-pen-4.jpg",
+      "/images/crystal/gold-watch-cards-thin-pen-5.jpg"
+    ],
+    "cover": "/images/crystal/gold-watch-cards-thin-pen-3.jpg",
+    "featured": false,
+    "price": null
+  },
+  {
+    "slug": "gold-watch-cards-pen",
+    "name": {
+      "ar": "ساعة ذهبية مع حامل بطاقات وحامل أقلام",
+      "en": "Gold Clock with Card Holder & Pen Cup"
+    },
+    "description": {
+      "ar": "ساعة كريستال بإطار ذهبي على قاعدة شفافة مع حامل بطاقات وحامل أقلام كريستال.",
+      "en": "Gold-bezel crystal clock on a clear base with a card holder and crystal pen cup."
+    },
+    "color": "gold",
+    "images": [
+      "/images/crystal/gold-watch-cards-pen-1.jpg",
+      "/images/crystal/gold-watch-cards-pen-2.jpg",
+      "/images/crystal/gold-watch-cards-pen-3.jpg"
+    ],
+    "cover": "/images/crystal/gold-watch-cards-pen-1.jpg",
+    "featured": false,
+    "price": null
+  },
+  {
+    "slug": "gold-watch-black-pen",
+    "name": {
+      "ar": "ساعة ذهبية مع حامل قلم أسود",
+      "en": "Gold Clock with Black Pen Holder"
+    },
+    "description": {
+      "ar": "ساعة كريستال ذهبية مع حامل قلم أسود.",
+      "en": "Gold crystal clock with a black pen holder."
+    },
+    "color": "gold",
+    "images": [
+      "/images/crystal/gold-watch-black-pen-1.jpg",
+      "/images/crystal/gold-watch-black-pen-2.jpg",
+      "/images/crystal/gold-watch-black-pen-3.jpg",
+      "/images/crystal/gold-watch-black-pen-4.jpg",
+      "/images/crystal/gold-watch-black-pen-5.jpg"
+    ],
+    "cover": "/images/crystal/gold-watch-black-pen-2.jpg",
+    "featured": false,
+    "price": null
+  },
+  {
+    "slug": "gold-crystal-watch-black-base-pens",
+    "name": {
+      "ar": "ساعة كريستال ذهبية بقاعدة سوداء وحامل أقلام",
+      "en": "Gold Crystal Clock with Black Base & Pen Holder"
+    },
+    "description": {
+      "ar": "ساعة كريستال ذهبية على قاعدة سوداء أنيقة مع حاملين للأقلام.",
+      "en": "Gold crystal clock on an elegant black base with pen holders."
+    },
+    "color": "gold",
+    "images": [
+      "/images/crystal/gold-crystal-watch-black-base-pens-1.jpg",
+      "/images/crystal/gold-crystal-watch-black-base-pens-2.jpg",
+      "/images/crystal/gold-crystal-watch-black-base-pens-3.jpg",
+      "/images/crystal/gold-crystal-watch-black-base-pens-4.jpg",
+      "/images/crystal/gold-crystal-watch-black-base-pens-5.jpg"
+    ],
+    "cover": "/images/crystal/gold-crystal-watch-black-base-pens-1.jpg",
+    "featured": false,
+    "price": null
+  },
+  {
+    "slug": "silver-watch-black-base-2black-pens",
+    "name": {
+      "ar": "ساعة فضية بقاعدة سوداء وحاملين أسود للأقلام",
+      "en": "Silver Clock with Black Base & 2 Black Pen Holders"
+    },
+    "description": {
+      "ar": "ساعة كريستال فضية على قاعدة سوداء مع حاملين أسود للأقلام.",
+      "en": "Silver crystal clock on a black base with two black pen holders."
+    },
+    "color": "silver",
+    "images": [
+      "/images/crystal/silver-watch-black-base-2black-pens-1.jpg",
+      "/images/crystal/silver-watch-black-base-2black-pens-2.jpg",
+      "/images/crystal/silver-watch-black-base-2black-pens-3.jpg",
+      "/images/crystal/silver-watch-black-base-2black-pens-4.jpg"
+    ],
+    "cover": "/images/crystal/silver-watch-black-base-2black-pens-3.jpg",
+    "featured": false,
+    "price": null
+  },
+  {
+    "slug": "silver-watch-cards-thin",
+    "name": {
+      "ar": "ساعة فضية مع حامل بطاقات رفيع",
+      "en": "Silver Clock with Thin Card Holder"
+    },
+    "description": {
+      "ar": "ساعة كريستال فضية على قاعدة شفافة مع حامل بطاقات وحاملين للأقلام وقلمين فضيين رفيعين.",
+      "en": "Silver crystal clock on a clear base with a card holder and two slim silver pens."
+    },
+    "color": "silver",
+    "images": [
+      "/images/crystal/silver-watch-cards-thin-1.jpg",
+      "/images/crystal/silver-watch-cards-thin-2.jpg",
+      "/images/crystal/silver-watch-cards-thin-3.jpg",
+      "/images/crystal/silver-watch-cards-thin-4.jpg",
+      "/images/crystal/silver-watch-cards-thin-5.jpg"
+    ],
+    "cover": "/images/crystal/silver-watch-cards-thin-4.jpg",
+    "featured": false,
+    "price": null
+  },
+  {
+    "slug": "silver-watch-cards-thick-pen",
+    "name": {
+      "ar": "ساعة فضية مع حامل بطاقات وقلم سميك",
+      "en": "Silver Clock with Card Holder & Thick Pen"
+    },
+    "description": {
+      "ar": "ساعة كريستال فضية على قاعدة شفافة مع حامل بطاقات وحاملين للأقلام وقلمين فضيين سميكين.",
+      "en": "Silver crystal clock on a clear base with a card holder and two thick silver pens."
+    },
+    "color": "silver",
+    "images": [
+      "/images/crystal/silver-watch-cards-thick-pen-1.jpg",
+      "/images/crystal/silver-watch-cards-thick-pen-2.jpg",
+      "/images/crystal/silver-watch-cards-thick-pen-3.jpg",
+      "/images/crystal/silver-watch-cards-thick-pen-4.jpg"
+    ],
+    "cover": "/images/crystal/silver-watch-cards-thick-pen-2.jpg",
+    "featured": false,
+    "price": null
+  },
+  {
+    "slug": "silver-watch-black-pen-card",
+    "name": {
+      "ar": "ساعة فضية مع حامل قلم أسود وكارد",
+      "en": "Silver Clock with Black Pen Holder & Card"
+    },
+    "description": {
+      "ar": "ساعة كريستال فضية مع حامل قلم أسود وحامل كروت.",
+      "en": "Silver crystal clock with a black pen holder and card holder."
+    },
+    "color": "silver",
+    "images": [
+      "/images/crystal/silver-watch-black-pen-card-1.jpg",
+      "/images/crystal/silver-watch-black-pen-card-2.jpg",
+      "/images/crystal/silver-watch-black-pen-card-3.jpg",
+      "/images/crystal/silver-watch-black-pen-card-4.jpg"
+    ],
+    "cover": "/images/crystal/silver-watch-black-pen-card-3.jpg",
+    "featured": false,
+    "price": null
+  }
+]

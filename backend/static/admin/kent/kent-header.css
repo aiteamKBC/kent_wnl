@@ -179,3 +179,24 @@ html:root .kent-notify-empty {
   html:root .kent-notify-panel { position:fixed; inset-inline:12px; top:150px; width:auto; max-height:calc(100dvh - 170px); overflow-y:auto; }
   html:root .kent-admin-page-heading { flex-wrap:wrap; }
 }
+
+/* Unfold's leading-5/truncate utilities clipped the larger Arabic admin headings. */
+html:root #main .kent-admin-page-heading { height: auto; min-height: 68px; padding-block: 12px; flex-wrap: wrap; }
+html:root #main .kent-admin-page-heading > div.grow { flex: 1 1 240px; min-width: 0; margin-inline-end: 0; }
+html:root #main .kent-admin-page-heading h1 {
+  display: flex; flex-wrap: wrap; align-items: center; min-width: 0;
+  height: auto; max-height: none; overflow: visible; white-space: normal;
+  font-size: 24px; line-height: 1.7; padding-block: 2px; margin: 0;
+  row-gap: 2px;
+}
+html:root #main .kent-admin-page-heading h1 a {
+  height: auto; max-height: none; overflow: visible; text-overflow: clip;
+  white-space: normal; overflow-wrap: anywhere; line-height: inherit;
+  padding-block: 2px;
+}
+html:root #main .kent-admin-page-heading h1 .material-symbols-outlined { flex-shrink: 0; line-height: 1.5; }
+html:root #main .kent-admin-page-heading > div:last-child:not(.grow) { flex-shrink: 0; flex-wrap: wrap; }
+@media (max-width: 767px) {
+ html:root #main .kent-admin-page-heading { gap: 8px; padding: 10px 16px; }
+ html:root #main .kent-admin-page-heading h1 { font-size: 20px; }
+}

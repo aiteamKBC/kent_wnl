@@ -22,6 +22,7 @@ export function HomeLayout({ children }: { children: ReactNode }) {
     'signature',
     'categories',
     'pieces',
+    'crystal',
     'catalogue',
     'story',
     'materials',
@@ -30,7 +31,12 @@ export function HomeLayout({ children }: { children: ReactNode }) {
   const rank = (node: ReactNode) => {
     if (!isValidElement(node)) return -1
     const key = (node.props as { blockKey?: string }).blockKey
-    return key ? (block(key)?.order ?? defaults.indexOf(key) * 10) : -1
+    if (!key) return -1
+    // Crystal has no admin section yet: keep it directly after the pieces.
+    const fallback = key === 'crystal'
+      ? (block('pieces')?.order ?? defaults.indexOf('pieces') * 10) + 0.5
+      : defaults.indexOf(key) * 10
+    return block(key)?.order ?? fallback
   }
   return (
     <div className="kent-home">{Children.toArray(children).sort((a, b) => rank(a) - rank(b))}</div>
@@ -94,7 +100,6 @@ export function HomeBlock({
     <section
       {...props}
       data-home-section={blockKey}
-      style={{ ...props.style, order: section?.order }}
     >
       {content(props.children)}
     </section>

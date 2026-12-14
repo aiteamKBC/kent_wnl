@@ -21,7 +21,7 @@ MAX_PHOTOS = 4
 
 
 def _primary(product):
-    images = list(product.images.all())
+    images = [image for image in product.images.all() if image.is_visible]
     return next((i for i in images if i.is_primary), images[0] if images else None)
 
 
@@ -91,6 +91,8 @@ def pages_from_sets() -> int:
             # A set without listed pieces: its other gallery photos, uncaptioned.
             main_name = main.name
             for image in product.images.all():
+                if not image.is_visible:
+                    continue
                 if photo_order >= MAX_PHOTOS:
                     break
                 if image.image.name == main_name:
