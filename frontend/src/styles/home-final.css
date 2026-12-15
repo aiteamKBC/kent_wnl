@@ -519,7 +519,7 @@ html.kent-home-route:root .kh-hero {
    against the brown card). Matches the sets-grid card treatment. */
 .kh-new-media {
   display: block;
-  background: var(--kent-product-media-bg);
+  background-color: var(--kent-product-media-bg);
   isolation: isolate;
   overflow: hidden;
 }
@@ -572,7 +572,7 @@ html.kent-home-route:root .kh-hero {
   /* Matches the set-cover art (2.1:1), so the whole set shows without cropping. */
   aspect-ratio: 2.1;
   overflow: hidden;
-  background: var(--kent-product-media-bg);
+  background-color: var(--kent-product-media-bg);
   isolation: isolate;
   cursor: pointer;
 }
@@ -824,7 +824,7 @@ html.kent-home-route:root .kh-hero {
 .kh-categories a {
   display: block;
   isolation: isolate;
-  background: var(--kent-product-media-bg);
+  background-color: var(--kent-product-media-bg);
   color: #2b241f;
   text-align: center;
   border-radius: 8px;
@@ -858,8 +858,7 @@ html.kent-home-route:root .kh-hero {
 }
 .kh-piece-media {
   display: block;
-  /* Warm studio backdrop; isolation keeps the blend inside this frame. */
-  background: var(--kent-product-media-bg);
+  background-color: var(--kent-product-media-bg);
   border-radius: 6px;
   overflow: hidden;
   isolation: isolate;
@@ -885,7 +884,7 @@ html.kent-home-route:root .kh-hero {
 .kh-materials {
   background:
     linear-gradient(110deg, #1c1916d9, #1c1916ed),
-    url("/images/ref/craft-wood.webp") center/cover;
+    var(--kent-materials-bg, url("/images/ref/craft-wood.webp")) center/cover;
   color: #f4eee4;
   padding-block: 32px;
   /* Not full-bleed: a centred band the width of a section, so the wood shows on both sides. */

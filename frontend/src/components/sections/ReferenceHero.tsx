@@ -1,3 +1,4 @@
+import { assetUrl } from '@/lib/assets'
 import { ButtonLink } from '@/components/ui/Button'
 import { highPriority } from '@/lib/priority'
 import { useSettings } from '@/lib/queries'
@@ -20,7 +21,7 @@ export function ReferenceHero() {
       <div className="home-hero-stage">
         <img
           className="home-hero-photo"
-          src={slot?.renditions.large ?? slot?.src ?? `/images/ref/hero-${theme}.webp`}
+          src={slot?.renditions.large ?? slot?.src ?? assetUrl(`/images/ref/hero-${theme}.webp`)}
           srcSet={slot?.srcset || undefined}
           sizes="100vw"
           width={1536}

@@ -145,7 +145,7 @@ class QuoteRequestAdmin(LeadAdminMixin, ModelAdmin):
                     "quantity",
                     "message",
                     "personalization",
-                    "personalization_preview",
+                    "personalization_preview_download",
                     "request_kind",
                     "request_details",
                     "confidential",
@@ -155,7 +155,17 @@ class QuoteRequestAdmin(LeadAdminMixin, ModelAdmin):
         (_("Attribution"), {"classes": ["collapse"], "fields": ["page_url", "utm"]}),
     ]
     all_fields = [f for _, opts in fieldsets for f in opts["fields"]]
-    admin_readonly_fields = ["reference", "created_at", "language", "page_url", "utm"]
+    admin_readonly_fields = ["reference", "created_at", "language", "page_url", "utm", "personalization_preview_download"]
+
+    @admin.display(description=_("personalization preview"))
+    def personalization_preview_download(self, obj):
+        if not obj or not obj.personalization_preview:
+            return "—"
+        return format_html(
+            '<a href="{}">{}</a>',
+            reverse("leads:preview-download", args=[obj.pk]),
+            _("Download private file"),
+        )
 
     @action(description=_("Export selected to CSV"), permissions=["view"])
     def export_csv(self, request, queryset):

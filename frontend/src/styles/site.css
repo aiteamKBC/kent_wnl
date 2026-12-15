@@ -353,7 +353,7 @@
 }
 .selection-tile.is-loading {
   aspect-ratio: 16 / 9;
-  background: var(--kent-product-media-bg);
+  background-color: var(--kent-product-media-bg);
 }
 .selection-tile-name {
   position: absolute;
@@ -1471,7 +1471,7 @@
   order: 2;
 }
 .collection-column-image {
-  background: var(--kent-product-media-bg) !important;
+  background-color: var(--kent-product-media-bg);
   border-radius: 6px;
 }
 
@@ -1546,7 +1546,7 @@
   display: block;
   aspect-ratio: 1.18;
   overflow: hidden;
-  background: var(--kent-product-media-bg);
+  background-color: var(--kent-product-media-bg);
   isolation: isolate;
 }
 .set-media-img {
@@ -2350,7 +2350,7 @@ html:root .site-mobile-menu .site-menu-orders {
 }
 
 /* Actual set component above a separate lettering sample; never engrave over source branding. */
-.signature-preview .nameplate-photo.is-product-photo { background: var(--kent-product-media-bg); }
+.signature-preview .nameplate-photo.is-product-photo { background-color: var(--kent-product-media-bg); }
 .signature-preview .nameplate-photo.is-product-photo > img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; padding: 20px; mix-blend-mode: multiply; }
 .signature-preview .is-product-photo .nameplate-photo-panel { position: relative; min-height: 100px; padding: 18px; background: #291e16; }
 .signature-plate-status { padding: 60px 24px; text-align: center; }

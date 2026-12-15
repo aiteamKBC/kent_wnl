@@ -7,6 +7,7 @@ import { RouterProvider } from 'react-router-dom'
 import { router } from '@/app/router'
 import '@/i18n'
 import { captureUtm } from '@/lib/utm'
+import { configureAssetBackgrounds } from '@/lib/assets'
 import '@/styles/index.css'
 import '@/styles/royal.css'
 import '@/styles/reference.css'
@@ -19,8 +20,10 @@ import '@/styles/modal.css'
 import '@/styles/typography.css'
 import '@/styles/wood-texture.css'
 import '@/styles/navbar.css'
+import '@/styles/product-stage.css'
 
 captureUtm()
+configureAssetBackgrounds()
 
 const queryClient = new QueryClient({
   defaultOptions: {

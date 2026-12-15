@@ -121,6 +121,37 @@ Vite proxies `/api` and `/media/public` to Django. If Django or Vite use other p
 Open `http://localhost:5173/` → it redirects to `/ar` (or `/en` for English browsers). In Phase 0 the
 page shows **API status: OK · db up** when the whole chain works.
 
+### Supabase database and media
+
+Use a Supabase **Session pooler** PostgreSQL URL (port 5432, `sslmode=require`) for
+`DATABASE_URL`. For cloud file storage, set `SUPABASE_STORAGE_ENABLED=True`,
+`SUPABASE_URL=https://PROJECT.supabase.co` and `SUPABASE_SECRET_KEY` in the backend
+environment. The backend also accepts the legacy `SUPABASE_SERVICE_ROLE_KEY`.
+Keep all secrets out of the frontend environment.
+Use `DB_CONN_MAX_AGE=0` for the threaded Django development server so idle
+connections do not exhaust the Session pooler's connection limit. The local
+launchers use `RUNSERVER_PORT` from `backend/.env` (default 8000); set
+`VITE_API_PROXY_TARGET` to the same backend port.
+
+The `kent-public` bucket contains public media with the same relative names as
+`backend/media/public`. `kent-private` contains customer uploads and must remain
+private; authorized Django views stream these files. New uploads and generated
+image renditions use the configured storage. Blender downloads its model into
+the job's temporary directory before rendering.
+Product GLB models use the separate public `glb` bucket (`SUPABASE_GLB_BUCKET`),
+with a 30 MB file limit matching the model validator. Existing model object names
+are preserved; local-storage mode continues to use the default media directory.
+
+Set `VITE_ASSET_BASE_URL=https://PROJECT.supabase.co/storage/v1/object/public/kent-assets`
+before building the frontend to serve site photos and videos from the public
+`kent-assets` bucket. The separate `file-touch-visual-data` bucket contains the
+collected 290 images and two videos. Local originals and migration backups remain
+available; `backups/` is excluded from Git.
+
+Upload and verify existing files before enabling cloud storage. To use local
+media again, set `SUPABASE_STORAGE_ENABLED=False` and clear `VITE_ASSET_BASE_URL`,
+then restart Django and rebuild/restart the frontend.
+
 ### Seed data
 
 Unzip `Kent-Shopify-Images.zip` into `backend/seed/images/` (keep its two folders,

@@ -1,3 +1,4 @@
+import { assetUrl } from '@/lib/assets'
 /**
  * Nameplate preview geometry and the PNG snapshot (spec §9.5). The photo
  * (brand/reference-mockups/9.png, engraving painted out by scripts/crop_reference_images.py)
@@ -23,7 +24,7 @@ import '@fontsource/libre-baskerville/400.css'
 import '@fontsource/libre-baskerville/700.css'
 import '@fontsource/lora/500.css'
 
-export const NAMEPLATE_PHOTO = { src: '/images/ref/nameplate-photo.webp', width: 796, height: 587 }
+export const NAMEPLATE_PHOTO = { src: assetUrl('/images/ref/nameplate-photo.webp'), width: 796, height: 587 }
 
 // The leather panel in the photo, as fractions of the image (left, top, right, bottom).
 export const PANEL = { left: 0.262, top: 0.385, right: 0.738, bottom: 0.565 }

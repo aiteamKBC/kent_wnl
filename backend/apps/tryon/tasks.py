@@ -54,12 +54,16 @@ def build_job(tryon: TryOn, image: Image.Image, workdir: Path) -> dict:
     camera = solve_camera(corners, w, h, tryon.desk_width_cm / 100, focal_px_hint=hint)
     light = tryon.lighting or {}
     product = tryon.product
+    # Blender needs a local filename, including when the model lives in cloud storage.
+    model_path = workdir / ("model" + Path(product.model_3d.name).suffix)
+    with product.model_3d.open("rb") as source, model_path.open("wb") as target:
+        shutil.copyfileobj(source, target)
     return {
         "width": w,
         "height": h,
         "samples": settings.TRYON_SAMPLES,
         "camera": camera,
-        "model": product.model_3d.path,
+        "model": str(model_path),
         "finish": (
             {"material": product.model_material, "color": tryon.finish.swatch_hex}
             if tryon.finish and product.model_material

@@ -1,3 +1,4 @@
+import { assetUrl } from '@/lib/assets'
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import {
   ArrowLeft,
@@ -188,7 +189,7 @@ export default function OrderResultPage() {
     <div className="order-v2">
       <div className="order-v2-banner" aria-hidden="true">
         <img
-          src={hero?.renditions.large ?? hero?.src ?? `/images/ref/hero-${theme}.webp`}
+          src={hero?.renditions.large ?? hero?.src ?? assetUrl(`/images/ref/hero-${theme}.webp`)}
           alt=""
           decoding="async"
         />

@@ -271,7 +271,7 @@ html:root .kent-home > .kh-crystal {
 html:root .kc-card-media,
 html:root .kc-detail-image,
 html:root .kc-thumbnails button {
-  background: var(--kent-product-media-bg);
+  background-color: var(--kent-product-media-bg);
   isolation: isolate;
 }
 .kc-card-media > img,

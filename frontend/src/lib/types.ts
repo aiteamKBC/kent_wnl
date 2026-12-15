@@ -72,6 +72,8 @@ export type ProductHotspot = {
 export type Seo = { title: string; description: string }
 
 export type SetComponent = {
+  model_3d?: string | null
+  model_material?: string
   finishes?: Finish[]
   slug: string
   name: string

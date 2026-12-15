@@ -8,6 +8,10 @@
 $ErrorActionPreference = 'Stop'
 $root = $PSScriptRoot
 $python = Join-Path $root 'backend\.venv\Scripts\python.exe'
+$backendPort = '8000'
+$portSetting = Get-Content (Join-Path $root 'backend\.env') -ErrorAction SilentlyContinue |
+    Where-Object { $_ -match '^RUNSERVER_PORT=\d+$' } | Select-Object -Last 1
+if ($portSetting) { $backendPort = $portSetting.Split('=', 2)[1] }
 
 if (-not (Test-Path $python)) { throw "backend\.venv is missing. Create it first (README: Backend setup)." }
 if (-not (Test-Path (Join-Path $root 'frontend\node_modules'))) { throw "frontend\node_modules is missing. Run 'npm install' in frontend first." }
@@ -20,12 +24,12 @@ Write-Host '[api] applying migrations...' -ForegroundColor DarkYellow
 & $python (Join-Path $root 'backend\manage.py') migrate --noinput | Out-Null
 
 $env:PYTHONUNBUFFERED = '1'
-$backend = Start-Process -FilePath $python -ArgumentList 'manage.py', 'runserver', '127.0.0.1:8000' `
+$backend = Start-Process -FilePath $python -ArgumentList 'manage.py', 'runserver', "127.0.0.1:$backendPort" `
     -WorkingDirectory (Join-Path $root 'backend') -NoNewWindow -PassThru
 
 Write-Host ''
 Write-Host '  Site:  http://localhost:5173/ar' -ForegroundColor Green
-Write-Host '  Admin: http://127.0.0.1:8000/admin/' -ForegroundColor Green
+Write-Host "  Admin: http://127.0.0.1:$backendPort/admin/" -ForegroundColor Green
 Write-Host '  Ctrl+C stops both servers.' -ForegroundColor Green
 Write-Host ''
 

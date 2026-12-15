@@ -154,9 +154,9 @@ function PieceCard({
 }: {
   piece: SetComponent;
   set: ProductDetail;
-  /** True while this piece fills the set's main photo. */
+  /** True while this piece fills the set's main viewer. */
   shown: boolean;
-  /** Put this piece's photo in the set's main photo. */
+  /** Select this piece and show its photo first. */
   onShow: () => void;
 }) {
   const lang = useLang();
@@ -311,14 +311,14 @@ export function SetDetail({ product }: { product: ProductDetail }) {
 
   const components = product.components;
   const shown = shownPiece !== null ? components[shownPiece] : undefined;
+  const displayedProduct = shown ?? product;
   const galleryImages = useMemo<ProductImage[]>(
     () =>
       shown?.image
         ? [
             { ...shown.image, id: -2, alt: shown.image.alt || shown.name },
-            ...images,
           ]
-        : images,
+        : shown ? [] : images,
     [shown, images],
   );
   // The album: the set's photos (in the chosen finish), then one photo per piece.
@@ -341,12 +341,12 @@ export function SetDetail({ product }: { product: ProductDetail }) {
   const showPiece = (i: number | null) => {
     setShownPiece(i);
     setSignature(i === null);
+    setMediaView("photos");
     bringGalleryIntoView();
   };
-  // "View in 3D" in the side panel: the whole set, in the 3D viewer.
+  // The shared 3D button converts the currently selected set or piece.
   const [mediaView, setMediaView] = useState<MediaView>("photos");
   const show3d = () => {
-    setShownPiece(null);
     setSignature(false);
     setMediaView("3d");
     bringGalleryIntoView();
@@ -461,6 +461,7 @@ export function SetDetail({ product }: { product: ProductDetail }) {
                         setPicked(c.finish.slug);
                         setShownPiece(null);
                         setSignature(false);
+                        setMediaView("photos");
                       }}
                     />
                   ) : (
@@ -542,19 +543,18 @@ export function SetDetail({ product }: { product: ProductDetail }) {
               >
                 {tr("خصص طقمك", "Personalize your set")}
               </Link>
-              {/* Shown on every set; it opens the 3D viewer once the admin uploads the set's
-                  model, and stays disabled with a short tooltip until then. */}
+              {/* Use the selected piece's model, or the full set when no piece is selected. */}
               <button
                 type="button"
                 className="k-btn k-btn-outline set-detail-3d"
                 onClick={show3d}
-                disabled={!product.model_3d}
+                disabled={!displayedProduct.model_3d}
                 title={
-                  product.model_3d
+                  displayedProduct.model_3d
                     ? undefined
                     : tr(
-                        "النموذج ثلاثي الأبعاد لهذا الطقم قريبًا",
-                        "The 3D model for this set is coming soon",
+                        "النموذج ثلاثي الأبعاد للعنصر المعروض قريبًا",
+                        "The 3D model for the displayed item is coming soon",
                       )
                 }
               >
@@ -604,7 +604,7 @@ export function SetDetail({ product }: { product: ProductDetail }) {
                   >
                     {tr("صمّم لوحة الاسم", "Design the nameplate")}
                   </Link>
-                  <button type="button" onClick={() => setSignature(false)}>
+                  <button type="button" onClick={() => { setSignature(false); setMediaView("photos"); }}>
                     <X size={15} strokeWidth={1.6} aria-hidden="true" />
                     {tr("عرض الطقم كاملاً", "Show the full set")}
                   </button>
@@ -615,7 +615,7 @@ export function SetDetail({ product }: { product: ProductDetail }) {
                   <span className="sr-only">
                     {tr("معروض الآن:", "Now showing:")} {shown.name}
                   </span>
-                  <button type="button" onClick={() => setShownPiece(null)}>
+                  <button type="button" onClick={() => { setShownPiece(null); setMediaView("photos"); }}>
                     <X size={15} strokeWidth={1.6} aria-hidden="true" />
                     {tr("عرض الطقم كاملاً", "Show the full set")}
                   </button>
@@ -629,19 +629,11 @@ export function SetDetail({ product }: { product: ProductDetail }) {
               src={block("signature")?.image || undefined}
               name={tr("الاسم الكريم", "Your Name")}
             />
-          ) : shown ? (
-            <ProductGallery
-              key={`${product.slug}:${finish ?? "all"}:${shownPiece ?? "set"}`}
-              images={galleryImages}
-              showThumbnails={false}
-              name={shown?.name ?? product.name}
-            />
           ) : (
-            // The whole set: its 3D model when it has one, else the photos.
             <ProductMedia
-              key={product.slug}
-              product={product}
-              finish={product.finishes.find((f) => f.slug === finish) ?? null}
+              key={shown?.slug ?? product.slug}
+              product={displayedProduct}
+              finish={shown ? shown.finish : product.finishes.find((f) => f.slug === finish) ?? null}
               images={galleryImages}
               view={mediaView}
               onViewChange={setMediaView}
@@ -650,7 +642,7 @@ export function SetDetail({ product }: { product: ProductDetail }) {
                   key={`${product.slug}:${finish ?? "all"}:set`}
                   images={galleryImages}
                   showThumbnails={false}
-                  name={product.name}
+                  name={shown?.name ?? product.name}
                 />
               }
             />

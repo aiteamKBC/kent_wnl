@@ -1,4 +1,6 @@
+from django.conf import settings
 from django.core.exceptions import ValidationError
+from django.core.files.storage import storages
 from django.core.validators import MinValueValidator, RegexValidator
 from django.db import models
 from django.db.models import Max, Q
@@ -20,6 +22,10 @@ def collection_image_path(instance, filename):
 
 def product_model_path(instance, filename):
     return f"products/{instance.slug}/3d/{filename}"
+
+
+def product_model_storage():
+    return storages["models" if settings.SUPABASE_STORAGE_ENABLED else "default"]
 
 
 MODEL_MAX_MB = 30
@@ -254,6 +260,7 @@ class Product(TimeStampedModel):
     model_3d = models.FileField(
         _("3D model (.glb)"),
         upload_to=product_model_path,
+        storage=product_model_storage,
         blank=True,
         max_length=255,
         validators=[validate_glb],

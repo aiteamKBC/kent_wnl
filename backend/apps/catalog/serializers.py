@@ -180,6 +180,14 @@ class SetComponentSerializer(serializers.Serializer):
     is_available = serializers.SerializerMethodField()
     image = serializers.SerializerMethodField()
 
+    model_3d = serializers.SerializerMethodField()
+    model_material = serializers.CharField(source="piece.model_material")
+
+    def get_model_3d(self, obj):
+        if not self.get_is_available(obj):
+            return None
+        return obj.piece.model_3d.url if obj.piece.model_3d else None
+
     def get_finish(self, obj):
         return FinishSerializer(obj.finish).data if obj.finish_id else None
 

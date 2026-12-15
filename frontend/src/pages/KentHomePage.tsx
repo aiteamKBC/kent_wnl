@@ -1,3 +1,4 @@
+import { assetUrl } from '@/lib/assets'
 import { HomeBlock, HomeLayout } from '@/components/home/HomeBlock'
 import { useHomeContent } from '@/lib/homeContent'
 import { HomeItems } from '@/components/home/HomeItems'
@@ -15,7 +16,7 @@ import {
   SkipForward,
   Play,
 } from 'lucide-react'
-import { useCallback, useEffect, useId, useRef, useState } from 'react'
+import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { Availability } from '@/components/home/ShopBits'
 import { HomeSetCard } from '@/components/home/HomeSetCard'
@@ -123,6 +124,12 @@ export default function KentHomePage() {
     }, 500)
     return () => clearInterval(iv)
   }, [promoVideo])
+  useLayoutEffect(() => {
+    if (!promoVideo) {
+      const section = document.querySelector<HTMLElement>('[data-home-section="promos"]')
+      if (section) section.scrollIntoView({ block: 'center', behavior: 'instant' })
+    }
+  }, [promoVideo])
   const toggleMute = () => {
     if (!videoRef.current) return
     videoRef.current.muted = !videoRef.current.muted
@@ -172,8 +179,8 @@ export default function KentHomePage() {
         <HeroSlides
           onIntroChange={setHeroIntro}
           items={block('hero')?.items ?? []}
-          video={heroFromAdmin ? hero?.video : '/images/hero-kent.webm'}
-          fallback={block('hero')?.image || slot('HERO_MAIN', '/images/ref/hero-dark.webp')}
+          video={heroFromAdmin ? hero?.video : assetUrl('/images/hero-kent.webm')}
+          fallback={block('hero')?.image || slot('HERO_MAIN', assetUrl('/images/ref/hero-dark.webp'))}
         />
         <div className="kh-wrap kh-hero-inner">
           <div className="kh-hero-copy">
@@ -265,7 +272,7 @@ export default function KentHomePage() {
             <video
               ref={videoContainerRef}
               className="kh-promo-video"
-              src="https://ik.imagekit.io/bmjbddbgyi/WhatsApp%20Video%202026-12-13%20at%2012.58.53%20PM.webm"
+              src={assetUrl('/images/kent-home-video.mp4')}
               muted
               playsInline
               preload="auto"
@@ -334,7 +341,7 @@ export default function KentHomePage() {
                   </Link>
                 </div>
                 <img
-                  src={corporate?.image || slot('CORPORATE_HERO', '/images/ref/corporate-hero.webp')}
+                  src={corporate?.image || slot('CORPORATE_HERO', assetUrl('/images/ref/corporate-hero.webp'))}
                   alt=""
                   loading="lazy"
                 />
@@ -543,7 +550,7 @@ export default function KentHomePage() {
               src={
                 catalogue.showcase_image?.renditions.large ??
                 catalogue.showcase_image?.src ??
-                '/images/ref/catalogue-book.webp'
+                assetUrl('/images/ref/catalogue-book.webp')
               }
               alt={tr('كتالوج أطقم كنت المكتبية', 'The Kent desk set catalogue')}
               width="1045"
@@ -556,7 +563,7 @@ export default function KentHomePage() {
       <HomeBlock blockKey="story" className="kh-story kh-section" aria-labelledby="kh-story-title">
         <div className="kh-wrap kh-story-inner">
           <img
-            src={block('story')?.image || slot('CRAFT_LEATHER', '/images/ref/craft-leather.webp')}
+            src={block('story')?.image || slot('CRAFT_LEATHER', assetUrl('/images/ref/craft-leather.webp'))}
             alt={tr('تفاصيل الجلد والخياطة', 'Leather and stitching detail')}
             loading="lazy"
           />
@@ -591,7 +598,7 @@ export default function KentHomePage() {
             <HomeItems blockKey="materials">
               {materials.map((m) => (
                 <article key={m.key}>
-                  <img src={slot(m.key, `/images/ref/craft-${m.src}.webp`)} alt="" loading="lazy" />
+                  <img src={slot(m.key, assetUrl(`/images/ref/craft-${m.src}.webp`))} alt="" loading="lazy" />
                   <h3>{m.title}</h3>
                   <p>{m.copy}</p>
                 </article>

@@ -75,7 +75,7 @@ export function HomeSetCard({ product }: { product: ProductTile }) {
             <svg
               className="kh-set-normalized"
               viewBox={normalizedFrame.viewBox}
-              preserveAspectRatio="xMidYMid meet"
+              preserveAspectRatio="xMidYMax meet"
               aria-hidden="true"
               focusable="false"
             >
