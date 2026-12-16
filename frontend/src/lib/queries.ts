@@ -1,4 +1,4 @@
-import { keepPreviousData, useQuery } from '@tanstack/react-query'
+import { keepPreviousData, useQueries, useQuery } from '@tanstack/react-query'
 import { apiGet } from './api'
 import type { Lang } from './i18n-config'
 import type {
@@ -32,6 +32,9 @@ export function useCatalogue() {
     queryKey: ['catalogue', lang],
     queryFn: () => apiGet<CataloguePayload>('catalogue/', lang, { cache: 'no-cache' }),
     staleTime: 30_000,
+    refetchOnWindowFocus: 'always',
+    refetchOnMount: 'always',
+    refetchInterval: 3_000,
   })
 }
 
@@ -117,6 +120,21 @@ export function useProduct(slug: string | undefined) {
     queryKey: ['product', slug, lang],
     queryFn: () => apiGet<ProductDetail>(`products/${slug}/`, lang, { cache: 'no-cache' }),
     enabled: Boolean(slug),
+  })
+}
+
+/**
+ * Several products' details at once, under the same cache keys as useProduct, so a page can load
+ * them ahead and show each one instantly when it is picked (the catalogue's set stepper).
+ */
+export function useProductDetails(slugs: string[]) {
+  const lang = useLang()
+  return useQueries({
+    queries: slugs.map((slug) => ({
+      queryKey: ['product', slug, lang],
+      queryFn: () => apiGet<ProductDetail>(`products/${slug}/`, lang, { cache: 'no-cache' }),
+      staleTime: 5 * 60 * 1000,
+    })),
   })
 }
 

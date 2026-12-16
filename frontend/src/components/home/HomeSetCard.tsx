@@ -1,10 +1,37 @@
-import { Palette, Search } from 'lucide-react'
-import { useState } from 'react'
-import { Link } from 'react-router-dom'
-import { setImage, setTitle } from '@/lib/shop'
-import type { ProductTile } from '@/lib/types'
-import { lp, useLang } from '@/lib/useLang'
-import { Availability, Price } from './ShopBits'
+import { Palette, Search } from "lucide-react";
+import { useState } from "react";
+import { Link } from "react-router-dom";
+import { useSetColors } from "@/lib/setColors";
+import { setImage, setTitle } from "@/lib/shop";
+import type { ProductTile } from "@/lib/types";
+import { lp, useLang } from "@/lib/useLang";
+import { Availability, Price } from "./ShopBits";
+
+// Bounds of the full set in the current source photos (including a small shadow margin).
+// The original filename guard keeps a future admin-uploaded replacement uncropped.
+const homePhotoFrames: Record<
+  string,
+  { file: string; width: number; height: number; viewBox: string }
+> = {
+  "trust-set": {
+    file: "reviewed-460852.png",
+    width: 800,
+    height: 800,
+    viewBox: "17 242 764 353",
+  },
+  "brown-walnut-set": {
+    file: "reviewed-271453.png",
+    width: 709,
+    height: 341,
+    viewBox: "19 22 646 319",
+  },
+  "linora-set": {
+    file: "reviewed-391906.png",
+    width: 800,
+    height: 800,
+    viewBox: "59 223 674 340",
+  },
+};
 
 /**
  * A set in the home grid (home reference): a wide photo, then the Latin name and price,
@@ -15,41 +42,67 @@ import { Availability, Price } from './ShopBits'
  * Nothing is fetched on hover; the card never changes height.
  */
 export function HomeSetCard({ product }: { product: ProductTile }) {
-  const lang = useLang()
-  const tr = (ar: string, en: string) => (lang === 'ar' ? ar : en)
-  const to = lp(lang, `/products/${product.slug}`)
-  const image = setImage(product)
-  const title = setTitle(product, lang)
-  const inStock = product.in_stock !== false
-  const [finish, setFinish] = useState(product.default_finish ?? product.finishes[0]?.slug ?? null)
+  const lang = useLang();
+  const tr = (ar: string, en: string) => (lang === "ar" ? ar : en);
+  const to = lp(lang, `/products/${product.slug}`);
+  const image = setImage(product);
+  const frame = homePhotoFrames[product.slug];
+  const normalizedFrame =
+    frame && image?.original?.endsWith("/" + frame.file) ? frame : null;
+  const title = setTitle(product, lang);
+  const inStock = product.in_stock !== false;
+  const [finish, setFinish] = useState(
+    product.default_finish ?? product.finishes[0]?.slug ?? null,
+  );
+  const colors = useSetColors(product);
 
-  const chosen = product.finishes.find((f) => f.slug === finish)
+  const chosen = product.finishes.find((f) => f.slug === finish);
   // The set page opens at its top with this finish already chosen.
-  const finishLink = `${to}${chosen ? `?finish=${encodeURIComponent(chosen.slug)}` : ''}`
+  const finishLink = `${to}${chosen ? `?finish=${encodeURIComponent(chosen.slug)}` : ""}`;
 
   return (
     <article className="kh-set">
       <Link
         to={to}
         className="kh-set-media"
-        aria-label={tr(`${title}: عرض تفاصيل الطقم`, `${title}: view the set details`)}
-      >
-        {image && (
-          <img
-            src={image.renditions.card ?? image.src}
-            srcSet={image.srcset || undefined}
-            sizes="(min-width: 1100px) 430px, (min-width: 640px) 46vw, 92vw"
-            alt=""
-            loading="lazy"
-            width={1000}
-            height={400}
-          />
+        aria-label={tr(
+          `${title}: عرض تفاصيل الطقم`,
+          `${title}: view the set details`,
         )}
-        {!inStock && <span className="kh-soldout">{tr('نفد المخزون', 'Sold out')}</span>}
+      >
+        {image &&
+          (normalizedFrame ? (
+            <svg
+              className="kh-set-normalized"
+              viewBox={normalizedFrame.viewBox}
+              preserveAspectRatio="xMidYMax meet"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <image
+                href={image.renditions.card ?? image.src}
+                width={normalizedFrame.width}
+                height={normalizedFrame.height}
+              />
+            </svg>
+          ) : (
+            <img
+              src={image.renditions.card ?? image.src}
+              srcSet={image.srcset || undefined}
+              sizes="(min-width: 1100px) 430px, (min-width: 640px) 46vw, 92vw"
+              alt=""
+              loading="lazy"
+              width={1000}
+              height={400}
+            />
+          ))}
+        {!inStock && (
+          <span className="kh-soldout">{tr("نفد المخزون", "Sold out")}</span>
+        )}
         <span className="kh-set-reveal" aria-hidden="true">
           <span className="kh-set-reveal-label">
             <Search size={18} strokeWidth={1.5} />
-            {tr('عرض تفاصيل الطقم', 'View the set details')}
+            {tr("عرض تفاصيل الطقم", "View the set details")}
           </span>
         </span>
       </Link>
@@ -66,28 +119,42 @@ export function HomeSetCard({ product }: { product: ProductTile }) {
         </div>
         <div className="kh-set-row">
           <Availability inStock={inStock} stockLeft={product.stock_left} />
-          {product.finishes.length > 0 && (
+          {colors.length > 0 && (
             <div
               className="kh-swatches"
               role="group"
-              aria-label={tr(`تشطيب ${title}`, `${title} finish`)}
+              aria-label={tr(
+                `الألوان المتاحة لـ ${title}`,
+                `${title}: available colours`,
+              )}
             >
-              {product.finishes.slice(0, 4).map((f) => (
-                <button
-                  key={f.slug}
-                  type="button"
-                  aria-pressed={finish === f.slug}
-                  aria-label={f.name}
-                  title={f.name}
-                  className="kh-swatch"
-                  style={{
-                    background: f.swatch_image
-                      ? `center / cover url(${f.swatch_image})`
-                      : f.swatch_hex,
-                  }}
-                  onClick={() => setFinish(f.slug)}
-                />
-              ))}
+              {colors.slice(0, 5).map((c) => {
+                const background = c.finish.swatch_image
+                  ? `center / cover url(${c.finish.swatch_image})`
+                  : c.finish.swatch_hex;
+                // This set's own finishes pick the finish; another colour opens that colour's set.
+                return c.current ? (
+                  <button
+                    key={c.finish.slug}
+                    type="button"
+                    aria-pressed={finish === c.finish.slug}
+                    aria-label={c.finish.name}
+                    title={c.finish.name}
+                    className="kh-swatch"
+                    style={{ background }}
+                    onClick={() => setFinish(c.finish.slug)}
+                  />
+                ) : (
+                  <Link
+                    key={c.slug}
+                    to={lp(lang, `/products/${c.slug}`)}
+                    aria-label={c.finish.name}
+                    title={c.finish.name}
+                    className="kh-swatch"
+                    style={{ background }}
+                  />
+                );
+              })}
             </div>
           )}
         </div>
@@ -95,18 +162,18 @@ export function HomeSetCard({ product }: { product: ProductTile }) {
           {inStock ? (
             <Link to={finishLink} className="kh-button kh-champagne">
               <Palette size={17} strokeWidth={1.5} aria-hidden="true" />
-              {tr('اختر التشطيب', 'Choose the finish')}
+              {tr("اختر التشطيب", "Choose the finish")}
             </Link>
           ) : (
             <span className="kh-button kh-disabled" aria-disabled="true">
-              {tr('غير متاح', 'Unavailable')}
+              {tr("غير متاح", "Unavailable")}
             </span>
           )}
           <Link to={to} className="kh-button kh-outline">
-            {tr('تفاصيل الطقم', 'Set details')}
+            {tr("تفاصيل الطقم", "Set details")}
           </Link>
         </div>
       </div>
     </article>
-  )
+  );
 }

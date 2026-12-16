@@ -1,0 +1,23 @@
+/* All sections and links remain expanded. Space is shared across the full height. */
+html:root #nav-sidebar-inner { min-height: 100dvh; height: auto; transform-origin: top right; }
+html:root #nav-sidebar-apps { height: auto; flex: 1 0 auto; overflow: visible; }
+html:root #nav-sidebar-apps > div { margin-bottom: 0; }
+html:root #nav-sidebar-apps hr { margin-block: 4px; }
+html:root #nav-sidebar-apps h2 { margin-block: 0; padding-block: 4px; }
+html:root #nav-sidebar-apps a { height: auto; min-height: 32px; padding-block: 4px; margin-block: 0; }
+html:root #nav-sidebar-inner > :last-child { margin-top: auto; }
+html:root .kent-crystal-toolbar { display:flex; flex-wrap:wrap; align-items:center; gap:16px; padding:16px; margin-bottom:20px; border:1px solid var(--admin-control-border); border-radius:8px; }
+html:root .kent-crystal-toolbar a { display:inline-flex; align-items:center; gap:8px; background:#4c3525; color:#fff; padding:10px 18px; border-radius:6px; font-weight:700; }
+html:root .kent-crystal-toolbar p { margin:0; }
+html:root .kent-crystal-edit { display:inline-flex; gap:6px; align-items:center; padding:8px; border:1px solid var(--admin-control-border); border-radius:5px; white-space:nowrap; }
+
+@media (max-height: 950px) {
+ html:root #nav-sidebar .kent-sidebar-tools { gap: 4px; padding-bottom: 6px; margin-bottom: 4px; }
+ html:root #nav-sidebar .kent-sidebar-tools :is(.kent-header-search,.kent-header-preview) { min-height: 30px; padding: 3px; }
+ html:root #nav-sidebar .kent-tools-row :is(.kent-notify-toggle,.kent-language-switch) { height: 30px; min-height: 30px; }
+ html:root #nav-sidebar-inner > :first-child { padding-block: 6px; }
+ html:root #nav-sidebar-inner > :first-child img { max-height: 45px; width: auto; }
+ html:root #nav-sidebar-apps a { min-height: 27px; padding-block: 2px; font-size: 13px; }
+ html:root #nav-sidebar-apps h2 { padding-block: 2px; font-size: 12px; }
+ html:root #nav-sidebar-apps hr { margin-block: 2px; }
+}

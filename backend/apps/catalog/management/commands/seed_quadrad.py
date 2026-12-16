@@ -73,6 +73,7 @@ CARE_EN = "Wipe with a soft, dry cloth. Keep away from direct sunlight, heat and
 MATERIALS_WOOD = ("خشب طبيعي", "Natural wood")
 MATERIALS_WOOD_LEATHER = ("خشب طبيعي مع جلد أسود", "Natural wood with black leather")
 MATERIALS_WOOD_PLATE = ("خشب طبيعي مع لوحة معدنية", "Natural wood with a metal plate")
+MATERIALS_METAL_HANDLE = ("معدن مع مقبض أسود", "Metal with a black handle")
 
 # slug · (ar, en) · product-type slug · (L, W, H) in cm (None = omit) · image file · materials
 #   · (short_ar, short_en) · personalizable
@@ -210,13 +211,25 @@ PIECES = [
             "A natural wood phone stand at a comfortable viewing angle.",
         ),
     },
+    {
+        "slug": "quadrad-letter-opener",
+        "name": ("فتاحة خطابات كوادراد", "Quadrad Letter Opener"),
+        "type": "accessories",
+        "dims": (Decimal("12.5"), Decimal("3.5"), None),
+        "image": "Kent-Quadrad-12-letter-opener.png",
+        "materials": MATERIALS_METAL_HANDLE,
+        "short": (
+            "فتاحة خطابات بنصل معدني أنيق ومقبض أسود تضيف لمسة عملية راقية إلى المكتب.",
+            "A letter opener with an elegant metal blade and black handle that adds a refined practical touch to the desk.",
+        ),
+    },
 ]
 
 SET = {
     "slug": "quadrad-set",
     "name": ("طقم مكتب كوادراد", "Quadrad Desk Set"),
-    "subtitle": ("طقم مكتب ١١ قطعة", "11-piece desk set"),
-    "piece_count": 11,
+    "subtitle": ("طقم مكتب ١٢ قطعة", "12-piece desk set"),
+    "piece_count": 12,
     "image": "Kent-Quadrad-00-set-cover.png",
     "materials": MATERIALS_WOOD_LEATHER,
     "short": (
@@ -265,7 +278,7 @@ def upsert(model, slug, values, force):
 
 
 class Command(BaseCommand):
-    help = 'Seed the "طقم مكتب كوادراد" (Quadrad) set, its 11 pieces and components.'
+    help = 'Seed the "طقم مكتب كوادراد" (Quadrad) set, its 12 pieces and components.'
 
     def add_arguments(self, parser):
         parser.add_argument(

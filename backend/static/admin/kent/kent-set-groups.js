@@ -42,7 +42,7 @@
 
   /* ── Panel header ─────────────────────────────────────────────────── */
 
-  function makeHeader(meta, count, panelId) {
+  function makeHeader(meta, count, panelId, index) {
     var btn = document.createElement("button");
     btn.type = "button";
     btn.className = "kent-group-head";
@@ -66,6 +66,10 @@
 
     var wrap = document.createElement("div");
     wrap.className = "kent-group-head-row";
+    var seq = document.createElement("span");
+    seq.className = "kent-seq-badge";
+    seq.textContent = String(index + 1).padStart(2, "0");
+    wrap.appendChild(seq);
     wrap.appendChild(btn);
 
     if (meta.url) {
@@ -82,7 +86,7 @@
 
   /* ── Toolbar ──────────────────────────────────────────────────────── */
 
-  function buildToolbar(host, panels) {
+  function buildToolbar(host, panels, total) {
     var bar = document.createElement("div");
     bar.className = "kent-group-toolbar";
 
@@ -112,6 +116,12 @@
     });
 
     bar.appendChild(label);
+    var count = document.createElement("span");
+    count.className = "kent-total-badge";
+    count.textContent = ar
+      ? "المعروض: " + panels.length + " طقم · " + total + " قطعة"
+      : "Showing: " + panels.length + " sets · " + total + " pieces";
+    bar.appendChild(count);
     bar.appendChild(collapse);
     bar.appendChild(expand);
     host.insertBefore(bar, host.firstChild);
@@ -182,10 +192,14 @@
       trimThead(thead);
       if (thead) mini.appendChild(thead);
 
-      b.bodies.forEach(function (tb) { mini.appendChild(tb); });
+      b.bodies.forEach(function (tb, pieceIndex) {
+        var badge = tb.querySelector(".kent-row-number");
+        if (badge) badge.textContent = String(pieceIndex + 1).padStart(2, "0");
+        mini.appendChild(tb);
+      });
       inner.appendChild(mini);
 
-      var h = makeHeader(b.meta, b.bodies.length, panelId);
+      var h = makeHeader(b.meta, b.bodies.length, panelId, i);
       panel.appendChild(h.wrap);
       panel.appendChild(inner);
       host.appendChild(panel);
@@ -201,7 +215,7 @@
       panels.push({ setOpen: setOpen });
     });
 
-    buildToolbar(host, panels);
+    buildToolbar(host, panels, allBodies.length);
     table.parentNode.insertBefore(host, table.nextSibling);
     return { host: host, table: table, panels: panels, original: original };
   }
@@ -210,7 +224,11 @@
 
   function ungroup(state) {
     if (!state) return;
-    state.original.forEach(function (tb) { state.table.appendChild(tb); });
+    state.original.forEach(function (tb) {
+      var badge = tb.querySelector(".kent-row-number");
+      if (badge) badge.textContent = badge.dataset.globalNumber.padStart(2, "0");
+      state.table.appendChild(tb);
+    });
     state.host.remove();
   }
 

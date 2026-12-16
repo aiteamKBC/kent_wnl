@@ -39,7 +39,10 @@ export function useHashScroll() {
       if (!hasTarget) return
     }
 
-    if (!hasTarget) return
+    if (!hasTarget) {
+      if (samePage && navigationType !== 'POP') window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
+      return
+    }
     // A language switch or filter change keeps the hash: stay put. Clicking the same `#id`
     // link again (same path, search and hash) scrolls back to it.
     if (
@@ -52,6 +55,7 @@ export function useHashScroll() {
     let cancelled = false
     let userScrolled = false
     const timers: number[] = []
+    let crystalResize: ResizeObserver | undefined
     const stop = () => (userScrolled = true)
     window.addEventListener('wheel', stop, { passive: true })
     window.addEventListener('touchmove', stop, { passive: true })
@@ -69,6 +73,13 @@ export function useHashScroll() {
       const target = document.getElementById(id)
       if (target) {
         scroll(target)
+        // The crystal section follows async home content and a video. Keep its landing
+        // position aligned while those assets settle; user scrolling always takes over.
+        if (id.startsWith('home-') && !crystalResize) {
+          crystalResize = new ResizeObserver(() => scroll(target))
+          crystalResize.observe(document.querySelector('.kent-home') ?? target)
+          timers.push(window.setTimeout(() => crystalResize?.disconnect(), 8000))
+        }
         timers.push(window.setTimeout(() => scroll(target), 450))
         timers.push(window.setTimeout(() => scroll(target), 1200))
       } else if (Date.now() - started < 4000) {
@@ -80,6 +91,7 @@ export function useHashScroll() {
     return () => {
       cancelled = true
       timers.forEach((t) => window.clearTimeout(t))
+      crystalResize?.disconnect()
       window.removeEventListener('wheel', stop)
       window.removeEventListener('touchmove', stop)
       window.removeEventListener('keydown', stop)

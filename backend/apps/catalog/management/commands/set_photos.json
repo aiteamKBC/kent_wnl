@@ -1,0 +1,349 @@
+[
+  {
+    "slug": "trust-black-set",
+    "folder": "طقم تراست - اسود",
+    "hero": "تراست اسود.png",
+    "pieces": {
+      "trust-black-memo-holder": "تراست اسود2.png",
+      "trust-black-desk-pad": "تراست اسود3.png",
+      "trust-black-tissue-box": "تراست اسود4.png",
+      "trust-black-pen-holder": "تراست اسود5.png",
+      "trust-black-note-holder": "تراست اسود6.png",
+      "trust-black-document-tray": "تراست اسود7.png",
+      "trust-black-letter-holder": "تراست اسود8.png",
+      "trust-black-nameplate": "تراست اسود9.png",
+      "trust-black-coaster-set": "تراست اسود10.png",
+      "trust-black-stamp-box": "تراست اسود11.png",
+      "trust-black-phone-stand": "تراست اسود12.png"
+    }
+  },
+  {
+    "slug": "trust-set",
+    "folder": "طقم تراست زيتي",
+    "hero": "زيتي .png",
+    "pieces": {
+      "trust-letter-holder": "زيتي 2.png",
+      "trust-desk-pad": "زيتي 3.png",
+      "trust-tissue-box": "زيتي 4.png",
+      "trust-pen-holder": "زيتي 5.png",
+      "trust-note-holder": "زيتي 6.png",
+      "trust-document-tray": "زيتي 7.png",
+      "trust-nameplate": "زيتي 8.png",
+      "trust-coaster-set": "زيتي 9.png",
+      "trust-stamp-box": "زيتي 10.png",
+      "trust-phone-stand": "زيتي 11.png",
+      "trust-memo-holder": "زيتي 12.png"
+    }
+  },
+  {
+    "slug": "silver-set",
+    "folder": "طقم تراست فضي",
+    "hero": "تراست فضي.png",
+    "pieces": {
+      "silver-desk-pad": "تراست فضي2.png",
+      "silver-memo-holder": "تراست فضي3.png",
+      "silver-tissue-box": "تراست فضي4.png",
+      "silver-pen-holder": "تراست فضي5.png",
+      "silver-note-holder": "تراست فضي6.png",
+      "silver-document-tray": "تراست فضي7.png",
+      "silver-letter-holder": "تراست فضي9.png",
+      "silver-nameplate": "تراست فضي10.png",
+      "silver-coaster-set": "تراست فضي11.png",
+      "silver-stamp-box": "تراست فضي12.png",
+      "silver-phone-stand": "تراست فضي13.png"
+    }
+  },
+  {
+    "slug": "brown-walnut-set",
+    "folder": "طقم خشب جوز - بنى",
+    "hero": "خشب جوز بني .png",
+    "pieces": {
+      "brown-walnut-coaster-set": "خشب جوز بني 2.png",
+      "brown-walnut-pen-holder": "خشب جوز بني 3.png",
+      "brown-walnut-memo-holder": "خشب جوز بني 4.png",
+      "brown-walnut-pen-stand": "خشب جوز بني 5.png",
+      "brown-walnut-phone-stand": "خشب جوز بني 6.png",
+      "brown-walnut-tissue-box": "خشب جوز بني 7.png",
+      "brown-walnut-desk-clock": "خشب جوز بني 9.png",
+      "brown-walnut-document-tray": "خشب جوز بني 10.png",
+      "brown-walnut-nameplate": "خشب جوز بني 11.png",
+      "brown-walnut-desk-pad": "خشب جوز بني 12.png"
+    }
+  },
+  {
+    "slug": "trust-brown-set",
+    "folder": "طقم مكتب تراست - بني",
+    "hero": "تراست بني.png",
+    "pieces": {
+      "trust-brown-desk-pad": "تراست بني2.png",
+      "trust-brown-memo-holder": "تراست بني3.png",
+      "trust-brown-nameplate": "تراست بني4.png",
+      "trust-brown-letter-opener": "تراست بني5.png",
+      "trust-brown-card-tray": "تراست بني6.png",
+      "trust-brown-stamp-box": "تراست بني7.png",
+      "trust-brown-tissue-box": "تراست بني8.png",
+      "trust-brown-phone-stand": "تراست بني9.png",
+      "trust-brown-letter-holder": "تراست بني10.png",
+      "trust-brown-coaster-set": "تراست بني11.png",
+      "trust-brown-document-tray": "تراست بني12.png",
+      "trust-brown-pen-holder": "تراست بني13.png",
+      "trust-brown-desk-clock": "تراست بني14.png"
+    }
+  },
+  {
+    "slug": "green-set",
+    "folder": "طقم مكتب جرين",
+    "hero": "جرين.png",
+    "pieces": {
+      "green-note-holder": "جرين2.png",
+      "green-letter-opener": "جرين3.png",
+      "green-tissue-box": "جرين4.png",
+      "green-card-box": "جرين5.png",
+      "green-nameplate": "جرين6.png",
+      "green-letter-holder": "جرين7.png",
+      "green-phone-stand": "جرين8.png",
+      "green-document-tray": "جرين9.png",
+      "green-coaster-set": "جرين10.png",
+      "green-pen-holder": "جرين11.png",
+      "green-memo-holder": "جرين12.png",
+      "green-desk-pad": "جرين13.png"
+    }
+  },
+  {
+    "slug": "doba-set",
+    "folder": "طقم مكتب دوبا",
+    "hero": "دوبا.png",
+    "pieces": {
+      "doba-tissue-box": "دوبا 2.png",
+      "doba-nameplate": "دوبا 3.png",
+      "doba-stamp-box": "دوبا 4.png",
+      "doba-letter-holder": "دوبا 5.png",
+      "doba-phone-stand": "دوبا 6.png",
+      "doba-document-tray": "دوبا 7.png",
+      "doba-coaster-set": "دوبا 8.png",
+      "doba-pen-holder": "دوبا 9.png",
+      "doba-memo-holder": "دوبا 10.png",
+      "doba-desk-pad": "دوبا 11.png",
+      "doba-note-holder": "دوبا 12.png",
+      "doba-letter-opener": "دوبا 13.jpg"
+    }
+  },
+  {
+    "slug": "refinado-set",
+    "folder": "طقم مكتب ريفينادو (اسود",
+    "hero": "ريفينادو اسود .png",
+    "pieces": {
+      "refinado-nameplate": "ريفينادو اسود 2.png",
+      "refinado-pen-holder": "ريفينادو اسود 3.png",
+      "refinado-letter-opener": "ريفينادو اسود 4.png",
+      "refinado-desk-organizer": "ريفينادو اسود 5.png",
+      "refinado-tissue-box": "ريفينادو اسود 6.png",
+      "refinado-pen-stand": "ريفينادو اسود 7.png",
+      "refinado-document-tray": "ريفينادو اسود 8.png",
+      "refinado-desk-pad": "ريفينادو اسود 9.png",
+      "refinado-card-holder": "ريفينادو اسود 10.png",
+      "refinado-phone-stand": "ريفينادو اسود 12.png",
+      "refinado-memo-holder": "ريفينادو اسود 13.png"
+    }
+  },
+  {
+    "slug": "silver-v2-set",
+    "folder": "طقم مكتب سيلفر",
+    "hero": "سيلفر.png",
+    "pieces": {
+      "silver-v2-card-box": "سيلفر2.png",
+      "silver-v2-note-holder": "سيلفر3.png",
+      "silver-v2-coaster-set": "سيلفر4.png",
+      "silver-v2-letter-holder": "سيلفر5.png",
+      "silver-v2-letter-opener": "سيلفر6.png",
+      "silver-v2-phone-stand": "سيلفر7.png",
+      "silver-v2-nameplate": "سيلفر8.png",
+      "silver-v2-desk-pad": "سيلفر9.png",
+      "silver-v2-memo-holder": "سيلفر10.png",
+      "silver-v2-pen-holder": "سيلفر11.png",
+      "silver-v2-document-tray": "سيلفر12.png",
+      "silver-v2-tissue-box": "سيلفر13.png"
+    }
+  },
+  {
+    "slug": "velora-set",
+    "folder": "طقم مكتب فيلورا - بني",
+    "hero": "فيلورا.png",
+    "pieces": {
+      "velora-desk-pad": "فيلورا2.png",
+      "velora-letter-holder": "فيلورا3.png",
+      "velora-phone-stand": "فيلورا4.png",
+      "velora-document-tray": "فيلورا5.png",
+      "velora-pen-holder": "فيلورا6.png",
+      "velora-tissue-box": "فيلورا7.png",
+      "velora-letter-opener": "فيلورا8.png",
+      "velora-memo-holder": "فيلورا9.png",
+      "velora-card-box": "فيلورا10.png",
+      "velora-coaster-set": "فيلورا11.png",
+      "velora-nameplate": "فيلورا12.png"
+    }
+  },
+  {
+    "slug": "cardian-bino-set",
+    "folder": "طقم مكتب كارديان بينو - (بني )",
+    "hero": "(كارديان بينو (بني .png",
+    "pieces": {
+      "cardian-bino-note-holder": "(كارديان بينو (بني 2.png",
+      "cardian-bino-stamp-box": "(كارديان بينو (بني 3.png",
+      "cardian-bino-coaster-set": "(كارديان بينو (بني 4.png",
+      "cardian-bino-letter-holder": "(كارديان بينو (بني 5.png",
+      "cardian-bino-phone-stand": "(كارديان بينو (بني 6.png",
+      "cardian-bino-document-tray": "(كارديان بينو (بني 7.png",
+      "cardian-bino-pen-holder": "(كارديان بينو (بني 8.png",
+      "cardian-bino-desk-pad": "(كارديان بينو (بني 9.png",
+      "cardian-bino-memo-holder": "(كارديان بينو (بني 10.png",
+      "cardian-bino-nameplate": "(كارديان بينو (بني 11.png",
+      "cardian-bino-tissue-box": "(كارديان بينو (بني 12.png"
+    }
+  },
+  {
+    "slug": "quadrad-set",
+    "folder": "طقم مكتب كوادراد",
+    "hero": "طقم مكتب كوادراد.png",
+    "pieces": {
+      "quadrad-tissue-box": "طقم مكتب كوادراد2.png",
+      "quadrad-card-box": "طقم مكتب كوادراد4.png",
+      "quadrad-coaster-set": "طقم مكتب كوادراد5.png",
+      "quadrad-letter-holder": "طقم مكتب كوادراد6.png",
+      "quadrad-phone-stand": "طقم مكتب كوادراد7.png",
+      "quadrad-nameplate": "طقم مكتب كوادراد8.png",
+      "quadrad-double-tray": "طقم مكتب كوادراد9.png",
+      "quadrad-document-tray": "طقم مكتب كوادراد9.png",
+      "quadrad-pen-holder": "طقم مكتب كوادراد10.png",
+      "quadrad-desk-pad": "طقم مكتب كوادراد11.png",
+      "quadrad-memo-holder": "طقم مكتب كوادراد12.png"
+    }
+  },
+  {
+    "slug": "lilac-set",
+    "folder": "طقم مكتب ليلك - اسود (بساعه )",
+    "hero": "طقم مكتب ليلك اسود.png",
+    "pieces": {
+      "lilac-pen-stand": "طقم مكتب ليلك اسورد ( بساعه)).png",
+      "lilac-letter-opener": "طقم مكتب ليلك اسود2.png",
+      "lilac-stamp-box": "طقم مكتب ليلك اسود3.png",
+      "lilac-desk-pad": "طقم مكتب ليلك اسود4.png",
+      "lilac-nameplate": "طقم مكتب ليلك اسود5.png",
+      "lilac-document-tray": "طقم مكتب ليلك اسود6.png",
+      "lilac-note-holder": "طقم مكتب ليلك اسود7.png",
+      "lilac-pen-holder": "طقم مكتب ليلك اسود8.png",
+      "lilac-tissue-box": "طقم مكتب ليلك اسود9.png",
+      "lilac-letter-holder": "طقم مكتب ليلك اسود10.png",
+      "lilac-phone-stand": "طقم مكتب ليلك اسود11.png",
+      "lilac-card-box": "طقم مكتب ليلك اسود12.png",
+      "lilac-coaster-set": "طقم مكتب ليلك اسود13.png"
+    }
+  },
+  {
+    "slug": "lilac-brown-set",
+    "folder": "طقم مكتب ليلك - بني  ( بساعه  )",
+    "hero": "طقم مكتب ليلك بني.png",
+    "pieces": {
+      "lilac-brown-card-box": "طقم مكتب ليلك بني2.png",
+      "lilac-brown-pen-stand": "طقم مكتب ليلك بني3.png",
+      "lilac-brown-note-holder": "طقم مكتب ليلك بني4.png",
+      "lilac-brown-tissue-box": "طقم مكتب ليلك بني5.png",
+      "lilac-brown-document-tray": "طقم مكتب ليلك بني6.png",
+      "lilac-brown-coaster-set": "طقم مكتب ليلك بني7.png",
+      "lilac-brown-stamp-box": "طقم مكتب ليلك بني8.png",
+      "lilac-brown-pen-holder": "طقم مكتب ليلك بني9.png",
+      "lilac-brown-letter-opener": "طقم مكتب ليلك بني10.png",
+      "lilac-brown-phone-stand": "طقم مكتب ليلك بني11.png",
+      "lilac-brown-desk-pad": "طقم مكتب ليلك بني12.png",
+      "lilac-brown-nameplate": "طقم مكتب ليلك بني13.png"
+    }
+  },
+  {
+    "slug": "linora-set",
+    "folder": "طقم مكتب لينورا - خشب زان",
+    "hero": "طقم مكتب لينورا - خشب زان .png",
+    "pieces": {
+      "linora-desk-pad": "طقم مكتب لينورا - خشب زان 2.png",
+      "linora-nameplate": "طقم مكتب لينورا - خشب زان 3.png",
+      "linora-document-tray": "طقم مكتب لينورا - خشب زان 4.png",
+      "linora-pen-holder": "طقم مكتب لينورا - خشب زان 5.png",
+      "linora-phone-stand": "طقم مكتب لينورا - خشب زان 6.png",
+      "linora-letter-holder": "طقم مكتب لينورا - خشب زان 7.png",
+      "linora-memo-holder": "طقم مكتب لينورا - خشب زان 8.png",
+      "linora-coaster-set": "طقم مكتب لينورا - خشب زان 9.png",
+      "linora-letter-opener": "طقم مكتب لينورا - خشب زان 10.png",
+      "linora-tissue-box": "طقم مكتب لينورا - خشب زان 11.png"
+    }
+  },
+  {
+    "slug": "leyenda-black-set",
+    "folder": "طقم مكتب لييندا (أسود)",
+    "hero": "طقم مكتب لييندا اسود.png",
+    "pieces": {
+      "leyenda-black-pen-stand": "طقم مكتب لييندا اسود2.png",
+      "leyenda-black-nameplate": "طقم مكتب لييندا اسود3.png",
+      "leyenda-black-stamp-box": "طقم مكتب لييندا اسود4.png",
+      "leyenda-black-letter-holder": "طقم مكتب لييندا اسود5.png",
+      "leyenda-black-phone-stand": "طقم مكتب لييندا اسود7.png",
+      "leyenda-black-document-tray": "طقم مكتب لييندا اسود8.png",
+      "leyenda-black-pen-holder": "طقم مكتب لييندا اسود9.png",
+      "leyenda-black-desk-pad": "طقم مكتب لييندا اسود10.png",
+      "leyenda-black-note-holder": "طقم مكتب لييندا اسود11.png",
+      "leyenda-black-tissue-box": "طقم مكتب لييندا اسود12.png",
+      "leyenda-black-letter-opener": "طقم مكتب لييندا اسود13.png",
+      "leyenda-black-crystal-stand": "طقم مكتب لييندا اسود14 (2).png"
+    }
+  },
+  {
+    "slug": "leyenda-brown-set",
+    "folder": "طقم مكتب لييندا (بني) -  بالقلمين",
+    "hero": "طقم مكتب لييندا بني .png",
+    "pieces": {
+      "leyenda-brown-tissue-box": "طقم مكتب لييندا بني 4.png",
+      "leyenda-brown-stamp-box": "طقم مكتب لييندا بني 5.png",
+      "leyenda-brown-phone-stand": "طقم مكتب لييندا بني 7.png",
+      "leyenda-brown-document-tray": "طقم مكتب لييندا بني 8.png",
+      "leyenda-brown-pen-stand": "طقم مكتب لييندا بني 9.png",
+      "leyenda-brown-pen-holder": "طقم مكتب لييندا بني 10.png",
+      "leyenda-brown-desk-pad": "طقم مكتب لييندا بني 11.png",
+      "leyenda-brown-note-holder": "طقم مكتب لييندا بني 12.png",
+      "leyenda-brown-letter-opener": "طقم مكتب لييندا بني 13.png",
+      "leyenda-brown-nameplate": "طقم مكتب لييندا بني 14.png",
+      "leyenda-brown-letter-holder": "طقم مكتب لييندا بني 16.jpg"
+    }
+  },
+  {
+    "slug": "leyenda-set",
+    "folder": "طقم مكتب لييندا (خشبي) - بنيم تاج خشب بيضاوي",
+    "hero": "طقم مكتب لييندا خشبي.png",
+    "pieces": {
+      "leyenda-stamp-box": "طقم مكتب لييندا خشبي2.png",
+      "leyenda-letter-holder": "طقم مكتب لييندا خشبي3.png",
+      "leyenda-phone-stand": "طقم مكتب لييندا خشبي5.png",
+      "leyenda-pen-stand": "طقم مكتب لييندا خشبي6.png",
+      "leyenda-document-tray": "طقم مكتب لييندا خشبي7.png",
+      "leyenda-pen-holder": "طقم مكتب لييندا خشبي8.png",
+      "leyenda-desk-pad": "طقم مكتب لييندا خشبي9.png",
+      "leyenda-note-holder": "طقم مكتب لييندا خشبي10.png",
+      "leyenda-tissue-box": "طقم مكتب لييندا خشبي11.png"
+    }
+  },
+  {
+    "slug": "kardian-dimentio-set",
+    "folder": "كارديان",
+    "hero": "كارديان .jpg",
+    "pieces": {
+      "kardian-dimentio-document-tray": "كارديان 2.jpg",
+      "kardian-dimentio-nameplate": "كارديان 4.jpg",
+      "kardian-dimentio-pen-holder": "كارديان 5.jpg",
+      "kardian-dimentio-memo-holder": "كارديان 6.jpg",
+      "kardian-dimentio-tissue-box": "كارديان 7.jpg",
+      "kardian-dimentio-desk-pad": "كارديان 8.jpg",
+      "kardian-dimentio-phone-stand": "كارديان 9.jpg",
+      "kardian-dimentio-letter-holder": "كارديان 10.jpg",
+      "kardian-dimentio-coaster-set": "كارديان 17.jpg",
+      "kardian-dimentio-calendar-stand": "كارديان 14.jpg",
+      "kardian-dimentio-card-box": "كارديان 15.jpg"
+    }
+  }
+]

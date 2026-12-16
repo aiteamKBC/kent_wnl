@@ -1,3 +1,4 @@
+import { assetUrl } from '@/lib/assets'
 import { ArrowLeft, ArrowRight } from 'lucide-react'
 import { useState } from 'react'
 import { Helmet } from 'react-helmet-async'
@@ -110,7 +111,7 @@ export default function RoyalHomePage() {
           <img
             className="identity-band-photo"
             src={
-              nameplate?.renditions.large ?? nameplate?.src ?? '/images/ref/nameplate-banner.webp'
+              nameplate?.renditions.large ?? nameplate?.src ?? assetUrl('/images/ref/nameplate-banner.webp')
             }
             alt=""
             loading="lazy"

@@ -1,0 +1,328 @@
+/*
+ * Unified luxury desk stage for all product media.
+ *
+ * Uses kent-product-stage-champagne.png — a photorealistic executive desk
+ * scene (polished ivory surface, soft curtain light upper-left, taupe wall,
+ * walnut accent right). The image IS the definitive reference for colour
+ * and light distribution; #E5D6C8 is only a loading fallback.
+ *
+ * Same background in both themes — only card body / text follows the theme.
+ * Loaded last so longhand properties override the earlier `background` shorthands.
+ */
+
+:root {
+  --kent-stage-bg: url("/images/kent-product-stage-champagne.png");
+}
+
+/* ---- Base: all product-media containers (single-class specificity) ---- */
+
+.tile,
+.set-media,
+.shop-card-media,
+.piece-card-media,
+.kh-set-media,
+.kh-new-media,
+.kh-piece-media,
+.kh-categories a,
+.piece-types-img,
+.order-v2-thumb,
+.set-album-strip button,
+.kset-media,
+.collection-cover-image,
+.about-photo,
+.collection-detail-photo,
+.about-nameplate,
+.collection-column-image,
+.collection-feature-image,
+.cart-line-image {
+  background-color: #E5D6C8;
+  background-image: var(--kent-stage-bg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center 80%;
+}
+
+/* ---- Higher-specificity overrides ---- */
+
+/* Crystal (html:root .kc-* in crystal.css) */
+html:root .kc-card-media,
+html:root .kc-detail-image,
+html:root .kc-thumbnails button {
+  background-color: #E5D6C8;
+  background-image: var(--kent-stage-bg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center 80%;
+}
+
+/* Royal page editorial / category tiles */
+html:root .product-editorial .tile,
+html:root .category-strip img,
+html:root .collection-mini-grid img {
+  background-color: #E5D6C8;
+  background-image: var(--kent-stage-bg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center 80%;
+}
+
+/* Dark-mode category / mini-grid images (royal.css overrides with higher specificity) */
+:root[data-theme='dark'] .category-strip img,
+:root[data-theme='dark'] .collection-mini-grid img {
+  background-color: #E5D6C8;
+  background-image: var(--kent-stage-bg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center 80%;
+}
+
+/* Checkout tile (purchase-design.css: .checkout-reference .checkout-items .tile) */
+.checkout-reference .checkout-items .tile {
+  background-color: #E5D6C8;
+  background-image: var(--kent-stage-bg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center 80%;
+}
+
+/* Collection craft images (reference.css) */
+.collection-craft img {
+  background-color: #E5D6C8;
+  background-image: var(--kent-stage-bg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center 80%;
+}
+
+/* Set care image (kent-v2.css) */
+.set-care img {
+  background-color: #E5D6C8;
+  background-image: var(--kent-stage-bg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center 80%;
+}
+
+/* Selection tile compound selectors */
+.selection-tile .tile,
+.selection-tile.is-loading,
+.selection-card > div {
+  background-color: #E5D6C8;
+  background-image: var(--kent-stage-bg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center 80%;
+}
+
+/* Signature preview product photo (site.css: 2 class + 1 class = 0,3,0) */
+.signature-preview .nameplate-photo.is-product-photo {
+  background-color: #E5D6C8;
+  background-image: var(--kent-stage-bg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center 80%;
+}
+
+/* Catalogue stage panels (catalogue.css uses --kcat-ivory) */
+.kcat-hero,
+.kcat-piece-media {
+  background-color: #E5D6C8;
+  background-image: var(--kent-stage-bg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center 80%;
+}
+
+/* ---- Preserve empty-tile placeholder (must override the gradient) ---- */
+.tile:not(:has(img))::after,
+.set-media:not(:has(img))::after {
+  background-color: #E5D6C8;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' fill='none' stroke='%23b8a48e' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='6' y='10' width='36' height='28' rx='3'/%3E%3Ccircle cx='17' cy='21' r='4'/%3E%3Cpath d='M42 32l-9-9-18 15'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-size: 48px;
+  background-position: center;
+}
+
+/* ---- Wide-container overrides ----
+   Containers wider than 4:3 crop top+bottom with cover.
+   Anchor more toward bottom so the desk edge (wood panel + bronze strip) stays visible. */
+
+.kh-set-media,
+.kh-piece-media,
+.kcat-hero {
+  background-position: center 85%;
+}
+
+/* ---- Product grounding ----
+   The desk edge (walnut panel + bronze strip) occupies the bottom ~15% of the
+   visible background.  Products must sit on the polished surface ABOVE that edge.
+   Bottom padding >= 14% keeps every product base clear of the wood panel.
+   object-position settles the contained product toward the lower part of its
+   content area so it looks rested on the desk, not floating. */
+
+.kh-set-media > img {
+  object-position: center 85%;
+  padding: 2% 2% 14%;
+}
+.kh-set-media > .kh-set-normalized {
+  inset: 2% 8% 16% 8%;
+  width: 84%;
+  height: 82%;
+}
+.kh-categories img {
+  object-position: center 90%;
+  padding: 6% 6% 14%;
+}
+.kh-categories span {
+  position: relative;
+  background: var(--surface, #fffcf7);
+}
+.kh-piece img {
+  object-position: center 85%;
+  padding: 3% 3% 14%;
+}
+html:root .kc-card-media > img {
+  object-position: center 82%;
+  padding: 5% 6% 14%;
+}
+.kset-media img {
+  object-position: center 82%;
+  padding: 3% 3% 14%;
+}
+.piece-types-img img {
+  object-position: center 82%;
+  padding: 4% 5% 14%;
+}
+.piece-card-media img {
+  object-position: center 82%;
+  padding: 3% 4% 14%;
+}
+.kcat-piece-media img {
+  object-position: center 82%;
+  padding: 4% 5% 14%;
+}
+.kcat-hero img {
+  object-position: center 82%;
+  padding: 2% 2% 14%;
+}
+.tile-img {
+  inset: 6% 10% 16% 10%;
+}
+html:root .kc-detail-image > img {
+  object-position: center 82%;
+  padding: 16px 24px calc(14% + 8px);
+}
+html:root .kc-thumbnails img {
+  object-position: center 80%;
+  padding: 4px 4px 14%;
+}
+.signature-preview .nameplate-photo.is-product-photo > img {
+  object-position: center 82%;
+  padding: 12px 20px calc(14% + 8px);
+}
+
+/* ---- Contact shadows ----
+   A subtle warm ellipse near each product's base, offset slightly right
+   (left: 52%) to follow the upper-left window light in the desk scene.
+   z-index: -1 places the shadow behind the product image but in front
+   of the container's desk background (requires isolation on the container). */
+
+.kh-piece-media,
+.kset-media,
+.piece-types-img {
+  position: relative;
+}
+.kh-categories a {
+  position: relative;
+}
+.piece-types-img {
+  isolation: isolate;
+}
+html:root .kc-card-media {
+  isolation: isolate;
+}
+
+.kh-set-media::before,
+.kh-piece-media::before,
+.kh-categories a::before,
+html:root .kc-card-media::before,
+.kset-media::before,
+.piece-types-img::before,
+.piece-card-media::before,
+.kcat-piece-media::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  left: 52%;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse at 48% 50%,
+    rgba(50, 38, 28, 0.15) 0%,
+    rgba(50, 38, 28, 0.06) 50%,
+    transparent 85%
+  );
+  filter: blur(2px);
+}
+.kh-set-media::before {
+  bottom: 17%;
+  width: 72%;
+  height: 8px;
+}
+.kh-piece-media::before {
+  bottom: 17%;
+  width: 48%;
+  height: 6px;
+}
+.kh-categories a::before {
+  bottom: calc(14% + 2rem);
+  width: 42%;
+  height: 5px;
+}
+html:root .kc-card-media::before {
+  bottom: 14%;
+  width: 46%;
+  height: 6px;
+}
+.kset-media::before {
+  bottom: 14%;
+  width: 58%;
+  height: 7px;
+}
+.piece-types-img::before {
+  bottom: 14%;
+  width: 46%;
+  height: 6px;
+}
+.piece-card-media::before {
+  bottom: 14%;
+  width: 46%;
+  height: 5px;
+}
+.kcat-piece-media::before {
+  bottom: 14%;
+  width: 48%;
+  height: 6px;
+}
+
+/* ---- Theme guard: no filters, brightness or tints in dark mode ---- */
+:root[data-theme='dark'] .tile,
+:root[data-theme='dark'] .set-media,
+:root[data-theme='dark'] .shop-card-media,
+:root[data-theme='dark'] .piece-card-media,
+:root[data-theme='dark'] .kh-set-media,
+:root[data-theme='dark'] .kh-new-media,
+:root[data-theme='dark'] .kh-piece-media,
+:root[data-theme='dark'] .kh-categories a,
+:root[data-theme='dark'] .piece-types-img,
+:root[data-theme='dark'] .order-v2-thumb,
+:root[data-theme='dark'] .set-album-strip button,
+:root[data-theme='dark'] .kset-media,
+:root[data-theme='dark'] .collection-cover-image,
+:root[data-theme='dark'] .collection-column-image,
+:root[data-theme='dark'] .kc-card-media,
+:root[data-theme='dark'] .kc-detail-image,
+:root[data-theme='dark'] .kc-thumbnails button {
+  filter: none;
+}

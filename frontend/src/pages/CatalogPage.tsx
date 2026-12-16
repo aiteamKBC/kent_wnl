@@ -31,7 +31,8 @@ export default function CatalogPage() {
     if (value) next.set(key, value)
     else next.delete(key)
     if (key !== 'page') next.delete('page')
-    setParams(next)
+    // Changing page keeps the scroll position so only the cards refresh in place.
+    setParams(next, { preventScrollReset: key === 'page' })
   }
   function toggle(key: string, value: string) {
     const values = (params.get(key) ?? '').split(',').filter(Boolean)
@@ -88,29 +89,14 @@ export default function CatalogPage() {
           <option value="name">{tr('الاسم', 'Name')}</option>
           <option value="newest">{tr('الأحدث', 'Newest')}</option>
         </Select>
-      </div>
-      <div className="catalog-pills" role="group" aria-label={tr('نوع القطعة', 'Piece type')}>
-        <button aria-pressed={!params.get('type')} onClick={() => update('type', '')}>
-          {tr('الكل', 'All')}
-        </button>
-        {types?.map((type) => (
-          <button
-            key={type.slug}
-            aria-pressed={params.get('type') === type.slug}
-            onClick={() => update('type', type.slug)}
-          >
-            {type.name}
-          </button>
-        ))}
-      </div>
-      <div className="catalog-layout">
-        <aside className="catalog-filters">
-          <h2>
+        <aside className="catalog-filters catalog-filters-inline">
+          <h2 className="sr-only">
             <SlidersHorizontal size={20} />
             {tr('تصفية النتائج', 'Refine results')}
           </h2>
-          <details open>
-            <summary>{tr('المجموعة', 'Collection')}</summary>
+          <details className="catalog-filter-dropdown">
+            <summary>{tr('المجموعة', 'Collection')}<span className="catalog-filter-count">{(params.get('collection') ?? '').split(',').filter(Boolean).length || ''}</span></summary>
+            <div className="catalog-filter-options">
             {collections?.map((collection) => (
               <label key={collection.slug}>
                 <input
@@ -121,9 +107,11 @@ export default function CatalogPage() {
                 {collection.name}
               </label>
             ))}
+            </div>
           </details>
-          <details open>
-            <summary>{tr('التشطيب', 'Finish')}</summary>
+          <details className="catalog-filter-dropdown">
+            <summary>{tr('التشطيب', 'Finish')}<span className="catalog-filter-count">{(params.get('finish') ?? '').split(',').filter(Boolean).length || ''}</span></summary>
+            <div className="catalog-filter-options">
             {finishes?.map((finish) => (
               <label key={finish.slug}>
                 <input
@@ -135,9 +123,11 @@ export default function CatalogPage() {
                 {finish.name}
               </label>
             ))}
+            </div>
           </details>
-          <details open>
-            <summary>{tr('التخصيص', 'Personalization')}</summary>
+          <details className="catalog-filter-dropdown">
+            <summary>{tr('التخصيص', 'Personalization')}<span className="catalog-filter-count">{Number(params.get('personalizable') === '1') + Number(params.get('type') === 'nameplates') || ''}</span></summary>
+            <div className="catalog-filter-options">
             <label>
               <input
                 type="checkbox"
@@ -154,12 +144,30 @@ export default function CatalogPage() {
               />
               {tr('لوحات الأسماء', 'Nameplates')}
             </label>
+            </div>
           </details>
           <button className="filter-reset" onClick={() => setParams({})}>
             <RotateCcw size={17} />
             {tr('إعادة تعيين التصفية', 'Reset filters')}
           </button>
         </aside>
+      </div>
+      <div className="catalog-pills" role="group" aria-label={tr('نوع القطعة', 'Piece type')}>
+        <button aria-pressed={!params.get('type')} onClick={() => update('type', '')}>
+          {tr('الكل', 'All')}
+        </button>
+        {types?.map((type) => (
+          <button
+            key={type.slug}
+            aria-pressed={params.get('type') === type.slug}
+            onClick={() => update('type', type.slug)}
+          >
+            {type.name}
+          </button>
+        ))}
+      </div>
+      <div className="catalog-layout">
+
         <div className="catalog-results" aria-live="polite" aria-busy={products.isFetching}>
           <p className="results-count">
             {products.data
@@ -169,11 +177,18 @@ export default function CatalogPage() {
           {products.isError ? (
             <ErrorState onRetry={() => products.refetch()} />
           ) : (
-            <ProductGrid
-              products={products.data?.results}
-              loading={products.isPending}
-              skeletonCount={9}
-            />
+            <div
+              style={{
+                opacity: products.isFetching ? 0.45 : 1,
+                transition: 'opacity 200ms ease',
+              }}
+            >
+              <ProductGrid
+                products={products.data?.results}
+                loading={products.isPending}
+                skeletonCount={9}
+              />
+            </div>
           )}
           {pages > 1 && (
             <nav className="catalog-pagination" aria-label={tr('صفحات النتائج', 'Results pages')}>

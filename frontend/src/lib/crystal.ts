@@ -1,0 +1,25 @@
+import { useQuery } from '@tanstack/react-query'
+import { apiGet } from './api'
+import { useLang } from './useLang'
+
+export interface CrystalProduct {
+  slug: string
+  name: { ar: string; en: string }
+  description: { ar: string; en: string }
+  color: 'gold' | 'silver'
+  images: string[]
+  cover: string
+  price: number | null
+  featured?: boolean
+}
+
+export function useCrystalProducts() {
+  const lang = useLang()
+  return useQuery({
+    queryKey: ['crystal', lang],
+    queryFn: () => apiGet<CrystalProduct[]>('crystal/', lang, { cache: 'no-store' }),
+    staleTime: 0,
+    refetchOnWindowFocus: 'always',
+    refetchInterval: 10000,
+  })
+}

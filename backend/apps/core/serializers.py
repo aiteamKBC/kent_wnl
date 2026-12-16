@@ -152,7 +152,8 @@ def catalogue_summary_payload(catalogue: Catalogue) -> dict:
         "highlights": [h.strip() for h in (catalogue.highlights or "").splitlines() if h.strip()],
         "showcase_image": image_payload(catalogue, "showcase_image"),
         "cover_image": image_payload(catalogue, "cover_image"),
-        "pdf": catalogue.pdf.url if catalogue.pdf else None,
+        "pdf": "/api/catalogue/download/" if catalogue.show_download and catalogue.pdf else None,
+        "show_download": catalogue.show_download,
         "page_count": CataloguePage.objects.filter(is_visible=True).count(),
     }
 

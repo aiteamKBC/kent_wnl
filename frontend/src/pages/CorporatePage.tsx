@@ -1,3 +1,4 @@
+import { assetUrl } from '@/lib/assets'
 import { BackButton } from '@/components/layout/BackButton'
 import { useMutation } from '@tanstack/react-query'
 import { Building2, CheckCircle2, Layers, PenLine } from 'lucide-react'
@@ -85,7 +86,7 @@ export default function CorporatePage() {
     <>
       <section className="corporate-photo-hero">
         <img
-          src={hero?.renditions.large ?? hero?.src ?? '/images/ref/corporate-hero.webp'}
+          src={hero?.renditions.large ?? hero?.src ?? assetUrl('/images/ref/corporate-hero.webp')}
           alt=""
           width={758}
           height={303}

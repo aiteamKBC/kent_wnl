@@ -216,7 +216,7 @@ header.fixed {
   text-align: center;
 }
 .selection-card > div {
-  background: var(--kent-product-media-bg);
+  background-color: var(--kent-product-media-bg);
   border-radius: 6px;
   height: 235px;
   display: grid;
@@ -271,7 +271,7 @@ header.fixed {
   font-size: 0.8125rem;
 }
 .collection-feature-image {
-  background: var(--kent-product-media-bg);
+  background-color: var(--kent-product-media-bg);
   min-height: 310px;
   isolation: isolate;
 }
@@ -447,7 +447,7 @@ header.fixed {
   color: var(--fg);
 }
 .product-editorial .tile {
-  background: var(--kent-product-media-bg);
+  background-color: var(--kent-product-media-bg);
 }
 .product-editorial .lg\:col-span-5 .t-h1 {
   font-size: clamp(1.75rem, 3vw, 2.625rem);
@@ -748,7 +748,7 @@ html:root .upload-box .upload-input:focus-visible + label.upload-choose {
 }
 :root[data-theme='dark'] .category-strip img,
 :root[data-theme='dark'] .collection-mini-grid img {
-  background: var(--kent-product-media-bg);
+  background-color: var(--kent-product-media-bg);
   border-radius: 4px;
   mix-blend-mode: normal;
 }

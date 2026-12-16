@@ -113,11 +113,9 @@ def _notifications(user):
 def kent_header(context):
     request = context.get("request")
     user = getattr(request, "user", None)
+    # The bell fetches its per-user unread inbox, independently from outstanding tasks.
     notifications = []
-    if user is not None and user.is_authenticated:
-        notifications = _notifications(user)
-    # After-sales issues are already counted among the new messages.
-    total = sum(n["count"] for n in notifications if n["icon"] != "support_agent")
+    total = 0
     return {
         "site_url": getattr(settings, "PREVIEW_CUSTOMER_URL", settings.SITE_URL).rstrip("/"),
         "notifications": notifications,

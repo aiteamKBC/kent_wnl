@@ -21,8 +21,12 @@ export default function CartPage() {
 
   return (
     <div className="cart-page container-k">
-      <BackButton />
-      <h1 className="page-title rule-title">{tr('سلة المشتريات', 'Shopping cart')}</h1>
+      <div className="flex items-center justify-between gap-4 mb-9">
+        <h1 className="page-title rule-title" style={{ marginBottom: 0 }}>
+          {tr('سلة المشتريات', 'Shopping cart')}
+        </h1>
+        <BackButton />
+      </div>
 
       {lines.length === 0 ? (
         <div className="cart-empty">

@@ -1,6 +1,6 @@
 # Claude Code ToolBox — MCP & Skills awareness
 
-_Generated: 2026-12-05T12:08:06.188Z_
+_Generated: 2026-12-14T14:18:58.495Z_
 
 ## How to use this report
 
@@ -13,9 +13,9 @@ _Generated: 2026-12-05T12:08:06.188Z_
 
 ## MCP — workspace
 
-Workspace `mcp.json` _(folder: fine touch)_
+Workspace `mcp.json` _(folder: fine_touch_kent)_
 
-- **d:\fine touch\.mcp.json** — _File missing_
+- **g:\kent_fine\fine_touch_kent\.mcp.json** — _File missing_
 
 _No active workspace servers in mcp.json._
 

@@ -86,3 +86,48 @@ class CatalogueTests(TempMediaMixin, TestCase):
         ):
             response = self.client.get(url, HTTP_HOST="localhost")
             self.assertEqual(response.status_code, 200, url)
+
+
+    def test_download_visibility_and_attachment(self):
+        catalogue = Catalogue.get_solo()
+        self.assertEqual(self.client.get("/api/catalogue/download/").status_code, 404)
+        catalogue.pdf = SimpleUploadedFile("catalogue.txt", b"Kent catalogue", "text/plain")
+        catalogue.show_download = True
+        catalogue.save()
+        data = self.client.get("/api/catalogue/").json()
+        self.assertEqual(data["pdf"], "/api/catalogue/download/")
+        response = self.client.get(data["pdf"])
+        self.assertEqual(response.status_code, 200)
+        self.assertIn("attachment", response["Content-Disposition"])
+        self.assertEqual(b"".join(response.streaming_content), b"Kent catalogue")
+        catalogue.show_download = False
+        catalogue.save()
+        self.assertIsNone(self.client.get("/api/catalogue/").json()["pdf"])
+        self.assertEqual(self.client.get("/api/catalogue/download/").status_code, 404)
+        self.assertTrue(catalogue.pdf.storage.exists(catalogue.pdf.name))
+
+    def test_other_download_formats(self):
+        from .models import validate_catalogue_file
+
+        validate_catalogue_file(SimpleUploadedFile("catalogue.txt", b"Kent"))
+        validate_catalogue_file(SimpleUploadedFile("catalogue.pdf", b"%PDF-1.7"))
+        with self.assertRaises(ValidationError):
+            validate_catalogue_file(SimpleUploadedFile("catalogue.pdf", b"invalid"))
+        with self.assertRaises(ValidationError):
+            validate_catalogue_file(SimpleUploadedFile("catalogue.exe", b"invalid"))
+
+    def test_download_switch_saves_only_visibility(self):
+        admin = User.objects.create_superuser('download-admin', 'admin@example.com', 'pw')
+        self.client.force_login(admin)
+        catalogue = Catalogue.get_solo()
+        catalogue.title = 'Keep this title'
+        catalogue.save()
+        url = reverse('admin:core_catalogue_download_visibility')
+        self.assertEqual(self.client.get(url).status_code, 405)
+        self.assertEqual(self.client.post(url, {'show_download': 'invalid'}).status_code, 400)
+        for visible in [False, True]:
+            response = self.client.post(url, {'show_download': str(visible).lower()})
+            self.assertEqual(response.status_code, 200)
+            catalogue.refresh_from_db()
+            self.assertEqual(catalogue.show_download, visible)
+            self.assertEqual(catalogue.title, 'Keep this title')

@@ -56,6 +56,28 @@ export default function PersonalizationPage() {
     finishes.find((f) => f.slug === pickedFinish) ??
     finishes.find((f) => f.slug === product?.default_finish) ??
     finishes[0]
+  // Resolve the actual component, rather than using the same sample for every set.
+  const componentPlate = selected.data?.components.find((piece) =>
+    piece.product_type === 'nameplates' || piece.slug === 'leyenda-letter-holder',
+  )
+  const collectionPlates = useProducts({
+    type: 'nameplates',
+    collection: product?.collection.slug ?? params.get('collection') ?? undefined,
+    pageSize: 100,
+  })
+  const plateSlug = product?.product_type === 'nameplates'
+    ? product.slug
+    : product?.is_full_set
+      ? componentPlate?.slug
+      : collectionPlates.data?.results.find((piece) => piece.collection.slug === product?.collection.slug)?.slug
+  const plateQuery = useProduct(plateSlug)
+  const plate = plateQuery.data
+  const plateImage = plate?.images_by_finish[finish?.slug ?? '']?.[0]
+    ?? plate?.images.find((image) => image.finish === finish?.slug)
+    ?? plate?.image
+    ?? componentPlate?.image
+  const plateSource = plateImage?.renditions.large ?? plateImage?.src
+  const hasProductContext = Boolean(productSlug || params.get('collection'))
   const fee = settings?.site.personalization_fee
   const line =
     product && product.in_stock !== false && product.is_personalizable
@@ -90,13 +112,15 @@ export default function PersonalizationPage() {
     style_name: engravingFont(style).ar,
     base_finish: finish?.slug ?? '',
     engraving: 'gold',
+    nameplate_product: plateSlug ?? '',
+    nameplate_image: plateImage?.original ?? plateSource ?? '',
   }
   async function requestDesign() {
     setBusy(true)
     try {
       const preview =
-        mode === 'name' && name.trim()
-          ? await nameplateSnapshot(name.trim(), title.trim(), style)
+        mode === 'name' && name.trim() && (!hasProductContext || plateSource)
+          ? await nameplateSnapshot(name.trim(), title.trim(), style, plateSource)
           : null
       openQuote({
         requestKind: 'personalization',
@@ -282,11 +306,19 @@ export default function PersonalizationPage() {
         <section className="signature-preview" aria-labelledby="signature-preview-title">
           <h2 id="signature-preview-title">{tr('معاينة التخصيص', 'Personalization preview')}</h2>
           <div className="signature-preview-stage">
-            <NameplatePhoto
+            {(!hasProductContext || plateSource) ? <NameplatePhoto
+              key={plateSource ?? 'sample'}
+              src={plateSource}
+              productPhoto={Boolean(plateSource)}
+              alt={plate?.name ?? componentPlate?.name ?? ''}
               name={name.trim() || tr('اسمكم الكريم', 'Your name')}
               title={title.trim()}
               style={style}
-            />
+            /> : <p className="signature-plate-status" role="status">
+              {selected.isLoading || plateQuery.isLoading
+                ? tr('جاري تحميل لوحة الاسم الخاصة بالطقم...', 'Loading this set’s nameplate...')
+                : tr('صورة لوحة الاسم غير متاحة حاليًا.', 'This nameplate photo is currently unavailable.')}
+            </p>}
           </div>
           <p className="signature-preview-note">{tr('معاينة مبدئية', 'Indicative preview')}</p>
         </section>

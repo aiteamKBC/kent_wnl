@@ -1,3 +1,4 @@
+import { assetUrl } from '@/lib/assets'
 import { BackButton } from '@/components/layout/BackButton'
 import { Diamond, Layers, SlidersHorizontal } from 'lucide-react'
 import { Button, ButtonLink } from '@/components/ui/Button'
@@ -12,7 +13,7 @@ export default function AboutPage() {
   const openQuote = useQuote((state) => state.openQuote)
   const slots = settings?.media_slots
   // Lifestyle photos: media slots once uploaded, else stand-ins cut from the approved design.
-  const ref = (name: string) => `/images/ref/${name}.webp`
+  const ref = (name: string) => assetUrl(`/images/ref/${name}.webp`)
   const workshop = slots?.ABOUT_WORKSHOP?.src ?? ref('about-hero')
   const sections = [
     {

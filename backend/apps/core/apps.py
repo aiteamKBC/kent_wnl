@@ -25,7 +25,10 @@ class CoreConfig(AppConfig):
             runserver.Command.default_port = str(port)
 
         from .imaging import renditions_post_save
+        from .notifications import connect_notifications
         from .roles import sync_roles
+
+        connect_notifications()
 
         # Generate WebP renditions in the background for every model that declares them.
         for model in apps.get_models():

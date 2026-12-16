@@ -3,8 +3,9 @@ from django.contrib import admin, messages
 from django.contrib.auth.admin import GroupAdmin as BaseGroupAdmin
 from django.contrib.auth.admin import UserAdmin as BaseUserAdmin
 from django.contrib.auth.models import Group, User
+from django.http import JsonResponse
 from django.shortcuts import redirect
-from django.urls import reverse
+from django.urls import path, reverse
 from django.utils.html import format_html
 from django.utils.translation import gettext_lazy as _
 from solo.admin import SingletonModelAdmin
@@ -390,6 +391,27 @@ class CatalogueAdmin(SingletonModelAdmin, ModelAdmin):
     kent_head_subtitle = _("Control how the catalogue and its pages appear on the site.")
     kent_head_history = True
     warn_unsaved_form = True
+    class Media:
+        js = ['admin/kent/catalogue-download-toggle.js']
+
+    def get_urls(self):
+        return [
+            path('download-visibility/', self.admin_site.admin_view(self.download_visibility),
+                 name='core_catalogue_download_visibility'),
+        ] + super().get_urls()
+
+    def download_visibility(self, request):
+        if request.method != 'POST':
+            return JsonResponse({'error': 'POST required'}, status=405)
+        catalogue = Catalogue.get_solo()
+        if not self.has_change_permission(request, catalogue):
+            return JsonResponse({'error': 'Permission denied'}, status=403)
+        value = request.POST.get('show_download')
+        if value not in ('true', 'false'):
+            return JsonResponse({'error': 'Invalid visibility'}, status=400)
+        catalogue.show_download = value == 'true'
+        catalogue.save(update_fields=['show_download', 'updated_at'])
+        return JsonResponse({'show_download': catalogue.show_download})
     readonly_fields = ["visibility_hint", "pages_hint", "showcase_preview", "cover_preview"]
     fieldsets = [
         (
@@ -413,7 +435,6 @@ class CatalogueAdmin(SingletonModelAdmin, ModelAdmin):
                     "tagline_ar",
                     "description_ar",
                     "browse_label_ar",
-                    "download_label_ar",
                     "highlights_ar",
                 ],
             },
@@ -428,13 +449,12 @@ class CatalogueAdmin(SingletonModelAdmin, ModelAdmin):
                     "tagline_en",
                     "description_en",
                     "browse_label_en",
-                    "download_label_en",
                     "highlights_en",
                 ],
             },
         ),
         (
-            _("Images & PDF"),
+            _("Images"),
             {
                 "classes": ["tab"],
                 "fields": [
@@ -442,14 +462,23 @@ class CatalogueAdmin(SingletonModelAdmin, ModelAdmin):
                     "showcase_preview",
                     "cover_image",
                     "cover_preview",
-                    "pdf",
                 ],
+            },
+        ),
+        (
+            "تحميل الكتالوج",
+            {
+                "classes": ["tab"],
+                "fields": ["show_download", "pdf", "download_label_ar", "download_label_en"],
+                "description": "مفتاح إظهار الزر يحفظ حالته تلقائيًا، وتظهر رسالة تأكيد الحفظ تحته. رفع الملف أو تعديل نص الزر يحتاج الضغط على حفظ. إخفاء الزر يحتفظ بالملف.",
             },
         ),
     ]
 
     def formfield_for_dbfield(self, db_field, request, **kwargs):
         field = super().formfield_for_dbfield(db_field, request, **kwargs)
+        if field is not None and db_field.name == 'show_download':
+            field.widget.attrs['data-save-url'] = reverse('admin:core_catalogue_download_visibility')
         if field is not None and db_field.name.endswith("_en"):
             field.widget.attrs["dir"] = "ltr"
         if field is not None and db_field.name.startswith(("description_", "highlights_")):

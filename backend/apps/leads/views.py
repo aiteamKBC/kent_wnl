@@ -1,7 +1,7 @@
 from django.contrib.admin.views.decorators import staff_member_required
 from django.core.exceptions import PermissionDenied
 from django.db import transaction
-from django.http import FileResponse
+from django.http import FileResponse, Http404
 from django.shortcuts import get_object_or_404
 from django.urls import reverse_lazy
 from rest_framework import status
@@ -14,7 +14,7 @@ from apps.core.forms_api import decoy_reference, guard_form_post, honeypot_trigg
 from apps.core.roles import is_admin_user
 from apps.notifications.tasks import queue_contact_email, queue_quote_emails
 
-from .models import QuoteAttachment
+from .models import QuoteAttachment, QuoteRequest
 from .serializers import ContactMessageCreateSerializer, QuoteRequestCreateSerializer
 
 
@@ -30,6 +30,26 @@ def attachment_download(request, pk):
         as_attachment=True,
         filename=attachment.original_name,
         content_type="application/octet-stream",
+    )
+    response["X-Content-Type-Options"] = "nosniff"
+    response["Cache-Control"] = "private, no-store"
+    return response
+
+
+@staff_member_required(login_url=reverse_lazy("admin:login"))
+def personalization_preview_download(request, pk):
+    quote = get_object_or_404(QuoteRequest, pk=pk)
+    if not request.user.has_perm("leads.view_quoterequest") or (
+        quote.confidential and not is_admin_user(request.user)
+    ):
+        raise PermissionDenied
+    if not quote.personalization_preview:
+        raise Http404
+    response = FileResponse(
+        quote.personalization_preview.open("rb"),
+        as_attachment=True,
+        filename=f"{quote.reference}-preview.png",
+        content_type="image/png",
     )
     response["X-Content-Type-Options"] = "nosniff"
     response["Cache-Control"] = "private, no-store"

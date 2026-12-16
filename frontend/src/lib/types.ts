@@ -72,6 +72,8 @@ export type ProductHotspot = {
 export type Seo = { title: string; description: string }
 
 export type SetComponent = {
+  model_3d?: string | null
+  model_material?: string
   finishes?: Finish[]
   slug: string
   name: string
@@ -218,7 +220,8 @@ export type CatalogueSummary = {
   highlights: string[]
   showcase_image: ImagePayload | null
   cover_image: ImagePayload | null
-  /** URL of the uploaded PDF; null = no PDF, the download button stays hidden. */
+  /** Download endpoint; null when disabled or no file is uploaded. */
+  show_download: boolean
   pdf: string | null
   page_count: number
 }

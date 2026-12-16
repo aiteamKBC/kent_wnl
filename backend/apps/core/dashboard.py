@@ -163,7 +163,13 @@ def _tasks(user):
     if not user.has_perm("catalog.view_product"):
         return []
     # Counted on pieces, so each number matches the list its link opens.
-    pieces = Product.objects.filter(is_full_set=False)
+    pieces = Product.objects.filter(
+        is_full_set=False,
+        used_in_sets__set__is_full_set=True,
+        used_in_sets__set__is_active=True,
+        used_in_sets__set__is_archived=False,
+        used_in_sets__set__collection__is_active=True,
+    ).distinct()
     no_images = pieces.filter(MISSING["images"]).count()
     no_measurements = pieces.filter(MISSING["measurements"]).count()
     no_english = pieces.filter(MISSING["english"]).count()
@@ -204,6 +210,15 @@ def _tasks(user):
 
 def _shortcuts(user):
     items = []
+    if user.has_perm("catalog.view_crystalproduct"):
+        items.append({
+            "title": "الكريستال والحوامل والأقلام",
+            "text": "إدارة الصور والأسعار وإظهار المنتجات",
+            "icon": "diamond",
+            "image": static("admin/kent/shortcut-piece.webp"),
+            "url": reverse("admin:catalog_crystalproduct_changelist"),
+            "cta": "إدارة",
+        })
     if user.has_perm("catalog.add_deskset"):
         items.append(
             {
@@ -330,7 +345,7 @@ def _stock_products(user):
             "stock": p.stock_quantity,
             "out": p.stock_quantity == 0,
             "image_url": img.image.url if img else "",
-            "url": reverse("admin:catalog_pricestock_changelist") + f"?stock=low",
+            "url": reverse("admin:catalog_pricestock_changelist") + "?stock=low",
         })
     return result
 

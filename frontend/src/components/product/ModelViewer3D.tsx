@@ -17,6 +17,7 @@ type ModelViewerElement = HTMLElement & {
 
 export type Viewer3DProduct = {
   name: string
+  is_full_set?: boolean
   model_3d?: string | null
   model_material?: string
   hotspots?: ProductHotspot[]
@@ -203,7 +204,7 @@ export function ModelViewer3D({
           shadow-softness="1"
           environment-image="neutral"
           exposure="1.05"
-          camera-orbit="35deg 72deg auto"
+          camera-orbit={product.is_full_set ? '25deg 55deg auto' : '35deg 72deg auto'}
           min-camera-orbit="auto 10deg auto"
           max-camera-orbit="auto 95deg auto"
           ar=""

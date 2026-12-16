@@ -52,6 +52,8 @@ class CollectionRefSerializer(serializers.ModelSerializer):
 
 
 def product_image_payload(img: ProductImage, product: Product) -> dict | None:
+    if not img.is_visible:
+        return None
     payload = image_payload(img, "image", img.alt or product.name)
     if payload is None and img.image_url:
         payload = {"src": img.image_url, "alt": img.alt or product.name}
@@ -67,7 +69,7 @@ def product_image_payload(img: ProductImage, product: Product) -> dict | None:
 
 def _images(product: Product) -> list[ProductImage]:
     # Uses the prefetch from the views; ordering is the model's (order, id).
-    return list(product.images.all())
+    return [image for image in product.images.all() if image.is_visible]
 
 
 def pick_tile_images(product: Product) -> tuple[ProductImage | None, ProductImage | None]:
@@ -178,6 +180,14 @@ class SetComponentSerializer(serializers.Serializer):
     is_available = serializers.SerializerMethodField()
     image = serializers.SerializerMethodField()
 
+    model_3d = serializers.SerializerMethodField()
+    model_material = serializers.CharField(source="piece.model_material")
+
+    def get_model_3d(self, obj):
+        if not self.get_is_available(obj):
+            return None
+        return obj.piece.model_3d.url if obj.piece.model_3d else None
+
     def get_finish(self, obj):
         return FinishSerializer(obj.finish).data if obj.finish_id else None
 
@@ -189,7 +199,7 @@ class SetComponentSerializer(serializers.Serializer):
         return obj.piece.is_active and obj.piece.collection.is_active
 
     def get_image(self, obj):
-        images = list(obj.piece.images.all())
+        images = _images(obj.piece)
         chosen = None
         if obj.finish_id:
             in_finish = [i for i in images if i.finish_id == obj.finish_id]

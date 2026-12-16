@@ -1,4 +1,4 @@
-# ============================================================
+﻿# ============================================================
 #  Kent Fine Touch  -  مشغّل المشروع الوحيد
 #  Backend (Django)  : http://127.0.0.1:8000
 #  Frontend (React)  : http://localhost:5173
@@ -14,6 +14,10 @@ $ROOT     = "G:\kent_fine\fine_touch_kent"
 $BACKEND  = Join-Path $ROOT "backend"
 $FRONTEND = Join-Path $ROOT "frontend"
 $VENV_PY  = Join-Path $BACKEND ".venv\Scripts\python.exe"
+$backendPort = '8000'
+$portSetting = Get-Content (Join-Path $BACKEND '.env') -ErrorAction SilentlyContinue |
+    Where-Object { $_ -match '^RUNSERVER_PORT=\d+$' } | Select-Object -Last 1
+if ($portSetting) { $backendPort = $portSetting.Split('=', 2)[1] }
 
 Write-Host ""
 Write-Host "=== Kent Fine Touch : تنضيف وتشغيل ===" -ForegroundColor Cyan
@@ -45,7 +49,7 @@ if (-not (Test-Path $VENV_PY)) {
   Write-Host "   اتأكدي إن .venv موجودة في backend." -ForegroundColor Red
 } else {
   Start-Process -FilePath $VENV_PY `
-    -ArgumentList "manage.py","runserver","127.0.0.1:8000" `
+    -ArgumentList "manage.py","runserver","127.0.0.1:$backendPort" `
     -WorkingDirectory $BACKEND `
     -WindowStyle Normal
 }
@@ -61,7 +65,7 @@ Start-Sleep -Seconds 4
 
 Write-Host ""
 Write-Host "=== تم ===" -ForegroundColor Cyan
-Write-Host "  Backend  : http://127.0.0.1:8000/admin/" -ForegroundColor White
+Write-Host "  Backend  : http://127.0.0.1:$backendPort/admin/" -ForegroundColor White
 Write-Host "  Frontend : http://localhost:5173/" -ForegroundColor White
 Write-Host ""
 Write-Host "افتحي الفرونت على:  http://localhost:5173" -ForegroundColor Magenta

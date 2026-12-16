@@ -161,14 +161,14 @@
       tbl.appendChild(thead);
 
       var tbody = document.createElement("tbody");
-      data.pieces.forEach(function (p) {
+      data.pieces.forEach(function (p, pieceIndex) {
         var tr = document.createElement("tr");
         var imgCell = p.img
           ? '<img class="kent-thumb" src="' + esc(p.img) + '" alt="" style="width:56px;height:40px;border-radius:6px;object-fit:contain">'
           : "—";
         tr.innerHTML =
           '<td class="kent-sp-img">' + imgCell + "</td>" +
-          '<td class="kent-sp-name"><strong>' + esc(p.name) + "</strong></td>" +
+          '<td class="kent-sp-name"><strong><span class="kent-row-number">' + String(pieceIndex + 1).padStart(2, '0') + '</span>' + esc(p.name) + "</strong></td>" +
           '<td class="kent-sp-type">' + esc(p.type || "—") + "</td>" +
           '<td class="kent-sp-qty">' + (p.qty > 1 ? "×" + p.qty : "1") + "</td>" +
           '<td class="kent-sp-price">' + esc(p.price) + "</td>" +
@@ -262,18 +262,7 @@
   /* ── Group: build panel host from table rows ──────────────────────── */
 
   function getPageOffset() {
-    var params = new URLSearchParams(window.location.search);
-    var p = parseInt(params.get("p"), 10);
-    if (p > 0) {
-      var perPage = 50;
-      var paginator = document.querySelector(".paginator");
-      if (paginator) {
-        var m = paginator.textContent.match(/\d+/g);
-        if (m && m.length >= 2) perPage = parseInt(m[1], 10) - parseInt(m[0], 10) + 1;
-      }
-      return p * perPage;
-    }
-    return 0;
+    return window.kentAdminRowOffset || 0;
   }
 
   function group() {
