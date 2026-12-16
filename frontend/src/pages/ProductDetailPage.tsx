@@ -204,6 +204,7 @@ export default function ProductDetailPage() {
                   </button>
                 )}
                 <div className="set-detail-extras">
+                  {product.is_personalizable && product.product_type === 'nameplates' && (
                   <Link
                     className="k-btn k-btn-outline"
                     to={lp(
@@ -217,6 +218,7 @@ export default function ProductDetailPage() {
                   >
                     {tr('خصص قطعتك', 'Personalize')}
                   </Link>
+                  )}
                   <button
                     type="button"
                     className="k-btn k-btn-outline set-detail-3d"
@@ -242,6 +244,13 @@ export default function ProductDetailPage() {
                 </div>
               </div>
 
+              {!line && product.in_stock !== false && (
+                <p className="mt-3 text-sm text-fg-muted">
+                  {product.price === null
+                    ? tr('السعر عند الطلب. الشراء أونلاين متاح بعد تحديد سعر القطعة.', 'Price on request. Online purchase is available once this piece is priced.')
+                    : tr('الشراء أونلاين غير متاح لهذه القطعة حاليًا.', 'Online purchase is currently unavailable for this piece.')}
+                </p>
+              )}
               {product.description && <p className="mt-10 text-fg-muted">{product.description}</p>}
 
               <div className="mt-8 border-t border-line">

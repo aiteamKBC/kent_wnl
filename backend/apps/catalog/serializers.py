@@ -92,6 +92,7 @@ class ProductTileSerializer(serializers.ModelSerializer):
     """Grid tile: image → name → finish swatches."""
 
     collection = CollectionRefSerializer()
+    is_personalizable = serializers.BooleanField(source="can_personalize", read_only=True)
     product_type = serializers.SlugRelatedField(slug_field="slug", read_only=True)
     finishes = FinishSerializer(many=True)
     default_finish = serializers.SlugRelatedField(slug_field="slug", read_only=True)

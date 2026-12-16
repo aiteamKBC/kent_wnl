@@ -8,7 +8,6 @@ import {
   Calculator,
   Check,
   Clock3,
-  ClipboardList,
   CreditCard,
   Headset,
   MapPin,
@@ -215,13 +214,13 @@ export default function OrderResultPage() {
           <div className="order-v2-grid">
             <div className="order-v2-main">
               <header className="order-v2-head">
-                <Link className="page-back-button order-result-back" to={lp(lang, '/orders')}>
+                <Link className="page-back-button order-result-back" to={lp(lang, '/sets')}>
                   {lang === 'ar' ? (
                     <ArrowRight size={18} aria-hidden="true" />
                   ) : (
                     <ArrowLeft size={18} aria-hidden="true" />
                   )}
-                  {tr('رجوع لطلباتي', 'Back to my orders')}
+                  {tr('متابعة التسوق', 'Continue shopping')}
                 </Link>
                 <div className="order-v2-title">
                   <span aria-hidden="true" />
@@ -445,10 +444,6 @@ export default function OrderResultPage() {
                       : tr('متابعة الطلب', 'Track order')}
                   </button>
                 )}
-                <Link className="k-btn k-btn-outline" to={lp(lang, '/orders')}>
-                  <ClipboardList size={19} strokeWidth={1.5} aria-hidden="true" />
-                  {tr('طلباتي', 'My orders')}
-                </Link>
               </div>
               {canCancel && (
                 <p className="order-cancel-row">

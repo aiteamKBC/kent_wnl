@@ -1,3 +1,5 @@
+import { studioImage } from '@/lib/studioImages'
+import { stageAttributes } from '@/lib/productPresentation'
 import { BackButton } from "@/components/layout/BackButton";
 import {
   Box,
@@ -162,7 +164,7 @@ function PieceCard({
   const lang = useLang();
   const tr = (ar: string, en: string) => (lang === "ar" ? ar : en);
   const to = lp(lang, `/products/${piece.slug}`);
-  const image = piece.image;
+  const image = studioImage(piece.image);
   const canBuy =
     piece.is_available &&
     piece.is_purchasable &&
@@ -236,6 +238,7 @@ function PieceCard({
         <button
           type="button"
           className="piece-card-media is-button"
+          {...stageAttributes({is_full_set:false,product_type:piece.product_type}, piece.image)}
           onClick={onShow}
           aria-pressed={shown}
           aria-label={tr(

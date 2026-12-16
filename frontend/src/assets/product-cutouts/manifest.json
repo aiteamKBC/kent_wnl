@@ -1,0 +1,172 @@
+[
+  {
+    "key": "products/trust-set/reviewed-460852",
+    "asset": "trust-set-studio-v1.webp",
+    "width": 800,
+    "height": 800,
+    "originalSha256": "e29d58cd99bdf14cd9cef99b3a4295125e51605c48c8803d05cfcd453c98ea8b",
+    "originalRgbPreserved": true,
+    "reusedTransparent": false,
+    "bytes": 237862
+  },
+  {
+    "key": "products/brown-walnut-set/reviewed-271453",
+    "asset": "brown-walnut-set-studio-v1.webp",
+    "width": 709,
+    "height": 341,
+    "originalSha256": "d14b5eeb879580f22e99ce3752e258afa9f9613fb96801d3c5bf848c7475fc8b",
+    "originalRgbPreserved": true,
+    "reusedTransparent": false,
+    "bytes": 158166
+  },
+  {
+    "key": "products/linora-set/reviewed-391906",
+    "asset": "linora-set-studio-v1.webp",
+    "width": 800,
+    "height": 800,
+    "originalSha256": "900ebd3bdf329effcb8d5b2d0d670728c79681937d70535e11f04ef2895a48aa",
+    "originalRgbPreserved": true,
+    "reusedTransparent": true,
+    "bytes": 227500
+  },
+  {
+    "key": "products/kardian-dimentio-set/reviewed-1416829",
+    "asset": "kardian-dimentio-set-studio-v1.webp",
+    "width": 3000,
+    "height": 3000,
+    "originalSha256": "b842bf7800775a77cd3ad541de677635a164551c3fa13667f23034d8c2cdb809",
+    "originalRgbPreserved": true,
+    "reusedTransparent": false,
+    "bytes": 4149388
+  },
+  {
+    "key": "products/leyenda-desk-pad/Kent-Leyenda-01-desk-pad",
+    "asset": "leyenda-desk-pad-studio-v1.webp",
+    "width": 820,
+    "height": 820,
+    "originalSha256": "20803c39b6cfa289dff0073cad353ca1350ecfa2a3c9bdc64870658d0deef52c",
+    "originalRgbPreserved": true,
+    "reusedTransparent": false,
+    "bytes": 58036
+  },
+  {
+    "key": "products/leyenda-black-nameplate/reviewed-166571",
+    "asset": "leyenda-black-nameplate-studio-v1.webp",
+    "width": 800,
+    "height": 800,
+    "originalSha256": "b0325b10761dd7d9ae753fff60a1c490b0e50d9c052ab18cf550e6b6ddbf5bcc",
+    "originalRgbPreserved": true,
+    "reusedTransparent": false,
+    "bytes": 60936
+  },
+  {
+    "key": "products/leyenda-pen-stand/Kent-Leyenda-04-pen-stand",
+    "asset": "leyenda-pen-stand-studio-v1.webp",
+    "width": 820,
+    "height": 820,
+    "originalSha256": "00d805eb211243f532c863514ea23f4db238912d81f6a497ee68466dd60498f3",
+    "originalRgbPreserved": true,
+    "reusedTransparent": false,
+    "bytes": 110776
+  },
+  {
+    "key": "products/leyenda-document-tray/Kent-Leyenda-03-document-tray",
+    "asset": "leyenda-document-tray-studio-v1.webp",
+    "width": 820,
+    "height": 820,
+    "originalSha256": "d09620549b61fd7b964955d2334d4a2603b2ce83531f7633a16c9f85dd6073b8",
+    "originalRgbPreserved": true,
+    "reusedTransparent": false,
+    "bytes": 113616
+  },
+  {
+    "key": "products/leyenda-tissue-box/Kent-Leyenda-02-tissue-box",
+    "asset": "leyenda-tissue-box-studio-v1.webp",
+    "width": 820,
+    "height": 820,
+    "originalSha256": "05984245c0296a19db6980b5de663839d60a976e2f1e8783885ceec0d807e4d2",
+    "originalRgbPreserved": true,
+    "reusedTransparent": false,
+    "bytes": 103672
+  },
+  {
+    "key": "products/leyenda-phone-stand/Kent-Leyenda-06-phone-stand",
+    "asset": "leyenda-phone-stand-studio-v1.webp",
+    "width": 820,
+    "height": 820,
+    "originalSha256": "1f56c80b6391f6c0d82b1b7f80337fbcfc63981c94203ee8d6e3851c54a1bad4",
+    "originalRgbPreserved": true,
+    "reusedTransparent": false,
+    "bytes": 143026
+  },
+  {
+    "key": "products/linora-desk-pad/Kent-Linora-01-desk-pad-bg",
+    "asset": "linora-desk-pad-studio-v1.webp",
+    "width": 684,
+    "height": 308,
+    "originalSha256": "00355229a625a99931f1a53dfd4701f4d087a5b13b6a7299047a0032f2fdabc5",
+    "originalRgbPreserved": true,
+    "reusedTransparent": false,
+    "bytes": 122726
+  },
+  {
+    "key": "products/linora-nameplate/Kent-Linora-02-nameplate-bg",
+    "asset": "linora-nameplate-studio-v1.webp",
+    "width": 636,
+    "height": 380,
+    "originalSha256": "989201a405d1c8b3e2fc8886f921795742026570e8863cb7f4ac716a38f521bf",
+    "originalRgbPreserved": true,
+    "reusedTransparent": false,
+    "bytes": 148612
+  },
+  {
+    "key": "products/brown-walnut-pen-holder/Kent-BrownWalnut-02-pen-holder-bg",
+    "asset": "brown-walnut-pen-holder-studio-v1.webp",
+    "width": 399,
+    "height": 540,
+    "originalSha256": "49538ed0777793c57e52f6f032852d507bf00dc10b4ae080fa364762b3870580",
+    "originalRgbPreserved": true,
+    "reusedTransparent": false,
+    "bytes": 138412
+  },
+  {
+    "key": "crystal/covers/gold-crystal-watch-1",
+    "asset": "gold-crystal-watch-1-studio-v1.webp",
+    "width": 3214,
+    "height": 3214,
+    "originalSha256": "258dfe756e89ce0a28c4e00057f076434da5c991603a6404a8d182253d4a8e90",
+    "originalRgbPreserved": true,
+    "reusedTransparent": false,
+    "bytes": 5740876
+  },
+  {
+    "key": "crystal/covers/gold-watch-cards-thick-pen-3",
+    "asset": "gold-watch-cards-thick-pen-3-studio-v1.webp",
+    "width": 4482,
+    "height": 3503,
+    "originalSha256": "38e5ff91d9996b85ec7ccdfcb5a208fd1dab4e9e83d130280a10d79d7877ab4d",
+    "originalRgbPreserved": true,
+    "reusedTransparent": false,
+    "bytes": 4205750
+  },
+  {
+    "key": "crystal/covers/gold-watch-black-base-2pens-2",
+    "asset": "gold-watch-black-base-2pens-2-studio-v1.webp",
+    "width": 5877,
+    "height": 5184,
+    "originalSha256": "52a6dff0897d429e7402b0dc570c2938f8013adb94fa5d8012037becda7a0a71",
+    "originalRgbPreserved": true,
+    "reusedTransparent": false,
+    "bytes": 7871158
+  },
+  {
+    "key": "crystal/covers/silver-watch-black-base-2pens-2",
+    "asset": "silver-watch-black-base-2pens-2-studio-v1.webp",
+    "width": 4038,
+    "height": 3633,
+    "originalSha256": "f6ad24a68566413b0e4313f188769f90a01914c71d828ba4631967de58722ef1",
+    "originalRgbPreserved": true,
+    "reusedTransparent": false,
+    "bytes": 4325502
+  }
+]

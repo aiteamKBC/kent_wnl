@@ -1,0 +1,108 @@
+import { studioImageUrl } from '@/lib/studioImages'
+import { ArrowLeft, ArrowRight, Play } from 'lucide-react'
+import { Link } from 'react-router-dom'
+import { useHomeContent } from '@/lib/homeContent'
+import { setImage, setTitle } from '@/lib/shop'
+import type { ProductTile, SettingsPayload } from '@/lib/types'
+import { lp, useLang } from '@/lib/useLang'
+import '@/styles/home-promo-card.css'
+
+/** One connected card; kept mounted during the film so its photograph is ready on reveal. */
+export function HomePromoCard({
+  lead,
+  corporate,
+  hidden,
+  onReplay,
+}: {
+  lead?: ProductTile
+  corporate?: NonNullable<SettingsPayload['home']>['corporate']
+  hidden: boolean
+  onReplay: () => void
+}) {
+  const lang = useLang()
+  const tr = (ar: string, en: string) => (lang === 'ar' ? ar : en)
+  const { block, url } = useHomeContent()
+  const section = block('promos')
+  const items = section?.items.filter((item) => item.visible) ?? []
+  const featured = items[0]
+  const institution = items[1]
+  const picture = lead ? setImage(lead) : null
+  const image = featured?.image || section?.image || picture?.renditions.large || picture?.src
+  const promoImage = studioImageUrl(image)
+  const hasKardianFraming = promoImage !== image && image?.includes('/kardian-dimentio-set/')
+  const showCorporate = corporate?.show !== false
+  const Arrow = lang === 'ar' ? ArrowLeft : ArrowRight
+  return (
+    <article
+      hidden={hidden}
+      className={`kh-promo-card${showCorporate ? '' : 'kh-promo-card-product-only'}`}
+    >
+      <div className="kh-promo-card-photo">
+        {image && (
+          <img
+            src={promoImage}
+            data-promo-framing={hasKardianFraming ? 'kardian' : undefined}
+            alt={lead?.name ?? featured?.title ?? ''}
+            loading="eager"
+            decoding="async"
+            sizes="(max-width: 640px) 100vw, 45vw"
+          />
+        )}
+      </div>
+      <div className="kh-promo-card-feature" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
+        <span className="kh-promo-card-badge">
+          {section?.eyebrow || tr('جديد كنت', 'New from Kent')}
+        </span>
+        <h2>
+          {featured?.title ||
+            section?.title ||
+            (lead ? setTitle(lead, lang) : tr('جديد كنت', 'New from Kent'))}
+        </h2>
+        <p>
+          {featured?.body ||
+            section?.subtitle ||
+            lead?.subtitle ||
+            tr('طقم جديد، تفاصيل متكاملة.', 'A new set, considered details.')}
+        </p>
+        <Link
+          className="kh-promo-card-discover"
+          to={url(
+            featured?.url || section?.button_url,
+            lp(lang, lead ? `/products/${lead.slug}` : '/sets'),
+          )}
+        >
+          <span>{section?.button_text || tr('اكتشف الطقم', 'Discover the set')}</span>
+          <Arrow size={23} aria-hidden="true" />
+        </Link>
+        <button type="button" className="kh-promo-card-replay" onClick={onReplay}>
+          <span className="kh-promo-card-play">
+            <Play size={18} fill="currentColor" aria-hidden="true" />
+          </span>
+          <span>{tr('شاهد حكاية كنت', "Watch Kent's story")}</span>
+        </button>
+      </div>
+      {showCorporate && (
+        <div className="kh-promo-card-corporate" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
+          <h2>
+            {institution?.title ||
+              corporate?.title ||
+              tr('تحتاجون تجهيزًا لجهتكم؟', 'Furnishing your organization?')}
+          </h2>
+          <p>
+            {institution?.body ||
+              tr(
+                'حلول مكتبية متكاملة للجهات والشركات، بتصميم متناسق وتفاصيل راقية.',
+                'Complete desk solutions for organizations, with considered design and refined details.',
+              )}
+          </p>
+          <Link
+            className="kh-promo-card-request"
+            to={url(institution?.url, lp(lang, '/corporate'))}
+          >
+            {corporate?.button || tr('طلب مؤسسي', 'Corporate request')}
+          </Link>
+        </div>
+      )}
+    </article>
+  )
+}

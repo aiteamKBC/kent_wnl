@@ -1,4 +1,5 @@
 from .test_api import CatalogFixture
+from .models import ProductType
 
 
 class CatalogFilterTests(CatalogFixture):
@@ -22,6 +23,7 @@ class CatalogFilterTests(CatalogFixture):
 
     def test_personalization_and_ordering_work_with_pagination(self):
         self.pad.is_personalizable = True
+        self.pad.product_type = ProductType.objects.create(slug="nameplates", name_en="Nameplates")
         self.pad.save()
         result = self.results(personalizable="1", page_size=9)
         self.assertEqual([p["slug"] for p in result["results"]], [self.pad.slug])
@@ -30,3 +32,18 @@ class CatalogFilterTests(CatalogFixture):
         self.assertIsNotNone(result["next"])
         names = [p["name"] for p in self.results(sort="name")["results"]]
         self.assertEqual(names, sorted(names))
+
+    def test_pieces_only_excludes_sets_before_counting_and_pagination(self):
+        result = self.results(pieces_only="1", page_size=1)
+        self.assertEqual(result["count"], 2)
+        self.assertFalse(result["results"][0]["is_full_set"])
+        self.assertEqual(self.results(pieces_only="1", type="full-sets")["count"], 0)
+        self.assertEqual(self.results(pieces_only="1", type="desk-pads")["count"], 1)
+        self.assertEqual(self.results(type="full-sets")["count"], 2)
+
+    def test_regular_piece_cannot_be_personalized_even_with_legacy_flag(self):
+        self.pad.is_personalizable = True
+        self.pad.save()
+        self.assertEqual(self.results(personalizable="1")["count"], 0)
+        result = self.results(type="desk-pads")
+        self.assertFalse(result["results"][0]["is_personalizable"])

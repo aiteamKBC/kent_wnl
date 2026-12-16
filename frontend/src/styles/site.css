@@ -791,26 +791,14 @@
 /* ───────────── Corporate ───────────── */
 .corporate-photo-hero {
   position: relative;
-  margin-top: 76px;
+  margin-top: var(--site-header-height, 76px);
+  padding: 40px 5%;
   overflow: hidden;
   background: var(--surface);
 }
-.corporate-photo-hero img {
-  display: block;
-  width: 100%;
-  height: clamp(300px, 30vw, 440px);
-  object-fit: cover;
-  object-position: 30% 60%;
-}
-:root[data-theme='dark'] .corporate-photo-hero img {
-  filter: brightness(0.62) saturate(0.9);
-}
 .corporate-photo-copy {
-  position: absolute;
-  top: 50%;
-  right: 5%;
-  translate: 0 -50%;
-  width: min(460px, 42%);
+  position: relative;
+  width: min(460px, 100%);
   text-align: start;
 }
 .corporate-photo-copy h1 {
@@ -844,11 +832,14 @@
   height: 34px;
 }
 @media (max-width: 700px) {
+  .corporate-photo-hero {
+    padding-block: 28px;
+  }
   .corporate-photo-copy {
     position: static;
     translate: none;
     width: auto;
-    padding: 24px 20px 0;
+    padding: 0;
   }
   .corporate-photo-copy h1,
   :root[data-theme='dark'] .corporate-photo-copy h1 {

@@ -7,7 +7,7 @@ export function assetUrl(path: string): string {
 export function configureAssetBackgrounds(): void {
   if (!import.meta.env.VITE_ASSET_BASE_URL) return
   document.documentElement.style.setProperty(
-    '--kent-stage-bg', `url("${assetUrl('/images/kent-product-stage-champagne.png')}")`,
+    '--kent-stage-bg', `url("${assetUrl('/images/kent-product-stage-sunlit.jpg')}")`,
   )
   document.documentElement.style.setProperty(
     '--kent-materials-bg', `url("${assetUrl('/images/ref/craft-wood.webp')}")`,

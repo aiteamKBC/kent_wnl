@@ -74,6 +74,7 @@ export function useFinishes() {
 }
 
 export type ProductFilters = {
+  piecesOnly?: boolean
   q?: string
   finish?: string
   personalizable?: boolean
@@ -89,6 +90,7 @@ export type ProductFilters = {
 
 export function productsPath(f: ProductFilters): string {
   const params = new URLSearchParams()
+  if (f.piecesOnly) params.set('pieces_only', '1')
   if (f.type) params.set('type', f.type)
   if (f.collection) params.set('collection', f.collection)
   if (f.q) params.set('q', f.q)

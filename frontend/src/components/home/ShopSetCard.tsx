@@ -1,3 +1,5 @@
+import { stageAttributes } from '@/lib/productPresentation'
+import { studioImage } from '@/lib/studioImages'
 import { Info, Palette } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { SwatchDot } from '@/components/ui/Swatch'
@@ -14,13 +16,13 @@ export function ShopSetCard({ product }: { product: ProductTile }) {
   const lang = useLang()
   const tr = (ar: string, en: string) => (lang === 'ar' ? ar : en)
   const to = lp(lang, `/products/${product.slug}`)
-  const image = setImage(product)
+  const image = studioImage(setImage(product))
   const inStock = product.in_stock !== false
   const title = setTitle(product, lang)
 
   return (
     <article className="shop-card">
-      <Link to={to} className="shop-card-media" tabIndex={-1} aria-hidden="true">
+      <Link to={to} className="shop-card-media" {...stageAttributes(product, setImage(product))} tabIndex={-1} aria-hidden="true">
         {image && (
           <img
             src={image.renditions.card ?? image.src}

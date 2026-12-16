@@ -1,4 +1,3 @@
-import { assetUrl } from '@/lib/assets'
 import { BackButton } from '@/components/layout/BackButton'
 import { useMutation } from '@tanstack/react-query'
 import { Building2, CheckCircle2, Layers, PenLine } from 'lucide-react'
@@ -10,7 +9,7 @@ import { SelectField, TextArea, TextField } from '@/components/ui/Field'
 import { RequestFiles } from '@/components/ui/RequestFiles'
 import { apiPost, ApiError, errorDetail } from '@/lib/api'
 import { COUNTRIES } from '@/lib/countries'
-import { useCollections, useSettings } from '@/lib/queries'
+import { useCollections } from '@/lib/queries'
 import { earliestRequestDate, requestPayload } from '@/lib/requestPayload'
 import { lp, useLang } from '@/lib/useLang'
 import { getUtm } from '@/lib/utm'
@@ -26,8 +25,6 @@ export default function CorporatePage() {
   const { t } = useTranslation()
   const text = (ar: string, en: string) => (lang === 'ar' ? ar : en)
   const { data: collections } = useCollections()
-  const { data: settings } = useSettings()
-  const hero = settings?.media_slots.CORPORATE_HERO
   const [files, setFiles] = useState<File[]>([])
   const mutation = useMutation({
     mutationFn: (data: Record<string, unknown>) =>
@@ -85,12 +82,6 @@ export default function CorporatePage() {
   return (
     <>
       <section className="corporate-photo-hero">
-        <img
-          src={hero?.renditions.large ?? hero?.src ?? assetUrl('/images/ref/corporate-hero.webp')}
-          alt=""
-          width={758}
-          height={303}
-        />
         <div className="corporate-photo-copy">
           <BackButton />
           <span className="home-hero-rule" aria-hidden="true" />

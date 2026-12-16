@@ -1,3 +1,6 @@
+import { stageAttributes } from '@/lib/productPresentation'
+import { contactShadow } from '@/lib/productContactShadows'
+import { studioImage } from '@/lib/studioImages'
 import { Palette, Search } from "lucide-react";
 import { useState } from "react";
 import { Link } from "react-router-dom";
@@ -45,7 +48,7 @@ export function HomeSetCard({ product }: { product: ProductTile }) {
   const lang = useLang();
   const tr = (ar: string, en: string) => (lang === "ar" ? ar : en);
   const to = lp(lang, `/products/${product.slug}`);
-  const image = setImage(product);
+  const image = studioImage(setImage(product));
   const frame = homePhotoFrames[product.slug];
   const normalizedFrame =
     frame && image?.original?.endsWith("/" + frame.file) ? frame : null;
@@ -65,6 +68,7 @@ export function HomeSetCard({ product }: { product: ProductTile }) {
       <Link
         to={to}
         className="kh-set-media"
+        {...stageAttributes(product, setImage(product))}
         aria-label={tr(
           `${title}: عرض تفاصيل الطقم`,
           `${title}: view the set details`,
@@ -79,6 +83,13 @@ export function HomeSetCard({ product }: { product: ProductTile }) {
               aria-hidden="true"
               focusable="false"
             >
+              {contactShadow(image.renditions.card ?? image.src) && (
+                <image
+                  href={contactShadow(image.renditions.card ?? image.src)}
+                  width={normalizedFrame.width}
+                  height={normalizedFrame.height}
+                />
+              )}
               <image
                 href={image.renditions.card ?? image.src}
                 width={normalizedFrame.width}

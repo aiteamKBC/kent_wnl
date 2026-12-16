@@ -104,7 +104,7 @@ class OrderItemInputSerializer(serializers.Serializer):
         product = (
             Product.objects.active()
             .filter(collection__is_active=True, slug=attrs["product"])
-            .select_related("default_finish")
+            .select_related("default_finish", "product_type")
             .first()
         )
         if product is None:
@@ -124,7 +124,7 @@ class OrderItemInputSerializer(serializers.Serializer):
         else:
             finish = product.default_finish
         personalization = attrs.get("personalization") or {}
-        if personalization and not (product.is_personalizable and personalization.get("line1")):
+        if personalization and not (product.can_personalize and personalization.get("line1")):
             raise serializers.ValidationError({"personalization": msg("invalid_personalization")})
         attrs["product"] = product
         attrs["finish"] = finish

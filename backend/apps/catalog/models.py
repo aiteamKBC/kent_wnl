@@ -320,6 +320,13 @@ class Product(TimeStampedModel):
         """The price the public may see: only when show_price is on (spec §9.4)."""
         return self.price_egp if self.show_price else None
 
+    @property
+    def can_personalize(self):
+        """Engraving is optional and belongs only to a set's nameplate or a standalone plate."""
+        return self.is_personalizable and (
+            self.is_full_set or self.product_type.slug == "nameplates"
+        )
+
     def measurements_text(self):
         """“Ø 8 × H 10 cm” style text from the structured measurements; empty when none."""
 

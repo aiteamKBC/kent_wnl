@@ -1,3 +1,5 @@
+import { stageAttributes } from '@/lib/productPresentation'
+import { studioImage } from '@/lib/studioImages'
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { SwatchRow } from '@/components/ui/Swatch'
@@ -12,16 +14,18 @@ const SIZES = '(min-width: 1024px) 30vw, (min-width: 375px) 46vw, 92vw'
 export function ProductTile({ product, priority = false }: { product: Tile; priority?: boolean }) {
   const lang = useLang()
   const { t } = useTranslation()
+  const image = studioImage(product.image)
+  const presentation = stageAttributes(product, product.image)
   return (
     <Link
       to={lp(lang, `/products/${product.slug}`)}
       className="catalog-product-card group block focus-visible:outline-none"
     >
-      <span className="tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold">
-        {product.image && (
+      <span {...presentation} className="tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold">
+        {image && (
           <img
-            src={product.image.renditions.card ?? product.image.src}
-            srcSet={product.image.srcset || undefined}
+            src={image.renditions.card ?? image.src}
+            srcSet={image.srcset || undefined}
             sizes={SIZES}
             alt=""
             loading={priority ? 'eager' : 'lazy'}
@@ -29,7 +33,7 @@ export function ProductTile({ product, priority = false }: { product: Tile; prio
             className="tile-img transition-[transform,opacity] duration-900 ease-lux group-hover:scale-[1.03] motion-reduce:transition-none"
           />
         )}
-        {product.hover_image && (
+        {product.hover_image && !presentation['data-stage-ready'] && (
           <TileImage
             image={product.hover_image}
             sizes={SIZES}

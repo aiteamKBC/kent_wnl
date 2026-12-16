@@ -1,3 +1,5 @@
+import { stageAttributes } from '@/lib/productPresentation'
+import { studioImageUrl } from '@/lib/studioImages'
 import { assetUrl } from '@/lib/assets'
 import { HomeBlock, HomeLayout } from '@/components/home/HomeBlock'
 import { useHomeContent } from '@/lib/homeContent'
@@ -14,19 +16,19 @@ import {
   Volume2,
   VolumeX,
   SkipForward,
-  Play,
 } from 'lucide-react'
 import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { Availability } from '@/components/home/ShopBits'
 import { HomeSetCard } from '@/components/home/HomeSetCard'
 import { HomeFaq } from '@/components/home/HomeFaq'
+import { HomePromoCard } from '@/components/home/HomePromoCard'
 import { HeroSlides } from '@/components/home/HeroSlides'
 import { NameplatePhoto } from '@/components/product/NameplatePhoto'
 import { useProducts, useProductTypes, useSettings } from '@/lib/queries'
 import { useCrystalProducts } from '@/lib/crystal'
 import { SETS_TYPE } from '@/lib/sets'
-import { setImage, setTitle } from '@/lib/shop'
+import { setImage } from '@/lib/shop'
 import { useAssistant } from '@/stores/assistant'
 import { lp, useLang } from '@/lib/useLang'
 import '@/styles/home-final.css'
@@ -126,8 +128,8 @@ export default function KentHomePage() {
   }, [promoVideo])
   useLayoutEffect(() => {
     if (!promoVideo) {
-      const section = document.querySelector<HTMLElement>('[data-home-section="promos"]')
-      if (section) section.scrollIntoView({ block: 'center', behavior: 'instant' })
+      const card = document.querySelector<HTMLElement>('.kh-promo-card')
+      if (card) card.scrollIntoView({ block: 'start', behavior: 'instant' })
     }
   }, [promoVideo])
   const toggleMute = () => {
@@ -184,7 +186,6 @@ export default function KentHomePage() {
         />
         <div className="kh-wrap kh-hero-inner">
           <div className="kh-hero-copy">
-            <span className="kh-rule" />
             <h1 id="kh-title">
               {heroTitle.endsWith('بمقامكم') ? <>{heroTitle.slice(0, -7).trim()}<br /><span className="kh-hero-title-accent">بمقامكم</span></> : heroTitle}
             </h1>
@@ -267,7 +268,7 @@ export default function KentHomePage() {
         className="kh-wrap kh-promos kh-section"
         aria-label={tr('جديد كنت وحلول المؤسسات', 'New at Kent and corporate solutions')}
       >
-        {promoVideo ? (
+        {promoVideo && (
           <div className="kh-promo-video-wrap">
             <video
               ref={videoContainerRef}
@@ -298,57 +299,8 @@ export default function KentHomePage() {
               </button>
             </div>
           </div>
-        ) : (
-          <HomeItems blockKey="promos">
-            {lead && (
-              <article className="kh-promo kh-new kh-promo-fadein">
-                <div>
-                  <span className="kh-eyebrow">{tr('جديد كنت', 'New from Kent')}</span>
-                  <h2 className="kh-latin">{setTitle(lead, lang)}</h2>
-                  <p>
-                    {lead.subtitle ||
-                      tr('طقم جديد، تفاصيل متكاملة.', 'A new set, considered details.')}
-                  </p>
-                  <Link className="kh-text-link" to={lp(lang, `/products/${lead.slug}`)}>
-                    {tr('اكتشف الطقم', 'Discover the set')} <Arrow size={17} />
-                  </Link>
-                  <button type="button" className="kh-replay-btn" onClick={replayVideo}>
-                    <Play size={16} />
-                    {tr('شاهد حكاية كنت', "Watch Kent's story")}
-                  </button>
-                </div>
-                <img
-                  src={setImage(lead)?.renditions.card ?? setImage(lead)?.src}
-                  alt={lead.name}
-                  loading="lazy"
-                />
-              </article>
-            )}
-            {corporate?.show !== false && (
-              <article className="kh-promo kh-corporate kh-promo-fadein">
-                <div>
-                  <h2>
-                    {corporate?.title || tr('تجهيز يليق بجهتكم', 'Worthy of your organization')}
-                  </h2>
-                  <p>
-                    {tr(
-                      'حلول مكتبية متكاملة للجهات والشركات، بتصميم متناسق وتفاصيل راقية.',
-                      'Complete desk solutions for organizations, with considered design and refined details.',
-                    )}
-                  </p>
-                  <Link className="kh-text-link" to={lp(lang, '/corporate')}>
-                    {corporate?.button || tr('طلب مؤسسي', 'Corporate request')} <Arrow size={17} />
-                  </Link>
-                </div>
-                <img
-                  src={corporate?.image || slot('CORPORATE_HERO', assetUrl('/images/ref/corporate-hero.webp'))}
-                  alt=""
-                  loading="lazy"
-                />
-              </article>
-            )}
-          </HomeItems>
         )}
+        <HomePromoCard lead={lead} corporate={corporate} hidden={promoVideo} onReplay={replayVideo} />
       </HomeBlock>
       <HomeBlock
         blockKey="signature"
@@ -410,7 +362,7 @@ export default function KentHomePage() {
               <li key={t.slug}>
                 <Link to={lp(lang, `/products?type=${t.slug}`)}>
                   {t.image && (
-                    <img src={t.image.renditions.card ?? t.image.src} alt="" loading="lazy" />
+                    <img src={studioImageUrl(t.image.renditions.card ?? t.image.src)} alt="" loading="lazy" />
                   )}
                   <span>{t.name}</span>
                 </Link>
@@ -436,9 +388,9 @@ export default function KentHomePage() {
             <article className="kh-piece" key={p.slug}>
               <Link to={lp(lang, `/products/${p.slug}`)}>
                 {setImage(p) && (
-                  <span className="kh-piece-media">
+                  <span className="kh-piece-media" {...stageAttributes(p, setImage(p))}>
                     <img
-                      src={setImage(p)?.renditions.card ?? setImage(p)?.src}
+                      src={studioImageUrl(setImage(p)?.renditions.card ?? setImage(p)?.src)}
                       alt={p.name}
                       loading="lazy"
                     />
@@ -462,8 +414,7 @@ export default function KentHomePage() {
         </div>
       </HomeBlock>
       <HomeBlock id="home-crystal" blockKey="crystal" className="kh-wrap kh-section kh-crystal" aria-labelledby="kh-crystal-title">
-        <div className="kh-heading">
-          <div>
+        <div className="kh-heading kh-heading-center">
             <h2 id="kh-crystal-title">{tr('كريستال كنت', 'Kent Crystal')}</h2>
             <p>
               {tr(
@@ -471,7 +422,6 @@ export default function KentHomePage() {
                 'Crystal clocks with pen and card holders, a refined touch for your desk.',
               )}
             </p>
-          </div>
         </div>
         <div className="kh-crystal-grid">
           {crystalProducts.filter((p) => p.featured).map((p) => (
@@ -480,8 +430,8 @@ export default function KentHomePage() {
               to={lp(lang, `/crystal/${p.slug}`)}
               className="kc-card"
             >
-              <div className="kc-card-media">
-                <img src={p.cover} alt={lang === 'ar' ? p.name.ar : p.name.en} loading="lazy" />
+              <div className="kc-card-media" {...stageAttributes('crystal', p.cover)}>
+                <img src={studioImageUrl(p.cover)} alt={lang === 'ar' ? p.name.ar : p.name.en} loading="lazy" />
               </div>
               <div className="kc-card-body">
                 <h3>{lang === 'ar' ? p.name.ar : p.name.en}</h3>

@@ -1,3 +1,5 @@
+import { stageAttributes } from '@/lib/productPresentation'
+import { studioImage } from '@/lib/studioImages'
 import { ArrowLeft, ArrowRight, Search } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { cx, formatPrice } from '@/lib/format'
@@ -6,7 +8,7 @@ import type { ProductTile } from '@/lib/types'
 import { lp, useLang } from '@/lib/useLang'
 
 function SetImage({ product, sizes }: { product: ProductTile; sizes: string }) {
-  const image = product.image
+  const image = studioImage(product.image)
   if (!image) return null
   return (
     <img
@@ -48,6 +50,7 @@ export function SetCard({
       <Link
         to={to}
         className="set-media"
+        {...stageAttributes(product, product.image)}
         aria-label={tr(
           `${setTitle(product, lang)}: عرض تفاصيل الطقم`,
           `${setTitle(product, lang)}: view the set details`,

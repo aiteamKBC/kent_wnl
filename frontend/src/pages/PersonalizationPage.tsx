@@ -1,7 +1,7 @@
 import { Select } from '@/components/ui/Select'
 import { Check, CheckCheck, Package, ShoppingCart, SlidersHorizontal } from 'lucide-react'
 import { useId, useState } from 'react'
-import { Link, useNavigate, useSearchParams } from 'react-router-dom'
+import { Link, Navigate, useNavigate, useSearchParams } from 'react-router-dom'
 import { FontPicker } from '@/components/product/FontPicker'
 import { NameplatePhoto } from '@/components/product/NameplatePhoto'
 import { RequestFiles } from '@/components/ui/RequestFiles'
@@ -84,6 +84,13 @@ export default function PersonalizationPage() {
       ? cartLineFor(product, finish?.slug)
       : null
   const canBuy = mode === 'name' && line && fee != null
+  function buyWithoutEngraving() {
+    if (!line) return
+    const qty = Math.max(1, Math.min(product?.stock_left ?? MAX_QTY, MAX_QTY, Number(params.get('qty')) || 1))
+    add(line, qty, { silent: true })
+    useCart.getState().closeDrawer()
+    navigate(lp(lang, '/checkout'))
+  }
   const isSet = Boolean(product?.is_full_set)
   /** “Done”: the designed set goes to the cart, in place of the same set without a design,
    * and the visitor continues straight to checkout. */
@@ -133,6 +140,9 @@ export default function PersonalizationPage() {
     } finally {
       setBusy(false)
     }
+  }
+  if (productSlug && product && (!product.is_personalizable || (!product.is_full_set && product.product_type !== 'nameplates'))) {
+    return <Navigate to={lp(lang, `/products/${product.slug}`)} replace />
   }
   return (
     <div className="signature-page container-k">
@@ -302,6 +312,11 @@ export default function PersonalizationPage() {
               ? tr('تم، إتمام الشراء', 'Done, continue to checkout')
               : tr('اطلب عرض سعر للتخصيص', 'Request personalization quote')}
           </button>
+          {line && (
+            <button type="button" className="k-btn k-btn-outline" onClick={buyWithoutEngraving}>
+              {tr('شراء بدون تخصيص الاسم', 'Buy without name engraving')}
+            </button>
+          )}
         </form>
         <section className="signature-preview" aria-labelledby="signature-preview-title">
           <h2 id="signature-preview-title">{tr('معاينة التخصيص', 'Personalization preview')}</h2>
