@@ -10,7 +10,7 @@
 # ============================================================
 
 $ErrorActionPreference = "SilentlyContinue"
-$ROOT     = "G:\kent_fine\fine_touch_kent"
+$ROOT     = $PSScriptRoot
 $BACKEND  = Join-Path $ROOT "backend"
 $FRONTEND = Join-Path $ROOT "frontend"
 $VENV_PY  = Join-Path $BACKEND ".venv\Scripts\python.exe"
@@ -18,6 +18,14 @@ $backendPort = '8000'
 $portSetting = Get-Content (Join-Path $BACKEND '.env') -ErrorAction SilentlyContinue |
     Where-Object { $_ -match '^RUNSERVER_PORT=\d+$' } | Select-Object -Last 1
 if ($portSetting) { $backendPort = $portSetting.Split('=', 2)[1] }
+
+# Apply schema changes before starting servers so new model fields do not cause API 500s.
+if (-not (Test-Path $VENV_PY)) { throw "Backend virtual environment is missing: $VENV_PY" }
+& $VENV_PY (Join-Path $BACKEND 'manage.py') migrate --noinput
+if ($LASTEXITCODE -ne 0) { throw 'Database migrations failed. Server startup cancelled.' }
+$env:VITE_API_PROXY_TARGET = "http://127.0.0.1:$backendPort"
+$env:VITE_PORT = '5173'
+& (Join-Path $ROOT 'scripts\start-notification-worker.ps1')
 
 Write-Host ""
 Write-Host "=== Kent Fine Touch : تنضيف وتشغيل ===" -ForegroundColor Cyan
@@ -51,15 +59,15 @@ if (-not (Test-Path $VENV_PY)) {
   Start-Process -FilePath $VENV_PY `
     -ArgumentList "manage.py","runserver","127.0.0.1:$backendPort" `
     -WorkingDirectory $BACKEND `
-    -WindowStyle Normal
+    -WindowStyle Hidden
 }
 
 # --- 4) شغّل الفرونت اند من G: على 5173 ---
 Write-Host "-> بشغّل الفرونت اند (React/Vite) على 5173 من G:..." -ForegroundColor Green
 Start-Process -FilePath "cmd.exe" `
-  -ArgumentList "/k","npm run dev" `
+  -ArgumentList "/c","npm run dev" `
   -WorkingDirectory $FRONTEND `
-  -WindowStyle Normal
+  -WindowStyle Hidden
 
 Start-Sleep -Seconds 4
 
@@ -69,5 +77,5 @@ Write-Host "  Backend  : http://127.0.0.1:$backendPort/admin/" -ForegroundColor 
 Write-Host "  Frontend : http://localhost:5173/" -ForegroundColor White
 Write-Host ""
 Write-Host "افتحي الفرونت على:  http://localhost:5173" -ForegroundColor Magenta
-Write-Host "(اتفتح نافذتين سوداء - دول السيرفرات. متقفليهمش وانتي شغّالة.)" -ForegroundColor DarkGray
+Write-Host "Servers are running in the background." -ForegroundColor DarkGray
 Write-Host ""

@@ -93,6 +93,26 @@ class SiteSettings(TimeStampedModel, SingletonModel):
         help_text=_("1200×630. Used when a page has no image of its own."),
     )
 
+    # Announcement bar — a coloured strip at the very top of every page.
+    announcement_active = models.BooleanField(
+        _("show announcement bar"), default=False
+    )
+    announcement_text = models.CharField(
+        _("announcement text"), max_length=200, blank=True
+    )
+    announcement_url = models.CharField(
+        _("announcement link"), max_length=300, blank=True,
+        help_text=_("Optional. Clicking the bar opens this link."),
+    )
+    announcement_bg = models.CharField(
+        _("bar background colour"), max_length=7, default="#b9892f",
+        validators=[RegexValidator(r"^#[0-9A-Fa-f]{6}$")],
+    )
+    announcement_fg = models.CharField(
+        _("bar text colour"), max_length=7, default="#ffffff",
+        validators=[RegexValidator(r"^#[0-9A-Fa-f]{6}$")],
+    )
+
     class Meta:
         verbose_name = _("Site settings")
         verbose_name_plural = _("Site settings")
@@ -306,6 +326,9 @@ class Page(TimeStampedModel):
         PRIVACY = "privacy", _("Privacy Policy")
         SHIPPING_RETURNS = "shipping-returns", _("Shipping & Returns")
         TERMS = "terms", _("Terms")
+        CRYSTAL = "crystal", _("Crystal page")
+        PERSONALIZATION = "personalization", _("Personalization page")
+        CORPORATE = "corporate", _("Corporate page")
 
     slug = models.SlugField(_("slug"), max_length=40, unique=True, choices=Slug.choices)
     title = models.CharField(_("title"), max_length=200)

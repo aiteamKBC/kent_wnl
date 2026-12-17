@@ -45,7 +45,7 @@ export function HomePromoCard({
             alt={lead?.name ?? featured?.title ?? ''}
             loading="eager"
             decoding="async"
-            sizes="(max-width: 640px) 100vw, 45vw"
+            sizes="(max-width: 640px) 100vw, 55vw"
           />
         )}
       </div>
@@ -64,22 +64,24 @@ export function HomePromoCard({
             lead?.subtitle ||
             tr('طقم جديد، تفاصيل متكاملة.', 'A new set, considered details.')}
         </p>
-        <Link
-          className="kh-promo-card-discover"
-          to={url(
-            featured?.url || section?.button_url,
-            lp(lang, lead ? `/products/${lead.slug}` : '/sets'),
-          )}
-        >
-          <span>{section?.button_text || tr('اكتشف الطقم', 'Discover the set')}</span>
-          <Arrow size={23} aria-hidden="true" />
-        </Link>
-        <button type="button" className="kh-promo-card-replay" onClick={onReplay}>
-          <span className="kh-promo-card-play">
-            <Play size={18} fill="currentColor" aria-hidden="true" />
-          </span>
-          <span>{tr('شاهد حكاية كنت', "Watch Kent's story")}</span>
-        </button>
+        <div className="kh-promo-card-actions">
+          <Link
+            className="kh-promo-card-discover"
+            to={url(
+              featured?.url || section?.button_url,
+              lp(lang, lead ? `/products/${lead.slug}` : '/sets'),
+            )}
+          >
+            <span>{section?.button_text || tr('اكتشف الطقم', 'Discover the set')}</span>
+            <Arrow size={23} aria-hidden="true" />
+          </Link>
+          <button type="button" className="kh-promo-card-replay" onClick={onReplay}>
+            <span className="kh-promo-card-play">
+              <Play size={18} fill="currentColor" aria-hidden="true" />
+            </span>
+            <span>{tr('شاهد حكاية كنت', "Watch Kent's story")}</span>
+          </button>
+        </div>
       </div>
       {showCorporate && (
         <div className="kh-promo-card-corporate" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
@@ -88,7 +90,7 @@ export function HomePromoCard({
               corporate?.title ||
               tr('تحتاجون تجهيزًا لجهتكم؟', 'Furnishing your organization?')}
           </h2>
-          <p>
+          <p className="sr-only">
             {institution?.body ||
               tr(
                 'حلول مكتبية متكاملة للجهات والشركات، بتصميم متناسق وتفاصيل راقية.',

@@ -1,5 +1,4 @@
-import { stageAttributes } from '@/lib/productPresentation'
-import { studioImageUrl } from '@/lib/studioImages'
+import { CrystalCardMedia } from '@/components/product/CrystalCardMedia'
 import { Link, useSearchParams } from 'react-router-dom'
 import { ChevronLeft, ChevronRight } from 'lucide-react'
 import { BackButton } from '@/components/layout/BackButton'
@@ -53,7 +52,7 @@ export default function CrystalPage() {
       <div className="kc-grid" aria-live="polite" aria-busy={isPending}>
         {products.map(product => (
           <Link className="kc-card" key={product.slug} to={lp(lang, `/crystal/${product.slug}`)}>
-            <div className="kc-card-media" {...stageAttributes('crystal', product.cover)}><img src={studioImageUrl(product.cover)} alt={product.name[lang]} loading="lazy" /></div>
+            <CrystalCardMedia source={product.cover} alt={product.name[lang]} />
             <div className="kc-card-body">
               <h3>{product.name[lang]}</h3>
               <p>{product.description[lang]}</p>

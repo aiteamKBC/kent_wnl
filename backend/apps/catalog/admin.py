@@ -693,7 +693,7 @@ class ProductAdmin(BaseProductAdmin):
             _("Pricing & Toggles"),
             {
                 "classes": ["tab"],
-                "fields": ["price_egp", "show_price", "is_purchasable", "is_personalizable"],
+                "fields": ["price_egp", "compare_at_price", "show_price", "is_purchasable", "is_personalizable"],
             },
         ),
         (
@@ -774,7 +774,7 @@ class DeskSetAdmin(Model3DAdminMixin, BaseProductAdmin):
             _("Price & visibility"),
             {
                 "fields": [
-                    "price_egp",
+                    ("price_egp", "compare_at_price"),
                     ("show_price", "is_purchasable"),
                     ("track_stock", "stock_quantity"),
                     ("is_active", "is_featured", "is_personalizable"),
@@ -974,7 +974,7 @@ class PieceAdmin(Model3DAdminMixin, BaseProductAdmin):
             _("Price & controls"),
             {
                 "fields": [
-                    "price_egp",
+                    ("price_egp", "compare_at_price"),
                     ("show_price", "is_purchasable", "is_personalizable"),
                     ("track_stock", "stock_quantity"),
                 ]
@@ -1073,6 +1073,7 @@ class PriceStockAdmin(BaseProductAdmin):
         "kind_display",
         "collection_display",
         "price_egp",
+        "compare_at_price",
         "show_price",
         "is_purchasable",
         "track_stock",
@@ -1080,7 +1081,7 @@ class PriceStockAdmin(BaseProductAdmin):
         "stock_badge",
         "edit_button",
     ]
-    list_editable = ["price_egp", "show_price", "is_purchasable", "track_stock", "stock_quantity"]
+    list_editable = ["price_egp", "compare_at_price", "show_price", "is_purchasable", "track_stock", "stock_quantity"]
     list_display_links = None
     list_filter = [KindFilter, StockFilter, ("collection", RelatedDropdownFilter)]
     list_filter_options = {"collection": {"horizontal": True}}
@@ -1135,9 +1136,9 @@ class CrystalImageInline(TabularInline):
 
 @admin.register(CrystalProduct)
 class CrystalProductAdmin(ModelAdmin):
-    list_display = ("number", "preview", "name_ar", "color", "price", "photo_count", "is_active", "is_featured", "order", "edit_images")
+    list_display = ("number", "preview", "name_ar", "color", "price", "show_price", "is_purchasable", "stock_display", "photo_count", "is_active", "is_featured", "order", "edit_images")
     list_display_links = ("preview", "name_ar")
-    list_editable = ("price", "is_active", "is_featured", "order")
+    list_editable = ("price", "show_price", "is_purchasable", "is_active", "is_featured", "order")
     list_filter = ("is_active", "is_featured", "color")
     search_fields = ("name_ar", "name_en", "slug")
     ordering = ("order", "id")
@@ -1147,8 +1148,11 @@ class CrystalProductAdmin(ModelAdmin):
     fieldsets = (
         ("بيانات القطعة", {"fields": ("name_ar", "name_en", "slug", "color")}),
         ("الوصف", {"fields": ("description_ar", "description_en")}),
-        ("السعر والعرض", {"fields": ("price", "is_active", "is_featured", "order")}),
+        ("السعر والتوفر", {"fields": ("price", "show_price", "is_purchasable", ("track_stock", "stock_quantity"))}),
+        ("الأبعاد والخامات", {"fields": ("dimensions_ar", "dimensions_en", "materials_ar", "materials_en", "care_ar", "care_en")}),
+        ("الظهور", {"fields": ("is_active", "is_featured", "order")}),
         ("صورة الكارت", {"fields": ("cover",), "description": "اختاري صورة المنتج كاملًا؛ باقي الصور تضاف في معرض الصور أدناه."}),
+        ("SEO", {"classes": ["collapse"], "fields": ("seo_title_ar", "seo_title_en", "seo_description_ar", "seo_description_en")}),
     )
 
     def get_queryset(self, request):
@@ -1175,6 +1179,12 @@ class CrystalProductAdmin(ModelAdmin):
     @admin.display(description="عدد الصور", ordering="image_total")
     def photo_count(self, obj):
         return obj.image_total
+
+    @admin.display(description="المخزون")
+    def stock_display(self, obj):
+        if not obj.track_stock:
+            return "حسب الطلب"
+        return obj.stock_quantity
 
     @admin.display(description="إدارة القطعة")
     def edit_images(self, obj):

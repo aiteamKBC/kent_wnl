@@ -223,6 +223,15 @@ class Product(TimeStampedModel):
     price_egp = models.DecimalField(
         _("price (EGP)"), max_digits=10, decimal_places=2, null=True, blank=True
     )
+    compare_at_price = models.DecimalField(
+        _("original price (EGP)"),
+        max_digits=10,
+        decimal_places=2,
+        null=True,
+        blank=True,
+        validators=[MinValueValidator(0)],
+        help_text=_("The price before the discount. Shown crossed out next to the current price."),
+    )
     show_price = models.BooleanField(_("show price"), default=False)
     is_purchasable = models.BooleanField(
         _("purchasable"),
@@ -540,10 +549,24 @@ class CrystalProduct(TimeStampedModel):
     description_en = models.TextField("الوصف بالإنجليزية", blank=True)
     color = models.CharField("اللون", max_length=10, choices=[("gold", "ذهبي"), ("silver", "فضي")])
     price = models.DecimalField("السعر بالجنيه", max_digits=12, decimal_places=2, null=True, blank=True, validators=[MinValueValidator(0)], help_text="اتركيه فارغًا لعرض السعر عند الطلب.")
+    show_price = models.BooleanField("إظهار السعر", default=True, help_text="أطفئيه لإخفاء السعر وعرض «السعر عند الطلب» بدلاً منه.")
+    is_purchasable = models.BooleanField("قابل للشراء المباشر", default=False, help_text="يتطلب سعرًا وإظهار السعر.")
+    track_stock = models.BooleanField("تتبع المخزون", default=False, help_text="أطفئيه = متاح دائمًا (حسب الطلب).")
+    stock_quantity = models.PositiveIntegerField("الكمية المتاحة", default=0)
+    dimensions_ar = models.CharField("الأبعاد بالعربية", max_length=200, blank=True)
+    dimensions_en = models.CharField("الأبعاد بالإنجليزية", max_length=200, blank=True)
+    materials_ar = models.CharField("الخامات بالعربية", max_length=200, blank=True)
+    materials_en = models.CharField("الخامات بالإنجليزية", max_length=200, blank=True)
+    care_ar = models.TextField("العناية بالعربية", blank=True)
+    care_en = models.TextField("العناية بالإنجليزية", blank=True)
     cover = models.ImageField("صورة الكارت — المنتج كامل", upload_to="crystal/covers/", max_length=255)
     is_active = models.BooleanField("ظاهر في الموقع", default=True)
     is_featured = models.BooleanField("ظاهر في سكشن الرئيسية", default=False)
     order = models.PositiveIntegerField("ترتيب العرض", default=0)
+    seo_title_ar = models.CharField("عنوان SEO بالعربية", max_length=70, blank=True)
+    seo_title_en = models.CharField("عنوان SEO بالإنجليزية", max_length=70, blank=True)
+    seo_description_ar = models.CharField("وصف SEO بالعربية", max_length=170, blank=True)
+    seo_description_en = models.CharField("وصف SEO بالإنجليزية", max_length=170, blank=True)
 
     class Meta:
         ordering = ["order", "id"]

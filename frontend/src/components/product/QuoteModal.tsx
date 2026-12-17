@@ -130,7 +130,17 @@ export default function QuoteModal() {
   useEffect(() => {
     if (open) {
       mutation.reset()
-      reset()
+      reset({
+        name: '',
+        phone: '',
+        email: '',
+        organization: '',
+        country: 'EG',
+        quantity: context.quantity ? String(context.quantity) : '',
+        message: '',
+        website: '',
+        privacy_consent: false,
+      })
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [open])

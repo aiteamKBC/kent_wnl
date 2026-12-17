@@ -1,4 +1,5 @@
 import { stageAttributes } from '@/lib/productPresentation'
+import { CrystalCardMedia } from '@/components/product/CrystalCardMedia'
 import { studioImageUrl } from '@/lib/studioImages'
 import { assetUrl } from '@/lib/assets'
 import { HomeBlock, HomeLayout } from '@/components/home/HomeBlock'
@@ -300,7 +301,7 @@ export default function KentHomePage() {
             </div>
           </div>
         )}
-        <HomePromoCard lead={lead} corporate={corporate} hidden={promoVideo} onReplay={replayVideo} />
+        <HomePromoCard lead={lead} corporate={corporate} hidden={false} onReplay={replayVideo} />
       </HomeBlock>
       <HomeBlock
         blockKey="signature"
@@ -430,9 +431,7 @@ export default function KentHomePage() {
               to={lp(lang, `/crystal/${p.slug}`)}
               className="kc-card"
             >
-              <div className="kc-card-media" {...stageAttributes('crystal', p.cover)}>
-                <img src={studioImageUrl(p.cover)} alt={lang === 'ar' ? p.name.ar : p.name.en} loading="lazy" />
-              </div>
+              <CrystalCardMedia source={p.cover} alt={lang === 'ar' ? p.name.ar : p.name.en} />
               <div className="kc-card-body">
                 <h3>{lang === 'ar' ? p.name.ar : p.name.en}</h3>
                 <span className={`kc-color-tag kc-${p.color}`}>

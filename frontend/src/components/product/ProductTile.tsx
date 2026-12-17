@@ -41,12 +41,6 @@ export function ProductTile({ product, priority = false }: { product: Tile; prio
             className="!absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100"
           />
         )}
-        <span
-          aria-hidden="true"
-          className="absolute inset-x-0 bottom-4 translate-y-2 text-center text-xs text-[#1A1714] opacity-0 transition duration-500 ease-lux group-hover:translate-y-0 group-hover:opacity-100"
-        >
-          {t('cta.view')}
-        </span>
       </span>
       <span className="product-card-body">
         <span className="product-card-name">{product.name}</span>
@@ -62,7 +56,16 @@ export function ProductTile({ product, priority = false }: { product: Tile; prio
       </span>
       {product.is_full_set && (
         <span className="product-card-price">
-          {product.price === null ? t('product.priceOnRequest') : formatPrice(product.price, lang)}
+          {product.price === null ? t('product.priceOnRequest') : (
+            <>
+              {product.compare_at_price != null && (
+                <span className="text-muted line-through opacity-60 me-1 text-sm">
+                  {formatPrice(product.compare_at_price, lang)}
+                </span>
+              )}
+              {formatPrice(product.price, lang)}
+            </>
+          )}
         </span>
       )}
     </Link>

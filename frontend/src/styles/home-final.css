@@ -1633,10 +1633,24 @@ html.kent-home-route:root .kh-hero {
   }
 }
 
-/* Promo video → cards transition */
+/* Promo video + card: side-by-side when both present */
+.kent-home .kh-promos:has(.kh-promo-video-wrap) {
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+}
+.kent-home .kh-promos:has(.kh-promo-video-wrap) > .kh-promo-card {
+  grid-column: auto;
+}
+@media (max-width: 1100px) {
+  .kent-home .kh-promos:has(.kh-promo-video-wrap) {
+    grid-template-columns: 1fr;
+  }
+  .kent-home .kh-promos:has(.kh-promo-video-wrap) > .kh-promo-card {
+    grid-column: 1 / -1;
+  }
+}
 .kh-promo-video-wrap {
   position: relative;
-  grid-column: 1 / -1;
 }
 .kh-promo-video {
   width: 100%;

@@ -17,6 +17,7 @@ from apps.notifications.tasks import queue_quote_emails, send_sales_new_quote
 
 from .admin import QuoteAttachmentInline, QuoteRequestAdmin
 from .models import QuoteAttachment, QuoteRequest
+from .request_details import ENGRAVING_STYLES, PersonalizationDetails
 
 
 @override_settings(
@@ -85,6 +86,31 @@ class DesignRequestTests(TestCase):
         data["request_details"]["line1"] = " "
         self.assertEqual(self.post(data).status_code, 400)
         self.assertFalse(QuoteRequest.objects.exists())
+
+    def test_all_engraving_fonts_are_accepted(self):
+        for style in ENGRAVING_STYLES:
+            with self.subTest(style=style):
+                details = PersonalizationDetails(data={"line1": "Ahmed", "style": style})
+                self.assertTrue(details.is_valid(), details.errors)
+                self.assertEqual(details.validated_data["style"], style)
+
+    def test_nameplate_reference_survives_submission_and_admin_display(self):
+        data = self.payload()
+        data['request_details'].update(
+            nameplate_product='linora-nameplate',
+            nameplate_image='/media/public/products/linora-nameplate/photo.webp',
+            engraving='gold',
+        )
+        response = self.post(data)
+        self.assertEqual(response.status_code, 201, response.content)
+        quote = QuoteRequest.objects.get(reference=response.json()['reference'])
+        for key in ('nameplate_product', 'nameplate_image', 'engraving'):
+            self.assertEqual(quote.request_details[key], data['request_details'][key])
+            self.assertEqual(quote.personalization[key], data['request_details'][key])
+        manager = User.objects.create_superuser('plate-manager', 'admin@example.com', 'test-password')
+        self.client.force_login(manager)
+        response = self.client.get(reverse('admin:leads_quoterequest_change', args=[quote.pk]))
+        self.assertContains(response, 'linora-nameplate')
 
     def test_lettering_finish_slug_and_file_only_modes(self):
         data = self.payload()

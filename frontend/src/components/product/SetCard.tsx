@@ -82,7 +82,12 @@ export function SetCard({
         {variant === 'card' && (
           <p className="set-price">
             {product.price !== null ? (
-              <span className="num">{formatPrice(product.price, lang)}</span>
+              <span className="num">
+                {product.compare_at_price != null && (
+                  <span className="text-muted line-through opacity-60 me-1 text-sm">{formatPrice(product.compare_at_price, lang)}</span>
+                )}
+                {formatPrice(product.price, lang)}
+              </span>
             ) : (
               tr('السعر عند الطلب', 'Price on request')
             )}

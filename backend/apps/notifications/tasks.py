@@ -24,12 +24,14 @@ def queue_quote_emails(quote: QuoteRequest) -> None:
                 "apps.notifications.tasks.send_quote_received",
                 quote.pk,
                 task_name=f"email:quote_received:{quote.reference}",
+                sync=False,
             )
         if not quote.confidential:
             async_task(
                 "apps.notifications.tasks.send_sales_new_quote",
                 quote.pk,
                 task_name=f"email:sales_new_quote:{quote.reference}",
+                sync=False,
             )
 
     transaction.on_commit(enqueue)

@@ -21,7 +21,6 @@ import { AccordionItem } from "@/components/ui/Accordion";
 import { QtyStepper } from "@/components/ui/QtyStepper";
 import { SwatchDot } from "@/components/ui/Swatch";
 import { cx, formatNumber } from "@/lib/format";
-import { useHomeContent } from "@/lib/homeContent";
 import type { Lang } from "@/lib/i18n-config";
 import { type SetColor, useSetColors } from "@/lib/setColors";
 import { cartLineFor, setTitle } from "@/lib/shop";
@@ -285,7 +284,6 @@ export function SetDetail({ product }: { product: ProductDetail }) {
   const [shownPiece, setShownPiece] = useState<number | null>(null);
   // “Personalize your set”: the main photo becomes the nameplate, as on the home page.
   const [signature, setSignature] = useState(false);
-  const { block } = useHomeContent();
   const galleryRef = useRef<HTMLDivElement>(null);
   const [albumOpen, setAlbumOpen] = useState(false);
   const finish =
@@ -293,6 +291,14 @@ export function SetDetail({ product }: { product: ProductDetail }) {
       ? picked
       : (product.default_finish ?? product.finishes[0]?.slug ?? null);
   const title = setTitle(product, lang);
+  const personalizationUrl = lp(lang, `/personalization?${new URLSearchParams({
+    product: product.slug,
+    ...(finish ? { finish } : {}),
+    qty: String(qty),
+  })}`);
+  const nameplate = product.components.find((piece) =>
+    piece.product_type === 'nameplates' || piece.slug === 'leyenda-letter-holder'
+  );
   const inStock = product.in_stock !== false;
   const line = inStock ? cartLineFor(product, finish) : null;
   const heroCart = useCartToggle(line);
@@ -535,14 +541,7 @@ export function SetDetail({ product }: { product: ProductDetail }) {
               {/* Opens the design page for this set, with the chosen finish and quantity. */}
               <Link
                 className="k-btn k-btn-outline set-detail-personalize"
-                to={lp(
-                  lang,
-                  `/personalization?${new URLSearchParams({
-                    product: product.slug,
-                    ...(finish ? { finish } : {}),
-                    qty: String(qty),
-                  })}`,
-                )}
+                to={personalizationUrl}
               >
                 {tr("خصص طقمك", "Personalize your set")}
               </Link>
@@ -603,7 +602,7 @@ export function SetDetail({ product }: { product: ProductDetail }) {
                   </span>
                   <Link
                     className="set-detail-signature-link"
-                    to={lp(lang, `/personalization?product=${product.slug}`)}
+                    to={personalizationUrl}
                   >
                     {tr("صمّم لوحة الاسم", "Design the nameplate")}
                   </Link>
@@ -626,10 +625,11 @@ export function SetDetail({ product }: { product: ProductDetail }) {
               )}
             </div>
           )}
-          {signature ? (
+          {signature && nameplate?.image ? (
             <NameplatePhoto
               className="set-detail-signature"
-              src={block("signature")?.image || undefined}
+              src={nameplate.image.renditions.large ?? nameplate.image.src}
+              productPhoto
               name={tr("الاسم الكريم", "Your Name")}
             />
           ) : (
@@ -725,7 +725,7 @@ export function SetDetail({ product }: { product: ProductDetail }) {
               "The name can be engraved on the nameplate; a logo or signature can be added on quotation.",
             )}{" "}
             <Link
-              to={lp(lang, `/personalization?product=${product.slug}`)}
+              to={personalizationUrl}
               className="link-underline"
             >
               {tr("صمّم لوحة الاسم", "Design the nameplate")}

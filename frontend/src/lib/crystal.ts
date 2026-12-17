@@ -11,6 +11,14 @@ export interface CrystalProduct {
   cover: string
   price: number | null
   featured?: boolean
+  show_price?: boolean
+  is_purchasable?: boolean
+  in_stock?: boolean
+  stock_left?: number | null
+  dimensions?: { ar: string; en: string }
+  materials?: { ar: string; en: string }
+  care?: { ar: string; en: string }
+  seo?: { title: { ar: string; en: string }; description: { ar: string; en: string } }
 }
 
 export function useCrystalProducts() {

@@ -9,6 +9,7 @@
   var LABELLED = {
     piece: ["collection_display", "product_type", "code"],
     collection: ["slug", "piece_count_display", "products_count", "is_featured", "is_active"],
+    crystalproduct: ["color", "price", "stock_display", "photo_count"],
     page: ["slug", "updated_at"],
     truststat: ["label", "value"],
   };
