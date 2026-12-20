@@ -4,6 +4,11 @@
   display: none;
 }
 
+/* Keep the existing desktop form grid; group its actions only on phones. */
+.kh-signature-actions {
+  display: contents;
+}
+
 @media (max-width: 1023px) {
   /* Open filters stay in the layout instead of extending beyond a narrow toolbar. */
   html:root .catalog-page .catalog-filters-inline {
@@ -39,6 +44,74 @@
 }
 
 @media (max-width: 767px) {
+  /* Listing pages: two readable cards per row, including the narrowest phones. */
+  html:root .kset-page .kset-grid,
+  html:root .catalog-page .catalog-results > div > ul.grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 10px;
+  }
+
+  html:root .kset-page .kset-card {
+    padding: 8px 8px 12px;
+  }
+
+  html:root .kset-page .kset-grid .kset-body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: stretch;
+    height: auto;
+    min-height: 190px;
+    gap: 8px;
+    padding: 10px 0 0;
+  }
+
+  html:root .kset-page .kset-text {
+    flex: 1;
+  }
+
+  html:root .kset-page .kset-grid :is(.kset-title, .kset-subtitle) {
+    display: block;
+    overflow: visible;
+    -webkit-line-clamp: unset;
+    overflow-wrap: anywhere;
+  }
+
+  html:root:root .kset-page :is(.kset-title, .kset-price),
+  html:root:root .catalog-page :is(.product-card-name, .product-card-price) {
+    font-size: 1rem;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  html:root:root .kset-page :is(.kset-subtitle, .kset-btn) {
+    font-size: 0.875rem;
+  }
+
+  html:root .kset-page .kset-btn {
+    min-height: 44px;
+    padding-inline: 6px;
+    gap: 6px;
+  }
+
+  html:root .kset-page .kset-btn svg {
+    flex-shrink: 0;
+  }
+
+  html:root .catalog-page .product-card-body {
+    padding: 10px 8px 0;
+    min-width: 0;
+  }
+
+  html:root .catalog-page .product-card-finishes {
+    flex-wrap: wrap;
+    gap: 4px 8px;
+  }
+
+  html:root .catalog-page .product-card-price {
+    margin-inline: 8px;
+  }
+
   html:root {
     --fs-hero: clamp(1.875rem, 1.25rem + 3vw, 2.5rem);
     --fs-h1: clamp(1.75rem, 1.25rem + 2.5vw, 2.125rem);
@@ -135,6 +208,284 @@
 }
 
 @media (max-width: 639px) {
+  /* Approved home layouts: paired actions, three categories and horizontal pieces. */
+  html:root .kh-signature-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  html:root:root .kh-signature-actions :is(button, a) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    margin: 0;
+    padding: 6px;
+    font-size: 0.6875rem;
+    line-height: 1.5;
+    text-align: center;
+    white-space: normal;
+  }
+
+  html:root .kh-signature-actions .kh-logo-link {
+    border: 1px solid #b9a888;
+    border-radius: 5px;
+    text-decoration: none;
+  }
+
+  html:root .kh-categories {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px 8px;
+  }
+
+  html:root .kh-categories a {
+    height: 100%;
+  }
+
+  html:root:root .kh-categories span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    padding: 5px 3px;
+    font-size: 0.75rem;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+
+  html:root .kh-categories img {
+    padding: 4px;
+    aspect-ratio: 1.1;
+  }
+
+  html:root #home-pieces .kh-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  html:root #home-pieces .kh-piece {
+    display: grid;
+    grid-template-columns: 110px minmax(0, 1fr);
+    grid-template-rows: auto auto auto;
+    align-items: center;
+    column-gap: 12px;
+    padding: 8px;
+    border: 1px solid var(--line);
+  }
+
+  /* Match the desktop card's grid while retaining its original product links. */
+  html:root #home-pieces .kh-piece > a:first-child {
+    display: contents;
+  }
+
+  html:root #home-pieces .kh-piece-media {
+    grid-column: 1;
+    grid-row: 1 / 4;
+    width: 110px;
+    height: 128px;
+    aspect-ratio: auto;
+    border-radius: 8px;
+  }
+
+  html:root #home-pieces .kh-piece-media img {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+    object-fit: contain;
+  }
+
+  html:root:root #home-pieces .kh-piece h3 {
+    grid-column: 2;
+    grid-row: 1;
+    min-width: 0;
+    margin: 0;
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+  }
+
+  html:root #home-pieces .kh-piece-meta {
+    grid-column: 2;
+    grid-row: 2;
+    min-width: 0;
+    margin: 0;
+  }
+
+  html:root:root #home-pieces .k-avail {
+    font-size: 0.75rem;
+  }
+
+  html:root:root #home-pieces .kh-piece > .kh-text-link {
+    grid-column: 2;
+    grid-row: 3;
+    margin: 0;
+    min-height: 36px;
+    font-size: 0.8125rem;
+  }
+
+  html.kent-large-reading:root:root .kh-signature-actions :is(button, a),
+  html.kent-large-reading:root:root .kh-categories span {
+    font-size: 1rem;
+  }
+
+  /* Home refinements: compact still imagery and copy, keeping video frames intact. */
+  html:root .kent-home .kh-section {
+    margin-block: 26px;
+  }
+
+  html:root .kent-home > [data-home-section='pieces']:has(+ .kh-crystal) {
+    margin-block-end: 26px;
+  }
+
+  html:root .kent-home > .kh-crystal {
+    margin-block-start: 0;
+  }
+
+  html:root .kh-crystal-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 10px;
+  }
+
+  html:root .kh-crystal-grid .kc-card {
+    min-width: 0;
+  }
+
+  html:root .kh-crystal-grid .kc-card-media {
+    margin: 8px 8px 0;
+  }
+
+  html:root .kh-crystal-grid .kc-card-body {
+    padding: 10px 8px 12px;
+    gap: 8px;
+  }
+
+  html:root:root .kh-crystal-grid .kc-card-body h3 {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+
+  /* The intro and the 58vw video area are unchanged; only the copy below is tighter. */
+  html.kent-home-route:root:root .kh-hero:not(.is-introducing) .kh-hero-inner {
+    min-height: 0;
+    padding-block: calc(58vw + 12px) 0;
+    padding-inline: 16px;
+  }
+
+  html.kent-home-route:root:root .kh-hero:not(.is-introducing) h1 {
+    margin-block: 0 16px;
+  }
+
+  html.kent-home-route:root:root .kh-hero:not(.is-introducing) p {
+    margin-bottom: 16px;
+  }
+
+  html.kent-home-route:root:root .kh-hero:not(.is-introducing) .kh-hero-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  html.kent-home-route:root:root
+    .kh-hero:not(.is-introducing)
+    :is(.kh-hero-browse, .kh-hero-personalize) {
+    justify-content: center;
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    padding: 6px;
+    gap: 4px;
+    font-size: clamp(0.6875rem, 3.2vw, 0.875rem);
+    line-height: 1.5;
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
+
+  html.kent-home-route:root:root .kh-hero:not(.is-introducing) .kh-hero-actions svg {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+  }
+
+  html.kent-home-route:root:root .kh-hero:not(.is-introducing) .kh-hero-personalize span {
+    padding-bottom: 2px;
+  }
+
+  html.kent-home-route:root:root .kh-hero:not(.is-introducing) .kh-hero-hint {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+    left: auto;
+    bottom: auto;
+    transform: none;
+    margin: 12px auto 16px;
+    max-width: calc(100% - 32px);
+    min-height: 44px;
+    padding: 6px 16px;
+    text-align: center;
+    white-space: normal;
+  }
+
+  html:root .kent-home .kh-promo-card {
+    background-size: auto 190px;
+  }
+
+  html:root .kent-home .kh-promo-card-photo {
+    min-height: 190px;
+  }
+
+  html:root .kh-promo-card-feature {
+    padding-block: 12px 16px;
+    gap: 6px;
+  }
+
+  html:root .kh-promo-card-actions {
+    margin-top: 6px;
+    gap: 8px 16px;
+  }
+
+  html:root .kh-promo-card-corporate {
+    padding-block: 10px;
+  }
+
+  html:root .kh-signature {
+    padding-block: 20px;
+  }
+
+  html:root .kh-signature-inner {
+    gap: 16px;
+  }
+
+  /* Scale the complete engraving preview together so lettering stays aligned. */
+  html:root .kh-signature .nameplate-photo {
+    width: 85%;
+    margin-inline: auto;
+  }
+
+  html:root .kh-catalogue-copy {
+    padding: 20px 18px 4px;
+  }
+
+  html:root .kh-catalogue-media img {
+    width: 85%;
+    margin-inline: auto;
+  }
+
+  html:root .floating-contact-actions :is(.ka-launcher, .whatsapp-fab) {
+    width: 48px;
+    height: 48px;
+    min-height: 48px;
+  }
+
   /* Secondary tools remain available in the menu; primary targets stay 44px. */
   html:root:root:root
     .site-header-actions
@@ -182,17 +533,127 @@
 
   html:root .kh-services {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding-block: 10px;
+    gap: 4px;
   }
 
-  html:root .kh-services a {
+  html:root:root .kh-services a {
     min-width: 0;
     padding-inline: 4px;
-    font-size: 0.875rem;
+    gap: 4px;
+    font-size: clamp(0.6875rem, 3.1vw, 0.8125rem);
+    line-height: 1.5;
     overflow-wrap: anywhere;
   }
 
+  html:root .kh-services svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  html:root .kh-set-actions {
+    gap: 8px;
+  }
+
+  html:root:lang(en) .kh-set-actions {
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  }
+
+  html:root:root .kh-set-actions .kh-button {
+    min-width: 0;
+    min-height: 44px;
+    padding: 6px;
+    gap: 4px;
+    font-size: clamp(0.75rem, 3.3vw, 0.875rem);
+    line-height: 1.4;
+    white-space: nowrap;
+  }
+
+  html:root:root:lang(en) .kh-set-actions .kh-button {
+    font-size: clamp(0.6875rem, 3vw, 0.875rem);
+  }
+
+  html:root .kh-set-actions .kh-button svg {
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+  }
+
+  html:root .kh-help .faq-v2 {
+    gap: 8px;
+  }
+
+  html:root:root .kh-help .faq-v2 button {
+    min-height: 44px;
+    padding: 8px;
+    gap: 4px;
+    font-size: clamp(0.625rem, 3.3vw, 0.875rem);
+    line-height: 1.6;
+  }
+
+  html:root:root:lang(en) .kh-help .faq-v2 button {
+    font-size: clamp(0.625rem, 3.1vw, 0.875rem);
+  }
+
+  html:root .kh-help .faq-v2 button svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  html:root .kh-help .faq-v2 p {
+    padding: 0 12px 12px;
+  }
+
+  html:root .kh-help .faq-v2 [role='region'] {
+    padding: 0;
+  }
+
+  /* Respect the visitor's explicit larger-reading preference. */
+  html.kent-large-reading:root:root .kh-help .faq-v2 button,
+  html.kent-large-reading:root:root .kh-set-actions .kh-button {
+    font-size: 1rem;
+    white-space: normal;
+  }
+
   html:root .kent-foot {
-    padding-bottom: calc(88px + env(safe-area-inset-bottom));
+    padding-bottom: calc(72px + env(safe-area-inset-bottom));
+    font-size: 0.8125rem;
+    line-height: 1.55;
+  }
+
+  html:root .kent-foot-main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    padding-block: 16px 12px;
+  }
+
+  html:root .kent-foot-main > .kent-foot-col {
+    padding-inline: 0;
+    border-inline-start: 0;
+  }
+
+  html:root .kent-foot-logo img {
+    height: 44px;
+  }
+
+  html:root .kent-foot-brand p {
+    max-width: 100%;
+    margin-top: 4px;
+  }
+
+  html:root .kent-foot-col h2 {
+    margin-bottom: 4px;
+    font-size: 0.875rem;
+  }
+
+  html:root .kent-foot-tools {
+    grid-column: auto;
+    justify-self: end;
+  }
+
+  html:root .kent-foot-bottom {
+    padding-block: 8px;
+    font-size: 0.75rem;
   }
 
   /* The quantity control must not be squeezed into the image's 96px column. */
@@ -290,14 +751,5 @@
 
   html:root .signature-choices .choice {
     flex-basis: 100%;
-  }
-
-  html:root .kent-foot-main {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  html:root .kent-foot-main > .kent-foot-col {
-    border-inline-start: 0;
-    padding-inline: 0;
   }
 }

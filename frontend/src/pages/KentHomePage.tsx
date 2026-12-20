@@ -335,12 +335,14 @@ export default function KentHomePage() {
               maxLength={60}
               placeholder={tr('اكتب الاسم هنا', 'Enter your name')}
             />
-            <button className="kh-button kh-champagne" type="submit">
-              {tr('معاينة التخصيص', 'Preview personalization')}
-            </button>
-            <Link className="kh-logo-link" to={lp(lang, '/personalization?mode=logo')}>
-              {tr('تخصيص شعار أو توقيع', 'Personalize a logo or signature')}
-            </Link>
+            <div className="kh-signature-actions">
+              <button className="kh-button kh-champagne" type="submit">
+                {tr('معاينة التخصيص', 'Preview personalization')}
+              </button>
+              <Link className="kh-logo-link" to={lp(lang, '/personalization?mode=logo')}>
+                {tr('تخصيص شعار أو توقيع', 'Personalize a logo or signature')}
+              </Link>
+            </div>
           </form>
           <NameplatePhoto
             src={block('signature')?.image || undefined}
