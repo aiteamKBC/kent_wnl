@@ -203,7 +203,7 @@ export function Header({ home = false }: { home?: boolean }) {
           </Link>
           <Link
             to={lp(lang, '/products')}
-            className="site-icon-button"
+            className="site-icon-button site-search-icon"
             aria-label={t('nav.search')}
           >
             <Search size={23} strokeWidth={1.4} />
@@ -239,6 +239,18 @@ export function Header({ home = false }: { home?: boolean }) {
               {navigation()}
               <li className="site-menu-orders"><Link className="site-nav-link" to={lp(lang, '/orders')} onClick={() => setMenu(false)}><PackageCheck size={20} aria-hidden="true" /> {tr('طلباتي', 'My orders')}</Link></li>
             </ul>
+            <div className="site-mobile-tools">
+              <Link
+                to={lp(lang, '/products')}
+                className="site-nav-link"
+                onClick={() => setMenu(false)}
+              >
+                <Search size={22} strokeWidth={1.4} aria-hidden="true" />
+                {t('nav.search')}
+              </Link>
+              <ThemeToggle />
+              <ViewSwitch />
+            </div>
             <ReadingToggle />
             <button type="button" className="site-quote-btn" onClick={requestQuote}>
               {t('cta.requestQuote')}

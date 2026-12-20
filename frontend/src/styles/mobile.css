@@ -1,0 +1,303 @@
+/* Mobile sizing only. Keep the desktop references and media proportions intact.
+ * Explicit component selectors also win over the shared typography/comfort layers. */
+.site-mobile-tools {
+  display: none;
+}
+
+@media (max-width: 1023px) {
+  /* Open filters stay in the layout instead of extending beyond a narrow toolbar. */
+  html:root .catalog-page .catalog-filters-inline {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+
+  html:root .catalog-filters-inline .catalog-filter-options {
+    position: static;
+    width: 100%;
+    max-width: 100%;
+    max-height: min(360px, 50dvh);
+    overflow-y: auto;
+  }
+
+  html:root .catalog-filter-options label {
+    overflow-wrap: anywhere;
+  }
+
+  html:root .signature-workspace {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  html:root .signature-preview {
+    grid-row: 1;
+  }
+
+  html:root .signature-preview-stage {
+    min-height: 0;
+    aspect-ratio: 796 / 587;
+  }
+}
+
+@media (max-width: 767px) {
+  html:root {
+    --fs-hero: clamp(1.875rem, 1.25rem + 3vw, 2.5rem);
+    --fs-h1: clamp(1.75rem, 1.25rem + 2.5vw, 2.125rem);
+    --fs-h2: clamp(1.5rem, 1.15rem + 1.75vw, 1.875rem);
+    --fs-body: 1rem;
+  }
+
+  html:root .container-k {
+    padding-inline: clamp(16px, 4vw, 24px);
+  }
+
+  html:root .section {
+    padding-block: 40px;
+  }
+
+  /* Let grid/flex children shrink around long product names and translated labels. */
+  html:root
+    :is(
+      .cart-layout,
+      .cart-line,
+      .checkout-items li,
+      .checkout-grid,
+      .signature-workspace,
+      .signature-custom,
+      .set-detail-hero,
+      .contact-grid,
+      .order-v2-grid,
+      .kent-foot-main
+    )
+    > * {
+    min-width: 0;
+  }
+
+  html:root
+    :is(
+      .cart-line-name,
+      .checkout-items strong,
+      .order-v2-ref,
+      .kent-foot-col,
+      .contact-details,
+      .kent-modal-title
+    ) {
+    overflow-wrap: anywhere;
+  }
+
+  html:root :is(.btn, .k-btn, .kh-button, .kc-button, .kset-btn) {
+    max-width: 100%;
+    min-height: 44px;
+  }
+
+  html:root :is(.signature-tabs, .signature-choices, .media-switch) button {
+    min-height: 44px;
+    min-width: 0;
+    white-space: normal;
+  }
+
+  html:root .cart-page > .flex:first-child {
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+
+  html:root .cart-summary dl > div {
+    gap: 12px;
+  }
+
+  html:root .cart-summary dd {
+    min-width: 0;
+    text-align: end;
+  }
+
+  html:root:root:root .site-header .site-desktop-quote,
+  html:root .site-action-rule {
+    display: none;
+  }
+
+  html:root .cookie-notice {
+    max-height: 80dvh;
+    overflow-y: auto;
+  }
+
+  html:root .cookie-notice .container-k {
+    padding-inline: 16px;
+    padding-bottom: calc(88px + env(safe-area-inset-bottom));
+  }
+
+  html:root .cookie-notice .container-k > div {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  html:root .cookie-notice .btn {
+    flex: 1 1 120px;
+  }
+}
+
+@media (max-width: 639px) {
+  /* Secondary tools remain available in the menu; primary targets stay 44px. */
+  html:root:root:root
+    .site-header-actions
+    > :is(.site-search-icon, .site-theme-toggle, .site-view-switch) {
+    display: none;
+  }
+
+  html:root:root:root .site-header .site-icon-button {
+    width: 44px;
+    min-width: 44px;
+    flex-shrink: 0;
+  }
+
+  html:root .site-mobile-tools {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-block: 12px;
+  }
+
+  html:root .site-mobile-tools .site-nav-link {
+    width: auto;
+    flex: 1;
+    gap: 8px;
+  }
+
+  html:root .site-mobile-menu {
+    padding-bottom: calc(88px + env(safe-area-inset-bottom));
+    overscroll-behavior: contain;
+  }
+
+  html:root .site-mobile-menu .site-nav-link {
+    white-space: normal;
+  }
+
+  html:root .kh-hero-inner {
+    min-height: min(680px, max(480px, 80svh));
+    padding-block: calc(var(--site-header-height) + 24px) 32px;
+  }
+
+  html:root .kh-hero {
+    max-height: none;
+  }
+
+  html:root .kh-services {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  html:root .kh-services a {
+    min-width: 0;
+    padding-inline: 4px;
+    font-size: 0.875rem;
+    overflow-wrap: anywhere;
+  }
+
+  html:root .kent-foot {
+    padding-bottom: calc(88px + env(safe-area-inset-bottom));
+  }
+
+  /* The quantity control must not be squeezed into the image's 96px column. */
+  html:root .cart-line {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 16px;
+    padding: 16px;
+  }
+
+  html:root .cart-line-image {
+    width: 100%;
+  }
+
+  html:root .cart-line-qty {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  html:root .cart-line-finish {
+    flex-wrap: wrap;
+  }
+
+  html:root .cart-drawer {
+    width: 100%;
+    max-width: 100%;
+    max-height: 100dvh;
+    padding: 20px 16px calc(20px + env(safe-area-inset-bottom));
+    overflow-y: auto;
+  }
+
+  html:root .cart-drawer .kent-modal-close {
+    flex-shrink: 0;
+  }
+
+  html:root .checkout-items li {
+    grid-template-columns: 56px minmax(0, 1fr);
+    align-items: start;
+  }
+
+  html:root .checkout-items li > .num {
+    grid-column: 2;
+  }
+
+  html:root .kent-modal-card {
+    max-height: calc(100dvh - 12px - env(safe-area-inset-top));
+  }
+
+  html:root .kent-modal-head {
+    margin-inline: 16px;
+    padding-block: 16px 12px;
+    padding-inline-end: 56px;
+  }
+
+  html:root .kent-modal-body {
+    padding: 16px;
+  }
+
+  html:root .kent-modal-foot {
+    margin-inline: 16px;
+  }
+
+  html:root .kent-modal-actions {
+    flex-wrap: wrap;
+  }
+
+  html:root .kent-modal .kent-modal-actions > :is(.btn, .k-btn) {
+    flex: 1 1 120px;
+    min-width: 0;
+    padding-inline: 12px;
+  }
+
+  html:root .tryon-width {
+    flex-wrap: wrap;
+  }
+
+  html:root .media-switch {
+    display: flex;
+    flex-wrap: wrap;
+    width: fit-content;
+    max-width: 100%;
+  }
+
+  html:root .catalog-page .catalog-filters-inline {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 379px) {
+  html:root .signature-tabs {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  html:root .signature-choices .choice {
+    flex-basis: 100%;
+  }
+
+  html:root .kent-foot-main {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  html:root .kent-foot-main > .kent-foot-col {
+    border-inline-start: 0;
+    padding-inline: 0;
+  }
+}
