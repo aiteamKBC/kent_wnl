@@ -1,7 +1,7 @@
 import { Select } from '@/components/ui/Select'
 import { Check, CheckCheck, Package, ShoppingCart, SlidersHorizontal } from 'lucide-react'
 import { useId, useState } from 'react'
-import { Link, useNavigate, useSearchParams } from 'react-router-dom'
+import { Link, Navigate, useNavigate, useSearchParams } from 'react-router-dom'
 import { FontPicker } from '@/components/product/FontPicker'
 import { NameplatePhoto } from '@/components/product/NameplatePhoto'
 import { RequestFiles } from '@/components/ui/RequestFiles'
@@ -10,6 +10,7 @@ import {
   DEFAULT_ENGRAVING,
   engravingFont,
   nameplateSnapshot,
+  NAMEPLATE_PHOTO,
   type EngravingStyle,
 } from '@/lib/nameplate'
 import { formatPrice } from '@/lib/format'
@@ -24,7 +25,8 @@ export default function PersonalizationPage() {
   const tr = (ar: string, en: string) => (lang === 'ar' ? ar : en)
   const [params] = useSearchParams()
   const productSlug = params.get('product') ?? undefined
-  const { data: collection } = useCollection(params.get('collection') ?? undefined)
+  const collectionSlug = params.get('collection') ?? undefined
+  const { data: collection } = useCollection(collectionSlug)
   const selected = useProduct(productSlug)
   const candidates = useProducts({
     personalizable: true,
@@ -32,10 +34,18 @@ export default function PersonalizationPage() {
   })
   const product = productSlug
     ? selected.data
-    : candidates.data?.results.find(
-        (p) => !p.is_full_set && /name|لوحة/i.test(`${p.product_type} ${p.name}`),
-      )
+    : collectionSlug
+      ? candidates.data?.results.find(
+          (p) =>
+            p.collection.slug === collectionSlug &&
+            !p.is_full_set &&
+            p.product_type === 'nameplates',
+        )
+      : undefined
   const { data: settings } = useSettings()
+  const homePlateSource =
+    settings?.home?.sections?.find((section) => section.key === 'signature')?.image ||
+    NAMEPLATE_PHOTO.src
   const openQuote = useQuote((s) => s.openQuote)
   const add = useCart((s) => s.add)
   const navigate = useNavigate()
@@ -57,25 +67,29 @@ export default function PersonalizationPage() {
     finishes.find((f) => f.slug === product?.default_finish) ??
     finishes[0]
   // Resolve the actual component, rather than using the same sample for every set.
-  const componentPlate = selected.data?.components.find((piece) =>
-    piece.product_type === 'nameplates' || piece.slug === 'leyenda-letter-holder',
+  const componentPlate = selected.data?.components.find(
+    (piece) => piece.product_type === 'nameplates' || piece.slug === 'leyenda-letter-holder',
   )
   const collectionPlates = useProducts({
     type: 'nameplates',
     collection: product?.collection.slug ?? params.get('collection') ?? undefined,
     pageSize: 100,
   })
-  const plateSlug = product?.product_type === 'nameplates'
-    ? product.slug
-    : product?.is_full_set
-      ? componentPlate?.slug
-      : collectionPlates.data?.results.find((piece) => piece.collection.slug === product?.collection.slug)?.slug
+  const plateSlug =
+    product?.product_type === 'nameplates'
+      ? product.slug
+      : product?.is_full_set
+        ? componentPlate?.slug
+        : collectionPlates.data?.results.find(
+            (piece) => piece.collection.slug === product?.collection.slug,
+          )?.slug
   const plateQuery = useProduct(plateSlug)
   const plate = plateQuery.data
-  const plateImage = plate?.images_by_finish[finish?.slug ?? '']?.[0]
-    ?? plate?.images.find((image) => image.finish === finish?.slug)
-    ?? plate?.image
-    ?? componentPlate?.image
+  const plateImage =
+    plate?.images_by_finish[finish?.slug ?? '']?.[0] ??
+    plate?.images.find((image) => image.finish === finish?.slug) ??
+    plate?.image ??
+    componentPlate?.image
   const plateSource = plateImage?.renditions.large ?? plateImage?.src
   const hasProductContext = Boolean(productSlug || params.get('collection'))
   const fee = settings?.site.personalization_fee
@@ -83,7 +97,17 @@ export default function PersonalizationPage() {
     product && product.in_stock !== false && product.is_personalizable
       ? cartLineFor(product, finish?.slug)
       : null
-  const canBuy = mode === 'name' && line && fee != null
+  const canBuy = mode === 'name' && !files.length && !notes.trim() && line && fee != null
+  function buyWithoutEngraving() {
+    if (!line) return
+    const qty = Math.max(
+      1,
+      Math.min(product?.stock_left ?? MAX_QTY, MAX_QTY, Number(params.get('qty')) || 1),
+    )
+    add(line, qty, { silent: true })
+    useCart.getState().closeDrawer()
+    navigate(lp(lang, '/checkout'))
+  }
   const isSet = Boolean(product?.is_full_set)
   /** “Done”: the designed set goes to the cart, in place of the same set without a design,
    * and the visitor continues straight to checkout. */
@@ -113,26 +137,40 @@ export default function PersonalizationPage() {
     base_finish: finish?.slug ?? '',
     engraving: 'gold',
     nameplate_product: plateSlug ?? '',
-    nameplate_image: plateImage?.original ?? plateSource ?? '',
+    nameplate_image:
+      plateImage?.original ?? plateSource ?? (!hasProductContext ? homePlateSource : ''),
   }
-  async function requestDesign() {
+  async function requestDesign(bespoke = false) {
     setBusy(true)
     try {
       const preview =
         mode === 'name' && name.trim() && (!hasProductContext || plateSource)
-          ? await nameplateSnapshot(name.trim(), title.trim(), style, plateSource)
+          ? await nameplateSnapshot(name.trim(), title.trim(), style, plateSource, homePlateSource)
           : null
       openQuote({
         requestKind: 'personalization',
-        requestDetails: { ...details, mode, notes },
+        requestDetails: {
+          ...details,
+          mode: bespoke && mode === 'name' && !name.trim() ? 'logo' : mode,
+          notes,
+        },
         files: preview && files.length < 3 ? [...files, preview] : files,
         product: product ? { slug: product.slug, name: product.name } : undefined,
+        finish: finish ? { slug: finish.slug, name: finish.name } : undefined,
+        quantity: Math.max(1, Math.min(MAX_QTY, Math.floor(Number(params.get('qty')) || 1))),
         collection:
           !product && collection ? { slug: collection.slug, name: collection.name } : undefined,
       })
     } finally {
       setBusy(false)
     }
+  }
+  if (
+    productSlug &&
+    product &&
+    (!product.is_personalizable || (!product.is_full_set && product.product_type !== 'nameplates'))
+  ) {
+    return <Navigate to={lp(lang, `/products/${product.slug}`)} replace />
   }
   return (
     <div className="signature-page container-k">
@@ -302,23 +340,35 @@ export default function PersonalizationPage() {
               ? tr('تم، إتمام الشراء', 'Done, continue to checkout')
               : tr('اطلب عرض سعر للتخصيص', 'Request personalization quote')}
           </button>
+          {line && (
+            <button type="button" className="k-btn k-btn-outline" onClick={buyWithoutEngraving}>
+              {tr('شراء بدون تخصيص الاسم', 'Buy without name engraving')}
+            </button>
+          )}
         </form>
         <section className="signature-preview" aria-labelledby="signature-preview-title">
           <h2 id="signature-preview-title">{tr('معاينة التخصيص', 'Personalization preview')}</h2>
           <div className="signature-preview-stage">
-            {(!hasProductContext || plateSource) ? <NameplatePhoto
-              key={plateSource ?? 'sample'}
-              src={plateSource}
-              productPhoto={Boolean(plateSource)}
-              alt={plate?.name ?? componentPlate?.name ?? ''}
-              name={name.trim() || tr('اسمكم الكريم', 'Your name')}
-              title={title.trim()}
-              style={style}
-            /> : <p className="signature-plate-status" role="status">
-              {selected.isLoading || plateQuery.isLoading
-                ? tr('جاري تحميل لوحة الاسم الخاصة بالطقم...', 'Loading this set’s nameplate...')
-                : tr('صورة لوحة الاسم غير متاحة حاليًا.', 'This nameplate photo is currently unavailable.')}
-            </p>}
+            {!hasProductContext || plateSource ? (
+              <NameplatePhoto
+                key={plateSource ?? 'sample'}
+                src={hasProductContext ? plateSource : homePlateSource}
+                productPhoto={Boolean(plateSource)}
+                alt={plate?.name ?? componentPlate?.name ?? ''}
+                name={name.trim() || tr('اسمكم الكريم', 'Your name')}
+                title={title.trim()}
+                style={style}
+              />
+            ) : (
+              <p className="signature-plate-status" role="status">
+                {selected.isLoading || plateQuery.isLoading
+                  ? tr('جاري تحميل لوحة الاسم الخاصة بالطقم...', 'Loading this set’s nameplate...')
+                  : tr(
+                      'صورة لوحة الاسم غير متاحة حاليًا.',
+                      'This nameplate photo is currently unavailable.',
+                    )}
+              </p>
+            )}
           </div>
           <p className="signature-preview-note">{tr('معاينة مبدئية', 'Indicative preview')}</p>
         </section>
@@ -353,7 +403,7 @@ export default function PersonalizationPage() {
           type="button"
           className="k-btn k-btn-primary signature-custom-submit"
           disabled={busy || Boolean(productSlug && !selected.data)}
-          onClick={() => void requestDesign()}
+          onClick={() => void requestDesign(true)}
         >
           {tr('طلب عرض سعر للتصميم الخاص', 'Request a quote for the bespoke design')}
         </button>

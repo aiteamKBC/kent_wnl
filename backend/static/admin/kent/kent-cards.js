@@ -9,6 +9,7 @@
   var LABELLED = {
     piece: ["collection_display", "product_type", "code"],
     collection: ["slug", "piece_count_display", "products_count", "is_featured", "is_active"],
+    crystalproduct: ["color", "price", "stock_display", "photo_count"],
     page: ["slug", "updated_at"],
     truststat: ["label", "value"],
   };
@@ -36,7 +37,7 @@
     var key = "kentView:" + model;
     var labelled = LABELLED[model] || [];
 
-    if (model === "piece" || model === "deskset") {
+    if (model === "piece" || model === "deskset" || model === "collection") {
       var pageMeta = document.querySelector('meta[name="kent-list-page"]');
       var sizeMeta = document.querySelector('meta[name="kent-list-size"]');
       var pageNumber = pageMeta ? Number(pageMeta.content) : 1;
@@ -44,7 +45,7 @@
       var offset = new URLSearchParams(location.search).has("all") ? 0 : Math.max(0, pageNumber - 1) * pageSize;
       window.kentAdminRowOffset = offset;
       [].forEach.call(table.querySelectorAll("tbody tr.data-row"), function (tr, i) {
-        var name = tr.querySelector(".field-name_display .kent-name");
+        var name = tr.querySelector(model === "collection" ? ".field-name a" : ".field-name_display .kent-name");
         if (!name) return;
         var badge = document.createElement("span");
         badge.className = "kent-row-number";
@@ -52,6 +53,16 @@
         badge.textContent = String(offset + i + 1).padStart(2, "0");
         name.insertBefore(badge, name.firstChild);
       });
+      if (model === "collection") {
+        // Unfold moves existing rows when ordering; number their visible sequence.
+        new MutationObserver(function () {
+          [].forEach.call(table.querySelectorAll("tbody tr.data-row"), function (tr, i) {
+            var badge = tr.querySelector(".kent-row-number");
+            var number = String(offset + i + 1).padStart(2, "0");
+            if (badge && badge.textContent !== number) badge.textContent = number;
+          });
+        }).observe(table, { childList: true, subtree: true });
+      }
     }
 
     var heads = [].map.call(table.querySelectorAll("thead th"), headText);
@@ -63,19 +74,6 @@
         var f = (td.className.match(/\bfield-([a-z0-9_]+)/) || [])[1];
         if (f && labelled.indexOf(f) !== -1) td.classList.add("kent-labelled");
       });
-      // Collections have no edit-button column: synthesize one from the row's change link.
-      if (model === "collection" && !tr.querySelector(".kent-card-edit")) {
-        var link = tr.querySelector(".field-name a, .field-cover a");
-        if (link) {
-          var a = document.createElement("a");
-          a.className = "kent-card-edit";
-          a.href = link.getAttribute("href");
-          a.innerHTML =
-            '<span class="material-symbols-outlined" aria-hidden="true">edit</span>' +
-            (ar ? "تعديل المجموعة" : "Edit collection");
-          tr.appendChild(a);
-        }
-      }
     });
 
     // Build the toggle control.
@@ -118,7 +116,7 @@
     }
 
     // Pages and trust stats read best as cards, so they open that way by default.
-    var DEFAULTS = { page: "cards", truststat: "cards" };
+    var DEFAULTS = { page: "cards", truststat: "cards", collection: "cards", finish: "cards" };
     var saved = DEFAULTS[model] || "table";
     try {
       var stored = localStorage.getItem(key);

@@ -1,0 +1,534 @@
+[
+  {
+    "key": "products/brown-walnut-set/reviewed-271453",
+    "asset": "brown-walnut-set.svg",
+    "source": "frontend/src/assets/product-cutouts/brown-walnut-set-studio-v1.webp",
+    "source_sha256": "a9856289709ceaee62e547fe4c2a2422125001035fd781851b9a95a29a7baeb6",
+    "bounds": [
+      28,
+      31,
+      656,
+      334
+    ],
+    "visible_bounds": [
+      27,
+      30,
+      657,
+      335
+    ],
+    "scale": 1.3367134637273865,
+    "x": 42.843995405233784,
+    "y": 163.53770311505292,
+    "canvas": [
+      1000,
+      700
+    ],
+    "baseline": 610,
+    "area": 340000.0,
+    "shadow": "frontend/src/assets/product-contact-shadows/brown-walnut-set-studio-v1.webp"
+  },
+  {
+    "key": "products/cardian-bino-set/reviewed-350253",
+    "asset": "cardian-bino-set.svg",
+    "source": "frontend/src/assets/set-cutouts/cardian-bino-set.webp",
+    "source_sha256": "b2b9abce2a5d9b0415d7f685167efe71e321dfe60301d7b60f631d74e90332df",
+    "bounds": [
+      57,
+      31,
+      582,
+      475
+    ],
+    "visible_bounds": [
+      57,
+      31,
+      582,
+      475
+    ],
+    "scale": 1.2077257381547595,
+    "x": 114.13162665955434,
+    "y": 36.33027437648923,
+    "canvas": [
+      1000,
+      700
+    ],
+    "baseline": 610,
+    "area": 340000.0,
+    "shadow": "frontend/src/assets/set-shadows/cardian-bino-set.webp"
+  },
+  {
+    "key": "products/doba-set/reviewed-251801",
+    "asset": "doba-set.svg",
+    "source": "frontend/src/assets/set-cutouts/doba-set.webp",
+    "source_sha256": "4ce88f50463902c5232d380fa53c1d5083db874edcca4a3edb5d4471021aad52",
+    "bounds": [
+      86,
+      69,
+      553,
+      458
+    ],
+    "visible_bounds": [
+      86,
+      69,
+      553,
+      458
+    ],
+    "scale": 1.3680633787906389,
+    "x": 62.90375047639088,
+    "y": -16.573027486112665,
+    "canvas": [
+      1000,
+      700
+    ],
+    "baseline": 610,
+    "area": 340000.0,
+    "shadow": "frontend/src/assets/set-shadows/doba-set.webp"
+  },
+  {
+    "key": "products/green-set/reviewed-299631",
+    "asset": "green-set.svg",
+    "source": "frontend/src/assets/set-cutouts/green-set.webp",
+    "source_sha256": "fde1cf24b32256cbfd30c057ebcb4f8e77cdbcba3c98ff58fb923d9bcd0bb00c",
+    "bounds": [
+      82,
+      72,
+      563,
+      463
+    ],
+    "visible_bounds": [
+      82,
+      72,
+      563,
+      463
+    ],
+    "scale": 1.3445549058273585,
+    "x": 66.38104287067688,
+    "y": -12.528921398066927,
+    "canvas": [
+      1000,
+      700
+    ],
+    "baseline": 610,
+    "area": 340000.00000000006,
+    "shadow": "frontend/src/assets/set-shadows/green-set.webp"
+  },
+  {
+    "key": "products/kardian-dimentio-set/reviewed-1416829",
+    "asset": "kardian-dimentio-set.svg",
+    "source": "frontend/src/assets/product-cutouts/kardian-dimentio-set-studio-v1.webp",
+    "source_sha256": "22467b1d167b5517134b58272c261dfbc63018d4c8f4155923bd22bd0cd7f027",
+    "bounds": [
+      64,
+      346,
+      2857,
+      2665
+    ],
+    "visible_bounds": [
+      64,
+      346,
+      2857,
+      2665
+    ],
+    "scale": 0.22911504920691686,
+    "x": 165.37747063329795,
+    "y": -0.5916061364334837,
+    "canvas": [
+      1000,
+      700
+    ],
+    "baseline": 610,
+    "area": 340000.00000000006,
+    "shadow": "frontend/src/assets/product-contact-shadows/kardian-dimentio-set-studio-v1.webp"
+  },
+  {
+    "key": "products/leyenda-black-set/reviewed-214587",
+    "asset": "leyenda-black-set.svg",
+    "source": "frontend/src/assets/set-cutouts/leyenda-black-set.webp",
+    "source_sha256": "0fffa6d48738c0d34819e1024e440255d92eaf85806e9ec39daa88145af1889a",
+    "bounds": [
+      125,
+      93,
+      557,
+      436
+    ],
+    "visible_bounds": [
+      125,
+      93,
+      557,
+      436
+    ],
+    "scale": 1.5147833578103613,
+    "x": -16.541125013333158,
+    "y": -50.445544005317515,
+    "canvas": [
+      1000,
+      700
+    ],
+    "baseline": 610,
+    "area": 340000.0,
+    "shadow": "frontend/src/assets/set-shadows/leyenda-black-set.webp"
+  },
+  {
+    "key": "products/leyenda-brown-set/reviewed-243058",
+    "asset": "leyenda-brown-set.svg",
+    "source": "frontend/src/assets/set-cutouts/leyenda-brown-set.webp",
+    "source_sha256": "5affbc231f2e1f203091d2a3062c7eb700152b9f50a2227479434ae439d7b0e0",
+    "bounds": [
+      78,
+      126,
+      562,
+      418
+    ],
+    "visible_bounds": [
+      78,
+      126,
+      562,
+      418
+    ],
+    "scale": 1.551048406859421,
+    "x": 3.6645098049853004,
+    "y": -38.33823406723798,
+    "canvas": [
+      1000,
+      700
+    ],
+    "baseline": 610,
+    "area": 340000.0,
+    "shadow": "frontend/src/assets/set-shadows/leyenda-brown-set.webp"
+  },
+  {
+    "key": "products/leyenda-set/reviewed-309505",
+    "asset": "leyenda-set.svg",
+    "source": "frontend/src/assets/set-cutouts/leyenda-set.webp",
+    "source_sha256": "8097d153eb7e403acf4c60dad78ca84a71ab03e2065ade4f940f4252af2658ff",
+    "bounds": [
+      104,
+      75,
+      559,
+      449
+    ],
+    "visible_bounds": [
+      104,
+      75,
+      559,
+      449
+    ],
+    "scale": 1.413506985480439,
+    "x": 31.422434313234476,
+    "y": -24.66463648071715,
+    "canvas": [
+      1000,
+      700
+    ],
+    "baseline": 610,
+    "area": 340000.0,
+    "shadow": "frontend/src/assets/set-shadows/leyenda-set.webp"
+  },
+  {
+    "key": "products/lilac-brown-set/reviewed-257781",
+    "asset": "lilac-brown-set.svg",
+    "source": "frontend/src/assets/set-cutouts/lilac-brown-set.webp",
+    "source_sha256": "77e407bf9ab1bc98cb4cdf10979358c8c63657f51fcd554bce6a068517a4fc19",
+    "bounds": [
+      95,
+      104,
+      550,
+      416
+    ],
+    "visible_bounds": [
+      95,
+      104,
+      550,
+      416
+    ],
+    "scale": 1.5475919541595318,
+    "x": 0.9015947835509905,
+    "y": -33.798252930365265,
+    "canvas": [
+      1000,
+      700
+    ],
+    "baseline": 610,
+    "area": 340000.00000000006,
+    "shadow": "frontend/src/assets/set-shadows/lilac-brown-set.webp"
+  },
+  {
+    "key": "products/lilac-set/reviewed-120655",
+    "asset": "lilac-set.svg",
+    "source": "frontend/src/assets/set-cutouts/lilac-set.webp",
+    "source_sha256": "05fab5389671daef940a1d624a590402cc2e6c6d4f2650e1e614b2790baa1f26",
+    "bounds": [
+      119,
+      113,
+      538,
+      435
+    ],
+    "visible_bounds": [
+      119,
+      113,
+      538,
+      435
+    ],
+    "scale": 1.5874662878558363,
+    "x": -21.48267556064218,
+    "y": -80.54783521728882,
+    "canvas": [
+      1000,
+      700
+    ],
+    "baseline": 610,
+    "area": 340000.00000000006,
+    "shadow": "frontend/src/assets/set-shadows/lilac-set.webp"
+  },
+  {
+    "key": "products/linora-set/reviewed-391906",
+    "asset": "linora-set.svg",
+    "source": "frontend/src/assets/product-cutouts/linora-set-studio-v1.webp",
+    "source_sha256": "45bbe7c78591a5f907f44c23f99693ab711d879fe620e3f9e51f7ae7fcb50692",
+    "bounds": [
+      67,
+      231,
+      725,
+      556
+    ],
+    "visible_bounds": [
+      48,
+      229,
+      743,
+      574
+    ],
+    "scale": 1.2609121548465967,
+    "x": 0.6787866807476917,
+    "y": -91.06715809470779,
+    "canvas": [
+      1000,
+      700
+    ],
+    "baseline": 610,
+    "area": 340000.0,
+    "shadow": null
+  },
+  {
+    "key": "products/quadrad-set/reviewed-285465",
+    "asset": "quadrad-set.svg",
+    "source": "frontend/src/assets/set-cutouts/quadrad-set.webp",
+    "source_sha256": "104212927830a1d26d3b989e63f47fe64c574c561bf1d33db4afae87019be72d",
+    "bounds": [
+      102,
+      83,
+      558,
+      441
+    ],
+    "visible_bounds": [
+      102,
+      83,
+      558,
+      441
+    ],
+    "scale": 1.4431634586565205,
+    "x": 23.75605864334824,
+    "y": -26.43508526752555,
+    "canvas": [
+      1000,
+      700
+    ],
+    "baseline": 610,
+    "area": 340000.0,
+    "shadow": "frontend/src/assets/set-shadows/quadrad-set.webp"
+  },
+  {
+    "key": "products/refinado-set/reviewed-175247",
+    "asset": "refinado-set.svg",
+    "source": "frontend/src/assets/set-cutouts/refinado-set.webp",
+    "source_sha256": "0e9952da5979a44836e36f58e12b813e1c5c3dfc201fa411044167c397d62a20",
+    "bounds": [
+      70,
+      96,
+      582,
+      418
+    ],
+    "visible_bounds": [
+      70,
+      96,
+      582,
+      418
+    ],
+    "scale": 1.4360730833147448,
+    "x": 31.84017483939317,
+    "y": 9.721451174436652,
+    "canvas": [
+      1000,
+      700
+    ],
+    "baseline": 610,
+    "area": 340000.0,
+    "shadow": "frontend/src/assets/set-shadows/refinado-set.webp"
+  },
+  {
+    "key": "products/silver-set/reviewed-241405",
+    "asset": "silver-set.svg",
+    "source": "frontend/src/assets/set-cutouts/silver-set.webp",
+    "source_sha256": "dced71f5700dedcc90e4df8d7c2bab9aedf7953d21d32eaeed3f6347395d6074",
+    "bounds": [
+      66,
+      112,
+      590,
+      365
+    ],
+    "visible_bounds": [
+      66,
+      112,
+      590,
+      365
+    ],
+    "scale": 1.6014506292462733,
+    "x": -25.275806392777667,
+    "y": 25.470520325110215,
+    "canvas": [
+      1000,
+      700
+    ],
+    "baseline": 610,
+    "area": 340000.0,
+    "shadow": "frontend/src/assets/set-shadows/silver-set.webp"
+  },
+  {
+    "key": "products/silver-v2-set/reviewed-282133",
+    "asset": "silver-v2-set.svg",
+    "source": "frontend/src/assets/set-cutouts/silver-v2-set.webp",
+    "source_sha256": "7452924c4b29cf6415796a4a8393f0493ec437a150edf10d04aa79ed515c3255",
+    "bounds": [
+      86,
+      48,
+      577,
+      462
+    ],
+    "visible_bounds": [
+      86,
+      48,
+      577,
+      462
+    ],
+    "scale": 1.2932978092126903,
+    "x": 71.27177624599318,
+    "y": 12.496412143737075,
+    "canvas": [
+      1000,
+      700
+    ],
+    "baseline": 610,
+    "area": 340000.00000000006,
+    "shadow": "frontend/src/assets/set-shadows/silver-v2-set.webp"
+  },
+  {
+    "key": "products/trust-black-set/reviewed-348894",
+    "asset": "trust-black-set.svg",
+    "source": "frontend/src/assets/set-cutouts/trust-black-set.webp",
+    "source_sha256": "0b48c78c4881fddc4e1893095d247d8343ee3790b9a56b1e408490e20ac62cff",
+    "bounds": [
+      68,
+      225,
+      741,
+      563
+    ],
+    "visible_bounds": [
+      68,
+      225,
+      741,
+      563
+    ],
+    "scale": 1.2225695541177775,
+    "x": 5.470615359359044,
+    "y": -78.30665896830874,
+    "canvas": [
+      1000,
+      700
+    ],
+    "baseline": 610,
+    "area": 340000.00000000006,
+    "shadow": "frontend/src/assets/set-shadows/trust-black-set.webp"
+  },
+  {
+    "key": "products/trust-brown-set/reviewed-220909",
+    "asset": "trust-brown-set.svg",
+    "source": "frontend/src/assets/set-cutouts/trust-brown-set.webp",
+    "source_sha256": "2afdaa4dfbdea9d670841af0e36170711f630ee8e334f94355fb0f1e2be9b022",
+    "bounds": [
+      61,
+      136,
+      598,
+      407
+    ],
+    "visible_bounds": [
+      61,
+      136,
+      598,
+      407
+    ],
+    "scale": 1.528507838555019,
+    "x": -3.6433328038787636,
+    "y": -12.102690291892714,
+    "canvas": [
+      1000,
+      700
+    ],
+    "baseline": 610,
+    "area": 340000.0,
+    "shadow": "frontend/src/assets/set-shadows/trust-brown-set.webp"
+  },
+  {
+    "key": "products/trust-set/reviewed-460852",
+    "asset": "trust-set.svg",
+    "source": "frontend/src/assets/product-cutouts/trust-set-studio-v1.webp",
+    "source_sha256": "6e803bfc3c12663ab7bb52933478a3d56fbee1e0762277f3aac3fa26c05cfc76",
+    "bounds": [
+      35,
+      251,
+      771,
+      577
+    ],
+    "visible_bounds": [
+      35,
+      251,
+      771,
+      577
+    ],
+    "scale": 1.1903968015800683,
+    "x": 20.270088963232467,
+    "y": -76.85895451169938,
+    "canvas": [
+      1000,
+      700
+    ],
+    "baseline": 610,
+    "area": 340000.0,
+    "shadow": "frontend/src/assets/product-contact-shadows/trust-set-studio-v1.webp"
+  },
+  {
+    "key": "products/velora-set/reviewed-246633",
+    "asset": "velora-set.svg",
+    "source": "frontend/src/assets/set-cutouts/velora-set.webp",
+    "source_sha256": "276a0818ed4bfa5c828067ee2be7e7fd3fd4f09dc8cd8b9176634990a0d12645",
+    "bounds": [
+      60,
+      115,
+      591,
+      396
+    ],
+    "visible_bounds": [
+      60,
+      115,
+      591,
+      396
+    ],
+    "scale": 1.5095205789176482,
+    "x": 8.651051562305497,
+    "y": 12.229850748611284,
+    "canvas": [
+      1000,
+      700
+    ],
+    "baseline": 610,
+    "area": 340000.00000000006,
+    "shadow": "frontend/src/assets/set-shadows/velora-set.webp"
+  }
+]

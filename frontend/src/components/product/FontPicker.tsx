@@ -1,7 +1,13 @@
 import { Check, ChevronDown } from 'lucide-react'
 import { useEffect, useId, useRef, useState, type KeyboardEvent } from 'react'
 import { cx } from '@/lib/format'
-import { ENGRAVING_FONTS, engravingFont, fontFor, type EngravingStyle } from '@/lib/nameplate'
+import {
+  ENGRAVING_FONTS,
+  engravingFont,
+  fontFor,
+  isArabic,
+  type EngravingStyle,
+} from '@/lib/nameplate'
 import { useLang } from '@/lib/useLang'
 
 const OFFERED = ENGRAVING_FONTS.filter((f) => !('hidden' in f && f.hidden))
@@ -86,7 +92,7 @@ export function FontPicker({
   const option = (font: (typeof OFFERED)[number], latin: boolean) => {
     const style = font.id as EngravingStyle
     const selected = style === value
-    const text = latin ? font.font : sample
+    const text = latin ? font.font : isArabic(sample) ? sample : 'الاسم الكريم'
     const set = fontFor(style, text)
     return (
       <div
@@ -102,7 +108,7 @@ export function FontPicker({
           <span
             className="font-picker-sample"
             dir="ltr"
-            style={{ fontFamily: set.family, fontWeight: 500 }}
+            style={{ fontFamily: set.family, fontWeight: set.weight }}
           >
             {font.font}
           </span>

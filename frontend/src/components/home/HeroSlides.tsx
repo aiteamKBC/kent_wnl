@@ -44,7 +44,7 @@ export function HeroSlides({
   const current = slides[Math.min(active, count - 1)]
 
   const introducing = intro && !!current?.video && !hash
-  useEffect(() => { if (hash) setIntro(false) }, [hash])
+  if (hash && intro) setIntro(false)
   useEffect(() => {
     onIntroChange?.(introducing)
   }, [introducing, onIntroChange])

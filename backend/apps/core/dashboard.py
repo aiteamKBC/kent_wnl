@@ -12,7 +12,7 @@ from django.urls import reverse
 from django.utils import timezone
 from django.utils.translation import gettext_lazy as _
 
-from apps.catalog.models import MISSING, Product, ProductImage
+from apps.catalog.models import MISSING, CrystalProduct, Product, ProductImage
 from apps.core.models import HomeSection
 from apps.core.roles import is_admin_user
 from apps.leads.models import ContactMessage, LeadStatus, QuoteRequest
@@ -163,13 +163,8 @@ def _tasks(user):
     if not user.has_perm("catalog.view_product"):
         return []
     # Counted on pieces, so each number matches the list its link opens.
-    pieces = Product.objects.filter(
-        is_full_set=False,
-        used_in_sets__set__is_full_set=True,
-        used_in_sets__set__is_active=True,
-        used_in_sets__set__is_archived=False,
-        used_in_sets__set__collection__is_active=True,
-    ).distinct()
+    # Match the complete Pieces inventory, including drafts and standalone pieces.
+    pieces = Product.objects.filter(is_full_set=False)
     no_images = pieces.filter(MISSING["images"]).count()
     no_measurements = pieces.filter(MISSING["measurements"]).count()
     no_english = pieces.filter(MISSING["english"]).count()
@@ -272,34 +267,35 @@ FULFILLMENT_TONE = {
     FulfillmentStatus.NEW: "new",
     FulfillmentStatus.PROCESSING: "sent",
     FulfillmentStatus.SHIPPED: "sent",
+    FulfillmentStatus.IN_TRANSIT: "sent",
     FulfillmentStatus.DELIVERED: "done",
     FulfillmentStatus.CANCELLED: "muted",
 }
-NOT_DELIVERED = (FulfillmentStatus.NEW, FulfillmentStatus.PROCESSING, FulfillmentStatus.SHIPPED)
+NOT_DELIVERED = (FulfillmentStatus.NEW, FulfillmentStatus.PROCESSING, FulfillmentStatus.SHIPPED, FulfillmentStatus.IN_TRANSIT)
 
 # Fulfilment status → icon in the delivery list.
 FULFILLMENT_ICON = {
     FulfillmentStatus.NEW: "inventory_2",
     FulfillmentStatus.PROCESSING: "settings",
     FulfillmentStatus.SHIPPED: "local_shipping",
+    FulfillmentStatus.IN_TRANSIT: "local_shipping",
     FulfillmentStatus.DELIVERED: "task_alt",
     FulfillmentStatus.CANCELLED: "cancel",
 }
 
 
 def _delivery(user):
-    """Where every real order stands (cash on delivery, or paid online), all time: one tile
+    """Where every order stands, including orders awaiting payment, all time: one tile
     per fulfilment status, each opening the filtered order list."""
     if not user.has_perm("orders.view_order"):
         return None
-    orders = Order.objects.filter(
-        Q(payment_method=PaymentMethod.COD) | Q(payment_status=PaymentStatus.PAID)
-    )
+    orders = Order.objects.all()
     counts = dict(orders.values_list("fulfillment_status").annotate(n=Count("id")).order_by())
     return {
         "rows": [
             {
                 "label": status.label,
+                "status": status.value,
                 "value": counts.get(status, 0),
                 "tone": FULFILLMENT_TONE[status],
                 "icon": FULFILLMENT_ICON[status],
@@ -309,6 +305,9 @@ def _delivery(user):
         ],
         "not_delivered": sum(counts.get(s, 0) for s in NOT_DELIVERED),
         "delivered": counts.get(FulfillmentStatus.DELIVERED, 0),
+        "total": sum(counts.values()),
+        "all_url": _url("admin:orders_order_changelist", "stage=all"),
+        "archive_url": _url("admin:orders_order_changelist", "stage=archive"),
     }
 
 
@@ -493,7 +492,12 @@ def dashboard_callback(request, context):
             )
         if len(updates) == 2:
             break
-    quick = [item for item in context["kent_shortcuts"] if item["icon"] != "layers"]
+    quick = [item for item in context["kent_shortcuts"] if item["icon"] != "diamond"]
+    if user.has_perm("catalog.add_crystalproduct"):
+        quick.insert(0, {
+            "title": _("Add crystal"), "icon": "diamond",
+            "url": reverse("admin:catalog_crystalproduct_add"),
+        })
     if user.has_perm("catalog.view_finish"):
         quick.append(
             {
@@ -503,7 +507,7 @@ def dashboard_callback(request, context):
             }
         )
     context.update(
-        kent_overview_stats=stats,
+        kent_overview_stats=sorted(stats, key=lambda item: {"payments": 0, "shopping_bag": 1, "chat_bubble": 2, "inventory_2": 3}.get(item["icon"], 4)),
         kent_attention=attention,
         kent_updates=updates,
         kent_quick_actions=quick,
@@ -516,4 +520,15 @@ def dashboard_callback(request, context):
             "pieces": Product.objects.filter(is_full_set=False).count(),
         }
     context["kent_stock_products"] = _stock_products(user)
+    catalog = []
+    for permission, label, icon, model, filters, url_name in [
+        ("catalog.view_crystalproduct", _("Crystal"), "diamond", CrystalProduct, {}, "catalog_crystalproduct"),
+        ("catalog.view_piece", _("Pieces"), "deployed_code", Product, {"is_full_set": False}, "catalog_piece"),
+        ("catalog.view_deskset", _("Sets"), "layers", Product, {"is_full_set": True}, "catalog_deskset"),
+    ]:
+        if user.has_perm(permission):
+            catalog.append({"label": label, "icon": icon, "value": model.objects.filter(**filters).count(), "url": reverse(f"admin:{url_name}_changelist")})
+    if user.has_perm("core.view_catalogue"):
+        catalog.append({"label": _("Catalogue"), "icon": "menu_book", "value": _("Manage"), "url": reverse("admin:core_catalogue_changelist")})
+    context["kent_catalog_overview"] = catalog
     return context

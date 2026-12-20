@@ -1,4 +1,4 @@
-import { ClipboardList, Menu, Search, ShoppingBag, X } from 'lucide-react'
+import { Menu, PackageCheck, Search, ShoppingBag, X } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link, useLocation } from 'react-router-dom'
@@ -183,10 +183,11 @@ export function Header({ home = false }: { home?: boolean }) {
           <Link
             to={lp(lang, '/orders')}
             className="site-icon-button site-orders-icon"
-            aria-label={tr('طلباتي', 'My orders')}
-            title={tr('طلباتي', 'My orders')}
+            title={tr('طلباتي — متابعة الطلبات', 'My orders — track orders')}
+            aria-label={tr('طلباتي — متابعة الطلبات', 'My orders — track orders')}
+            aria-current={current === '/orders' ? 'page' : undefined}
           >
-            <ClipboardList size={22} strokeWidth={1.4} aria-hidden="true" />
+            <PackageCheck size={22} strokeWidth={1.4} />
           </Link>
           <Link
             to={lp(lang, '/cart')}
@@ -202,7 +203,7 @@ export function Header({ home = false }: { home?: boolean }) {
           </Link>
           <Link
             to={lp(lang, '/products')}
-            className="site-icon-button"
+            className="site-icon-button site-search-icon"
             aria-label={t('nav.search')}
           >
             <Search size={23} strokeWidth={1.4} />
@@ -236,17 +237,20 @@ export function Header({ home = false }: { home?: boolean }) {
           <nav aria-label={t('nav.main')}>
             <ul>
               {navigation()}
-              {/* On the narrowest phones the orders icon leaves the bar for this link. */}
-              <li className="site-nav-item site-menu-orders">
-                <Link
-                  to={lp(lang, '/orders')}
-                  className="site-nav-link"
-                  onClick={() => setMenu(false)}
-                >
-                  {tr('طلباتي', 'My orders')}
-                </Link>
-              </li>
+              <li className="site-menu-orders"><Link className="site-nav-link" to={lp(lang, '/orders')} onClick={() => setMenu(false)}><PackageCheck size={20} aria-hidden="true" /> {tr('طلباتي', 'My orders')}</Link></li>
             </ul>
+            <div className="site-mobile-tools">
+              <Link
+                to={lp(lang, '/products')}
+                className="site-nav-link"
+                onClick={() => setMenu(false)}
+              >
+                <Search size={22} strokeWidth={1.4} aria-hidden="true" />
+                {t('nav.search')}
+              </Link>
+              <ThemeToggle />
+              <ViewSwitch />
+            </div>
             <ReadingToggle />
             <button type="button" className="site-quote-btn" onClick={requestQuote}>
               {t('cta.requestQuote')}

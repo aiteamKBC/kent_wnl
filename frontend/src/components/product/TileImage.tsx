@@ -1,13 +1,15 @@
 import type { ImagePayload } from '@/lib/types'
 import { cx } from '@/lib/format'
 import { highPriority } from '@/lib/priority'
+import { isAccessoryStudioImage, isSetStudioImage, studioImage } from '@/lib/studioImages'
+import { stageAttributes } from '@/lib/productPresentation'
 
 /**
  * A product render on a soft tile (spec §6.5): the white background multiplies
  * into --tile, so it sits cleanly in both themes.
  */
 export function TileImage({
-  image,
+  image: original,
   sizes,
   alt,
   priority = false,
@@ -21,8 +23,19 @@ export function TileImage({
   className?: string
   imgClassName?: string
 }) {
+  const source = original?.renditions.card ?? original?.src
+  const stage = isSetStudioImage(source)
+    ? 'set'
+    : isAccessoryStudioImage(source)
+      ? 'accessory'
+      : undefined
+  const image = stage ? studioImage(original) : original
   return (
-    <span className={cx('tile', className)}>
+    <span
+      data-stage-static={stage ? 'true' : undefined}
+      {...(stage ? stageAttributes(stage, original) : {})}
+      className={cx('tile', className)}
+    >
       {image && (
         <img
           src={image.renditions.card ?? image.src}

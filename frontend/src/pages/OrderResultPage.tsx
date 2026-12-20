@@ -1,3 +1,5 @@
+import { backdropAttributes } from '@/lib/productPresentation'
+import { studioImageUrl } from '@/lib/studioImages'
 import { assetUrl } from '@/lib/assets'
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import {
@@ -8,7 +10,6 @@ import {
   Calculator,
   Check,
   Clock3,
-  ClipboardList,
   CreditCard,
   Headset,
   MapPin,
@@ -20,7 +21,10 @@ import {
 } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
+import { Helmet } from 'react-helmet-async'
 import { CancelPolicy } from '@/components/order/CancelPolicy'
+import { OrderReview } from '@/components/order/OrderReview'
+import { ORDER_STEPS, type Fulfillment } from '@/lib/orderTracking'
 import { ButtonLink } from '@/components/ui/Button'
 import { Modal } from '@/components/ui/Modal'
 import { apiGet, apiPost, ApiError, errorDetail } from '@/lib/api'
@@ -33,9 +37,8 @@ import { useMyOrders } from '@/stores/orders'
 import { useDemoLabels } from '@/stores/preview'
 import { useTheme } from '@/stores/theme'
 
-type Fulfillment = 'NEW' | 'PROCESSING' | 'SHIPPED' | 'DELIVERED' | 'CANCELLED'
-
-type OrderStatus = {
+export type OrderStatus = {
+  has_review?: boolean
   payment_review_required?: boolean
   payment_retry_allowed?: boolean
   reference: string
@@ -77,7 +80,7 @@ type OrderStatus = {
   }
 }
 
-const STEPS: Exclude<Fulfillment, 'CANCELLED'>[] = ['NEW', 'PROCESSING', 'SHIPPED', 'DELIVERED']
+const STEPS = ORDER_STEPS
 
 /**
  * Order result (spec §9.9) from the approved design (23). Reads the status from the API; for
@@ -109,7 +112,7 @@ export default function OrderResultPage() {
       const young = q.state.dataUpdateCount < 15
       return d?.payment_method === 'PAYMOB' && d.payment_status === 'PENDING' && young
         ? 4000
-        : false
+        : d && !['DELIVERED', 'CANCELLED'].includes(d.fulfillment_status) ? 30000 : false
     },
   })
   const retry = useMutation({
@@ -168,13 +171,15 @@ export default function OrderResultPage() {
     NEW: tr('جديد', 'New'),
     PROCESSING: tr('قيد التجهيز', 'Processing'),
     SHIPPED: tr('تم الشحن', 'Shipped'),
+    IN_TRANSIT: tr('في الطريق إليك', 'Out for delivery'),
     DELIVERED: tr('تم التسليم', 'Delivered'),
     CANCELLED: tr('ملغي', 'Cancelled'),
   }
   const stepLabel: Record<(typeof STEPS)[number], string> = {
     NEW: tr('تم استلام الطلب', 'Order received'),
     PROCESSING: tr('قيد التجهيز', 'Being prepared'),
-    SHIPPED: tr('تم الشحن', 'Shipped'),
+    SHIPPED: tr('استلمته شركة الشحن', 'With the courier'),
+    IN_TRANSIT: tr('في الطريق إليك', 'Out for delivery'),
     DELIVERED: tr('تم التسليم', 'Delivered'),
   }
   const current = order && !cancelled ? STEPS.indexOf(order.fulfillment_status as never) : -1
@@ -187,6 +192,7 @@ export default function OrderResultPage() {
 
   return (
     <div className="order-v2">
+      <Helmet><meta name="robots" content="noindex, nofollow" /></Helmet>
       <div className="order-v2-banner" aria-hidden="true">
         <img
           src={hero?.renditions.large ?? hero?.src ?? assetUrl(`/images/ref/hero-${theme}.webp`)}
@@ -209,19 +215,27 @@ export default function OrderResultPage() {
               {tr('متابعة التسوق', 'Continue shopping')}
             </ButtonLink>
           </section>
+        ) : status.isError && !order ? (
+          <section className="order-v2-empty" role="alert">
+            <h1>{tr('تعذّر تحديث الطلب', 'Unable to update your order')}</h1>
+            <p>{tr('حاول مرة أخرى لعرض أحدث حالة لطلبك.', 'Please retry to see your latest order status.')}</p>
+            <button className="k-btn" onClick={() => void status.refetch()} disabled={status.isFetching}>{tr('إعادة المحاولة', 'Retry')}</button>
+          </section>
         ) : !order ? (
           <div className="min-h-[50vh]" aria-busy="true" />
         ) : (
           <div className="order-v2-grid">
             <div className="order-v2-main">
+              <Link className="k-btn k-btn-outline" to={lp(lang, '/orders')}>{tr('كل طلباتي', 'All my orders')}</Link>
+              {order.fulfillment_status === 'DELIVERED' && <OrderReview key={order.reference} reference={order.reference} token={token} name={order.delivery?.name} reviewed={order.has_review} />}
               <header className="order-v2-head">
-                <Link className="page-back-button order-result-back" to={lp(lang, '/orders')}>
+                <Link className="page-back-button order-result-back" to={lp(lang, '/sets')}>
                   {lang === 'ar' ? (
                     <ArrowRight size={18} aria-hidden="true" />
                   ) : (
                     <ArrowLeft size={18} aria-hidden="true" />
                   )}
-                  {tr('رجوع لطلباتي', 'Back to my orders')}
+                  {tr('متابعة التسوق', 'Continue shopping')}
                 </Link>
                 <div className="order-v2-title">
                   <span aria-hidden="true" />
@@ -381,8 +395,8 @@ export default function OrderResultPage() {
                         <tr key={`${item.product_slug}-${i}`}>
                           <th scope="row">
                             <Link to={lp(lang, `/products/${item.product_slug}`)}>
-                              <span className="order-v2-thumb">
-                                {item.image && <img src={item.image} alt="" loading="lazy" />}
+                              <span className="order-v2-thumb" {...backdropAttributes(item.image)}>
+                                {item.image && <img src={studioImageUrl(item.image)} alt="" loading="lazy" />}
                               </span>
                               <span>
                                 {item.name}
@@ -445,10 +459,6 @@ export default function OrderResultPage() {
                       : tr('متابعة الطلب', 'Track order')}
                   </button>
                 )}
-                <Link className="k-btn k-btn-outline" to={lp(lang, '/orders')}>
-                  <ClipboardList size={19} strokeWidth={1.5} aria-hidden="true" />
-                  {tr('طلباتي', 'My orders')}
-                </Link>
               </div>
               {canCancel && (
                 <p className="order-cancel-row">

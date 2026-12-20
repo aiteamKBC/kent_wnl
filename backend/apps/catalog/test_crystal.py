@@ -1,11 +1,17 @@
 from django.contrib import admin
 from django.contrib.auth import get_user_model
 from django.core.exceptions import ValidationError
-from django.test import RequestFactory, TestCase
+from django.test import RequestFactory, TestCase, override_settings
 
 from .models import CrystalImage, CrystalProduct, Product
 
 
+@override_settings(
+    STORAGES={
+        "default": {"BACKEND": "django.core.files.storage.InMemoryStorage"},
+        "staticfiles": {"BACKEND": "django.contrib.staticfiles.storage.StaticFilesStorage"},
+    }
+)
 class CrystalAdminTests(TestCase):
     def setUp(self):
         self.piece = CrystalProduct.objects.create(name_ar="ساعة", slug="clock", color="gold", cover="crystal/cover.jpg", is_featured=True)
@@ -55,6 +61,10 @@ class CrystalAdminTests(TestCase):
             "name_ar": self.piece.name_ar, "name_en": "Clock", "slug": self.piece.slug,
             "description_ar": "وصف من الأدمن", "description_en": "Admin description",
             "color": "gold", "price": "1750.00", "is_active": "on", "order": "0",
+            "show_price": "on", "track_stock": "on", "stock_quantity": "0",
+            "dimensions_ar": "٢٠ × ١٠ سم", "dimensions_en": "20 x 10 cm",
+            "materials_ar": "كريستال", "materials_en": "Crystal",
+            "care_ar": "قطعة قماش ناعمة", "care_en": "Soft cloth",
             "images-TOTAL_FORMS": "2", "images-INITIAL_FORMS": "2",
             "images-MIN_NUM_FORMS": "0", "images-MAX_NUM_FORMS": "1000", "_save": "Save",
         }
@@ -67,3 +77,8 @@ class CrystalAdminTests(TestCase):
         self.assertEqual(data["description"]["en"], "Admin description")
         self.assertFalse(data["featured"])
         self.assertEqual(data["images"], [])
+        self.assertFalse(data["in_stock"])
+        self.assertEqual(data["stock_left"], 0)
+        self.assertEqual(data["dimensions"]["en"], "20 x 10 cm")
+        self.assertEqual(data["materials"]["en"], "Crystal")
+        self.assertEqual(data["care"]["en"], "Soft cloth")

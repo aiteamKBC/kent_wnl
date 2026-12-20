@@ -1,3 +1,5 @@
+import { stageAttributes } from '@/lib/productPresentation'
+import { studioImage } from '@/lib/studioImages'
 import { ArrowLeft, ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { formatPrice } from '@/lib/format'
@@ -12,13 +14,14 @@ export function SetRowCard({ product }: { product: ProductTile }) {
   const tr = (ar: string, en: string) => (lang === 'ar' ? ar : en)
   const Arrow = lang === 'ar' ? ArrowLeft : ArrowRight
   const to = lp(lang, `/products/${product.slug}`)
-  const image = product.image ?? product.card_image ?? null
+  const source = product.image ?? product.card_image ?? null
+  const image = studioImage(source)
   const title = setTitle(product, lang)
   const colors = useSetColors(product)
 
   return (
     <article className="kset-card">
-      <Link to={to} className="kset-media" tabIndex={-1} aria-hidden="true">
+      <Link to={to} className="kset-media" {...stageAttributes(product, source)} tabIndex={-1} aria-hidden="true">
         {image && (
           <img
             src={image.renditions.card ?? image.src}

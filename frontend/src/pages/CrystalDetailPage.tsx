@@ -1,7 +1,10 @@
 import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { ChevronLeft, ChevronRight } from 'lucide-react'
+import { Helmet } from 'react-helmet-async'
 import { useCrystalProducts, type CrystalProduct } from '@/lib/crystal'
+import { CrystalCardMedia } from '@/components/product/CrystalCardMedia'
+import { crystalPresentationImages } from '@/lib/crystalPresentation'
 import { lp, useLang } from '@/lib/useLang'
 import NotFoundPage from '@/pages/NotFoundPage'
 import '@/styles/crystal.css'
@@ -9,25 +12,45 @@ import '@/styles/crystal.css'
 function CrystalDetail({ product }: { product: CrystalProduct }) {
   const lang = useLang()
   const tr = (ar: string, en: string) => lang === 'ar' ? ar : en
-  const images = [product.cover, ...product.images.filter(src => src !== product.cover)]
+  const images = crystalPresentationImages(product.cover, product.images)
   const [selected, setSelected] = useState(product.cover)
   const Arrow = lang === 'ar' ? ChevronRight : ChevronLeft
   return (
     <div className="kc-page container-k">
+      <Helmet>
+        <title>{product.seo?.title[lang] || product.name[lang]} | Kent</title>
+        <meta name="description" content={product.seo?.description[lang] || product.description[lang]} />
+      </Helmet>
       <Link className="kc-back" to={lp(lang, '/crystal')}><Arrow size={18} />{tr('كل قطع الكريستال', 'All crystal pieces')}</Link>
       <div className="kc-detail">
         <section className="kc-detail-copy">
           <span className={`kc-color-tag kc-${product.color}`}>{product.color === 'gold' ? tr('ذهبي', 'Gold') : tr('فضي', 'Silver')}</span>
           <h1>{product.name[lang]}</h1>
           <p>{product.description[lang]}</p>
+          <dl className="kc-specifications">
+            {([
+              [tr('الأبعاد والمقاسات', 'Dimensions'), product.dimensions?.[lang]],
+              [tr('الخامات', 'Materials'), product.materials?.[lang]],
+              [tr('العناية بالقطعة', 'Care'), product.care?.[lang]],
+            ] as const).filter(([, value]) => value).map(([label, value]) => (
+              <div key={label}><dt>{label}</dt><dd>{value}</dd></div>
+            ))}
+          </dl>
+          <p className="kc-availability" role="status">
+            {product.in_stock === false
+              ? tr('غير متوفر حاليًا — يمكنك الاستفسار عن موعد توفره', 'Currently out of stock — enquire about availability')
+              : product.stock_left != null
+                ? tr('متوفر في المخزون', 'In stock')
+                : tr('متاح حسب الطلب', 'Available on request')}
+          </p>
           <div className="kc-price"><span>{tr('السعر', 'Price')}</span><strong>{product.price === null ? tr('السعر عند الطلب', 'Price on request') : `${product.price.toLocaleString(lang)} ${tr('ج.م.', 'EGP')}`}</strong></div>
           <Link className="kc-inquiry" to={lp(lang, '/contact')}>{tr('استفسر عن القطعة', 'Enquire about this piece')}</Link>
         </section>
         <section className="kc-gallery" aria-label={tr('صور القطعة', 'Product photos')}>
-          <div className="kc-detail-image"><img src={images.includes(selected) ? selected : product.cover} alt={product.name[lang]} /></div>
-          <div className="kc-thumbnails">
+          <CrystalCardMedia className="kc-detail-image" source={images.includes(selected) ? selected : images[0] ?? product.cover} alt={product.name[lang]} loading="eager" />
+          {images.length > 1 && <div className="kc-thumbnails">
             {images.map((src, i) => <button type="button" key={src} aria-pressed={selected === src} aria-label={`${tr('صورة', 'Image')} ${i + 1}`} onClick={() => setSelected(src)}><img src={src} alt="" loading="lazy" /></button>)}
-          </div>
+          </div>}
         </section>
       </div>
     </div>

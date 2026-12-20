@@ -1,4 +1,6 @@
-import { Palette, Search } from "lucide-react";
+import { stageAttributes } from '@/lib/productPresentation'
+import { studioImage } from '@/lib/studioImages'
+import { Palette } from "lucide-react";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { useSetColors } from "@/lib/setColors";
@@ -6,32 +8,6 @@ import { setImage, setTitle } from "@/lib/shop";
 import type { ProductTile } from "@/lib/types";
 import { lp, useLang } from "@/lib/useLang";
 import { Availability, Price } from "./ShopBits";
-
-// Bounds of the full set in the current source photos (including a small shadow margin).
-// The original filename guard keeps a future admin-uploaded replacement uncropped.
-const homePhotoFrames: Record<
-  string,
-  { file: string; width: number; height: number; viewBox: string }
-> = {
-  "trust-set": {
-    file: "reviewed-460852.png",
-    width: 800,
-    height: 800,
-    viewBox: "17 242 764 353",
-  },
-  "brown-walnut-set": {
-    file: "reviewed-271453.png",
-    width: 709,
-    height: 341,
-    viewBox: "19 22 646 319",
-  },
-  "linora-set": {
-    file: "reviewed-391906.png",
-    width: 800,
-    height: 800,
-    viewBox: "59 223 674 340",
-  },
-};
 
 /**
  * A set in the home grid (home reference): a wide photo, then the Latin name and price,
@@ -45,10 +21,7 @@ export function HomeSetCard({ product }: { product: ProductTile }) {
   const lang = useLang();
   const tr = (ar: string, en: string) => (lang === "ar" ? ar : en);
   const to = lp(lang, `/products/${product.slug}`);
-  const image = setImage(product);
-  const frame = homePhotoFrames[product.slug];
-  const normalizedFrame =
-    frame && image?.original?.endsWith("/" + frame.file) ? frame : null;
+  const image = studioImage(setImage(product));
   const title = setTitle(product, lang);
   const inStock = product.in_stock !== false;
   const [finish, setFinish] = useState(
@@ -65,46 +38,26 @@ export function HomeSetCard({ product }: { product: ProductTile }) {
       <Link
         to={to}
         className="kh-set-media"
+        {...stageAttributes(product, setImage(product))}
         aria-label={tr(
           `${title}: عرض تفاصيل الطقم`,
           `${title}: view the set details`,
         )}
       >
-        {image &&
-          (normalizedFrame ? (
-            <svg
-              className="kh-set-normalized"
-              viewBox={normalizedFrame.viewBox}
-              preserveAspectRatio="xMidYMax meet"
-              aria-hidden="true"
-              focusable="false"
-            >
-              <image
-                href={image.renditions.card ?? image.src}
-                width={normalizedFrame.width}
-                height={normalizedFrame.height}
-              />
-            </svg>
-          ) : (
-            <img
-              src={image.renditions.card ?? image.src}
-              srcSet={image.srcset || undefined}
-              sizes="(min-width: 1100px) 430px, (min-width: 640px) 46vw, 92vw"
-              alt=""
-              loading="lazy"
-              width={1000}
-              height={400}
-            />
-          ))}
+        {image && (
+          <img
+            src={image.renditions.card ?? image.src}
+            srcSet={image.srcset || undefined}
+            sizes="(min-width: 1100px) 430px, (min-width: 640px) 46vw, 92vw"
+            alt=""
+            loading="lazy"
+            width={1000}
+            height={700}
+          />
+        )}
         {!inStock && (
           <span className="kh-soldout">{tr("نفد المخزون", "Sold out")}</span>
         )}
-        <span className="kh-set-reveal" aria-hidden="true">
-          <span className="kh-set-reveal-label">
-            <Search size={18} strokeWidth={1.5} />
-            {tr("عرض تفاصيل الطقم", "View the set details")}
-          </span>
-        </span>
       </Link>
 
       <div className="kh-set-body">

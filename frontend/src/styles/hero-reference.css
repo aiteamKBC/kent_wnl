@@ -8,10 +8,6 @@ html.kent-home-route:root:root .kh-hero {
   background: #291c15;
   border-bottom: 1px solid #c6a76e;
 }
-html.kent-home-route:root:root header.site-header {
-  background: linear-gradient(110deg, #38291e, #251a14 70%);
-  border-bottom-color: #c6a76e;
-}
 html.kent-home-route:root:root .kh-hero::after {
   pointer-events: none;
   background: linear-gradient(270deg, #291b13 0%, rgb(41 27 19 / 96%) 23%, rgb(41 27 19 / 60%) 44%, transparent 68%);

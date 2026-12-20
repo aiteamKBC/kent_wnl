@@ -1,0 +1,54 @@
+/* Presentation only. Django owns fields, inline formsets and submission. */
+html:root body.model-deskset #main { background: #f5f2ea; }
+html:root body.model-deskset #main .kent-admin-page-heading { min-height: 58px; padding-block: 8px; }
+html:root body.model-deskset #main .kent-admin-page-heading h1 { font-size: 19px; }
+.kent-set-form-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 14px; }
+.kent-set-form-column { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+html:root body:is(.model-deskset, .model-piece) #main .kent-set-form-grid fieldset.module { margin: 0; padding: 12px; border: 1px solid #e3d9c9; border-radius: 9px; background: #fffefa; min-width: 0; box-shadow: none; }
+html:root body:is(.model-deskset, .model-piece) #main .kent-set-form-grid h2 { font-size: 14px; line-height: 1.6; height: auto; margin: 0 0 10px; padding: 0 0 8px; background: transparent; border-bottom: 1px solid #e9e1d5; }
+html:root body:is(.model-deskset, .model-piece) #main .kent-set-form-grid .form-rows { display: flex; flex-direction: column; gap: 10px; border: 0; box-shadow: none; overflow: visible; }
+html:root body:is(.model-deskset, .model-piece) #main .kent-set-form-grid .form-row { display: flex; padding: 0; margin: 0; border: 0; gap: 10px; }
+html:root body:is(.model-deskset, .model-piece) #main .kent-set-form-grid .field-line { min-width: 0; flex: 1 1 0; flex-direction: column; align-items: stretch; gap: 5px; padding: 0; border: 0; }
+html:root body:is(.model-deskset, .model-piece) #main .kent-set-form-grid .field-line > div { min-width: 0; width: auto; height: auto; line-height: 1.5; }
+html:root body:is(.model-deskset, .model-piece) #main .kent-set-form-grid label { font-size: 12px; line-height: 1.5; margin: 0; }
+html:root body:is(.model-deskset, .model-piece) #main .kent-set-form-grid :is(input:not([type=checkbox]):not([type=hidden]), select, textarea) { min-width: 0; max-width: 100%; width: 100%; border-radius: 6px; font-size: 13px !important; min-height: 34px; padding: 6px 8px; box-shadow: none; }
+html:root body:is(.model-deskset, .model-piece) #main .kent-set-form-grid textarea { height: 85px; min-height: 75px; resize: vertical; }
+html:root body:is(.model-deskset, .model-piece) #main .kent-set-form-grid :is(.help, .helptext, .readonly) { font-size: 11px; line-height: 1.7; }
+html:root body:is(.model-deskset, .model-piece) #main .kent-set-form-grid fieldset > .leading-relaxed { font-size: 12px; line-height: 1.7; margin-bottom: 10px; }
+html:root body:is(.model-deskset, .model-piece) #main .kent-set-form-grid #id_finishes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+html:root body:is(.model-deskset, .model-piece) #main .kent-set-form-grid #id_finishes > div { min-width: 0; border: 1px solid #e7dfd1; border-radius: 5px; padding: 6px; }
+html:root body:is(.model-deskset, .model-piece) #main .kent-set-form-grid #id_finishes label { display: flex; gap: 5px; align-items: center; font-size: 11px; white-space: normal; }
+html:root body:is(.model-deskset, .model-piece) #main .kent-set-form-grid #id_finishes input { flex-shrink: 0; }
+html:root body:is(.model-deskset, .model-piece) #main .kent-set-form-grid .field-line:has(input[type=checkbox]) > div { display: flex; flex-direction: column; gap: 6px; }
+html:root body:is(.model-deskset, .model-piece) #main .kent-set-form-grid .field-line:has(input[type=checkbox]) > div > div { min-width: 0; width: auto; }
+html:root body:is(.model-deskset, .model-piece) #main .kent-set-form-grid .field-line:has(input[type=checkbox]) .grow > div { display: flex; flex-wrap: wrap; gap: 8px; }
+html:root body.model-deskset #main .kent-set-summary fieldset { padding: 8px 12px; background: #f0e9da; border: 1px solid #e2d6bf; border-radius: 6px; }
+html:root body.model-deskset #main .kent-set-summary :is(h2, label) { display: none; }
+html:root body.model-deskset #main .kent-set-summary :is(.form-rows, .field-line) { padding: 0; border: 0; min-height: 0; box-shadow: none; }
+html:root body.model-deskset #main .kent-set-summary .readonly { font-size: 12px; }
+html:root body.model-deskset #main #result_list :is(th, td) { font-size: 12px; padding: 9px 8px; }
+html:root body.model-deskset #main #result_list .kent-name { font-size: 13px; line-height: 1.6; }
+html:root body.model-deskset #main #result_list :is(img, .kent-thumb) { width: 86px !important; height: 52px !important; object-fit: contain; }
+html:root body.model-deskset #main #changelist.kent-cards-mode #result_list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+html:root body.model-deskset #main #changelist.kent-cards-mode #result_list tbody tr { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: 'image name' 'image collection' 'pieces price' 'stock status' 'edit edit'; gap: 8px; padding: 38px 12px 12px; border-radius: 9px; background: #fffefa; box-shadow: none; }
+html:root body.model-deskset #main #changelist.kent-cards-mode #result_list :is(td, th) { height: auto; min-height: 0; padding: 0; border: 0; overflow: visible; }
+html:root body.model-deskset #main #changelist.kent-cards-mode .field-primary_image { grid-area: image; display: flex; justify-content: center; }
+html:root body.model-deskset #main #changelist.kent-cards-mode .field-name_display { grid-area: name; }
+html:root body.model-deskset #main #changelist.kent-cards-mode .field-collection_display { grid-area: collection; font-size: 11px; color: #8a7961; }
+html:root body.model-deskset #main #changelist.kent-cards-mode .field-pieces_display { grid-area: pieces; }
+html:root body.model-deskset #main #changelist.kent-cards-mode .field-pieces_display::before { content: attr(data-label) ': '; font-size: 11px; color: #8a7961; }
+html:root body.model-deskset #main #changelist.kent-cards-mode .field-price_display { grid-area: price; }
+html:root body.model-deskset #main #changelist.kent-cards-mode .field-stock_badge { grid-area: stock; }
+html:root body.model-deskset #main #changelist.kent-cards-mode .field-status_badge { grid-area: status; }
+html:root body.model-deskset #main #changelist.kent-cards-mode .field-edit_button { grid-area: edit; }
+html:root body.model-deskset #main #changelist.kent-cards-mode .action-checkbox { position: absolute; top: 10px; inset-inline-start: 34px; }
+html:root body.model-deskset #main #changelist.kent-cards-mode [x-sort\:handle] { position: absolute; top: 8px; inset-inline-start: 10px; width: 18px; }
+html:root body.model-deskset #main #changelist.kent-cards-mode .kent-row-number { position: absolute; top: 10px; inset-inline-start: 60px; }
+@media (max-width: 1100px) { html:root body.model-deskset #main #changelist.kent-cards-mode #result_list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 900px) { .kent-set-form-grid { grid-template-columns: 1fr; } }
+@media (max-width: 600px) {
+ html:root body.model-deskset #main #changelist.kent-cards-mode #result_list { grid-template-columns: 1fr; }
+ html:root body:is(.model-deskset, .model-piece) #main .kent-set-form-grid .form-row { flex-direction: column; }
+ html:root body:is(.model-deskset, .model-piece) #main .kent-set-form-grid .field-line { flex: 0 0 auto; }
+ html:root body:is(.model-deskset, .model-piece) #main .kent-set-form-grid #id_finishes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

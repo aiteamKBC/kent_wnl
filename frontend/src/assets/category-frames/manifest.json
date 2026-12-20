@@ -1,0 +1,170 @@
+[
+  {
+    "key": "products/leyenda-black-nameplate/reviewed-166571",
+    "asset": "leyenda-black-nameplate.svg",
+    "source": "frontend/src/assets/product-cutouts/leyenda-black-nameplate-studio-v1.webp",
+    "source_sha256": "0ba408eaff24e27ad6b172bc384b7aff0610017ffcf7f163137719d92b80f562",
+    "bounds": [
+      113,
+      292,
+      707,
+      513
+    ],
+    "visible_bounds": [
+      113,
+      292,
+      707,
+      513
+    ],
+    "scale": 1.3800049525706606,
+    "x": -65.8020305539709,
+    "y": -67.94254066874885,
+    "canvas": [
+      1000,
+      750
+    ],
+    "baseline": 640,
+    "area": 249999.99999999997,
+    "shadow": "frontend/src/assets/product-contact-shadows/leyenda-black-nameplate-studio-v1.webp"
+  },
+  {
+    "key": "products/leyenda-desk-pad/Kent-Leyenda-01-desk-pad",
+    "asset": "leyenda-desk-pad.svg",
+    "source": "frontend/src/assets/product-cutouts/leyenda-desk-pad-studio-v1.webp",
+    "source_sha256": "19337a91022c693ff8eb9ab336922ddfb7d8c31f5f1cbde39c108456b5b938bc",
+    "bounds": [
+      46,
+      184,
+      775,
+      637
+    ],
+    "visible_bounds": [
+      46,
+      184,
+      775,
+      637
+    ],
+    "scale": 0.8700758995091473,
+    "x": 142.833843251495,
+    "y": 85.76165201267315,
+    "canvas": [
+      1000,
+      750
+    ],
+    "baseline": 640,
+    "area": 249999.99999999997,
+    "shadow": "frontend/src/assets/product-contact-shadows/leyenda-desk-pad-studio-v1.webp"
+  },
+  {
+    "key": "products/leyenda-document-tray/Kent-Leyenda-03-document-tray",
+    "asset": "leyenda-document-tray.svg",
+    "source": "frontend/src/assets/product-cutouts/leyenda-document-tray-studio-v1.webp",
+    "source_sha256": "79226b818174c8e171f46331a3bb6d829f57eee02b5af2ca77cdc7999a3caaa7",
+    "bounds": [
+      45,
+      155,
+      775,
+      666
+    ],
+    "visible_bounds": [
+      45,
+      155,
+      775,
+      666
+    ],
+    "scale": 0.8186497324208176,
+    "x": 164.35360970746478,
+    "y": 94.7792782077355,
+    "canvas": [
+      1000,
+      750
+    ],
+    "baseline": 640,
+    "area": 250000.00000000006,
+    "shadow": "frontend/src/assets/product-contact-shadows/leyenda-document-tray-studio-v1.webp"
+  },
+  {
+    "key": "products/leyenda-pen-stand/Kent-Leyenda-04-pen-stand",
+    "asset": "leyenda-pen-stand.svg",
+    "source": "frontend/src/assets/product-cutouts/leyenda-pen-stand-studio-v1.webp",
+    "source_sha256": "3fbc8ba15d1f8592793466d1236e2c6fd51d20deb67f48abe835246098fa16be",
+    "bounds": [
+      43,
+      178,
+      777,
+      643
+    ],
+    "visible_bounds": [
+      43,
+      178,
+      777,
+      643
+    ],
+    "scale": 0.8558457491420144,
+    "x": 149.1032428517741,
+    "y": 89.69118330168476,
+    "canvas": [
+      1000,
+      750
+    ],
+    "baseline": 640,
+    "area": 250000.0,
+    "shadow": "frontend/src/assets/product-contact-shadows/leyenda-pen-stand-studio-v1.webp"
+  },
+  {
+    "key": "products/leyenda-phone-stand/Kent-Leyenda-06-phone-stand",
+    "asset": "leyenda-phone-stand.svg",
+    "source": "frontend/src/assets/product-cutouts/leyenda-phone-stand-studio-v1.webp",
+    "source_sha256": "97053e74485001b06a5abcb653ba472c5b7feff5b3250dcbb1651647b1b6e000",
+    "bounds": [
+      105,
+      44,
+      714,
+      776
+    ],
+    "visible_bounds": [
+      105,
+      44,
+      714,
+      776
+    ],
+    "scale": 0.7488689387535709,
+    "x": 193.33816958041274,
+    "y": 58.87770352722896,
+    "canvas": [
+      1000,
+      750
+    ],
+    "baseline": 640,
+    "area": 250000.0,
+    "shadow": "frontend/src/assets/product-contact-shadows/leyenda-phone-stand-studio-v1.webp"
+  },
+  {
+    "key": "products/leyenda-tissue-box/Kent-Leyenda-02-tissue-box",
+    "asset": "leyenda-tissue-box.svg",
+    "source": "frontend/src/assets/product-cutouts/leyenda-tissue-box-studio-v1.webp",
+    "source_sha256": "7bfe7acbaab782640aaac6f50b216df9f7c2b1c068ef6e92f7c9eeee7a60eea1",
+    "bounds": [
+      44,
+      169,
+      775,
+      651
+    ],
+    "visible_bounds": [
+      44,
+      169,
+      775,
+      651
+    ],
+    "scale": 0.842340722131842,
+    "x": 155.0614742870107,
+    "y": 91.63618989217093,
+    "canvas": [
+      1000,
+      750
+    ],
+    "baseline": 640,
+    "area": 250000.0,
+    "shadow": "frontend/src/assets/product-contact-shadows/leyenda-tissue-box-studio-v1.webp"
+  }
+]

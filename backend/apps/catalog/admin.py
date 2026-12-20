@@ -31,6 +31,8 @@ from .models import (
     SetComponent,
 )
 
+from .price_stock_filters import PriceStockCategoryFilter
+
 COPY_REVIEW = "[COPY REVIEW]"
 
 
@@ -76,6 +78,7 @@ class CollectionAdmin(ModelAdmin):
         "products_count",
         "is_featured",
         "is_active",
+        "edit_collection",
     ]
     list_display_links = ["cover", "name"]
     list_editable = ["is_featured", "is_active"]
@@ -125,6 +128,15 @@ class CollectionAdmin(ModelAdmin):
     def products_count(self, obj):
         return obj.n_products
 
+    @display(description=_("action"))
+    def edit_collection(self, obj):
+        return format_html(
+            '<a class="kent-card-edit" href="{}"><span class="material-symbols-outlined" '
+            'aria-hidden="true">edit</span>{}</a>',
+            reverse("admin:catalog_collection_change", args=[obj.pk]),
+            _("Edit"),
+        )
+
 
 # --------------------------------------------------------------------------- types & finishes
 
@@ -136,7 +148,7 @@ class ProductTypeAdmin(ModelAdmin):
     hide_ordering_field = True
     search_fields = ["name_ar", "name_en", "slug"]
     prepopulated_fields = {"slug": ("name_en",)}
-    fields = ["slug", "name_ar", "name_en"]
+    fieldsets = [("بيانات نوع المنتج", {"fields": [("slug", "name_ar", "name_en")]})]
 
 
 @admin.register(Finish)
@@ -145,7 +157,7 @@ class FinishAdmin(ModelAdmin):
     list_display_links = ["swatch", "name"]
     ordering_field = "order"
     hide_ordering_field = True
-    search_fields = ["name_ar", "name_en", "slug"]
+    search_fields = ["name_ar", "name_en", "slug", "swatch_hex"]
     prepopulated_fields = {"slug": ("name_en",)}
     fields = ["slug", "name_ar", "name_en", "swatch_hex", "swatch_image"]
 
@@ -693,7 +705,7 @@ class ProductAdmin(BaseProductAdmin):
             _("Pricing & Toggles"),
             {
                 "classes": ["tab"],
-                "fields": ["price_egp", "show_price", "is_purchasable", "is_personalizable"],
+                "fields": ["price_egp", "compare_at_price", "show_price", "is_purchasable", "is_personalizable"],
             },
         ),
         (
@@ -749,7 +761,7 @@ class DeskSetAdmin(Model3DAdminMixin, BaseProductAdmin):
         "edit_button",
         "components_embed",
     ]
-    list_display_links = ["primary_image"]
+    list_display_links = ["primary_image", "name_display"]
     list_filter = LIST_FILTERS
     list_filter_options = LIST_FILTER_OPTIONS
     list_filter_sheet = False
@@ -774,7 +786,7 @@ class DeskSetAdmin(Model3DAdminMixin, BaseProductAdmin):
             _("Price & visibility"),
             {
                 "fields": [
-                    "price_egp",
+                    ("price_egp", "compare_at_price"),
                     ("show_price", "is_purchasable"),
                     ("track_stock", "stock_quantity"),
                     ("is_active", "is_featured", "is_personalizable"),
@@ -816,12 +828,8 @@ class DeskSetAdmin(Model3DAdminMixin, BaseProductAdmin):
             )
         )
 
-        if (
-            request.resolver_match
-            and request.resolver_match.url_name == "catalog_deskset_changelist"
-            and not request.GET.get("status")
-        ):
-            queryset = queryset.filter(is_active=True, collection__is_active=True)
+        # Management must include drafts and sets in hidden collections too.
+        # Visibility belongs to the public API, not the administrator's inventory.
         return queryset
 
     def get_changeform_initial_data(self, request):
@@ -959,7 +967,7 @@ class PieceAdmin(Model3DAdminMixin, BaseProductAdmin):
                     ("name_ar", "name_en"),
                     ("product_type", "code"),
                     "collection",
-                    "short_description_ar",
+                    ("short_description_ar", "short_description_en"),
                 ]
             },
         ),
@@ -974,7 +982,7 @@ class PieceAdmin(Model3DAdminMixin, BaseProductAdmin):
             _("Price & controls"),
             {
                 "fields": [
-                    "price_egp",
+                    ("price_egp", "compare_at_price"),
                     ("show_price", "is_purchasable", "is_personalizable"),
                     ("track_stock", "stock_quantity"),
                 ]
@@ -984,21 +992,37 @@ class PieceAdmin(Model3DAdminMixin, BaseProductAdmin):
         (_("Finish"), {"fields": ["finishes", "default_finish"]}),
         (
             _("Visibility"),
-            {"fields": [("is_active", "is_featured"), "related_products", "internal_notes"]},
+            {"fields": [("is_active", "is_featured")]},
         ),
-        (_("Translation"), {"classes": ["collapse"], "fields": TRANSLATION_FIELDS}),
-        (_("Search engines"), {"classes": ["collapse"], "fields": SEO_FIELDS}),
+        ("تفاصيل المنتج", {"classes": ["collapse"], "fields": [
+            ("description_ar", "description_en"),
+            ("materials_ar", "materials_en"),
+            ("dimensions_ar", "dimensions_en"),
+            ("care_ar", "care_en"),
+        ]}),
+        (_("Search engines"), {"classes": ["collapse"], "fields": [
+            "slug", ("seo_title_ar", "seo_title_en"),
+            ("seo_description_ar", "seo_description_en"),
+        ]}),
+        ("إعدادات إضافية", {"classes": ["collapse"], "fields": ["related_products", "internal_notes"]}),
     ]
+
+    def get_fieldsets(self, request, obj=None):
+        fieldsets = super().get_fieldsets(request, obj)
+        secondary = {"price_egp", "used_in_sets_display", "is_active", "model_3d", "slug", "related_products"}
+        result = []
+        for title, options in fieldsets:
+            first = options["fields"][0]
+            first = first[0] if isinstance(first, (tuple, list)) else first
+            classes = [*options.get("classes", [])]
+            if first in secondary:
+                classes.append("kent-piece-secondary")
+            result.append((title, {**options, "classes": classes}))
+        return result
 
     def get_queryset(self, request):
         queryset = super().get_queryset(request).filter(is_full_set=False)
-        if request.resolver_match and request.resolver_match.url_name == "catalog_piece_changelist":
-            # Membership, not collection alone, determines which pieces belong to live sets.
-            queryset = queryset.filter(
-                used_in_sets__set__is_full_set=True,
-                used_in_sets__set__is_active=True,
-                used_in_sets__set__collection__is_active=True,
-            ).distinct()
+        # Standalone pieces and pieces of unpublished sets remain manageable here.
         return queryset.prefetch_related(
             Prefetch(
                 "collection__products",
@@ -1073,6 +1097,7 @@ class PriceStockAdmin(BaseProductAdmin):
         "kind_display",
         "collection_display",
         "price_egp",
+        "compare_at_price",
         "show_price",
         "is_purchasable",
         "track_stock",
@@ -1080,10 +1105,10 @@ class PriceStockAdmin(BaseProductAdmin):
         "stock_badge",
         "edit_button",
     ]
-    list_editable = ["price_egp", "show_price", "is_purchasable", "track_stock", "stock_quantity"]
+    list_editable = ["price_egp", "compare_at_price", "show_price", "is_purchasable", "track_stock", "stock_quantity"]
     list_display_links = None
-    list_filter = [KindFilter, StockFilter, ("collection", RelatedDropdownFilter)]
-    list_filter_options = {"collection": {"horizontal": True}}
+    list_filter = [PriceStockCategoryFilter, StockFilter, ("collection", RelatedDropdownFilter)]
+    list_filter_options = {"kind": {"horizontal": True}, "collection": {"horizontal": True}}
     list_filter_sheet = False
     actions_row = []
     actions_submit_line = []
@@ -1135,21 +1160,29 @@ class CrystalImageInline(TabularInline):
 
 @admin.register(CrystalProduct)
 class CrystalProductAdmin(ModelAdmin):
-    list_display = ("number", "preview", "name_ar", "color", "price", "photo_count", "is_active", "is_featured", "order", "edit_images")
+    list_display = ("number", "preview", "name_ar", "color", "price", "show_price", "stock_display", "photo_count", "is_active", "is_featured", "order", "edit_images")
     list_display_links = ("preview", "name_ar")
-    list_editable = ("price", "is_active", "is_featured", "order")
+    list_editable = ("price", "show_price", "is_active", "is_featured", "order")
     list_filter = ("is_active", "is_featured", "color")
     search_fields = ("name_ar", "name_en", "slug")
     ordering = ("order", "id")
     list_per_page = 50
     prepopulated_fields = {"slug": ("name_en",)}
     inlines = (CrystalImageInline,)
+    readonly_fields = ("commerce_note",)
     fieldsets = (
-        ("بيانات القطعة", {"fields": ("name_ar", "name_en", "slug", "color")}),
-        ("الوصف", {"fields": ("description_ar", "description_en")}),
-        ("السعر والعرض", {"fields": ("price", "is_active", "is_featured", "order")}),
+        ("بيانات القطعة", {"fields": (("name_ar", "name_en"), ("slug", "color"))}),
+        ("الوصف", {"fields": (("description_ar", "description_en"),)}),
+        ("السعر والتوفر", {"fields": (("price", "stock_quantity"), "show_price", "track_stock", "commerce_note")}),
+        ("الأبعاد والخامات", {"fields": (("dimensions_ar", "dimensions_en"), ("materials_ar", "materials_en"), ("care_ar", "care_en"))}),
+        ("الظهور", {"fields": (("is_active", "is_featured"), "order")}),
         ("صورة الكارت", {"fields": ("cover",), "description": "اختاري صورة المنتج كاملًا؛ باقي الصور تضاف في معرض الصور أدناه."}),
+        ("SEO", {"classes": ["collapse"], "fields": ("seo_title_ar", "seo_title_en", "seo_description_ar", "seo_description_en")}),
     )
+
+    @admin.display(description="طريقة الطلب")
+    def commerce_note(self, obj):
+        return "الكريستال متاح للاستفسار من صفحة القطعة. السعر والمخزون يظهران للعميل، والشراء عبر السلة غير مفعّل للكريستال حاليًا."
 
     def get_queryset(self, request):
         qs = super().get_queryset(request).annotate(image_total=Count("images"))
@@ -1175,6 +1208,12 @@ class CrystalProductAdmin(ModelAdmin):
     @admin.display(description="عدد الصور", ordering="image_total")
     def photo_count(self, obj):
         return obj.image_total
+
+    @admin.display(description="المخزون")
+    def stock_display(self, obj):
+        if not obj.track_stock:
+            return "حسب الطلب"
+        return obj.stock_quantity
 
     @admin.display(description="إدارة القطعة")
     def edit_images(self, obj):

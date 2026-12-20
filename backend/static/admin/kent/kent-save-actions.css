@@ -1,0 +1,9 @@
+html:root .kent-page-toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; min-width: 0; }
+html:root #kent-save-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+html:root #kent-save-actions[hidden], html:root .kent-duplicate-save, html:root #submit-row[hidden] { display: none !important; }
+html:root #kent-save-actions :is(button,input[type=submit]) { width: auto; margin: 0; min-height: 40px; white-space: normal; padding: 8px 12px; }
+@media(max-width:767px) {
+  html:root .kent-admin-page-heading .kent-page-toolbar:has(#kent-save-actions:not([hidden])) { flex-basis: 100%; justify-content: flex-start; }
+  html:root #kent-save-actions { flex: 1; }
+  html:root #kent-save-actions :is(button,input[type=submit]) { flex: 1 1 auto; }
+}

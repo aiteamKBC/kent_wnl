@@ -1,0 +1,60 @@
+/* Crystal admin only: keep Django's fields, forms and inline management intact. */
+html:root body.model-crystalproduct #main { background: #f5f2ea; }
+html:root body.model-crystalproduct #main .kent-admin-page-heading { min-height: 58px; padding-block: 8px; }
+html:root body.model-crystalproduct #main .kent-admin-page-heading h1 { font-size: 19px; }
+html:root body.model-crystalproduct #content { padding-top: 14px; }
+html:root body.model-crystalproduct #main .kent-crystal-toolbar { margin: 0 0 12px; padding: 0; background: none; border: 0; }
+html:root body.model-crystalproduct #main .kent-crystal-toolbar p { font-size: 12px; color: #8a7961; }
+.kent-crystal-form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.kent-crystal-form-column { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.kent-crystal-media-grid { display: grid; grid-template-columns: minmax(240px, 1fr) minmax(0, 1.8fr); gap: 14px; }
+.kent-crystal-media-grid > div { min-width: 0; }
+html:root body.model-crystalproduct #main #crystalproduct_form fieldset.module { border: 1px solid #e3d9c9; border-radius: 10px; background: #fffefa; padding: 12px; margin: 0; min-width: 0; box-shadow: none; }
+html:root body.model-crystalproduct #main #crystalproduct_form fieldset h2 { font-size: 15px; background: transparent; border-bottom: 1px solid #e9e1d5; border-radius: 0; padding: 0 0 9px; margin: 0 0 10px; height: auto; line-height: 1.6; }
+html:root body.model-crystalproduct #main #crystalproduct_form .form-rows { display: flex; flex-direction: column; gap: 12px; border: 0; box-shadow: none; overflow: visible; }
+html:root body.model-crystalproduct #main #crystalproduct_form .form-row { display: flex; padding: 0; margin: 0; border: 0; gap: 10px; }
+html:root body.model-crystalproduct #main #crystalproduct_form .form-row > div { min-width: 0; flex: 1 1 0; flex-direction: column; align-items: stretch; gap: 5px; padding: 0; }
+html:root body.model-crystalproduct #main #crystalproduct_form .form-row > div > div { min-width: 0; width: auto; height: auto; line-height: 1.5; }
+html:root body.model-crystalproduct #main #crystalproduct_form .field-line { border: 0; }
+html:root body.model-crystalproduct #main #crystalproduct_form :is(.field-show_price, .field-track_stock, .field-is_active, .field-is_featured) > div { display: flex; flex-direction: column; gap: 8px; }
+html:root body.model-crystalproduct #main #crystalproduct_form :is(.field-show_price, .field-track_stock, .field-is_active, .field-is_featured) > div > div { width: auto; min-width: 0; }
+html:root body.model-crystalproduct #main #crystalproduct_form :is(.field-show_price, .field-track_stock) .grow > div { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+html:root body.model-crystalproduct #main #crystalproduct_form label { font-size: 12px; margin: 0; line-height: 1.5; }
+html:root body.model-crystalproduct #main #crystalproduct_form :is(input:not([type=checkbox]):not([type=hidden]), select, textarea) { min-width: 0; max-width: 100%; width: 100%; border-radius: 6px; font-size: 13px; min-height: 34px; padding: 7px 9px; box-shadow: none; }
+html:root body.model-crystalproduct #main #crystalproduct_form textarea { height: 90px; min-height: 80px; resize: vertical; }
+html:root body.model-crystalproduct #main #crystalproduct_form :is(.help, .helptext, .readonly) { font-size: 11px; line-height: 1.7; }
+html:root body.model-crystalproduct #main #crystalproduct_form .field-commerce_note { background: #f3eee3; padding: 10px; border-radius: 6px; }
+html:root body.model-crystalproduct #main #crystalproduct_form .field-order input { max-width: 90px; }
+html:root body.model-crystalproduct #main #crystalproduct_form .kent-crystal-gallery table { min-width: 580px; }
+html:root body.model-crystalproduct #main #crystalproduct_form .kent-crystal-gallery tr.form-row { display: table-row; }
+html:root body.model-crystalproduct #main #crystalproduct_form .kent-crystal-gallery thead { display: table-header-group; }
+html:root body.model-crystalproduct #main #crystalproduct_form .kent-crystal-gallery :is(td, th) { padding: 8px; font-size: 12px; }
+html:root body.model-crystalproduct #main #crystalproduct_form .kent-crystal-gallery td input:not([type=checkbox]) { min-width: 65px; }
+html:root body.model-crystalproduct #main #crystalproduct_form .kent-crystal-gallery td.field-image input { min-width: 180px; }
+html:root body.model-crystalproduct #main #result_list :is(th, td) { font-size: 12px; padding: 10px 8px; }
+html:root body.model-crystalproduct #main #result_list input:not([type=checkbox]):not([type=hidden]) { min-height: 32px; padding: 5px 7px; font-size: 12px; width: 85px; }
+html:root body.model-crystalproduct #main #result_list :is(img, .kent-thumb) { width: 54px !important; height: 54px !important; object-fit: contain; }
+html:root body.model-crystalproduct #main #changelist.kent-cards-mode #result_list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+html:root body.model-crystalproduct #main #changelist.kent-cards-mode #result_list tbody tr { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-areas: 'image name name' 'f-color f-stock photos' 'f-price f-price f-price' 'show active featured' 'edit edit ordering'; gap: 10px; padding: 14px; border-radius: 9px; box-shadow: none; background: #fffefa; }
+html:root body.model-crystalproduct #main #changelist.kent-cards-mode #result_list :is(td, th) { height: auto; min-height: 0; padding: 0; border: 0; overflow: visible; }
+html:root body.model-crystalproduct #main #changelist.kent-cards-mode #result_list input[type=checkbox] { flex-shrink: 0; }
+html:root body.model-crystalproduct #main #changelist.kent-cards-mode .field-preview { display: flex; min-height: 60px; }
+html:root body.model-crystalproduct #main #changelist.kent-cards-mode .field-name_ar { text-align: start; justify-content: start; padding: 0 0 0 18px; font-size: 14px; }
+html:root body.model-crystalproduct #main #changelist.kent-cards-mode .action-checkbox { inset-inline-start: auto; inset-inline-end: 10px; top: 10px; }
+html:root body.model-crystalproduct #main #changelist.kent-cards-mode .field-show_price { display: flex; grid-area: show; }
+html:root body.model-crystalproduct #main #changelist.kent-cards-mode .field-is_active { grid-area: active; }
+html:root body.model-crystalproduct #main #changelist.kent-cards-mode .field-is_featured { grid-area: featured; }
+html:root body.model-crystalproduct #main #changelist.kent-cards-mode .field-order { display: flex !important; grid-area: ordering; }
+html:root body.model-crystalproduct #main #changelist.kent-cards-mode :is(.field-show_price, .field-is_active, .field-is_featured, .field-order) { flex-direction: column; align-items: start; gap: 5px; }
+html:root body.model-crystalproduct #main #changelist.kent-cards-mode :is(.field-show_price, .field-is_active, .field-is_featured, .field-order)::before { content: attr(data-label); font-size: 11px; color: #897963; }
+html:root body.model-crystalproduct #main #changelist.kent-cards-mode .field-price { border-bottom: 1px solid #e8dfd1 !important; padding-bottom: 10px; }
+html:root body.model-crystalproduct #main #changelist.kent-cards-mode .field-edit_images a { font-size: 12px; height: 34px; }
+html:root body.model-crystalproduct #main #changelist.kent-cards-mode .kent-labelled::before { font-size: 11px; }
+@media (max-width: 900px) {
+ .kent-crystal-form-grid, .kent-crystal-media-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+ html:root body.model-crystalproduct #main #changelist.kent-cards-mode #result_list { grid-template-columns: 1fr; }
+ html:root body.model-crystalproduct #main #crystalproduct_form .form-row { flex-direction: column; }
+ html:root body.model-crystalproduct #main #crystalproduct_form .form-row > div { flex: 0 0 auto; }
+}

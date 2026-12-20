@@ -2,7 +2,7 @@
 {% get_current_language as admin_language %}
 {% kent_header as kh %}
 <div class="kent-sidebar-tools">
-                            <button type="button" class="kent-header-search" aria-label="{% translate 'Search the admin' %}" x-on:click="$dispatch('opencommand')">
+                            <button type="button" class="kent-header-search" aria-label="{% translate 'Search the admin' %}" title="{% translate 'Search the admin' %}" x-on:click="$dispatch('opencommand')">
                                 <span class="material-symbols-outlined" aria-hidden="true">search</span>
                                 <span class="kent-header-search-text">{% translate "Search the admin" %}</span>
                             </button>

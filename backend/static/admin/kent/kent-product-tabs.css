@@ -1,0 +1,52 @@
+/* Product-type tab switcher (Crystal / Set / Piece add & change forms). */
+.kent-product-type-tabs {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 16px 4px;
+}
+.kent-product-type-label {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--kent-ink);
+}
+.kent-product-type-bar {
+  display: inline-flex;
+  border: 1px solid var(--kent-line);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--kent-panel);
+}
+.kent-product-type-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 32px;
+  font-weight: 500;
+  font-size: 0.9375rem;
+  color: var(--kent-muted);
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.kent-product-type-tab + .kent-product-type-tab {
+  border-inline-start: 1px solid var(--kent-line);
+}
+.kent-product-type-tab.is-active {
+  background: var(--kent-walnut);
+  color: #fff;
+}
+html.dark .kent-product-type-tab.is-active {
+  color: #1b1512;
+}
+.kent-product-type-tab:hover:not(.is-active) {
+  background: var(--kent-panel-head);
+  color: var(--kent-ink);
+}
+.kent-product-type-tab .material-symbols-outlined {
+  font-size: 1.125rem;
+}
+@media (max-width: 540px) {
+  .kent-product-type-tab { padding: 10px 18px; font-size: 0.875rem; }
+}

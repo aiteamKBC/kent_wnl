@@ -57,6 +57,13 @@ def site_settings_payload(site: SiteSettings) -> dict:
         "default_og_image": site.default_og_image.url if site.default_og_image else None,
         "analytics": {"ga4_id": settings.GA4_ID, "meta_pixel_id": settings.META_PIXEL_ID},
         "features": {"try_on": _try_on_enabled()},
+        "announcement": {
+            "active": site.announcement_active,
+            "text": site.announcement_text,
+            "url": site.announcement_url,
+            "bg": site.announcement_bg,
+            "fg": site.announcement_fg,
+        },
     }
 
 

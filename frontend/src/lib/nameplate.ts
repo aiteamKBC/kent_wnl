@@ -23,8 +23,35 @@ import '@fontsource/cairo/400.css'
 import '@fontsource/libre-baskerville/400.css'
 import '@fontsource/libre-baskerville/700.css'
 import '@fontsource/lora/500.css'
+import '@fontsource/lora/400.css'
+import '@fontsource/tajawal/400.css'
+import '@fontsource/tajawal/700.css'
+import '@fontsource/changa/400.css'
+import '@fontsource/changa/600.css'
+import '@fontsource/reem-kufi/400.css'
+import '@fontsource/reem-kufi/600.css'
+import '@fontsource/ibm-plex-sans-arabic/400.css'
+import '@fontsource/ibm-plex-sans-arabic/600.css'
+import '@fontsource/noto-sans-arabic/400.css'
+import '@fontsource/noto-sans-arabic/600.css'
+import '@fontsource/cormorant-garamond/400.css'
+import '@fontsource/playfair-display/400.css'
+import '@fontsource/playfair-display/500.css'
+import '@fontsource/cinzel/400.css'
+import '@fontsource/cinzel/500.css'
+import '@fontsource/montserrat/400.css'
+import '@fontsource/montserrat/500.css'
+import '@fontsource/raleway/400.css'
+import '@fontsource/raleway/500.css'
+import '@fontsource/great-vibes/400.css'
+import '@fontsource/dancing-script/400.css'
+import '@fontsource/dancing-script/500.css'
 
-export const NAMEPLATE_PHOTO = { src: assetUrl('/images/ref/nameplate-photo.webp'), width: 796, height: 587 }
+export const NAMEPLATE_PHOTO = {
+  src: assetUrl('/images/ref/nameplate-photo.webp'),
+  width: 796,
+  height: 587,
+}
 
 // The leather panel in the photo, as fractions of the image (left, top, right, bottom).
 export const PANEL = { left: 0.262, top: 0.385, right: 0.738, bottom: 0.565 }
@@ -110,6 +137,61 @@ export const ENGRAVING_FONTS = [
     leading: 2.1,
   },
   {
+    id: 'tajawal',
+    group: 'ar',
+    ar: 'تجوال',
+    en: 'Tajawal',
+    font: 'Tajawal',
+    family: "'Tajawal', sans-serif",
+    latin: "'Inter', sans-serif",
+    weight: 700,
+    scale: 0.95,
+  },
+  {
+    id: 'changa',
+    group: 'ar',
+    ar: 'شانجا',
+    en: 'Changa',
+    font: 'Changa',
+    family: "'Changa', sans-serif",
+    latin: "'Inter', sans-serif",
+    weight: 600,
+    scale: 0.85,
+  },
+  {
+    id: 'reem-kufi',
+    group: 'ar',
+    ar: 'ريم كوفي',
+    en: 'Reem Kufi',
+    font: 'Reem Kufi',
+    family: "'Reem Kufi', sans-serif",
+    latin: "'Inter', sans-serif",
+    weight: 600,
+    scale: 0.9,
+  },
+  {
+    id: 'ibm-arabic',
+    group: 'ar',
+    ar: 'آي بي إم عربي',
+    en: 'IBM Plex Sans Arabic',
+    font: 'IBM Plex Sans Arabic',
+    family: "'IBM Plex Sans Arabic', sans-serif",
+    latin: "'Inter', sans-serif",
+    weight: 600,
+    scale: 0.92,
+  },
+  {
+    id: 'noto-sans-arabic',
+    group: 'ar',
+    ar: 'نوتو عربي',
+    en: 'Noto Sans Arabic',
+    font: 'Noto Sans Arabic',
+    family: "'Noto Sans Arabic', sans-serif",
+    latin: "'Inter', sans-serif",
+    weight: 600,
+    scale: 0.9,
+  },
+  {
     id: 'lora',
     group: 'en',
     ar: 'Lora',
@@ -126,6 +208,7 @@ export const ENGRAVING_FONTS = [
     ar: 'Libre Baskerville',
     en: 'Libre Baskerville',
     font: 'Libre Baskerville',
+    latinWeight: 400,
     family: "'Noto Naskh Arabic', serif",
     latin: "'Libre Baskerville', serif",
     weight: 700,
@@ -142,11 +225,96 @@ export const ENGRAVING_FONTS = [
     weight: 600,
     scale: 0.92,
   },
+  {
+    id: 'cormorant',
+    group: 'en',
+    ar: 'Cormorant Garamond',
+    en: 'Cormorant Garamond',
+    font: 'Cormorant Garamond',
+    family: "'Noto Naskh Arabic', serif",
+    latin: "'Cormorant Garamond', serif",
+    weight: 700,
+    latinWeight: 500,
+    scale: 0.9,
+  },
+  {
+    id: 'playfair',
+    group: 'en',
+    ar: 'Playfair Display',
+    en: 'Playfair Display',
+    font: 'Playfair Display',
+    family: "'Noto Naskh Arabic', serif",
+    latin: "'Playfair Display', serif",
+    weight: 700,
+    latinWeight: 500,
+    scale: 0.9,
+  },
+  {
+    id: 'cinzel',
+    group: 'en',
+    ar: 'Cinzel',
+    en: 'Cinzel',
+    font: 'Cinzel',
+    family: "'Noto Naskh Arabic', serif",
+    latin: "'Cinzel', serif",
+    weight: 700,
+    latinWeight: 500,
+    scale: 0.9,
+  },
+  {
+    id: 'montserrat',
+    group: 'en',
+    ar: 'Montserrat',
+    en: 'Montserrat',
+    font: 'Montserrat',
+    family: "'Noto Naskh Arabic', serif",
+    latin: "'Montserrat', sans-serif",
+    weight: 700,
+    latinWeight: 500,
+    scale: 0.9,
+  },
+  {
+    id: 'raleway',
+    group: 'en',
+    ar: 'Raleway',
+    en: 'Raleway',
+    font: 'Raleway',
+    family: "'Noto Naskh Arabic', serif",
+    latin: "'Raleway', sans-serif",
+    weight: 700,
+    latinWeight: 500,
+    scale: 0.9,
+  },
+  {
+    id: 'great-vibes',
+    group: 'en',
+    ar: 'Great Vibes',
+    en: 'Great Vibes',
+    font: 'Great Vibes',
+    family: "'Noto Naskh Arabic', serif",
+    latin: "'Great Vibes', cursive",
+    weight: 700,
+    latinWeight: 400,
+    scale: 0.9,
+  },
+  {
+    id: 'dancing-script',
+    group: 'en',
+    ar: 'Dancing Script',
+    en: 'Dancing Script',
+    font: 'Dancing Script',
+    family: "'Noto Naskh Arabic', serif",
+    latin: "'Dancing Script', cursive",
+    weight: 700,
+    latinWeight: 500,
+    scale: 0.9,
+  },
 ] as const
 
 export type EngravingStyle = (typeof ENGRAVING_FONTS)[number]['id']
 
 export type EngravingFont = (typeof ENGRAVING_FONTS)[number] & {
+  latinWeight?: number
   titleScale?: number
   leading?: number
   hidden?: boolean
@@ -167,7 +335,7 @@ export function fontFor(style: EngravingStyle, text: string, weight?: number) {
   const title = weight !== undefined
   return {
     family: arabic ? font.family : font.latin,
-    weight: weight ?? (arabic ? font.weight : 500),
+    weight: weight ?? (arabic ? font.weight : (font.latinWeight ?? 500)),
     scale: arabic ? ((title ? font.titleScale : undefined) ?? font.scale) : 1,
     leading: arabic ? (font.leading ?? 1.35) : 1.35,
   }
@@ -188,12 +356,13 @@ export async function nameplateSnapshot(
   title: string,
   style: EngravingStyle,
   productPhoto?: string,
+  samplePhoto = NAMEPLATE_PHOTO.src,
 ): Promise<File | null> {
   try {
     await document.fonts.ready
     const img = new Image()
     img.crossOrigin = 'anonymous'
-    img.src = productPhoto ?? NAMEPLATE_PHOTO.src
+    img.src = productPhoto ?? samplePhoto
     await img.decode()
     const scale = 2
     const w = NAMEPLATE_PHOTO.width * scale
@@ -207,19 +376,22 @@ export async function nameplateSnapshot(
       ctx.fillStyle = '#E5D6C8'
       ctx.fillRect(0, 0, w, h * 0.78)
       const fit = Math.min(w / img.naturalWidth, (h * 0.78) / img.naturalHeight)
-      const iw = img.naturalWidth * fit, ih = img.naturalHeight * fit
+      const iw = img.naturalWidth * fit,
+        ih = img.naturalHeight * fit
       ctx.globalCompositeOperation = 'multiply'
       ctx.drawImage(img, (w - iw) / 2, (h * 0.78 - ih) / 2, iw, ih)
       ctx.globalCompositeOperation = 'source-over'
       ctx.fillStyle = '#291e16'
       ctx.fillRect(0, h * 0.78, w, h * 0.22)
     } else ctx.drawImage(img, 0, 0, w, h)
-    const panel = productPhoto ? { x: 0, y: h * 0.78, w, h: h * 0.22 } : {
-      x: PANEL.left * w,
-      y: PANEL.top * h,
-      w: (PANEL.right - PANEL.left) * w,
-      h: (PANEL.bottom - PANEL.top) * h,
-    }
+    const panel = productPhoto
+      ? { x: 0, y: h * 0.78, w, h: h * 0.22 }
+      : {
+          x: PANEL.left * w,
+          y: PANEL.top * h,
+          w: (PANEL.right - PANEL.left) * w,
+          h: (PANEL.bottom - PANEL.top) * h,
+        }
     ctx.save()
     ctx.translate(panel.x + panel.w / 2, panel.y + panel.h / 2)
     ctx.rotate(productPhoto ? 0 : (TILT_DEG * Math.PI) / 180)

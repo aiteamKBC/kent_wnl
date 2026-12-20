@@ -343,6 +343,7 @@ UNFOLD_NAVIGATION = [
                 "sell",
                 "catalog.view_pricestock",
             ),
+            _nav("المخزن", "admin-warehouse", "warehouse", "catalog.view_pricestock"),
         ],
     },
     {
@@ -455,23 +456,6 @@ UNFOLD_NAVIGATION = [
 # Tabs above related lists, so each sidebar entry opens a small family of screens.
 UNFOLD_TABS = [
     {
-        "models": ["catalog.deskset", "catalog.piece", "catalog.pricestock"],
-        "items": [
-            _tab(_("Sets"), "admin:catalog_deskset_changelist", "catalog.view_deskset"),
-            _tab(_("Pieces"), "admin:catalog_piece_changelist", "catalog.view_piece"),
-            _tab(
-                _("Prices & stock"),
-                "admin:catalog_pricestock_changelist",
-                "catalog.view_pricestock",
-            ),
-            _tab(
-                _("Collections & finishes"),
-                "admin:catalog_collection_changelist",
-                "catalog.view_collection",
-            ),
-        ],
-    },
-    {
         "models": ["catalog.collection", "catalog.finish", "catalog.producttype"],
         "items": [
             _tab(
@@ -501,16 +485,15 @@ UNFOLD_TABS = [
         ],
     },
     {
-        "models": [
-            "core.homesection",
-            "core.homepage",
-            "core.page",
-            "core.mediaslot",
-            "core.truststat",
-        ],
+        "models": ["core.homesection", "core.homepage"],
         "items": [
             _tab(_("Home sections"), "admin:core_homesection_changelist", "core.view_homesection"),
             _tab(_("Home page"), "admin:core_homepage_changelist", "core.view_homepage"),
+        ],
+    },
+    {
+        "models": ["core.page", "core.mediaslot", "core.truststat"],
+        "items": [
             _tab(_("Pages"), "admin:core_page_changelist", "core.view_page"),
             _tab(_("Media slots"), "admin:core_mediaslot_changelist", "core.view_mediaslot"),
             _tab(_("Trust stats"), "admin:core_truststat_changelist", "core.view_truststat"),

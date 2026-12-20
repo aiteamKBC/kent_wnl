@@ -1,0 +1,280 @@
+/* Legacy palette retained for presentations outside the approved product stage. */
+html:root:root [data-product-stage][data-stage-ready='true'],
+html:root:root .kc-card-media[data-product-stage='crystal'],
+html:root:root .kh-promo-card-photo,
+html:root:root .kent-home .kh-categories a {
+  --studio-champagne:
+    radial-gradient(
+      ellipse at 48% 86%,
+      rgb(230 203 184 / 62%) 0%,
+      rgb(230 203 184 / 26%) 32%,
+      rgb(230 203 184 / 0%) 70%
+    ),
+    radial-gradient(
+      ellipse at 18% 12%,
+      rgb(243 218 196 / 94%) 0%,
+      rgb(235 206 184 / 58%) 28%,
+      rgb(235 206 184 / 18%) 48%,
+      rgb(235 206 184 / 0%) 72%
+    ),
+    linear-gradient(145deg, #f3dac4 0%, #ebceb8 28%, #c4a288 66%, #9f7d64 100%);
+}
+/* Category thumbnails share the pieces' background; labels and photos stay intact. */
+html:root:root .kent-home .kh-categories a {
+  background: var(--studio-champagne);
+}
+/* Only classified, reviewed transparent product photos opt into this environment.
+   No dimensions, text, actions, or business behavior are changed here. */
+html:root:root [data-product-stage][data-stage-ready='true'] {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  --studio-noir:
+    radial-gradient(
+      ellipse at 50% 84%,
+      rgb(162 124 99 / 56%) 0%,
+      rgb(119 86 63 / 28%) 30%,
+      rgb(48 36 29 / 12%) 50%,
+      rgb(48 36 29 / 0%) 75%
+    ),
+    radial-gradient(
+      ellipse at 26% 7%,
+      rgb(171 134 107 / 95%) 0%,
+      rgb(119 86 63 / 72%) 18%,
+      rgb(59 44 35 / 42%) 42%,
+      rgb(23 18 14 / 0%) 72%
+    ),
+    linear-gradient(145deg, #3b2c23 0%, #19130f 42%, #17120e 72%, #30241d 100%);
+  background: var(--studio-champagne);
+}
+/* Keep the existing crystal detail/gallery presentation. */
+html:root:root .kc-detail-image,
+html:root:root .kc-thumbnails button {
+  background-color: #a4978c;
+  background-image: radial-gradient(
+    ellipse 58% 105% at 50% 38%,
+    #cbc0b7 0%,
+    #c3b7ad 28%,
+    #b8ab9f 59%,
+    #a4978c 83%,
+    #93867c 100%
+  );
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+}
+html:root:root .kc-card-media[data-product-stage='crystal'] {
+  /* Only the environment changes; the existing foreground and shadow stay intact. */
+  background: #211911 url('../assets/crystal-noir-bronze-v1.png') center / cover no-repeat;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: inset 0 0 0 1px rgb(215 188 143 / 20%);
+}
+/* Preserve original colors, including photographs with embedded white backgrounds. */
+html:root:root .kc-card-media[data-product-stage='crystal'] > img,
+html:root:root .kc-detail-image > img,
+html:root:root .kc-thumbnails img {
+  mix-blend-mode: normal;
+}
+html:root:root .kc-card:has([data-product-stage='crystal']):hover,
+html:root:root .kc-card:hover .kc-card-media[data-product-stage='crystal'] > img {
+  transform: none;
+}
+/* Preserve light-theme text contrast and all existing card geometry. */
+html:root:root .kc-card:has([data-product-stage='crystal']) {
+  --crystal-card-accent: 154 128 99;
+  --crystal-media-fade: var(--surface);
+  border-color: rgb(var(--crystal-card-accent) / 38%);
+}
+html:root:root[data-theme='dark'] .kc-card:has([data-product-stage='crystal']) {
+  --crystal-card-accent: 182 154 118;
+  --crystal-media-fade: #2a1f18;
+  background: #2a1f18;
+  color: #f5ead9;
+  border-color: rgb(var(--crystal-card-accent) / 48%);
+}
+/* Fine accents stay within crystal cards and do not change their dimensions. */
+html:root:root .kc-card:has([data-product-stage='crystal']) .kc-card-body {
+  position: relative;
+}
+html:root:root .kc-card:has([data-product-stage='crystal']) .kc-card-body::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 20px;
+  right: 20px;
+  height: 1px;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgb(var(--crystal-card-accent) / 48%) 30%,
+    rgb(var(--crystal-card-accent) / 48%) 70%,
+    transparent
+  );
+}
+html:root:root .kc-card:has([data-product-stage='crystal']) .kc-color-tag {
+  background: transparent;
+  box-shadow: inset 0 0 0 1px currentColor;
+}
+html:root:root .kc-card:has([data-product-stage='crystal']) .kc-gold {
+  color: #806030;
+}
+html:root:root .kc-card:has([data-product-stage='crystal']) .kc-silver {
+  color: #635f5a;
+}
+html:root:root[data-theme='dark'] .kc-card:has([data-product-stage='crystal']) .kc-gold {
+  color: #d8bd87;
+}
+html:root:root[data-theme='dark'] .kc-card:has([data-product-stage='crystal']) .kc-silver {
+  color: #c4c0bb;
+}
+html:root:root .kc-card:has([data-product-stage='crystal']) .kc-details-link {
+  border-color: rgb(var(--crystal-card-accent) / 45%);
+}
+/* Layer behind the authentic photo; only this background fades on hover. */
+html:root:root [data-product-stage][data-stage-ready='true']::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  padding: 4% 5% 5%;
+  background: #3d271b;
+  mask: var(--product-contact-shadow, linear-gradient(transparent, transparent)) center / contain
+    no-repeat;
+  mask-origin: content-box;
+  mask-clip: content-box;
+  opacity: 0.65;
+  transition:
+    opacity 500ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 500ms cubic-bezier(0.22, 1, 0.36, 1);
+  border-radius: 0;
+  transform: none;
+  filter: none;
+  width: auto;
+  height: auto;
+}
+html:root:root .kc-card-media[data-product-stage='crystal'][data-stage-ready='true']::before {
+  background-color: #211a15;
+  opacity: 0.3;
+}
+html:root:root [data-product-stage][data-stage-ready='true']::after {
+  content: none;
+}
+html:root:root [data-product-stage='accessory'][data-stage-ready='true']::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  border: 0;
+  background: var(--studio-noir);
+  opacity: 0;
+  transition: opacity 650ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+/* Crystal cards keep the same bronze environment on hover, focus and touch. */
+html:root:root .kc-card-media[data-product-stage='crystal']::after {
+  content: none;
+}
+html:root:root [data-product-stage][data-stage-ready='true'] > :is(img, svg) {
+  mix-blend-mode: normal;
+  filter: none;
+  opacity: 1;
+  transform: none;
+  transition: none;
+  object-fit: contain;
+  object-position: center;
+  padding: 4% 5% 5%;
+}
+html:root:root [data-product-stage][data-stage-ready='true'] > img {
+  position: relative;
+  z-index: 1;
+}
+/* Approved complete scenes already contain their lighting, background and shadow. */
+html:root:root [data-product-stage='crystal'][data-stage-composite='true'] {
+  background: #211911;
+}
+html:root:root [data-product-stage='crystal'][data-stage-composite='true']::before,
+html:root:root [data-product-stage='crystal'][data-stage-composite='true']::after {
+  content: none;
+}
+html:root:root [data-product-stage='crystal'][data-stage-composite='true'] > img {
+  display: block;
+  padding: 0;
+  object-fit: contain;
+}
+html:root:root [data-product-stage][data-stage-ready='true'] > .tile-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+html:root:root [data-product-stage][data-stage-ready='true'] > .kh-set-normalized {
+  padding: 0;
+}
+/* Normalized set SVGs include their own shadow in source-image coordinates. */
+html:root:root [data-product-stage][data-stage-ready='true']:has(.kh-set-normalized)::before {
+  content: none;
+}
+html:root:root .kc-card:has([data-stage-ready='true']):hover {
+  transform: none;
+}
+/* Existing reveal labels remain functional, without dimming the product. */
+html:root:root
+  [data-product-stage][data-stage-ready='true']
+  > :is(.kh-set-reveal, .set-media-reveal) {
+  background: transparent;
+  backdrop-filter: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  html:root:root [data-product-stage][data-stage-ready='true']::before,
+  html:root:root [data-product-stage][data-stage-ready='true']::after {
+    transition: none;
+  }
+}
+
+/* Exact user-supplied Warm Champagne image, losslessly encoded as WebP.
+   Only the backdrop changes: authentic
+   foreground cutouts, their contact shadows, framing and interactions stay intact.
+   Keep crystal's independently approved scenes and unknown uploads untouched. */
+html:root {
+  --product-studio-backdrop: url('../assets/product-warm-champagne-v1.webp');
+}
+html:root:root :is([data-product-stage='set'], [data-product-stage='accessory'])[data-stage-ready='true'],
+html:root:root :is([data-product-backdrop='set'], [data-product-backdrop='accessory']),
+html:root:root .kent-home .kh-categories a {
+  background: #fff var(--product-studio-backdrop) center / cover no-repeat;
+  /* Multiplication affects the background image only, never child products,
+     contact shadows, text or controls. White preserves the exact source colors. */
+  background-blend-mode: multiply;
+  transition: background-color 350ms ease;
+}
+/* The older accessory hover layer must not cover the new background. */
+html:root:root :is([data-product-stage='set'], [data-product-stage='accessory'])[data-stage-ready='true']::after {
+  content: none;
+}
+html:root:root [data-product-backdrop] img,
+html:root:root img[data-product-backdrop] {
+  mix-blend-mode: normal;
+}
+@media (hover: hover) and (pointer: fine) {
+  html:root:root :is([data-product-stage='set'], [data-product-stage='accessory'])[data-stage-ready='true']:hover,
+  html:root:root :is([data-product-backdrop='set'], [data-product-backdrop='accessory']):hover,
+  html:root:root .kent-home .kh-categories a:hover {
+    background-color: #e6e6e6;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html:root:root :is([data-product-stage='set'], [data-product-stage='accessory'])[data-stage-ready='true'],
+  html:root:root :is([data-product-backdrop='set'], [data-product-backdrop='accessory']),
+  html:root:root .kent-home .kh-categories a {
+    transition: none;
+  }
+}
+/* Category labels sit over the photograph in both themes. */
+html:root:root .kent-home .kh-categories span {
+  color: #fff4e6;
+  text-shadow: 0 1px 3px rgb(0 0 0 / 75%);
+}

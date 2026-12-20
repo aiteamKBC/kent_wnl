@@ -9,6 +9,7 @@ export type QuoteContext = {
   requestKind?: 'personalization'
   requestDetails?: Record<string, unknown>
   files?: File[]
+  quantity?: number
 }
 
 type QuoteState = {

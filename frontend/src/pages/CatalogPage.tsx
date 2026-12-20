@@ -1,7 +1,7 @@
 import { BackButton } from '@/components/layout/BackButton'
 import { Select } from '@/components/ui/Select'
 import { Search, SlidersHorizontal, RotateCcw } from 'lucide-react'
-import { Link, useSearchParams } from 'react-router-dom'
+import { Link, Navigate, useNavigate, useSearchParams } from 'react-router-dom'
 import { ProductGrid } from '@/components/product/ProductGrid'
 import { ErrorState } from '@/components/ui/States'
 import { useCollections, useFinishes, useProducts, useProductTypes } from '@/lib/queries'
@@ -11,11 +11,13 @@ export default function CatalogPage() {
   const lang = useLang()
   const tr = (ar: string, en: string) => (lang === 'ar' ? ar : en)
   const [params, setParams] = useSearchParams()
+  const navigate = useNavigate()
   const { data: collections } = useCollections()
   const { data: finishes } = useFinishes()
   const { data: types } = useProductTypes()
   const page = Math.max(1, Math.floor(Number(params.get('page')) || 1))
   const products = useProducts({
+    piecesOnly: true,
     q: params.get('q') || undefined,
     type: params.get('type') || undefined,
     collection: params.get('collection') || undefined,
@@ -27,6 +29,10 @@ export default function CatalogPage() {
   })
   const pages = Math.max(1, Math.ceil((products.data?.count ?? 0) / 9))
   function update(key: string, value: string) {
+    if (key === 'type' && value === 'full-sets') {
+      navigate(lp(lang, '/sets'))
+      return
+    }
     const next = new URLSearchParams(params)
     if (value) next.set(key, value)
     else next.delete(key)
@@ -43,6 +49,7 @@ export default function CatalogPage() {
       ),
     )
   }
+  if (params.get('type') === 'full-sets') return <Navigate to={lp(lang, '/sets')} replace />
   return (
     <div className="catalog-page container-k">
       <BackButton />

@@ -19,6 +19,18 @@ ENGRAVING_STYLES = [
     "lora",
     "baskerville",
     "inter",
+    "tajawal",
+    "changa",
+    "reem-kufi",
+    "ibm-arabic",
+    "noto-sans-arabic",
+    "cormorant",
+    "playfair",
+    "cinzel",
+    "montserrat",
+    "raleway",
+    "great-vibes",
+    "dancing-script",
 ]
 
 
@@ -35,6 +47,8 @@ class PersonalizationDetails(serializers.Serializer):
     # The piece's finish slug (any catalog finish, e.g. "walnut-black").
     base_finish = serializers.SlugField(max_length=120, allow_blank=True, required=False)
     engraving = serializers.CharField(max_length=40, allow_blank=True, required=False)
+    nameplate_product = serializers.SlugField(max_length=120, allow_blank=True, required=False)
+    nameplate_image = serializers.CharField(max_length=2000, allow_blank=True, required=False)
     notes = serializers.CharField(max_length=1000, allow_blank=True, required=False)
 
     def validate(self, attrs):

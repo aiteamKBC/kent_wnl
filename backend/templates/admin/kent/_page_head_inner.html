@@ -3,8 +3,7 @@
 <template id="kent-page-head-tpl">
   <header class="kent-page-head kent-model-head">
     <div class="kent-page-title">
-      <h1>{{ ma.kent_head_title }}{% if is_list and ma.kent_head_count_label %} <span class="kent-head-count" data-full="{{ cl.full_result_count }}">{{ cl.result_count }} {{ ma.kent_head_count_label }}</span>{% endif %}</h1>
-      {% if ma.kent_head_subtitle %}<p>{{ ma.kent_head_subtitle }}</p>{% endif %}
+      {% if is_list and ma.kent_head_count_label %}<span class="kent-head-count" data-full="{{ cl.full_result_count }}">{{ cl.result_count }} {{ ma.kent_head_count_label }}</span>{% endif %}
     </div>
     <div class="kent-page-actions">
       {% if ma.kent_head_add_url and has_add_permission %}

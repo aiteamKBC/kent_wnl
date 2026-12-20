@@ -1,3 +1,5 @@
+import { studioImage, studioImageUrl } from '@/lib/studioImages'
+import { stageAttributes } from '@/lib/productPresentation'
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   ArrowLeft,
@@ -125,7 +127,11 @@ export default function CatalogueBookPage() {
   const gridCols = Math.max(3, Math.ceil(pieceCount / gridRows));
   const [shownPiece, setShownPiece] = useState<number | null>(null);
   // Reset the shown piece whenever the chosen set changes.
-  useEffect(() => setShownPiece(null), [current?.slug]);
+  const [shownSetSlug, setShownSetSlug] = useState(current?.slug);
+  if (shownSetSlug !== current?.slug) {
+    setShownSetSlug(current?.slug);
+    setShownPiece(null);
+  }
 
   /* ---- slide transition ---- */
   const slideRef = useRef<HTMLDivElement>(null);
@@ -136,7 +142,9 @@ export default function CatalogueBookPage() {
       window.matchMedia("(prefers-reduced-motion: reduce)").matches,
   );
   const navRef = useRef({ index, ordered, lang });
-  navRef.current = { index, ordered, lang };
+  useEffect(() => {
+    navRef.current = { index, ordered, lang };
+  }, [index, ordered, lang]);
 
   const slideTo = useCallback((targetIndex: number) => {
     const { index: idx, ordered: ord, lang: l } = navRef.current;
@@ -181,7 +189,9 @@ export default function CatalogueBookPage() {
   }, []);
 
   const slideToRef = useRef(slideTo);
-  slideToRef.current = slideTo;
+  useEffect(() => {
+    slideToRef.current = slideTo;
+  }, [slideTo]);
 
   /* ---- touch & mouse swipe ---- */
   useEffect(() => {
@@ -471,16 +481,14 @@ export default function CatalogueBookPage() {
                       tr("طقم مكتبي متكامل", "A complete desk set")}
                   </p>
 
-                  <figure className="kcat-hero">
+                  <figure className="kcat-hero" {...(shown ? stageAttributes({is_full_set:false,product_type:shown.product_type}, heroImage) : current ? stageAttributes(current, heroImage) : {})}>
                     {heroImage ? (
                       <img
                         key={heroImage.src}
                         src={
-                          heroImage.renditions.large ??
-                          heroImage.renditions.card ??
-                          heroImage.src
+                          studioImageUrl(heroImage.renditions.large ?? heroImage.renditions.card ?? heroImage.src)
                         }
-                        srcSet={heroImage.srcset || undefined}
+                        srcSet={studioImage(heroImage)?.srcset || undefined}
                         sizes="(max-width: 900px) 100vw, 46vw"
                         alt={
                           shown ? shown.name : tr(`طقم ${name}`, `${name} set`)
@@ -597,11 +605,11 @@ export default function CatalogueBookPage() {
                           setShownPiece(shownPiece === i ? null : i)
                         }
                       >
-                        <span className="kcat-piece-media">
+                        <span className="kcat-piece-media" {...stageAttributes({is_full_set:false,product_type:c.product_type}, c.image)}>
                           {c.image ? (
                             <img
-                              src={c.image.renditions.card ?? c.image.src}
-                              srcSet={c.image.srcset || undefined}
+                              src={studioImageUrl(c.image.renditions.card ?? c.image.src)}
+                              srcSet={studioImage(c.image)?.srcset || undefined}
                               sizes="150px"
                               alt=""
                               loading="lazy"

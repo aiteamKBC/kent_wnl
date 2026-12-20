@@ -1,4 +1,6 @@
-import { ArrowLeft, ArrowRight, Search } from 'lucide-react'
+import { stageAttributes } from '@/lib/productPresentation'
+import { studioImage } from '@/lib/studioImages'
+import { ArrowLeft, ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { cx, formatPrice } from '@/lib/format'
 import { setTitle } from '@/lib/shop'
@@ -6,7 +8,7 @@ import type { ProductTile } from '@/lib/types'
 import { lp, useLang } from '@/lib/useLang'
 
 function SetImage({ product, sizes }: { product: ProductTile; sizes: string }) {
-  const image = product.image
+  const image = studioImage(product.image)
   if (!image) return null
   return (
     <img
@@ -48,6 +50,7 @@ export function SetCard({
       <Link
         to={to}
         className="set-media"
+        {...stageAttributes(product, product.image)}
         aria-label={tr(
           `${setTitle(product, lang)}: عرض تفاصيل الطقم`,
           `${setTitle(product, lang)}: view the set details`,
@@ -61,12 +64,6 @@ export function SetCard({
               : '(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 100vw'
           }
         />
-        <span className="set-media-reveal" aria-hidden="true">
-          <span>
-            <Search size={18} strokeWidth={1.5} />
-            {tr('عرض تفاصيل الطقم', 'View the set details')}
-          </span>
-        </span>
       </Link>
       <div className="set-body">
         <h3 className="set-title">
@@ -79,7 +76,12 @@ export function SetCard({
         {variant === 'card' && (
           <p className="set-price">
             {product.price !== null ? (
-              <span className="num">{formatPrice(product.price, lang)}</span>
+              <span className="num">
+                {product.compare_at_price != null && (
+                  <span className="text-muted line-through opacity-60 me-1 text-sm">{formatPrice(product.compare_at_price, lang)}</span>
+                )}
+                {formatPrice(product.price, lang)}
+              </span>
             ) : (
               tr('السعر عند الطلب', 'Price on request')
             )}

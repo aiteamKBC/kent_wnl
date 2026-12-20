@@ -1,0 +1,234 @@
+﻿/* Compact editorial banner; video playback stays independent. */
+.kent-home .kh-promo-card {
+  --showcase-heading: #f5e7d2;
+  --showcase-copy: #dcc9b0;
+  --showcase-accent: #efbf86;
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 44fr) minmax(0, 56fr);
+  grid-template-areas: 'feature photo' 'corporate corporate';
+  direction: ltr;
+  width: 100%;
+  min-width: 0;
+  margin-inline: auto;
+  padding: 0 clamp(24px, 4vw, 64px);
+  scroll-margin-top: calc(var(--site-header-height, 76px) + 16px);
+  border: 1px solid #74563c;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #140b05 url('../assets/promo-gold-arch-v1.webp') center / cover no-repeat;
+  box-shadow: 0 12px 32px rgb(0 0 0 / 20%);
+  color: var(--showcase-heading);
+  font-family: var(--font-body);
+}
+.kent-home .kh-promo-card[hidden] {
+  display: none;
+}
+.kent-home .kh-promo-card-product-only {
+  grid-template-areas: 'feature photo';
+}
+.kh-promo-card > div {
+  min-width: 0;
+}
+.kent-home .kh-promo-card-photo {
+  grid-area: photo;
+  position: relative;
+  min-height: clamp(260px, 23vw, 340px);
+  background: transparent;
+}
+.kent-home .kh-promo-card-photo img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 8px 0 0;
+  object-fit: contain;
+  object-position: center bottom;
+  filter: drop-shadow(0 12px 10px rgb(0 0 0 / 28%));
+}
+.kh-promo-card-feature {
+  grid-area: feature;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: stretch;
+  gap: 8px;
+  padding: 22px 0;
+  text-align: left;
+  color: var(--showcase-heading);
+}
+.kh-promo-card-badge {
+  width: fit-content;
+  margin-right: auto;
+  padding-bottom: 5px;
+  border-bottom: 1px solid var(--showcase-accent);
+  color: var(--showcase-accent);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.kent-home .kh-promo-card-feature h2 {
+  margin: 0;
+  color: inherit;
+  font-family: var(--font-display);
+  font-size: clamp(30px, 3.3vw, 48px);
+  font-weight: 700;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.kent-home .kh-promo-card-feature p {
+  margin: 0;
+  color: var(--showcase-copy);
+  font-size: clamp(15px, 1.4vw, 19px);
+  line-height: 1.7;
+}
+.kh-promo-card-actions {
+  display: flex;
+  direction: ltr;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin-top: 10px;
+}
+.kh-promo-card-discover,
+.kh-promo-card-request,
+.kh-promo-card-replay {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 40px;
+  max-width: 100%;
+  padding: 7px 18px;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+}
+.kent-home .kh-promo-card-discover {
+  flex-direction: row-reverse;
+  background: var(--showcase-accent);
+  color: #281508;
+}
+.kh-promo-card-replay {
+  flex-direction: row-reverse;
+  padding-inline: 0;
+  background: transparent;
+  color: var(--showcase-copy);
+}
+.kh-promo-card-replay > span:last-child {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+.kh-promo-card-play {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+  border: 1px solid #d9bb94;
+  border-radius: 50%;
+}
+.kh-promo-card-play svg {
+  width: 13px;
+  height: 13px;
+}
+.kh-promo-card-corporate {
+  grid-area: corporate;
+  display: flex;
+  direction: ltr;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  padding: 8px 0;
+  border-top: 1px solid rgb(215 165 104 / 50%);
+  color: var(--showcase-heading);
+  text-align: center;
+}
+.kent-home .kh-promo-card-corporate h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: inherit;
+}
+.kh-promo-card-corporate[dir='rtl'] h2 {
+  direction: rtl;
+}
+.kent-home .kh-promo-card-request {
+  position: relative;
+  min-height: 32px;
+  padding: 4px 20px;
+  font-size: 13px;
+  color: inherit;
+  background: transparent;
+  border: 1px solid #d9bb94;
+  margin-left: 24px;
+}
+.kh-promo-card-request::before {
+  content: '';
+  position: absolute;
+  left: -25px;
+  height: 22px;
+  border-left: 1px solid #b68d5c;
+}
+.kh-promo-card a:focus-visible,
+.kh-promo-card button:focus-visible {
+  outline: 2px solid var(--showcase-accent);
+  outline-offset: 4px;
+}
+@media (hover: hover) {
+  .kent-home .kh-promo-card-discover:hover {
+    background: #f5ca99;
+  }
+  .kent-home .kh-promo-card-request:hover {
+    background: rgb(239 191 134 / 10%);
+  }
+}
+@media (max-width: 700px) {
+  .kent-home .kh-promo-card {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 'photo' 'feature' 'corporate';
+    padding-inline: 22px;
+    /* Keep the illuminated stage behind the photo and the copy on dark brown. */
+    background-position: right top;
+    background-size: auto 240px;
+  }
+  .kent-home .kh-promo-card-product-only {
+    grid-template-areas: 'photo' 'feature';
+  }
+  .kent-home .kh-promo-card-photo {
+    min-height: 240px;
+  }
+  .kh-promo-card-feature {
+    padding: 16px 0 24px;
+    text-align: start;
+  }
+  .kh-promo-card-badge {
+    margin: 0;
+    align-self: flex-start;
+  }
+  .kh-promo-card-feature[dir='rtl'] .kh-promo-card-actions {
+    direction: rtl;
+  }
+  .kh-promo-card-feature[dir='rtl'] .kh-promo-card-discover {
+    flex-direction: row;
+  }
+  .kent-home .kh-promo-card-feature h2 {
+    font-size: 30px;
+  }
+  .kh-promo-card-corporate {
+    flex-wrap: wrap;
+    gap: 10px 16px;
+    padding-block: 14px;
+  }
+  .kent-home .kh-promo-card-request {
+    margin-left: 0;
+  }
+  .kh-promo-card-request::before {
+    display: none;
+  }
+}

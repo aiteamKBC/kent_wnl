@@ -1,0 +1,53 @@
+/* Shared catalogue administration: existing forms and ordering stay intact. */
+html:root body.model-producttype #main .kent-type-actions { margin-top: 12px; }
+html:root body.model-producttype #main .kent-type-actions #submit-row { position: static; }
+html:root body:is(.model-collection,.model-finish,.model-producttype) #main { background: #f5f2ea; }
+html:root body:is(.model-collection,.model-finish,.model-producttype) #main .kent-admin-page-heading { min-height: 58px; padding-block: 8px; }
+html:root body:is(.model-collection,.model-finish,.model-producttype) #main .kent-admin-page-heading h1 { font-size: 19px; }
+html:root body:is(.model-collection,.model-finish,.model-producttype) #main #result_list :is(td,th) { font-size: 12px; padding: 9px; }
+html:root body:is(.model-collection,.model-finish,.model-producttype) #main #changelist.kent-cards-mode #result_list { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 10px; }
+html:root body:is(.model-collection,.model-finish,.model-producttype) #main #changelist.kent-cards-mode #result_list tbody tr { position: relative; background: #fffefa; border: 1px solid #e3d9c9; border-radius: 7px; padding: 30px 10px 10px; gap: 7px; box-shadow: none; }
+html:root body:is(.model-collection,.model-finish,.model-producttype) #main #changelist.kent-cards-mode #result_list :is(td,th) { height: auto; min-height: 0; padding: 0; border: 0; overflow: visible; }
+html:root body:is(.model-collection,.model-finish,.model-producttype) #main #changelist.kent-cards-mode .action-checkbox { position: absolute; top: 10px; inset-inline-start: auto; inset-inline-end: 32px; }
+html:root body:is(.model-collection,.model-finish,.model-producttype) #main #changelist.kent-cards-mode [x-sort\:handle] { position: absolute; top: 7px; inset-inline-end: 9px; width: 16px; }
+html:root body:is(.model-collection,.model-finish,.model-producttype) #main #changelist.kent-cards-mode .field-name { font-size: 14px; font-weight: 600; }
+html:root body:is(.model-collection,.model-finish,.model-producttype) #main #changelist.kent-cards-mode .field-slug { font-size: 11px; color: #8a7961; overflow-wrap: anywhere; }
+html:root body:is(.model-collection,.model-finish,.model-producttype) #main #changelist.kent-cards-mode .field-slug::before { content: none; }
+html:root body.model-collection #main #changelist.kent-cards-mode #result_list tbody tr { grid-template-columns: 110px minmax(0,1fr); grid-template-areas: 'cover name' 'cover slug' 'pieces products' 'featured active' 'edit edit'; padding: 42px 16px 16px; gap: 14px; border-radius: 12px; }
+html:root body.model-collection #main #changelist.kent-cards-mode .field-cover :is(img,.kent-thumb) { width: 110px !important; height: 80px !important; object-fit: contain; }
+html:root body.model-collection #main #changelist.kent-cards-mode :is(.field-piece_count_display,.field-products_count) { border: 0; border-top: 1px solid #e9e1d5 !important; border-bottom: 1px solid #e9e1d5 !important; border-radius: 0; flex-direction: row; justify-content: start; padding-block: 7px; }
+html:root body.model-collection #main #changelist.kent-cards-mode :is(.field-is_active,.field-is_featured) { display: flex; gap: 5px; font-size: 11px; }
+html:root body.model-collection #main #changelist.kent-cards-mode :is(.field-is_active,.field-is_featured)::before { content: attr(data-label); font-size: 11px; }
+html:root body.model-collection #main #changelist.kent-cards-mode input[type=checkbox] { flex-shrink: 0; }
+html:root body.model-collection #main #changelist.kent-cards-mode .kent-card-edit { width: 100%; min-width: 0; font-size: 14px; min-height: 40px; padding: 8px 12px; border-radius: 7px; }
+html:root body.model-collection #main #changelist.kent-cards-mode .field-edit_collection { grid-area: edit; }
+html:root body.model-collection #main #changelist.kent-cards-mode .field-name { font-size: 16px; }
+html:root body.model-collection #main #changelist.kent-cards-mode :is(.field-is_active,.field-is_featured),
+html:root body.model-collection #main #changelist.kent-cards-mode :is(.field-is_active,.field-is_featured)::before { font-size: 14px; }
+html:root body.model-collection #main #changelist:not(.kent-cards-mode) #result_list :is(td,th) { font-size: 14px; padding: 14px 12px; vertical-align: middle; }
+html:root body.model-collection #main #changelist:not(.kent-cards-mode) .field-cover img { width: 90px; height: 64px; object-fit: contain; }
+html:root body.model-collection #main .kent-card-edit { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 8px 12px; border: 1px solid var(--admin-control-border); border-radius: 7px; white-space: nowrap; }
+html:root body.model-collection #main .kent-row-number { display: inline-flex; align-items: center; justify-content: center; min-width: 28px; height: 28px; margin-inline-end: 10px; border-radius: 6px; background: var(--kent-panel-head, #efe5d4); color: var(--kent-walnut, #6c4a2c); font-size: 13px; font-weight: 600; }
+html:root body.model-collection #main #changelist.kent-cards-mode .kent-row-number { position: absolute; top: 10px; inset-inline-start: 16px; margin: 0; }
+html:root body.model-finish #main #changelist.kent-cards-mode #result_list tbody tr { grid-template-columns: 48px minmax(0,1fr); grid-template-areas: 'swatch name' 'swatch slug'; }
+html:root body.model-finish #main #changelist.kent-cards-mode .field-swatch { grid-area: swatch; display: flex; align-items: center; }
+html:root body.model-finish #main #changelist.kent-cards-mode .field-swatch span { width: 38px !important; height: 38px !important; border-radius: 5px !important; }
+html:root body.model-finish #main #changelist.kent-cards-mode .field-name { grid-area: name; }
+html:root body.model-finish #main #changelist.kent-cards-mode .field-slug { grid-area: slug; }
+html:root body.model-finish #main #changelist.kent-cards-mode .field-swatch_hex { position: absolute; top: 8px; inset-inline-start: 10px; font-size: 10px; color: #8a7961; }
+html:root body.model-producttype #main #changelist.kent-cards-mode #result_list tbody tr { grid-template-columns: 1fr; }
+html:root body:is(.model-collection,.model-finish,.model-producttype).change-form #main fieldset.module { padding: 14px; border: 1px solid #e3d9c9; border-radius: 9px; background: #fffefa; box-shadow: none; }
+html:root body:is(.model-collection,.model-finish,.model-producttype).change-form #main fieldset h2 { font-size: 15px; background: transparent; height: auto; padding: 0 0 8px; border-bottom: 1px solid #e9e1d5; }
+html:root body:is(.model-collection,.model-finish,.model-producttype).change-form #main .form-rows { border: 0; box-shadow: none; overflow: visible; display: flex; flex-direction: column; gap: 12px; }
+html:root body:is(.model-collection,.model-finish,.model-producttype).change-form #main .form-row { display: flex; gap: 12px; }
+html:root body:is(.model-collection,.model-finish,.model-producttype).change-form #main .field-line { flex: 1 1 0; flex-direction: column; align-items: stretch; gap: 6px; padding: 0; border: 0; min-width: 0; }
+html:root body:is(.model-collection,.model-finish,.model-producttype).change-form #main .field-line > div { width: auto; min-width: 0; height: auto; line-height: 1.5; }
+html:root body:is(.model-collection,.model-finish,.model-producttype).change-form #main label { font-size: 12px; margin: 0; }
+html:root body:is(.model-collection,.model-finish,.model-producttype).change-form #main :is(input:not([type=checkbox]):not([type=hidden]),select,textarea) { max-width: 100%; width: 100%; min-width: 0; min-height: 35px; padding: 7px 9px; font-size: 13px !important; box-shadow: none; border-radius: 6px; }
+html:root body:is(.model-collection,.model-finish,.model-producttype).change-form #main textarea { height: 100px; }
+@media(max-width:1100px) { html:root body:is(.model-collection,.model-finish,.model-producttype) #main #changelist.kent-cards-mode #result_list { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media(max-width:600px) {
+ html:root body:is(.model-collection,.model-finish,.model-producttype) #main #changelist.kent-cards-mode #result_list { grid-template-columns: 1fr; }
+ html:root body:is(.model-collection,.model-finish,.model-producttype).change-form #main .form-row { flex-direction: column; }
+ html:root body:is(.model-collection,.model-finish,.model-producttype).change-form #main .field-line { flex: 0 0 auto; }
+}

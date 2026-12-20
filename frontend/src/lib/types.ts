@@ -46,6 +46,7 @@ export type ProductTile = {
   finishes: Finish[]
   default_finish: string | null
   price: number | null
+  compare_at_price: number | null
   currency: 'EGP' | null
   is_purchasable: boolean
   is_personalizable: boolean
@@ -237,7 +238,16 @@ export type CataloguePageData = {
 }
 export type CataloguePayload = CatalogueSummary & { pages: CataloguePageData[] }
 
+export type Announcement = {
+  active: boolean
+  text: string
+  url: string
+  bg: string
+  fg: string
+}
+
 export type SettingsPayload = {
+  announcement?: Announcement
   catalogue?: CatalogueSummary
   home?: {
     sections?: HomeSection[]

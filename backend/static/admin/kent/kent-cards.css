@@ -8,6 +8,60 @@
    ============================================================================ */
 
 /* ---- Toggle control ---- */
+/* Unfold overlaps its toolbar and table by 32px. Card/group views need normal
+   document flow so the toolbar border never crosses the controls below it. */
+html:root body #changelist div:has(> #toolbar),
+html:root body #changelist .result-list-wrapper div:has(> form[oninput]) {
+  margin: 0 0 16px;
+  padding: 16px;
+  border: 1px solid var(--admin-control-border);
+  border-radius: 8px;
+  box-shadow: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+html:root body #changelist .kent-view-toggle-row { margin-bottom: 0; min-width: 0; max-width: 100%; }
+html:root body #changelist #toolbar { flex: 0 1 180px; width: 180px; min-width: 0; max-width: 100%; }
+html:root body #changelist #changelist-search > div { width: 100%; box-sizing: border-box; }
+/* Horizontal filters must wrap within the available column, including when
+   there is no search field. Keep dropdown popovers free to extend outside. */
+html:root body #changelist .result-list-wrapper form[oninput] {
+  display: flex; flex-wrap: wrap; gap: 12px;
+  flex: 1 1 280px; min-width: 0; max-width: 100%;
+}
+html:root body #changelist .result-list-wrapper form[oninput] .form-field {
+  flex: 0 1 auto; min-width: 0; max-width: 100%;
+}
+/* Match the compact dropdowns: the last filter must not grow to fill a row. */
+html:root body #changelist .result-list-wrapper form[oninput] .form-field > div > div:has(> select) {
+  flex: 0 1 176px; width: 176px; min-width: 0; max-width: 100%;
+}
+html:root body #changelist .result-list-wrapper form[oninput] .form-field label {
+  flex-shrink: 0; white-space: nowrap;
+}
+html:root body #changelist .kent-group-toolbar {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+  margin: 0; padding: 16px; min-width: 0; width: 100%; max-width: 100%;
+  border: 1px solid var(--admin-control-border); border-radius: 8px;
+  background: var(--admin-surface); box-shadow: none; box-sizing: border-box;
+}
+html:root body #changelist .kent-group-toolbar-label { flex: 1 1 180px; min-width: 0; }
+html:root body #changelist .kent-group-toolbar .kent-total-badge { white-space: normal; max-width: 100%; }
+html:root body #changelist .kent-group-toolbar-btn { flex: 0 0 auto; min-height: 38px; padding: 7px 10px; border-radius: 6px; }
+@media (max-width: 640px) {
+  html:root body #changelist #toolbar { flex-basis: 100%; width: 100%; }
+  html:root body #changelist .result-list-wrapper form[oninput] { flex-basis: 100%; }
+  html:root body #changelist .result-list-wrapper form[oninput] .form-field { flex-basis: 100%; width: 100%; }
+  html:root body #changelist .result-list-wrapper form[oninput] .form-field > div { flex-wrap: wrap; }
+  html:root body #changelist .result-list-wrapper form[oninput] .form-field > div > div:has(> select) { flex-grow: 1; }
+  html:root body #changelist .kent-view-toggle button { padding-inline: 10px; }
+  html:root body #changelist .kent-group-toolbar-label { flex-basis: 100%; }
+}
 .kent-view-toggle { display: inline-flex; flex: none; border: 1px solid var(--kent-line); border-radius: 9px; overflow: hidden; background: var(--kent-panel); }
 .kent-view-toggle button { display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; margin: 0; border: 0; font: inherit; font-size: 0.875rem; font-weight: 500; color: var(--kent-muted); background: transparent; cursor: pointer; }
 .kent-view-toggle button + button { border-inline-start: 1px solid var(--kent-line); }
@@ -90,6 +144,40 @@ body.model-collection #changelist.kent-cards-mode :is(.field-piece_count_display
 #changelist.kent-cards-mode .kent-card-edit { grid-area: edit; display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 36px; border: 1px solid var(--kent-line); border-radius: 8px; color: var(--kent-ink); font-size: 0.875rem; font-weight: 500; background: var(--kent-field, var(--kent-panel)); }
 #changelist.kent-cards-mode .kent-card-edit:hover { border-color: var(--kent-gold); }
 #changelist.kent-cards-mode .kent-card-edit .material-symbols-outlined { font-size: 1.0625rem; }
+
+/* ================= CRYSTAL cards ================= */
+body.model-crystalproduct #changelist.kent-cards-mode #result_list tbody tr {
+  position: relative;
+  grid-template-columns: 80px minmax(0, 1fr);
+  grid-template-areas:
+    "name     name"
+    "image    f-color"
+    "image    f-price"
+    "image    f-stock"
+    "photos   toggles"
+    "edit     edit";
+  row-gap: 6px;
+}
+body.model-crystalproduct #changelist.kent-cards-mode .action-checkbox { position: absolute; top: 12px; inset-inline-start: 12px; margin: 0; z-index: 2; }
+body.model-crystalproduct #changelist.kent-cards-mode .field-preview { grid-area: image; justify-content: center; align-self: start; }
+body.model-crystalproduct #changelist.kent-cards-mode .field-preview :is(img, .kent-thumb) { width: 76px !important; height: 76px !important; }
+body.model-crystalproduct #changelist.kent-cards-mode .field-name_ar { grid-area: name; justify-content: center; text-align: center; font-weight: 600; font-size: 0.9375rem; padding-inline: 22px; }
+body.model-crystalproduct #changelist.kent-cards-mode .field-color { grid-area: f-color; }
+body.model-crystalproduct #changelist.kent-cards-mode .field-price { grid-area: f-price; }
+body.model-crystalproduct #changelist.kent-cards-mode .field-stock_display { grid-area: f-stock; }
+body.model-crystalproduct #changelist.kent-cards-mode .field-photo_count { grid-area: photos; }
+body.model-crystalproduct #changelist.kent-cards-mode .field-edit_images { grid-area: edit; justify-content: center; }
+body.model-crystalproduct #changelist.kent-cards-mode .field-edit_images a { display: inline-flex; align-items: center; justify-content: center; gap: 6px; width: 100%; height: 36px; border: 1px solid var(--kent-line); border-radius: 8px; color: var(--kent-ink); font-size: 0.875rem; font-weight: 500; background: var(--kent-field, var(--kent-panel)); }
+body.model-crystalproduct #changelist.kent-cards-mode .field-edit_images a:hover { border-color: var(--kent-gold); }
+/* Toggles: pack show_price, is_purchasable, is_active, is_featured into one area */
+body.model-crystalproduct #changelist.kent-cards-mode :is(.field-show_price, .field-is_purchasable, .field-is_active, .field-is_featured) { grid-area: toggles; }
+/* Keep them in the flow but compact */
+body.model-crystalproduct #changelist.kent-cards-mode :is(.field-show_price, .field-is_purchasable) { display: none; }
+body.model-crystalproduct #changelist.kent-cards-mode :is(.field-is_active, .field-is_featured) { font-size: 0.8125rem; }
+/* Hide row number and order in card mode */
+body.model-crystalproduct #changelist.kent-cards-mode .field-number,
+body.model-crystalproduct #changelist.kent-cards-mode .field-order { display: none !important; }
+body.model-crystalproduct #changelist.kent-cards-mode :is(.field-color, .field-price, .field-stock_display) { font-size: 0.875rem; color: var(--kent-ink); }
 
 @media (max-width: 640px) {
   #changelist.kent-cards-mode #result_list tbody { grid-template-columns: 1fr; }

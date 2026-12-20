@@ -21,6 +21,9 @@ import '@/styles/typography.css'
 import '@/styles/wood-texture.css'
 import '@/styles/navbar.css'
 import '@/styles/product-stage.css'
+import '@/styles/premium-product-stage.css'
+import '@/styles/glass-motion.css'
+import '@/styles/mobile.css'
 
 captureUtm()
 configureAssetBackgrounds()

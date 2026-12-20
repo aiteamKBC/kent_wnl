@@ -1,0 +1,16 @@
+{% extends "admin/change_form.html" %}
+{% load static %}
+{% block extrastyle %}{{ block.super }}<link rel="stylesheet" href="{% static 'admin/kent/kent-deskset-layout.css' %}?v=1">{% endblock %}
+{% block field_sets %}
+<div class="kent-set-summary" x-show="activeTab == 'general'">
+ {% for fieldset in adminform %}{% if forloop.counter == 2 %}{% include 'admin/includes/fieldset.html' %}{% endif %}{% endfor %}
+</div>
+<div class="kent-set-form-grid" x-show="activeTab == 'general'">
+ <div class="kent-set-form-column">
+ {% for fieldset in adminform %}{% if forloop.counter == 1 or forloop.counter == 4 or forloop.counter == 6 %}{% include 'admin/includes/fieldset.html' %}{% endif %}{% endfor %}
+ </div>
+ <div class="kent-set-form-column">
+ {% for fieldset in adminform %}{% if forloop.counter == 3 or forloop.counter == 5 or forloop.counter == 7 %}{% include 'admin/includes/fieldset.html' %}{% endif %}{% endfor %}
+ </div>
+</div>
+{% endblock %}

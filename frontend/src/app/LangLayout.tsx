@@ -7,6 +7,7 @@ import { CookieNotice } from '@/components/layout/CookieNotice'
 import { Footer } from '@/components/layout/Footer'
 import { Header } from '@/components/layout/Header'
 import { KentAssistant } from '@/components/layout/KentAssistant'
+import { AnnouncementBar } from '@/components/layout/AnnouncementBar'
 import { WhatsAppFab } from '@/components/layout/WhatsAppFab'
 import { QuoteModalHost } from '@/components/product/QuoteModalHost'
 import { dirFor, isLang } from '@/lib/i18n-config'
@@ -54,6 +55,7 @@ export function LangLayout() {
       <a href="#main" className="sr-only-focusable fixed start-4 top-4 z-[60] bg-surface px-4 py-2">
         {t('nav.skip')}
       </a>
+      <AnnouncementBar />
       <Header home={home} />
       <main id="main" tabIndex={-1} className="flex-1 outline-none">
         <Suspense fallback={<div className="min-h-screen" aria-busy="true" />}>

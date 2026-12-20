@@ -32,11 +32,13 @@ export function HomeLayout({ children }: { children: ReactNode }) {
     if (!isValidElement(node)) return -1
     const key = (node.props as { blockKey?: string }).blockKey
     if (!key) return -1
-    // Crystal has no admin section yet: keep it directly after the pieces.
+    // Exchange these two existing slots without changing content or any other section's rank.
+    const orderKey = key === 'signature' ? 'categories' : key === 'categories' ? 'signature' : key
+    // Keep the catalogue between the complementary pieces and crystal cards.
     const fallback = key === 'crystal'
-      ? (block('pieces')?.order ?? defaults.indexOf('pieces') * 10) + 0.5
-      : defaults.indexOf(key) * 10
-    return block(key)?.order ?? fallback
+      ? (block('catalogue')?.order ?? defaults.indexOf('catalogue') * 10) + 0.5
+      : defaults.indexOf(orderKey) * 10
+    return block(orderKey)?.order ?? fallback
   }
   return (
     <div className="kent-home">{Children.toArray(children).sort((a, b) => rank(a) - rank(b))}</div>

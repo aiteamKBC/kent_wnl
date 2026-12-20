@@ -265,6 +265,22 @@ class SiteSettingsAdmin(SingletonModelAdmin, ModelAdmin):
                 ],
             },
         ),
+        (
+            _("Announcement bar"),
+            {
+                "classes": ["tab"],
+                "fields": [
+                    "announcement_active",
+                    "announcement_text",
+                    "announcement_url",
+                    ("announcement_bg", "announcement_fg"),
+                ],
+                "description": _(
+                    "A coloured strip at the top of every page. "
+                    "Use it for promotions, free shipping notices or seasonal offers."
+                ),
+            },
+        ),
     ]
 
 

@@ -27,6 +27,9 @@ class ImagePayloadTests(SimpleTestCase):
             self.assertEqual(image.format, "WEBP")
             self.assertEqual(image.size, (480, 240))
 
+    @override_settings(
+        STORAGES={"default": {"BACKEND": "django.core.files.storage.InMemoryStorage"}}
+    )
     def test_reading_public_image_urls_does_not_generate_images(self):
         slot = MediaSlot(key="HERO_MAIN", image="slots/qa.jpg")
 

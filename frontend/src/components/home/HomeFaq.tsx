@@ -63,14 +63,16 @@ export function HomeFaq({ tr, items }: { tr: Tr; items?: HomeItem[] }) {
               >
                 {tr(item.q[0], item.q[1])}
                 {isOpen ? (
-                  <Minus size={18} strokeWidth={1.4} aria-hidden="true" />
+                  <Minus className="faq-toggle-icon" size={18} strokeWidth={1.4} aria-hidden="true" />
                 ) : (
-                  <Plus size={18} strokeWidth={1.4} aria-hidden="true" />
+                  <Plus className="faq-toggle-icon" size={18} strokeWidth={1.4} aria-hidden="true" />
                 )}
               </button>
             </h3>
-            <div id={`${base}-${i}`} role="region" hidden={!isOpen}>
-              <p>{tr(item.a[0], item.a[1])}</p>
+            <div id={`${base}-${i}`} role="region" aria-hidden={!isOpen}
+              className="smooth-answer" data-open={isOpen}
+              {...(!isOpen ? { inert: '' } : {})}>
+              <div className="smooth-answer-inner"><p>{tr(item.a[0], item.a[1])}</p></div>
             </div>
           </li>
         )

@@ -35,8 +35,10 @@ export function AccordionItem({
           />
         </button>
       </h3>
-      <div id={id} role="region" hidden={!open} className="pb-6 text-fg-muted">
-        {children}
+      <div id={id} role="region" aria-hidden={!open}
+        className="smooth-answer text-fg-muted" data-open={open}
+        {...(!open ? { inert: '' } : {})}>
+        <div className="smooth-answer-inner"><div className="pb-6">{children}</div></div>
       </div>
     </div>
   )

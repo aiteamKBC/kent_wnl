@@ -22,8 +22,12 @@ if ($LASTEXITCODE -ne 0) { throw 'Postgres did not start. Is Docker Desktop runn
 
 Write-Host '[api] applying migrations...' -ForegroundColor DarkYellow
 & $python (Join-Path $root 'backend\manage.py') migrate --noinput | Out-Null
+if ($LASTEXITCODE -ne 0) { throw 'Database migrations failed. Server startup cancelled.' }
 
 $env:PYTHONUNBUFFERED = '1'
+& (Join-Path $root 'scripts\start-notification-worker.ps1')
+$env:VITE_API_PROXY_TARGET = "http://127.0.0.1:$backendPort"
+$env:VITE_PORT = '5173'
 $backend = Start-Process -FilePath $python -ArgumentList 'manage.py', 'runserver', "127.0.0.1:$backendPort" `
     -WorkingDirectory (Join-Path $root 'backend') -NoNewWindow -PassThru
 

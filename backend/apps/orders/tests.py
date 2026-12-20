@@ -265,7 +265,7 @@ class OrderCreateTests(OrderFixtures, TestCase):
         self.assertEqual((paid.shipping_fee, paid.total), (Decimal("45"), Decimal("345")))
 
     def test_personalization_is_stored_cleaned(self):
-        Product.objects.filter(pk=self.product.pk).update(is_personalizable=True)
+        Product.objects.filter(pk=self.product.pk).update(is_personalizable=True, is_full_set=True)
         items = [
             {
                 "product": "filora-desk-pad",
@@ -280,7 +280,8 @@ class OrderCreateTests(OrderFixtures, TestCase):
         self.assertEqual(self.post(self.payload(items=bad)).status_code, 400)
 
     def test_personalization_adds_the_site_fee_on_personalizable_pieces(self):
-        Product.objects.filter(pk=self.product.pk).update(is_personalizable=True)
+        nameplates = ProductType.objects.create(slug="nameplates", name_en="Nameplates")
+        Product.objects.filter(pk=self.product.pk).update(is_personalizable=True, product_type=nameplates)
         SiteSettings.objects.update(personalization_fee_egp=Decimal("300"))
         named = {"line1": "Dr. Ahmed", "line2": "CEO", "style": "classic", "price": "1"}
         items = [
@@ -301,9 +302,23 @@ class OrderCreateTests(OrderFixtures, TestCase):
         response = self.post(self.payload(items=not_allowed))
         self.assertEqual(response.status_code, 400)
         Product.objects.filter(pk=self.pen.pk).update(is_personalizable=True)
+        self.assertEqual(self.post(self.payload(items=not_allowed)).status_code, 400)
         no_name = [{"product": "filora-pen-holder", "qty": 1, "personalization": {"line2": "CEO"}}]
         self.assertEqual(self.post(self.payload(items=no_name)).status_code, 400)
         self.assertFalse(Order.objects.exists())
+
+    def test_sets_nameplates_and_regular_pieces_can_be_bought_without_engraving(self):
+        nameplates = ProductType.objects.create(slug="nameplates", name_en="Nameplates")
+        for full_set, product_type in [(True, self.product.product_type), (False, nameplates), (False, self.product.product_type)]:
+            with self.subTest(full_set=full_set, product_type=product_type.slug):
+                Product.objects.filter(pk=self.product.pk).update(
+                    is_full_set=full_set, product_type=product_type, is_personalizable=True
+                )
+                response = self.post(self.payload(items=[{"product": self.product.slug, "qty": 1}]))
+                self.assertEqual(response.status_code, 201)
+                item = OrderItem.objects.latest("id")
+                self.assertEqual(item.personalization, {})
+                self.assertEqual(item.unit_price, Decimal("1250.00"))
 
     def test_honeypot_returns_success_but_saves_nothing(self):
         response = self.post(self.payload(website="http://spam.example"))
@@ -346,6 +361,23 @@ class OrderCreateTests(OrderFixtures, TestCase):
 
 @override_settings(SITE_URL="https://kent.example", PAYMOB=PAYMOB_OFF)
 class OrderStatusTests(OrderFixtures, TestCase):
+    def test_delivery_progress_and_review_are_available_to_order_owner(self):
+        from apps.reviews.models import Review
+
+        body = self.post(self.payload()).json()
+        order = Order.objects.get(reference=body["reference"])
+        order.fulfillment_status = "IN_TRANSIT"
+        order.full_clean()
+        order.save(update_fields=["fulfillment_status"])
+        url = reverse("orders:order-status", args=[order.reference])
+        data = self.client.get(url, {"token": body["token"]}).json()
+        self.assertEqual(data["fulfillment_status"], "IN_TRANSIT")
+        self.assertFalse(data["cancellation"]["allowed"])
+        self.assertFalse(data["has_review"])
+        Review.objects.create(order=order, kind="ORDER", author_name="Buyer", rating=5)
+        data = self.client.get(url, {"token": body["token"]}).json()
+        self.assertTrue(data["has_review"])
+
     def test_status_requires_matching_token(self):
         body = self.post(self.payload()).json()
         url = reverse("orders:order-status", args=[body["reference"]])

@@ -197,7 +197,8 @@
     btn.addEventListener("click", function () {
       setOpen(panel.classList.contains("is-collapsed"));
     });
-    setOpen(index < 2);
+    // Keep each set compact; its related pieces are available on demand.
+    setOpen(false);
 
     return { panel: panel, setOpen: setOpen };
   }

@@ -99,6 +99,8 @@ class ProductListView(PublicReadMixin, generics.ListAPIView):
     def get_queryset(self):
         qs = product_queryset()
         params = self.request.query_params
+        if params.get("pieces_only", "").lower() in TRUTHY:
+            qs = qs.filter(is_full_set=False).exclude(product_type__slug="full-sets")
         if product_type := params.get("type"):
             qs = qs.filter(product_type__slug=product_type)
         if collection := params.get("collection"):
@@ -106,7 +108,9 @@ class ProductListView(PublicReadMixin, generics.ListAPIView):
         if finish := params.get("finish"):
             qs = qs.filter(finishes__slug__in=finish.split(",")[:20]).distinct()
         if params.get("personalizable", "").lower() in TRUTHY:
-            qs = qs.filter(is_personalizable=True)
+            qs = qs.filter(is_personalizable=True).filter(
+                Q(is_full_set=True) | Q(product_type__slug="nameplates")
+            )
         if search := params.get("q", "").strip()[:120]:
             qs = qs.filter(
                 Q(name_ar__icontains=search)

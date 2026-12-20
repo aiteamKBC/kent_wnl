@@ -1,17 +1,17 @@
 /*
  * Unified luxury desk stage for all product media.
  *
- * Uses kent-product-stage-champagne.png — a photorealistic executive desk
- * scene (polished ivory surface, soft curtain light upper-left, taupe wall,
- * walnut accent right). The image IS the definitive reference for colour
- * and light distribution; #E5D6C8 is only a loading fallback.
+ * Uses kent-product-stage-sunlit.jpg — warm beige wall with natural window
+ * light shadows and a wood table surface at the bottom. Light background
+ * works perfectly with mix-blend-mode: multiply on product images.
+ * #E5D6C8 is only a loading fallback.
  *
  * Same background in both themes — only card body / text follows the theme.
  * Loaded last so longhand properties override the earlier `background` shorthands.
  */
 
 :root {
-  --kent-stage-bg: url("/images/kent-product-stage-champagne.png");
+  --kent-stage-bg: url("/images/kent-product-stage-sunlit.jpg");
 }
 
 /* ---- Base: all product-media containers (single-class specificity) ---- */
@@ -35,7 +35,7 @@
 .collection-column-image,
 .collection-feature-image,
 .cart-line-image {
-  background-color: #E5D6C8;
+  background-color: #EDE4D8;
   background-image: var(--kent-stage-bg);
   background-repeat: no-repeat;
   background-size: cover;
@@ -48,7 +48,7 @@
 html:root .kc-card-media,
 html:root .kc-detail-image,
 html:root .kc-thumbnails button {
-  background-color: #E5D6C8;
+  background-color: #EDE4D8;
   background-image: var(--kent-stage-bg);
   background-repeat: no-repeat;
   background-size: cover;
@@ -145,80 +145,89 @@ html:root .collection-mini-grid img {
 
 /* ---- Wide-container overrides ----
    Containers wider than 4:3 crop top+bottom with cover.
-   Anchor more toward bottom so the desk edge (wood panel + bronze strip) stays visible. */
+   Anchor toward bottom so the wood table surface stays visible. */
 
 .kh-set-media,
 .kh-piece-media,
 .kcat-hero {
-  background-position: center 85%;
+  background-position: center 90%;
 }
 
 /* ---- Product grounding ----
    The desk edge (walnut panel + bronze strip) occupies the bottom ~15% of the
    visible background.  Products must sit on the polished surface ABOVE that edge.
-   Bottom padding >= 14% keeps every product base clear of the wood panel.
+   NOTE: CSS padding-% is always relative to WIDTH, not height. For a 2.1:1 card,
+   padding-bottom: 14% ≈ 29% of HEIGHT — far too much. Each card type below uses
+   a bottom-padding that yields ~15% of its own HEIGHT: ratio = 15 / aspect-ratio.
    object-position settles the contained product toward the lower part of its
    content area so it looks rested on the desk, not floating. */
 
+/* Sets: 2.1:1 → 15/2.1 ≈ 7% */
 .kh-set-media > img {
   object-position: center 85%;
-  padding: 2% 2% 14%;
+  padding: 1% 2% 7%;
 }
 .kh-set-media > .kh-set-normalized {
   inset: 2% 8% 16% 8%;
   width: 84%;
   height: 82%;
 }
+/* Categories: ~1.15:1 → 15/1.15 ≈ 13% */
 .kh-categories img {
-  object-position: center 90%;
-  padding: 6% 6% 14%;
+  object-position: center 88%;
+  padding: 4% 5% 13%;
 }
-.kh-categories span {
-  position: relative;
-  background: var(--surface, #fffcf7);
-}
+/* Pieces home: 1.9:1 → 15/1.9 ≈ 8% */
 .kh-piece img {
   object-position: center 85%;
-  padding: 3% 3% 14%;
+  padding: 2% 3% 8%;
 }
+/* Crystal cards: 4:3 → 15/1.33 ≈ 11% */
 html:root .kc-card-media > img {
   object-position: center 82%;
-  padding: 5% 6% 14%;
+  padding: 4% 5% 11%;
 }
+/* Set detail: 4:3 → 11% */
 .kset-media img {
   object-position: center 82%;
-  padding: 3% 3% 14%;
+  padding: 2% 3% 11%;
 }
+/* Piece types: 4:3 → 11% */
 .piece-types-img img {
   object-position: center 82%;
-  padding: 4% 5% 14%;
+  padding: 3% 4% 11%;
 }
+/* Piece card: variable, ~16:10 on mobile → ~9% */
 .piece-card-media img {
   object-position: center 82%;
-  padding: 3% 4% 14%;
+  padding: 2% 3% 10%;
 }
+/* Catalogue piece: 1:1 → 15% */
 .kcat-piece-media img {
   object-position: center 82%;
-  padding: 4% 5% 14%;
+  padding: 3% 4% 15%;
 }
+/* Catalogue hero: 16:11 ≈ 1.45:1 → 10% */
 .kcat-hero img {
   object-position: center 82%;
-  padding: 2% 2% 14%;
+  padding: 1% 2% 10%;
 }
+/* Generic tiles (inset is relative to HEIGHT for top/bottom) */
 .tile-img {
   inset: 6% 10% 16% 10%;
 }
+/* Crystal detail: 4:3 → 11% */
 html:root .kc-detail-image > img {
   object-position: center 82%;
-  padding: 16px 24px calc(14% + 8px);
+  padding: 12px 24px calc(11% + 4px);
 }
 html:root .kc-thumbnails img {
   object-position: center 80%;
-  padding: 4px 4px 14%;
+  padding: 4px 4px 11%;
 }
 .signature-preview .nameplate-photo.is-product-photo > img {
   object-position: center 82%;
-  padding: 12px 20px calc(14% + 8px);
+  padding: 10px 20px calc(11% + 4px);
 }
 
 /* ---- Contact shadows ----
@@ -229,7 +238,10 @@ html:root .kc-thumbnails img {
 
 .kh-piece-media,
 .kset-media,
-.piece-types-img {
+.piece-types-img,
+.piece-card-media,
+.kcat-piece-media,
+.kcat-hero {
   position: relative;
 }
 .kh-categories a {
@@ -239,6 +251,7 @@ html:root .kc-thumbnails img {
   isolation: isolate;
 }
 html:root .kc-card-media {
+  position: relative;
   isolation: isolate;
 }
 
@@ -266,44 +279,67 @@ html:root .kc-card-media::before,
   filter: blur(2px);
 }
 .kh-set-media::before {
-  bottom: 17%;
+  bottom: 13%;
   width: 72%;
   height: 8px;
 }
 .kh-piece-media::before {
-  bottom: 17%;
+  bottom: 13%;
   width: 48%;
   height: 6px;
 }
 .kh-categories a::before {
-  bottom: calc(14% + 2rem);
+  bottom: calc(13% + 2.5rem);
   width: 42%;
   height: 5px;
 }
 html:root .kc-card-media::before {
-  bottom: 14%;
+  bottom: 13%;
   width: 46%;
   height: 6px;
 }
 .kset-media::before {
-  bottom: 14%;
+  bottom: 13%;
   width: 58%;
   height: 7px;
 }
 .piece-types-img::before {
-  bottom: 14%;
+  bottom: 13%;
   width: 46%;
   height: 6px;
 }
 .piece-card-media::before {
-  bottom: 14%;
+  bottom: 13%;
   width: 46%;
   height: 5px;
 }
 .kcat-piece-media::before {
-  bottom: 14%;
+  bottom: 13%;
   width: 48%;
   height: 6px;
+}
+
+/* Product image areas have no decorative horizontal desk-edge line. */
+
+.kh-set-media::after,
+.kh-piece-media::after,
+.kh-categories a::after,
+html:root .kc-card-media::after,
+.kset-media::after,
+.piece-types-img::after,
+.piece-card-media::after,
+.kcat-piece-media::after,
+.kcat-hero::after {
+  content: none;
+  border: 0;
+}
+/* Category text on the wood surface */
+.kh-categories span {
+  position: relative;
+  background: rgba(62, 48, 35, 0.7);
+  color: #F4EDE2;
+  border-radius: 2px;
+  padding: 2px 8px;
 }
 
 /* ---- Theme guard: no filters, brightness or tints in dark mode ---- */
@@ -325,4 +361,46 @@ html:root .kc-card-media::before {
 :root[data-theme='dark'] .kc-detail-image,
 :root[data-theme='dark'] .kc-thumbnails button {
   filter: none;
+}
+
+/* Approved seamless studio treatment, scoped to home product media only.
+ * Opaque photographs retain their embedded background until a reviewed cutout
+ * exists. Lighting affects the backdrop only, never original product pixels. */
+.kent-home {
+  --kent-studio-sets:
+    radial-gradient(ellipse at 27% 22%, #ddc5ad 0%, transparent 57%),
+    radial-gradient(ellipse at 52% 88%, #e5d2bf 0%, transparent 56%),
+    linear-gradient(120deg, #b39a85, #988474);
+  --kent-studio-pieces:
+    radial-gradient(ellipse at 25% 20%, #e5d2c0 0%, transparent 58%),
+    radial-gradient(ellipse at 53% 88%, #d6bda5 0%, transparent 60%),
+    linear-gradient(120deg, #c1aa94, #a3907f);
+  --kent-studio-crystal:
+    radial-gradient(ellipse at 24% 18%, #e0d8cd 0%, transparent 56%),
+    radial-gradient(ellipse at 52% 90%, #d5c9bb 0%, transparent 55%),
+    linear-gradient(120deg, #beb4a8, #a79d91);
+}
+html:root .kent-home :is(.kh-set-media, .kh-new-media) {
+  background: var(--kent-studio-sets);
+}
+html:root .kent-home .kh-piece-media {
+  background: var(--kent-studio-pieces);
+}
+html:root .kent-home .kh-categories a {
+  background: radial-gradient(ellipse at 30% 30%, #e7d9c8, transparent 75%),
+    linear-gradient(120deg, #d8c6b3, #bda994);
+}
+html:root .kent-home .kc-card-media {
+  background: var(--kent-studio-crystal);
+}
+/* Remove the old desk edge and synthetic shadows only in this scope. */
+html:root .kent-home :is(.kh-set-media, .kh-piece-media, .kh-categories a, .kc-card-media)::before,
+html:root .kent-home :is(.kh-set-media, .kh-piece-media, .kh-categories a, .kc-card-media)::after {
+  content: none;
+}
+html:root .kent-home :is(.kh-set-media, .kh-new-media, .kh-piece-media, .kh-categories, .kc-card-media) img,
+html:root .kent-home .kh-set-normalized {
+  mix-blend-mode: normal;
+  filter: none;
+  opacity: 1;
 }

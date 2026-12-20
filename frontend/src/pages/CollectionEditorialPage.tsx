@@ -1,3 +1,5 @@
+import { backdropAttributes } from '@/lib/productPresentation'
+import { studioImageUrl } from '@/lib/studioImages'
 import { BackButton } from '@/components/layout/BackButton'
 import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
@@ -56,8 +58,8 @@ export default function CollectionEditorialPage() {
             {tr('طلب عرض سعر', 'Request a quote')}
           </Button>
         </div>
-        <div className="collection-detail-photo">
-          {hero && <img src={hero.renditions.large ?? hero.src} alt={data.name} />}
+        <div className="collection-detail-photo" {...backdropAttributes(hero)}>
+          {hero && <img src={studioImageUrl(hero.renditions.large ?? hero.src)} alt={data.name} />}
         </div>
       </section>
       <section className="collection-piece-section">
@@ -95,7 +97,8 @@ export default function CollectionEditorialPage() {
         </div>
         {detail && (
           <img
-            src={detail.renditions.large ?? detail.src}
+            {...backdropAttributes(detail)}
+            src={studioImageUrl(detail.renditions.large ?? detail.src)}
             alt={tr('تفاصيل المجموعة', 'Collection details')}
             loading="lazy"
           />

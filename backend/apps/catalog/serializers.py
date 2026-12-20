@@ -92,12 +92,14 @@ class ProductTileSerializer(serializers.ModelSerializer):
     """Grid tile: image → name → finish swatches."""
 
     collection = CollectionRefSerializer()
+    is_personalizable = serializers.BooleanField(source="can_personalize", read_only=True)
     product_type = serializers.SlugRelatedField(slug_field="slug", read_only=True)
     finishes = FinishSerializer(many=True)
     default_finish = serializers.SlugRelatedField(slug_field="slug", read_only=True)
     price = serializers.DecimalField(
         source="public_price", max_digits=10, decimal_places=2, coerce_to_string=False
     )
+    compare_at_price = serializers.SerializerMethodField()
     currency = serializers.SerializerMethodField()
     image = serializers.SerializerMethodField()
     hover_image = serializers.SerializerMethodField()
@@ -124,6 +126,7 @@ class ProductTileSerializer(serializers.ModelSerializer):
             "finishes",
             "default_finish",
             "price",
+            "compare_at_price",
             "currency",
             "is_purchasable",
             "is_personalizable",
@@ -141,6 +144,11 @@ class ProductTileSerializer(serializers.ModelSerializer):
 
     def get_has_3d(self, obj):
         return bool(obj.model_3d)
+
+    def get_compare_at_price(self, obj):
+        if obj.show_price and obj.compare_at_price is not None and obj.compare_at_price > (obj.price_egp or 0):
+            return float(obj.compare_at_price)
+        return None
 
     def get_currency(self, obj):
         return "EGP" if obj.public_price is not None else None
