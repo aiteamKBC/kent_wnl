@@ -1,0 +1,8 @@
+.kent-order-workflow { margin: 0 0 18px; }
+.kent-order-stages { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 8px; }
+.kent-order-stages a { display: flex; gap: 10px; align-items: center; justify-content: space-between; padding: 12px; border: 1px solid var(--admin-border-subtle); border-radius: 8px; background: var(--admin-surface); color: var(--admin-text); }
+.kent-order-stages a[aria-current] { background: var(--admin-primary); color: var(--admin-on-primary); border-color: var(--admin-primary); }
+.kent-order-stages a:hover { border-color: var(--admin-primary); }
+.kent-order-stages strong { font-size: 1.15rem; }
+.kent-order-workflow p { color: var(--admin-text-muted); font-size: 13px; margin-top: 8px; }
+@media(max-width:640px) { .kent-order-stages { grid-template-columns: repeat(2,minmax(0,1fr)); } }

@@ -30,6 +30,36 @@ class CatalogAdminTests(CatalogFixture):
     def setUp(self):
         self.client.force_login(self.superuser)
 
+    def test_warehouse_filters_stock_without_changing_records(self):
+        from .models import CrystalProduct
+        Product.objects.update(track_stock=False)
+        Product.objects.filter(pk=self.pad.pk).update(track_stock=True, stock_quantity=2, is_active=False)
+        CrystalProduct.objects.create(name_ar="Crystal stock", slug="stock-test", color="gold", cover="crystal/test.jpg", track_stock=True, stock_quantity=0)
+        response = self.client.get(reverse("admin-warehouse"), {"state": "low"})
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.context["summary"]["total"], 1)
+        self.assertEqual(response.context["rows"][0]["quantity"], 2)
+        self.assertFalse(response.context["rows"][0]["active"])
+        response = self.client.get(reverse("admin-warehouse"), {"state": "out", "kind": "crystal"})
+        self.assertEqual(response.context["summary"]["out"], 1)
+        self.assertEqual(response.context["rows"][0]["kind"], "crystal")
+        self.assertEqual(self.client.post(reverse("admin-warehouse"), {"stock_quantity": 99}).status_code, 405)
+        self.pad.refresh_from_db()
+        self.assertEqual(self.pad.stock_quantity, 2)
+
+    def test_warehouse_permissions_and_search(self):
+        from django.contrib.auth.models import Permission
+        from .models import CrystalProduct
+        CrystalProduct.objects.create(name_ar="Secret crystal", slug="hidden-stock", color="gold", cover="crystal/test.jpg")
+        viewer = get_user_model().objects.create_user("warehouse-viewer", is_staff=True)
+        self.client.force_login(viewer)
+        self.assertEqual(self.client.get(reverse("admin-warehouse")).status_code, 403)
+        viewer.user_permissions.add(Permission.objects.get(content_type__app_label="catalog", codename="view_pricestock"))
+        response = self.client.get(reverse("admin-warehouse"), {"kind": "crystal"})
+        self.assertEqual(response.context["summary"]["total"], 0)
+        response = self.client.get(reverse("admin-warehouse"), {"q": "not-a-real-stock-item"})
+        self.assertEqual(response.context["rows"], [])
+
     def request(self):
         request = RequestFactory().post("/")
         request.user = self.superuser
@@ -132,6 +162,25 @@ class CatalogAdminTests(CatalogFixture):
         self.assertEqual(response.context["kent_attention"], [])
         self.assertEqual(response.context["kent_quick_actions"], [])
         self.assertEqual(response.context["kent_updates"], [])
+        self.assertEqual(response.context["kent_catalog_overview"], [])
+
+    def test_overview_catalog_counts_and_crystal_add_follow_permissions(self):
+        from django.contrib.auth.models import Permission
+        from .models import CrystalProduct
+
+        CrystalProduct.objects.create(name_ar="ساعة", slug="overview-clock", color="gold", cover="crystal/test.jpg")
+        response = self.client.get(reverse("admin:index"))
+        tiles = {item["icon"]: item for item in response.context["kent_catalog_overview"]}
+        self.assertEqual(tiles["diamond"]["value"], 1)
+        self.assertEqual(tiles["layers"]["value"], Product.objects.filter(is_full_set=True).count())
+        self.assertEqual(tiles["deployed_code"]["value"], Product.objects.filter(is_full_set=False).count())
+        self.assertIn(reverse("admin:catalog_crystalproduct_add"), [item["url"] for item in response.context["kent_quick_actions"]])
+        viewer = get_user_model().objects.create_user("crystal-viewer", is_staff=True)
+        viewer.user_permissions.add(Permission.objects.get(content_type__app_label="catalog", codename="view_crystalproduct"))
+        self.client.force_login(viewer)
+        response = self.client.get(reverse("admin:index"))
+        self.assertEqual([item["icon"] for item in response.context["kent_catalog_overview"]], ["diamond"])
+        self.assertNotIn(reverse("admin:catalog_crystalproduct_add"), [item["url"] for item in response.context["kent_quick_actions"]])
 
     def test_sidebar_marks_only_the_open_section(self):
         response = self.client.get(reverse("admin:catalog_deskset_changelist"))

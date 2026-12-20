@@ -4,12 +4,12 @@ html:root {
   --admin-dropdown-background: var(--admin-surface);
   --admin-dropdown-selected: var(--admin-selection-background);
   --admin-dropdown-selected-text: #4A3528;
-  --admin-dropdown-shadow: 0 14px 32px rgb(57 40 26 / 15%);
+  --admin-dropdown-shadow: none;
 }
 html:root.dark {
   --admin-dropdown-selected: #433629;
   --admin-dropdown-selected-text: #D8C3A5;
-  --admin-dropdown-shadow: 0 14px 32px rgb(0 0 0 / 28%);
+  --admin-dropdown-shadow: none;
 }
 html:root .select2-container { min-width: 0; max-width: 100%; font: inherit; }
 html:root .select2-container .select2-selection {
@@ -52,6 +52,12 @@ html:root .select2-results__option[aria-selected='true']::after {
 html:root .select2-results__option--highlighted[aria-selected] {
   background: var(--admin-dropdown-selected); color: var(--admin-dropdown-selected-text);
   outline: 1px solid var(--admin-control-border); outline-offset: -2px;
+}
+/* Cover both Select2 option APIs and every theme, including AJAX widgets. */
+html:root body .select2-results__option--highlighted,
+html:root body .select2-results__option--selected {
+  background: var(--admin-dropdown-selected) !important;
+  color: var(--admin-dropdown-selected-text) !important;
 }
 html:root .select2-results__option[aria-disabled='true'] { color: var(--admin-text-muted); cursor: not-allowed; }
 html:root .select2-search--dropdown .select2-search__field {
@@ -145,4 +151,72 @@ html:root select.select2-hidden-accessible {
   border: 0 !important;
   outline: 0 !important;
   box-shadow: none !important;
+}
+
+/* Match the search input's subtle corners, with no shadow. */
+html:root body :is(select, .select2-container, .select2-selection, .select2-dropdown,
+  .select2-search__field, .select2-results__option, .select2-selection__choice,
+  .kent-period-form) {
+  border-radius: 6px !important;
+  box-shadow: none !important;
+}
+/* Unfold's native control wrapper must not paint a second frame behind Select2. */
+html:root body div:has(> select) {
+  border-radius: 6px !important;
+  box-shadow: none !important;
+}
+html:root body div:has(> select.select2-hidden-accessible) {
+  border: 0 !important;
+  background: transparent;
+}
+
+/* Unfold's autocomplete theme adds an ::after icon and physical RTL padding.
+   Give text and exactly one arrow separate flex slots in every Select2 theme. */
+html:root body .select2-container .select2-selection--single {
+  display: flex; align-items: center; background-image: none !important;
+}
+html:root body .select2-container .select2-selection--single .select2-selection__rendered {
+  flex: 1 1 auto; min-width: 0; height: auto;
+  padding: 10px 14px !important; line-height: 24px;
+  background-image: none !important;
+}
+html:root body .select2-container .select2-selection--single .select2-selection__arrow {
+  position: relative !important; inset: auto !important; margin: 0 !important;
+  display: flex; align-items: center; justify-content: center;
+  flex: 0 0 36px; width: 36px; height: 44px;
+}
+html:root body .select2-container .select2-selection__arrow::after,
+html:root body .select2-container .select2-selection__arrow::before {
+  content: none !important; display: none !important;
+}
+html:root body .select2-container .select2-selection__arrow b {
+  display: block !important; position: static; margin: -4px 0 0;
+  border-style: solid !important; border-color: var(--admin-text) !important;
+  border-width: 0 2px 2px 0 !important;
+  width: 8px; height: 8px;
+}
+html:root body .kent-period-form .select2-container .select2-selection--single {
+  border: 0; outline: 0; min-height: 0; height: 42px;
+}
+html:root body .kent-period-form .select2-container .select2-selection__rendered {
+  padding-block: 0 !important;
+}
+/* The selected-item tick also needs its own slot, never absolute over Arabic. */
+html:root body .select2-results__option[aria-selected] {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 10px 14px !important;
+}
+html:root body .select2-results__option[aria-selected='true']::after {
+  position: static !important; inset: auto !important;
+  flex: 0 0 18px; width: 18px; margin: 0; text-align: center;
+}
+html:root body select.select2-hidden-accessible { pointer-events: none; min-height: 0 !important; min-width: 0 !important; }
+/* Until enhancement, keep native controls readable with only the wrapper icon. */
+html:root body select:not([multiple]):not([size]):not(.select2-hidden-accessible) {
+  appearance: none; background-image: none !important;
+  padding-inline-end: 36px !important;
+}
+html:root body select:not(.select2-hidden-accessible) ~ .material-symbols-outlined {
+  right: auto !important; left: auto !important;
+  inset-inline-end: 10px !important; margin: 0 !important; pointer-events: none;
 }

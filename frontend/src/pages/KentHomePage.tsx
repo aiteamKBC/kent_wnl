@@ -1,6 +1,7 @@
 import { stageAttributes } from '@/lib/productPresentation'
 import { CrystalCardMedia } from '@/components/product/CrystalCardMedia'
 import { studioImageUrl } from '@/lib/studioImages'
+import { categoryImageUrl } from '@/lib/categoryImageUrl'
 import { assetUrl } from '@/lib/assets'
 import { HomeBlock, HomeLayout } from '@/components/home/HomeBlock'
 import { useHomeContent } from '@/lib/homeContent'
@@ -26,7 +27,7 @@ import { HomeFaq } from '@/components/home/HomeFaq'
 import { HomePromoCard } from '@/components/home/HomePromoCard'
 import { HeroSlides } from '@/components/home/HeroSlides'
 import { NameplatePhoto } from '@/components/product/NameplatePhoto'
-import { useProducts, useProductTypes, useSettings } from '@/lib/queries'
+import { useProduct, useProducts, useProductTypes, useSettings } from '@/lib/queries'
 import { useCrystalProducts } from '@/lib/crystal'
 import { SETS_TYPE } from '@/lib/sets'
 import { setImage } from '@/lib/shop'
@@ -45,11 +46,11 @@ export default function KentHomePage() {
   const { data: settings } = useSettings()
   const { data: crystalProducts = [] } = useCrystalProducts()
   const { data: types } = useProductTypes()
-  const newest = useProducts({ type: SETS_TYPE, sort: 'newest', pageSize: 1 })
+  const promoProduct = useProduct('kardian-dimentio-set')
   const sets = useProducts({ type: SETS_TYPE, sort: 'position', pageSize: 12 })
   const featured = useProducts({ featured: true, sort: 'position', pageSize: 30 })
   const catalog = useProducts({ sort: 'position', pageSize: 60 })
-  const lead = block('promos')?.products[0] ?? newest.data?.results[0]
+  const lead = promoProduct.data
   const autoGrid = [
     ...(featured.data?.results ?? []).filter((p) => p.is_full_set),
     ...(sets.data?.results ?? []),
@@ -301,7 +302,7 @@ export default function KentHomePage() {
             </div>
           </div>
         )}
-        <HomePromoCard lead={lead} corporate={corporate} hidden={false} onReplay={replayVideo} />
+        <HomePromoCard lead={lead} preferProductDetails corporate={corporate} hidden={false} onReplay={replayVideo} />
       </HomeBlock>
       <HomeBlock
         blockKey="signature"
@@ -363,7 +364,7 @@ export default function KentHomePage() {
               <li key={t.slug}>
                 <Link to={lp(lang, `/products?type=${t.slug}`)}>
                   {t.image && (
-                    <img src={studioImageUrl(t.image.renditions.card ?? t.image.src)} alt="" loading="lazy" />
+                    <img src={categoryImageUrl(t.image.renditions.card ?? t.image.src)} alt="" loading="lazy" />
                   )}
                   <span>{t.name}</span>
                 </Link>

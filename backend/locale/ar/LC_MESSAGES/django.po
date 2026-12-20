@@ -2563,6 +2563,95 @@ msgstr "التقييم يجب أن يكون بين 1 و5."
 msgid "Write your note."
 msgstr "اكتب ملاحظتك."
 
+msgid "Rating"
+msgstr "التقييم"
+
+msgid "Reply"
+msgstr "الرد"
+
+msgid "Display"
+msgstr "الظهور"
+
+msgid "customer reviews"
+msgstr "آراء العملاء"
+
+msgid "Announcement bar"
+msgstr "شريط التنبيهات"
+
+msgid "results"
+msgstr "نتائج"
+
+msgid "rating"
+msgstr "التقييم"
+
+msgid "reply"
+msgstr "الرد"
+
+msgid "display"
+msgstr "الظهور"
+
+msgid "Active orders"
+msgstr "الطلبات الجارية"
+
+msgid "Not started"
+msgstr "لم يبدأ تنفيذها"
+
+msgid "In preparation"
+msgstr "قيد التجهيز"
+
+msgid "Handed to delivery"
+msgstr "مع شركة التوصيل"
+
+msgid "Archive · delivered"
+msgstr "الأرشيف · تم التوصيل"
+
+msgid "Total orders"
+msgstr "إجمالي الطلبات"
+
+msgid "Order stage"
+msgstr "مرحلة الطلب"
+
+msgid "Start preparing selected orders"
+msgstr "بدء تجهيز الطلبات المحددة"
+
+msgid "Hand selected orders to delivery"
+msgstr "تسليم الطلبات المحددة لشركة التوصيل"
+
+msgid "Mark selected orders out for delivery"
+msgstr "تحديد الطلبات المحددة: في الطريق للعميل"
+
+msgid "Confirm delivery and move to archive"
+msgstr "تأكيد وصول الطلبات ونقلها للأرشيف"
+
+msgid ""
+"Updated %(changed)s orders; skipped %(skipped)s orders with an incompatible "
+"stage or unpaid online payment."
+msgstr ""
+"تم تحديث %(changed)s طلب. تم تجاوز %(skipped)s طلب لا تسمح مرحلته بهذا "
+"الإجراء أو لم يكتمل دفعه الإلكتروني."
+
+msgid ""
+"Stage totals cover all orders. Search and filters narrow the list below."
+msgstr ""
+"العدادات تشمل كل الطلبات. البحث والمرشحات يحددان النتائج المعروضة بالأسفل."
+
+msgid ""
+"Delivered orders appear here automatically. Their details and history remain"
+" available; nothing is deleted."
+msgstr ""
+"الطلبات التي وصلت للعميل تظهر هنا تلقائيًا، مع الاحتفاظ بكل التفاصيل وسجل "
+"التعديلات دون حذف."
+
+msgid ""
+"Select orders, choose an action and press Run. Or change an individual "
+"status and press Save. Delivered orders move to the archive automatically."
+msgstr ""
+"حددي الطلبات، ثم اختاري الإجراء واضغطي تنفيذ. أو عدّلي حالة طلب واضغطي حفظ. "
+"الطلب الذي تم توصيله ينتقل للأرشيف تلقائيًا."
+
+msgid "Out for delivery"
+msgstr "في الطريق للعميل"
+
 #~ msgid "Shipping"
 #~ msgstr "الشحن"
 

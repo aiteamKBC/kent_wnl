@@ -1,4 +1,4 @@
-// Reviewed cover identities only. These presentation assets are exclusive to crystal cards.
+// Reviewed cover identities shared by all customer-facing crystal presentations.
 import asset0 from '../assets/crystal-card-scenes/gold-crystal-watch-noir-v1.png'
 import asset1 from '../assets/crystal-card-scenes/gold-watch-cards-thick-pen-noir-v1.png'
 import asset2 from '../assets/crystal-card-scenes/gold-watch-black-base-2pens-noir-v1.png'

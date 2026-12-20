@@ -127,7 +127,11 @@ export default function CatalogueBookPage() {
   const gridCols = Math.max(3, Math.ceil(pieceCount / gridRows));
   const [shownPiece, setShownPiece] = useState<number | null>(null);
   // Reset the shown piece whenever the chosen set changes.
-  useEffect(() => setShownPiece(null), [current?.slug]);
+  const [shownSetSlug, setShownSetSlug] = useState(current?.slug);
+  if (shownSetSlug !== current?.slug) {
+    setShownSetSlug(current?.slug);
+    setShownPiece(null);
+  }
 
   /* ---- slide transition ---- */
   const slideRef = useRef<HTMLDivElement>(null);
@@ -138,7 +142,9 @@ export default function CatalogueBookPage() {
       window.matchMedia("(prefers-reduced-motion: reduce)").matches,
   );
   const navRef = useRef({ index, ordered, lang });
-  navRef.current = { index, ordered, lang };
+  useEffect(() => {
+    navRef.current = { index, ordered, lang };
+  }, [index, ordered, lang]);
 
   const slideTo = useCallback((targetIndex: number) => {
     const { index: idx, ordered: ord, lang: l } = navRef.current;
@@ -183,7 +189,9 @@ export default function CatalogueBookPage() {
   }, []);
 
   const slideToRef = useRef(slideTo);
-  slideToRef.current = slideTo;
+  useEffect(() => {
+    slideToRef.current = slideTo;
+  }, [slideTo]);
 
   /* ---- touch & mouse swipe ---- */
   useEffect(() => {

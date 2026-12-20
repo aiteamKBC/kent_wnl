@@ -15,6 +15,27 @@ const context = {
 }
 runInNewContext(source, context)
 const { crystalCardAsset } = context.exports
+const presentationContext = {
+  exports: {},
+  require: () => ({ crystalCardAsset }),
+}
+runInNewContext(ts.transpileModule(
+  readFileSync(new URL('../src/lib/crystalPresentation.ts', import.meta.url), 'utf8'),
+  { compilerOptions: { module: ts.ModuleKind.CommonJS } },
+).outputText, presentationContext)
+const { crystalPresentationImages } = presentationContext.exports
+
+test('reviewed products show the same studio photo on details and cards without modifying originals', () => {
+  const cover = '/crystal/covers/gold-crystal-watch-1.jpg'
+  const originals = ['/crystal/gallery/gold-crystal-watch-2.jpg']
+  assert.deepEqual([...crystalPresentationImages(cover, originals)], [cover])
+  assert.deepEqual(originals, ['/crystal/gallery/gold-crystal-watch-2.jpg'])
+})
+
+test('new products retain their unique original gallery until a studio photo is reviewed', () => {
+  assert.deepEqual([...crystalPresentationImages('/new.jpg', ['/new.jpg', '/angle.jpg'])], ['/new.jpg', '/angle.jpg'])
+  assert.deepEqual([...crystalPresentationImages('', ['/angle.jpg'])], ['/angle.jpg'])
+})
 
 test('CDN cover URLs with query strings resolve to the correct bronze scene', () => {
   const asset = crystalCardAsset(

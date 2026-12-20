@@ -1,5 +1,19 @@
 ﻿{% extends "admin/change_form.html" %}
-{% block content %}
-<div class="kent-crystal-toolbar"><p>غيّري صورة المنتج من «صورة الكارت». لإضافة صور، استخدمي «إضافة صورة» أسفل معرض الصور. لإزالة صورة حددي «حذف» بجوارها ثم احفظي. زر حذف القطعة بالكامل موجود أسفل الصفحة؛ ولإخفائها فقط أغلقي «ظاهر في الموقع».</p></div>
-{{ block.super }}
+{% load static %}
+{% block extrastyle %}{{ block.super }}<link rel="stylesheet" href="{% static 'admin/kent/kent-crystal-layout.css' %}?v=1">{% endblock %}
+{% block field_sets %}
+<div class="kent-crystal-form-grid">
+ <div class="kent-crystal-form-column">
+ {% for fieldset in adminform %}{% if forloop.counter <= 3 %}{% include 'admin/includes/fieldset.html' %}{% endif %}{% endfor %}
+ {% for fieldset in adminform %}{% if forloop.counter == 6 %}{% include 'admin/includes/fieldset.html' %}{% endif %}{% endfor %}
+ </div>
+ <div class="kent-crystal-form-column">
+ {% for fieldset in adminform %}{% if forloop.counter == 4 or forloop.counter == 7 %}{% include 'admin/includes/fieldset.html' %}{% endif %}{% endfor %}
+ {% for fieldset in adminform %}{% if forloop.counter == 5 %}{% include 'admin/includes/fieldset.html' %}{% endif %}{% endfor %}
+ <div class="kent-crystal-gallery">
+ {% for inline_admin_formset in inline_admin_formsets %}{% include inline_admin_formset.opts.template %}{% endfor %}
+ </div>
+ </div>
+</div>
 {% endblock %}
+{% block inline_field_sets %}{% endblock %}

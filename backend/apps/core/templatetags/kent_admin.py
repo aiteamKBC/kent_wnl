@@ -14,6 +14,24 @@ from apps.orders.services import refunds_pending
 register = template.Library()
 
 
+@register.simple_tag(takes_context=True)
+def kent_page_title(context):
+    """One page title; app/model breadcrumbs often repeat the same section."""
+    changelist = context.get("cl")
+    if changelist:
+        custom = getattr(changelist.model_admin, "kent_head_title", None)
+        if custom:
+            return custom
+        opts = changelist.opts
+        url = reverse(f"admin:{opts.app_label}_{opts.model_name}_changelist")
+        for group in settings.UNFOLD["SIDEBAR"]["navigation"]:
+            for item in group.get("items", []):
+                if str(item["link"]) == url:
+                    return item["title"]
+        return opts.verbose_name_plural
+    return context.get("title", "")
+
+
 def _navigation(request):
     """Reuse sidebar labels, permissions and active rules for the compact top navigation."""
     routes = {

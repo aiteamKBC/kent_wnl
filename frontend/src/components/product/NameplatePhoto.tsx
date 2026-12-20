@@ -1,4 +1,6 @@
 import { cx } from '@/lib/format'
+import { backdropAttributes } from '@/lib/productPresentation'
+import { studioImageUrl } from '@/lib/studioImages'
 import {
   fitSize,
   fontFor,
@@ -31,9 +33,9 @@ export function NameplatePhoto({
   const nameFont = fontFor(style, name)
   const titleFont = fontFor(style, title ?? '', 400)
   return (
-    <figure className={cx('nameplate-photo', compact && 'is-compact', productPhoto && 'is-product-photo', className)}>
+    <figure {...backdropAttributes(src)} className={cx('nameplate-photo', compact && 'is-compact', productPhoto && 'is-product-photo', className)}>
       <img
-        src={src}
+        src={studioImageUrl(src)}
         width={NAMEPLATE_PHOTO.width}
         height={NAMEPLATE_PHOTO.height}
         alt={alt}

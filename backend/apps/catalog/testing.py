@@ -30,11 +30,11 @@ class TempMediaMixin:
         storages = {
             **settings.STORAGES,
             "default": {
-                **settings.STORAGES["default"],
+                "BACKEND": "django.core.files.storage.FileSystemStorage",
                 "OPTIONS": {"location": cls._media_dir / "public", "base_url": "/media/public/"},
             },
             "private": {
-                **settings.STORAGES["private"],
+                "BACKEND": "django.core.files.storage.FileSystemStorage",
                 "OPTIONS": {"location": cls._media_dir / "private", "base_url": None},
             },
         }

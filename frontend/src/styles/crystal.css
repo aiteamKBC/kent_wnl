@@ -237,6 +237,11 @@ a.kc-card { display: flex; flex-direction: column; color: inherit; text-decorati
 .kc-detail-copy { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 28px; }
 .kc-detail-copy h1 { font-family: var(--font-display); font-size: clamp(1.6rem, 3vw, 2.4rem); margin: 18px 0; }
 .kc-detail-copy p { line-height: 1.9; color: var(--fg-muted); }
+.kc-specifications { display: grid; gap: 14px; margin-top: 20px; }
+.kc-specifications:empty { display: none; }
+.kc-specifications dt { font-weight: 700; }
+.kc-specifications dd { margin: 4px 0 0; color: var(--fg-muted); white-space: pre-line; overflow-wrap: anywhere; }
+.kc-availability { margin-top: 18px; }
 .kc-price { display: flex; flex-direction: column; gap: 10px; border-block: 1px solid var(--line); margin: 24px 0; padding: 18px 0; }
 .kc-inquiry { display: block; text-align: center; padding: 12px; border-radius: 6px; background: var(--btn-primary-bg); color: var(--btn-primary-fg); }
 .kc-detail-image { aspect-ratio: 4 / 3; background: white; border-radius: 12px; overflow: hidden; }

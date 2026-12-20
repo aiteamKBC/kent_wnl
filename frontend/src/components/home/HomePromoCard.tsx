@@ -13,11 +13,13 @@ export function HomePromoCard({
   corporate,
   hidden,
   onReplay,
+  preferProductDetails = false,
 }: {
   lead?: ProductTile
   corporate?: NonNullable<SettingsPayload['home']>['corporate']
   hidden: boolean
   onReplay: () => void
+  preferProductDetails?: boolean
 }) {
   const lang = useLang()
   const tr = (ar: string, en: string) => (lang === 'ar' ? ar : en)
@@ -27,7 +29,8 @@ export function HomePromoCard({
   const featured = items[0]
   const institution = items[1]
   const picture = lead ? setImage(lead) : null
-  const image = featured?.image || section?.image || picture?.renditions.large || picture?.src
+  const productImage = picture?.renditions.large || picture?.src
+  const image = preferProductDetails ? productImage : featured?.image || section?.image || productImage
   const promoImage = studioImageUrl(image)
   const hasKardianFraming = promoImage !== image && image?.includes('/kardian-dimentio-set/')
   const showCorporate = corporate?.show !== false
@@ -54,13 +57,11 @@ export function HomePromoCard({
           {section?.eyebrow || tr('جديد كنت', 'New from Kent')}
         </span>
         <h2>
-          {featured?.title ||
-            section?.title ||
+          {(!preferProductDetails && (featured?.title || section?.title)) ||
             (lead ? setTitle(lead, lang) : tr('جديد كنت', 'New from Kent'))}
         </h2>
         <p>
-          {featured?.body ||
-            section?.subtitle ||
+          {(!preferProductDetails && (featured?.body || section?.subtitle)) ||
             lead?.subtitle ||
             tr('طقم جديد، تفاصيل متكاملة.', 'A new set, considered details.')}
         </p>
@@ -68,7 +69,7 @@ export function HomePromoCard({
           <Link
             className="kh-promo-card-discover"
             to={url(
-              featured?.url || section?.button_url,
+              preferProductDetails ? undefined : featured?.url || section?.button_url,
               lp(lang, lead ? `/products/${lead.slug}` : '/sets'),
             )}
           >

@@ -52,6 +52,11 @@ html:root #main :is(button,input[type='submit'],a)[class~='bg-primary-600']:hove
 html:root .kent-btn-primary:hover { background: var(--admin-primary-hover); color: var(--admin-on-primary); border-color: var(--admin-primary-hover); }
 html:root :is(button,input,select,textarea):disabled { background: var(--admin-surface-secondary); color: var(--admin-text-muted); opacity: 1; }
 html:root :is(input[type='checkbox'],input[type='radio']) { accent-color: var(--admin-primary); }
+/* Row selection is a checkbox, not an on/off switch. Keep its checked mark visible. */
+html:root :is(input.action-select, input#action-toggle) {
+  appearance: auto !important; width: 18px; height: 18px; flex-shrink: 0;
+  accent-color: var(--admin-primary); cursor: pointer;
+}
 html:root option { background: var(--admin-control-background); color: var(--admin-text); }
 html:root ::selection { background: var(--admin-selection-background); color: var(--admin-selection-text); }
 /* Existing status messages and list-display badges keep their original meaning. */

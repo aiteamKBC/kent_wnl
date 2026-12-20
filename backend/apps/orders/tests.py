@@ -361,6 +361,23 @@ class OrderCreateTests(OrderFixtures, TestCase):
 
 @override_settings(SITE_URL="https://kent.example", PAYMOB=PAYMOB_OFF)
 class OrderStatusTests(OrderFixtures, TestCase):
+    def test_delivery_progress_and_review_are_available_to_order_owner(self):
+        from apps.reviews.models import Review
+
+        body = self.post(self.payload()).json()
+        order = Order.objects.get(reference=body["reference"])
+        order.fulfillment_status = "IN_TRANSIT"
+        order.full_clean()
+        order.save(update_fields=["fulfillment_status"])
+        url = reverse("orders:order-status", args=[order.reference])
+        data = self.client.get(url, {"token": body["token"]}).json()
+        self.assertEqual(data["fulfillment_status"], "IN_TRANSIT")
+        self.assertFalse(data["cancellation"]["allowed"])
+        self.assertFalse(data["has_review"])
+        Review.objects.create(order=order, kind="ORDER", author_name="Buyer", rating=5)
+        data = self.client.get(url, {"token": body["token"]}).json()
+        self.assertTrue(data["has_review"])
+
     def test_status_requires_matching_token(self):
         body = self.post(self.payload()).json()
         url = reverse("orders:order-status", args=[body["reference"]])

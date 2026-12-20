@@ -1,3 +1,5 @@
+import { backdropAttributes } from '@/lib/productPresentation'
+import { studioImageUrl } from '@/lib/studioImages'
 import { BackButton } from '@/components/layout/BackButton'
 import { Info, ShoppingBag, Trash2 } from 'lucide-react'
 import { Link } from 'react-router-dom'
@@ -45,9 +47,9 @@ export default function CartPage() {
           <ul className="cart-lines" aria-label={tr('القطع في السلة', 'Items in your cart')}>
             {lines.map((line) => (
               <li key={line.key} className="cart-line">
-                <Link to={lp(lang, `/products/${line.slug}`)} className="cart-line-image tile">
+                <Link to={lp(lang, `/products/${line.slug}`)} className="cart-line-image tile" {...backdropAttributes(line.image)}>
                   {line.image && (
-                    <img className="tile-img" src={line.image} alt="" loading="lazy" />
+                    <img className="tile-img" src={studioImageUrl(line.image)} alt="" loading="lazy" />
                   )}
                 </Link>
                 <div className="cart-line-info">

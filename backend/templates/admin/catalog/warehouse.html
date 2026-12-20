@@ -1,0 +1,40 @@
+{% extends "admin/base_site.html" %}
+{% load static %}
+{% block header %}{% endblock %}
+{% block extrastyle %}{{ block.super }}<link rel="stylesheet" href="{% static 'admin/kent/kent-warehouse.css' %}?v=1">{% endblock %}
+{% block content %}
+<div class="kent-warehouse" dir="rtl">
+ <header class="warehouse-heading"><button type="button" class="kent-mobile-sidebar-toggle" x-on:click="sidebarToggle()" aria-label="فتح القائمة"><span class="material-symbols-outlined" aria-hidden="true">menu</span></button><div><h1>المخزن</h1><p>متابعة كميات الأطقم والقطع والكريستال وتوفرها.</p></div><a class="warehouse-button" href="{% url 'admin:catalog_pricestock_changelist' %}">تعديل الأسعار والكميات</a></header>
+ <div class="warehouse-stats">
+  <div><span>الأصناف</span><strong>{{ summary.total }}</strong></div>
+  <div><span>أصناف بتتبع مخزون</span><strong>{{ summary.tracked }}</strong></div>
+  <div><span>مخزون منخفض</span><strong>{{ summary.low }}</strong></div>
+  <div><span>نفد المخزون</span><strong>{{ summary.out }}</strong></div>
+  <div><span>حسب الطلب</span><strong>{{ summary.untracked }}</strong></div>
+ </div>
+ <section class="warehouse-panel">
+  <form method="get" class="warehouse-filters">
+   <label class="warehouse-search">بحث<input type="search" name="q" value="{{ q }}" placeholder="اسم الصنف، الكود أو المجموعة"></label>
+   <label>نوع الصنف<select name="kind"><option value="">الكل</option><option value="set" {% if kind == 'set' %}selected{% endif %}>الأطقم</option><option value="piece" {% if kind == 'piece' %}selected{% endif %}>القطع</option>{% if can_view_crystal %}<option value="crystal" {% if kind == 'crystal' %}selected{% endif %}>الكريستال</option>{% endif %}</select></label>
+   <label>حالة المخزون<select name="state"><option value="">الكل</option><option value="available" {% if state == 'available' %}selected{% endif %}>متوفر</option><option value="low" {% if state == 'low' %}selected{% endif %}>منخفض (١–{{ low_stock }})</option><option value="out" {% if state == 'out' %}selected{% endif %}>نافد</option><option value="untracked" {% if state == 'untracked' %}selected{% endif %}>حسب الطلب</option></select></label>
+   <label>الظهور<select name="visibility"><option value="">الكل</option><option value="active" {% if visibility == 'active' %}selected{% endif %}>ظاهر</option><option value="hidden" {% if visibility == 'hidden' %}selected{% endif %}>مخفي</option></select></label>
+   <button type="submit" class="warehouse-button">بحث وتصفية</button><a href="{% url 'admin-warehouse' %}">مسح الفلاتر</a>
+  </form>
+  <p class="warehouse-note">الأرقام بالأعلى تخص نتائج البحث الحالية. «حسب الطلب» يعني أن تتبع الكمية غير مفعّل؛ والكمية المسجلة له لا تُعرض كمخزون متاح.</p>
+  <div class="warehouse-table-scroll"><table>
+   <thead><tr><th>الصنف</th><th>النوع</th><th>الكود / الرابط</th><th>المجموعة / اللون</th><th>الكمية المتاحة</th><th>حالة المخزون</th><th>السعر (ج.م)</th><th>الظهور</th><th>آخر تحديث للصنف</th><th>الإدارة</th></tr></thead>
+   <tbody>{% for row in rows %}<tr>
+    <td><div class="warehouse-item">{% if row.image %}{% if row.url %}<a href="{{ row.url }}">{% endif %}<img src="{{ row.image }}" alt="" loading="lazy">{% if row.url %}</a>{% endif %}{% endif %}{% if row.url %}<a href="{{ row.url }}">{{ row.name }}</a>{% else %}<span>{{ row.name }}</span>{% endif %}</div></td>
+    <td>{% if row.kind == 'set' %}طقم{% elif row.kind == 'piece' %}قطعة{% else %}كريستال{% endif %}</td>
+    <td><span class="warehouse-code">{{ row.code }}</span></td><td>{{ row.collection }}</td>
+    <td>{% if row.tracked %}<strong>{{ row.quantity }}</strong>{% else %}—<small>الكمية المسجلة: {{ row.quantity }}</small>{% endif %}</td>
+    <td><span class="warehouse-status warehouse-status-{{ row.state }}">{% if row.state == 'out' %}نافد{% elif row.state == 'low' %}منخفض{% elif row.state == 'untracked' %}حسب الطلب{% else %}متوفر{% endif %}</span></td>
+    <td>{% if row.price != None %}{{ row.price }}{% else %}—{% endif %}{% if not row.show_price %}<small>السعر مخفي عن العميل</small>{% endif %}</td>
+    <td>{% if row.active %}ظاهر{% else %}مخفي{% endif %}</td><td><time datetime="{{ row.updated|date:'c' }}">{{ row.updated|date:'d/m/Y H:i' }}</time></td>
+    <td>{% if row.url %}<a class="warehouse-button" href="{{ row.url }}">تفاصيل الصنف</a>{% else %}—{% endif %}</td>
+   </tr>{% empty %}<tr><td colspan="10" class="warehouse-empty">لا توجد أصناف مطابقة للفلاتر.</td></tr>{% endfor %}</tbody>
+  </table></div>
+  <nav class="warehouse-pagination" aria-label="صفحات المخزن"><span>{{ page_obj.start_index }}–{{ page_obj.end_index }} من {{ page_obj.paginator.count }} صنف</span><div>{% if page_obj.has_previous %}<a class="warehouse-button" href="?{{ querystring }}&page={{ page_obj.previous_page_number }}">السابق</a>{% endif %}<span>{{ page_obj.number }} / {{ page_obj.paginator.num_pages }}</span>{% if page_obj.has_next %}<a class="warehouse-button" href="?{{ querystring }}&page={{ page_obj.next_page_number }}">التالي</a>{% endif %}</div></nav>
+ </section>
+</div>
+{% endblock %}

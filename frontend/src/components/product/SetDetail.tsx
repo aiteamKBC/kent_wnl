@@ -1,5 +1,5 @@
-import { studioImage } from '@/lib/studioImages'
-import { stageAttributes } from '@/lib/productPresentation'
+import { studioImage, studioImageUrl } from '@/lib/studioImages'
+import { backdropAttributes, stageAttributes } from '@/lib/productPresentation'
 import { BackButton } from "@/components/layout/BackButton";
 import {
   Box,
@@ -739,7 +739,8 @@ export function SetDetail({ product }: { product: ProductDetail }) {
           <div className="set-care">
             {careImage && (
               <img
-                src={careImage.renditions.card ?? careImage.src}
+                {...backdropAttributes(careImage)}
+                src={studioImageUrl(careImage.renditions.card ?? careImage.src)}
                 alt=""
                 loading="lazy"
               />

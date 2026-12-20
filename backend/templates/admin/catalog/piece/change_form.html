@@ -1,0 +1,13 @@
+{% extends "admin/change_form.html" %}
+{% load static %}
+{% block extrastyle %}{{ block.super }}<link rel="stylesheet" href="{% static 'admin/kent/kent-deskset-layout.css' %}?v=2-piece-form">{% endblock %}
+{% block field_sets %}
+<div class="kent-set-form-grid" x-show="activeTab == 'general'">
+ <div class="kent-set-form-column">
+ {% for fieldset in adminform %}{% if 'kent-piece-secondary' not in fieldset.classes %}{% include 'admin/includes/fieldset.html' %}{% endif %}{% endfor %}
+ </div>
+ <div class="kent-set-form-column">
+ {% for fieldset in adminform %}{% if 'kent-piece-secondary' in fieldset.classes %}{% include 'admin/includes/fieldset.html' %}{% endif %}{% endfor %}
+ </div>
+</div>
+{% endblock %}

@@ -57,6 +57,7 @@ class FulfillmentStatus(models.TextChoices):
     NEW = "NEW", _("New")
     PROCESSING = "PROCESSING", _("Processing")
     SHIPPED = "SHIPPED", _("Shipped")
+    IN_TRANSIT = "IN_TRANSIT", _("Out for delivery")
     DELIVERED = "DELIVERED", _("Delivered")
     CANCELLED = "CANCELLED", _("Cancelled")
 

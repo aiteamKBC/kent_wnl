@@ -1,4 +1,4 @@
-import { Menu, Search, ShoppingBag, X } from 'lucide-react'
+import { Menu, PackageCheck, Search, ShoppingBag, X } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link, useLocation } from 'react-router-dom'
@@ -181,6 +181,15 @@ export function Header({ home = false }: { home?: boolean }) {
         </nav>
         <div className="site-header-actions">
           <Link
+            to={lp(lang, '/orders')}
+            className="site-icon-button site-orders-icon"
+            title={tr('طلباتي — متابعة الطلبات', 'My orders — track orders')}
+            aria-label={tr('طلباتي — متابعة الطلبات', 'My orders — track orders')}
+            aria-current={current === '/orders' ? 'page' : undefined}
+          >
+            <PackageCheck size={22} strokeWidth={1.4} />
+          </Link>
+          <Link
             to={lp(lang, '/cart')}
             className="site-icon-button"
             aria-label={count ? t('nav.cartCount', { count }) : t('nav.cart')}
@@ -228,6 +237,7 @@ export function Header({ home = false }: { home?: boolean }) {
           <nav aria-label={t('nav.main')}>
             <ul>
               {navigation()}
+              <li className="site-menu-orders"><Link className="site-nav-link" to={lp(lang, '/orders')} onClick={() => setMenu(false)}><PackageCheck size={20} aria-hidden="true" /> {tr('طلباتي', 'My orders')}</Link></li>
             </ul>
             <ReadingToggle />
             <button type="button" className="site-quote-btn" onClick={requestQuote}>

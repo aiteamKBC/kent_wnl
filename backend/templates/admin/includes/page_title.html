@@ -1,0 +1,9 @@
+{% load i18n kent_admin %}
+<div class="kent-page-title-main">
+  <h1>{% kent_page_title %}</h1>
+  {% if cl and cl.full_result_count != cl.result_count %}
+    {% if not cl.model_admin.kent_head_count_label %}
+    <span class="kent-head-count">{{ cl.result_count }} {% translate "results" %}</span>
+    {% endif %}
+  {% endif %}
+</div>

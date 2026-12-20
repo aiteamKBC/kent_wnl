@@ -1,3 +1,5 @@
+import { backdropAttributes } from '@/lib/productPresentation'
+import { studioImageUrl } from '@/lib/studioImages'
 import { ChevronLeft, ChevronRight } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { Modal } from '@/components/ui/Modal'
@@ -77,7 +79,7 @@ export function SetAlbum({
             </span>
           </p>
         </header>
-        <div className="set-album-stage">
+        <div className="set-album-stage" {...backdropAttributes(current.image)}>
           {count > 1 && (
             <button
               type="button"
@@ -91,7 +93,7 @@ export function SetAlbum({
           <img
             key={current.key}
             src={
-              current.image.renditions.zoom ?? current.image.renditions.large ?? current.image.src
+              studioImageUrl(current.image.renditions.zoom ?? current.image.renditions.large ?? current.image.src)
             }
             alt={current.image.alt || current.caption}
           />
@@ -120,10 +122,11 @@ export function SetAlbum({
                   aria-current={i === index || undefined}
                   aria-label={photo.caption}
                   onClick={() => setIndex(i)}
+                  {...backdropAttributes(photo.image)}
                 >
                   <img
                     src={
-                      photo.image.renditions.thumb ?? photo.image.renditions.card ?? photo.image.src
+                      studioImageUrl(photo.image.renditions.thumb ?? photo.image.renditions.card ?? photo.image.src)
                     }
                     alt=""
                     loading="lazy"

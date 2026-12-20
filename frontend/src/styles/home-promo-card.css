@@ -16,17 +16,7 @@
   border: 1px solid #74563c;
   border-radius: 10px;
   overflow: hidden;
-  background:
-    linear-gradient(90deg, rgb(24 13 8 / 90%), rgb(39 22 13 / 45%) 44%, rgb(39 22 13 / 5%) 75%),
-    linear-gradient(
-      125deg,
-      transparent 45%,
-      rgb(244 191 132 / 22%) 49%,
-      transparent 56%,
-      rgb(244 191 132 / 12%) 62%,
-      transparent 68%
-    ),
-    #382418;
+  background: #140b05 url('../assets/promo-gold-arch-v1.webp') center / cover no-repeat;
   box-shadow: 0 12px 32px rgb(0 0 0 / 20%);
   color: var(--showcase-heading);
   font-family: var(--font-body);
@@ -45,13 +35,6 @@
   position: relative;
   min-height: clamp(260px, 23vw, 340px);
   background: transparent;
-}
-.kent-home .kh-promo-card-photo::before {
-  content: '';
-  position: absolute;
-  inset: 72% -80px 0 -20px;
-  background: linear-gradient(180deg, rgb(173 109 63 / 18%), rgb(71 36 18 / 50%));
-  border-top: 1px solid rgb(236 182 122 / 12%);
 }
 .kent-home .kh-promo-card-photo img {
   position: absolute;
@@ -210,6 +193,9 @@
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas: 'photo' 'feature' 'corporate';
     padding-inline: 22px;
+    /* Keep the illuminated stage behind the photo and the copy on dark brown. */
+    background-position: right top;
+    background-size: auto 240px;
   }
   .kent-home .kh-promo-card-product-only {
     grid-template-areas: 'photo' 'feature';

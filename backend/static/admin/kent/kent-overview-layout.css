@@ -1,0 +1,89 @@
+/* Reference layout, scoped to the overview only. */
+html:root body #main .kent-overview-ref {
+  --kent-ink: #302b25;
+  --kent-muted: #817a71;
+  --kent-line: #e5e0d8;
+  --kent-gold: #a38350;
+  --kent-panel-head: #f5f2eb;
+  display: flex; flex-direction: column; gap: 14px;
+  max-width: 1440px; margin-inline: auto; padding: 18px;
+  border-radius: 18px; background: #f5f3ee; color: var(--kent-ink);
+}
+html:root body #main .kent-overview-ref .kent-card {
+  background: #fffefd; border: 1px solid var(--kent-line); border-radius: 13px;
+  box-shadow: none; overflow: hidden; min-width: 0;
+}
+html:root body #main .kent-overview-ref .kent-page-head { margin: 0; padding: 0; align-items: center; gap: 12px; }
+html:root body #main .kent-overview-ref .kent-page-title h1 { font-size: 21px; line-height: 1.5; }
+html:root body #main .kent-overview-ref .kent-page-title p { font-size: 13px; color: var(--kent-muted); }
+html:root body #main .kent-overview-ref .kent-page-actions { gap: 8px; }
+html:root body #main .kent-overview-ref .kent-period-form { background: #fffefd; border: 1px solid var(--kent-line); border-radius: 8px; }
+html:root body #main .kent-overview-ref .kent-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 0; }
+html:root body #main .kent-overview-ref .kent-stat { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; text-align: start; min-height: 110px; padding: 14px; gap: 7px; }
+html:root body #main .kent-overview-ref .kent-stat-icon { position: static; grid-column: 2; grid-row: 1; font-size: 19px; }
+html:root body #main .kent-overview-ref .kent-stat-label { grid-column: 1; grid-row: 1; padding: 0; font-size: 12px; }
+html:root body #main .kent-overview-ref .kent-stat-value { grid-column: 1 / -1; font-size: clamp(21px, 2.2vw, 28px); line-height: 1.35; margin-top: 6px; }
+html:root body #main .kent-overview-ref .kent-stat small { grid-column: 1 / -1; font-size: 12px; margin-top: auto; }
+html:root body #main .kent-overview-ref .kent-overview-panel-head { padding: 13px 14px 9px; gap: 8px; background: transparent; border: 0; }
+html:root body #main .kent-overview-ref .kent-overview-panel-head h2 { font-size: 14px; line-height: 1.6; margin: 0; }
+html:root body #main .kent-overview-ref .kent-overview-panel-head h2 > .material-symbols-outlined { display: none; }
+html:root body #main .kent-overview-ref .kent-link { font-size: 12px; color: var(--kent-gold); }
+html:root body #main .kent-overview-ref .kent-product-summary-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; padding: 0 12px 12px; }
+html:root body #main .kent-overview-ref .kent-product-summary-grid a { display: grid; grid-template-columns: 1fr auto; gap: 5px 10px; align-items: center; padding: 11px; border-radius: 8px; background: #f5f2eb; color: var(--kent-ink); font-size: 12px; }
+html:root body #main .kent-overview-ref .kent-product-summary-grid .material-symbols-outlined { grid-column: 2; grid-row: 1; color: var(--kent-gold); font-size: 20px; }
+html:root body #main .kent-overview-ref .kent-product-summary-grid a > span:not(.material-symbols-outlined) { grid-column: 1; grid-row: 1; }
+html:root body #main .kent-overview-ref .kent-product-summary-grid strong { grid-column: 1 / -1; font-size: 20px; line-height: 1.3; }
+html:root body #main .kent-overview-ref .kent-overview-main { display: grid; grid-template-columns: minmax(0, 2fr) minmax(220px, 1fr); gap: 12px; direction: ltr; }
+html:root body #main .kent-overview-ref :is(.kent-overview-primary, .kent-overview-aside, .kent-overview-bottom) { gap: 12px; }
+html[dir='rtl']:root body #main .kent-overview-ref :is(.kent-overview-primary, .kent-overview-aside) { direction: rtl; }
+html:root body #main .kent-overview-ref .kent-order-search { padding: 0 12px 8px; position: relative; gap: 4px; }
+html:root body #main .kent-overview-ref .kent-order-search input { width: 100%; flex: 1; min-width: 0; max-width: none; background: #f5f2eb; border: 0; border-radius: 7px; padding-inline: 12px; font-size: 12px !important; }
+html:root body #main .kent-overview-ref .kent-order-search :is(button, .kent-filter-link) { border: 0; background: #f5f2eb; border-radius: 7px; }
+html:root body #main .kent-overview-ref .kent-table-scroll { padding: 0 12px 12px; overflow-x: auto; }
+html:root body #main .kent-overview-ref .kent-table { width: 100%; min-width: 0; table-layout: auto; }
+html:root body #main .kent-overview-ref .kent-table :is(th, td) { padding: 9px 5px; font-size: 12px; line-height: 1.65; white-space: normal; vertical-align: top; background: transparent; }
+html:root body #main .kent-overview-ref .kent-table th { color: var(--kent-muted); font-weight: 500; }
+html:root body #main .kent-overview-ref .kent-mono { font-size: 11px; white-space: nowrap; }
+html:root body #main .kent-overview-ref .kent-order-product { display: block; max-width: 230px; color: var(--kent-muted); font-size: 11px; overflow-wrap: anywhere; }
+html:root body #main .kent-overview-ref .kent-order-fulfillment { font-size: 12px; }
+html:root body #main .kent-overview-ref .kent-table .kent-badge { padding: 0; font-size: 11px; background: transparent; white-space: normal; }
+html:root body #main .kent-overview-ref .kent-quick-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; padding: 0 12px 12px; }
+html:root body #main .kent-overview-ref .kent-quick-row a { min-width: 0; min-height: 44px; padding: 9px; justify-content: start; gap: 8px; border-radius: 8px; }
+html:root body #main .kent-overview-ref .kent-quick-row strong { font-size: 12px; }
+html:root body #main .kent-overview-ref .kent-quick-row .material-symbols-outlined { font-size: 18px; }
+html:root body #main .kent-overview-ref .kent-overview-attention ul { padding: 0 12px 8px; }
+html:root body #main .kent-overview-ref .kent-overview-attention li + li { margin: 0; border-top: 1px solid var(--kent-line); }
+html:root body #main .kent-overview-ref .kent-overview-attention li a { padding: 18px 0; min-height: 72px; gap: 8px; border: 0; border-radius: 0; }
+html:root body #main .kent-overview-ref .kent-overview-attention li strong { font-size: 12px; font-weight: 500; }
+html:root body #main .kent-overview-ref .kent-overview-attention li small { display: block; font-size: 11px; }
+html:root body #main .kent-overview-ref .kent-overview-attention li .material-symbols-outlined { display: none; }
+html:root body #main .kent-overview-ref .kent-overview-attention .kent-badge { padding: 1px 6px; border-radius: 5px; font-size: 12px; }
+html:root body #main .kent-overview-ref .kent-overview-stock { padding: 0 12px 12px; }
+html:root body #main .kent-overview-ref .kent-overview-stock .kent-btn { min-height: 32px; height: auto; font-size: 12px; width: 100%; }
+html:root body #main .kent-overview-ref .kent-delivery-summary { gap: 8px; font-size: 11px; margin-top: 2px; }
+html:root body #main .kent-overview-ref .kent-delivery-summary b { font-size: 12px; }
+html:root body #main .kent-overview-ref .kent-delivery-total { font-size: 10px; font-weight: 400; }
+html:root body #main .kent-overview-ref .kent-delivery-list { padding: 0 12px 12px; }
+html:root body #main .kent-overview-ref .kent-delivery-list li + li { border: 0; }
+html:root body #main .kent-overview-ref .kent-delivery-list li a { padding: 6px 0; gap: 8px; }
+html:root body #main .kent-overview-ref .kent-delivery-list .material-symbols-outlined { width: 7px; height: 7px; border-radius: 50%; background: currentColor; font-size: 0; flex: 0 0 7px; }
+html:root body #main .kent-overview-ref .kent-delivery-list :is(.kent-delivery-label, b) { font-size: 12px; }
+html:root body #main .kent-overview-ref .kent-overview-updates { padding: 0 12px 10px; }
+html:root body #main .kent-overview-ref .kent-overview-updates li { gap: 10px; padding-block: 14px; align-items: start; }
+html:root body #main .kent-overview-ref .kent-overview-updates li:first-child { border-top: 0; }
+html:root body #main .kent-overview-ref .kent-overview-updates :is(strong, p, time) { font-size: 12px; line-height: 1.7; }
+html:root body #main .kent-overview-ref .kent-overview-updates .material-symbols-outlined { font-size: 17px; }
+html:root body #main .kent-overview-ref .kent-overview-details summary { padding: 11px 14px; font-size: 13px; }
+html:root body #main .kent-overview-ref a:focus-visible { outline: 2px solid #a38350; outline-offset: -3px; }
+@media (max-width: 1000px) {
+  html:root body #main .kent-overview-ref .kent-overview-main { grid-template-columns: minmax(0, 2fr) minmax(210px, 1fr); }
+}
+@media (max-width: 700px) {
+  html:root body #main .kent-overview-ref { padding: 10px; gap: 10px; }
+  html:root body #main .kent-overview-ref .kent-overview-main { grid-template-columns: 1fr; }
+  html:root body #main .kent-overview-ref :is(.kent-stats, .kent-product-summary-grid) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  html:root body #main .kent-overview-ref .kent-stat { padding: 11px; }
+  html:root body #main .kent-overview-ref .kent-page-head { flex-wrap: wrap; }
+  html:root body #main .kent-overview-ref .kent-page-actions { width: 100%; justify-content: space-between; }
+  html:root body #main .kent-overview-ref .kent-overview-updates li { flex-wrap: wrap; }
+}

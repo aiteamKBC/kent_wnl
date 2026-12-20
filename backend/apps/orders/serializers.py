@@ -215,6 +215,7 @@ class OrderItemStatusSerializer(serializers.Serializer):
 
 
 class OrderStatusSerializer(serializers.ModelSerializer):
+    has_review = serializers.SerializerMethodField()
     items = OrderItemStatusSerializer(many=True)
     # Shown on the result page; only the holder of the order's signed link can read it.
     delivery = serializers.SerializerMethodField()
@@ -226,6 +227,7 @@ class OrderStatusSerializer(serializers.ModelSerializer):
         model = Order
         fields = [
             "reference",
+            "has_review",
             "payment_method",
             "payment_status",
             "fulfillment_status",
@@ -240,6 +242,9 @@ class OrderStatusSerializer(serializers.ModelSerializer):
             "payment_retry_allowed",
             "cancellation",
         ]
+
+    def get_has_review(self, obj):
+        return obj.reviews.filter(kind="ORDER").exists()
 
     def get_payment_review_required(self, obj):
         attempt = obj.payment_attempts.first()

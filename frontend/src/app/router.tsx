@@ -20,6 +20,7 @@ const CatalogueBookPage = lazy(() => import('@/pages/CatalogueBookPage'))
 const CartPage = lazy(() => import('@/pages/CartPage'))
 const CheckoutPage = lazy(() => import('@/pages/CheckoutPage'))
 const OrderResultPage = lazy(() => import('@/pages/OrderResultPage'))
+const MyOrdersPage = lazy(() => import('@/pages/MyOrdersPage'))
 const ShowroomPage = lazy(() => import('@/pages/ShowroomPage'))
 const CrystalPage = lazy(() => import('@/pages/CrystalPage'))
 const CrystalDetailPage = lazy(() => import('@/pages/CrystalDetailPage'))
@@ -54,7 +55,7 @@ export const router = createBrowserRouter([
       { path: 'cart', element: <CartPage /> },
       { path: 'checkout', element: <CheckoutPage /> },
       { path: 'checkout/result', element: <OrderResultPage /> },
-      { path: 'orders', element: <Navigate to="../sets" replace /> },
+      { path: 'orders', element: <MyOrdersPage /> },
       later('legal/privacy', 'footer.privacy'), // Phase 5
       later('legal/shipping-returns', 'footer.shippingReturns'), // Phase 5
       later('legal/terms', 'footer.terms'), // Phase 5

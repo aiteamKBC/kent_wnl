@@ -271,7 +271,7 @@ class SiteSettingsAdmin(SingletonModelAdmin, ModelAdmin):
                 "classes": ["tab"],
                 "fields": [
                     "announcement_active",
-                    ("announcement_text_ar", "announcement_text_en"),
+                    "announcement_text",
                     "announcement_url",
                     ("announcement_bg", "announcement_fg"),
                 ],

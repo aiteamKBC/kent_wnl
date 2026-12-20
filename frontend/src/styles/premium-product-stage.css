@@ -1,4 +1,4 @@
-/* Shared champagne palette for the approved sets, pieces and promo background. */
+/* Legacy palette retained for presentations outside the approved product stage. */
 html:root:root [data-product-stage][data-stage-ready='true'],
 html:root:root .kc-card-media[data-product-stage='crystal'],
 html:root:root .kh-promo-card-photo,
@@ -193,14 +193,14 @@ html:root:root [data-product-stage][data-stage-ready='true'] > img {
   z-index: 1;
 }
 /* Approved complete scenes already contain their lighting, background and shadow. */
-html:root:root .kc-card-media[data-product-stage='crystal'][data-stage-composite='true'] {
+html:root:root [data-product-stage='crystal'][data-stage-composite='true'] {
   background: #211911;
 }
-html:root:root .kc-card-media[data-product-stage='crystal'][data-stage-composite='true']::before,
-html:root:root .kc-card-media[data-product-stage='crystal'][data-stage-composite='true']::after {
+html:root:root [data-product-stage='crystal'][data-stage-composite='true']::before,
+html:root:root [data-product-stage='crystal'][data-stage-composite='true']::after {
   content: none;
 }
-html:root:root .kc-card-media[data-product-stage='crystal'][data-stage-composite='true'] > img {
+html:root:root [data-product-stage='crystal'][data-stage-composite='true'] > img {
   display: block;
   padding: 0;
   object-fit: contain;
@@ -228,24 +228,53 @@ html:root:root
   background: transparent;
   backdrop-filter: none;
 }
-@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  html:root:root
-    [data-product-stage='accessory'][data-stage-ready='true']:not(
-      [data-stage-static]
-    ):hover::after {
-    opacity: 1;
-  }
-  html:root:root
-    [data-product-stage='accessory'][data-stage-ready='true']:not(
-      [data-stage-static]
-    ):hover::before {
-    background-color: #100c09;
-    opacity: 1;
-  }
-}
 @media (prefers-reduced-motion: reduce) {
   html:root:root [data-product-stage][data-stage-ready='true']::before,
   html:root:root [data-product-stage][data-stage-ready='true']::after {
     transition: none;
   }
+}
+
+/* Exact user-supplied Warm Champagne image, losslessly encoded as WebP.
+   Only the backdrop changes: authentic
+   foreground cutouts, their contact shadows, framing and interactions stay intact.
+   Keep crystal's independently approved scenes and unknown uploads untouched. */
+html:root {
+  --product-studio-backdrop: url('../assets/product-warm-champagne-v1.webp');
+}
+html:root:root :is([data-product-stage='set'], [data-product-stage='accessory'])[data-stage-ready='true'],
+html:root:root :is([data-product-backdrop='set'], [data-product-backdrop='accessory']),
+html:root:root .kent-home .kh-categories a {
+  background: #fff var(--product-studio-backdrop) center / cover no-repeat;
+  /* Multiplication affects the background image only, never child products,
+     contact shadows, text or controls. White preserves the exact source colors. */
+  background-blend-mode: multiply;
+  transition: background-color 350ms ease;
+}
+/* The older accessory hover layer must not cover the new background. */
+html:root:root :is([data-product-stage='set'], [data-product-stage='accessory'])[data-stage-ready='true']::after {
+  content: none;
+}
+html:root:root [data-product-backdrop] img,
+html:root:root img[data-product-backdrop] {
+  mix-blend-mode: normal;
+}
+@media (hover: hover) and (pointer: fine) {
+  html:root:root :is([data-product-stage='set'], [data-product-stage='accessory'])[data-stage-ready='true']:hover,
+  html:root:root :is([data-product-backdrop='set'], [data-product-backdrop='accessory']):hover,
+  html:root:root .kent-home .kh-categories a:hover {
+    background-color: #e6e6e6;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html:root:root :is([data-product-stage='set'], [data-product-stage='accessory'])[data-stage-ready='true'],
+  html:root:root :is([data-product-backdrop='set'], [data-product-backdrop='accessory']),
+  html:root:root .kent-home .kh-categories a {
+    transition: none;
+  }
+}
+/* Category labels sit over the photograph in both themes. */
+html:root:root .kent-home .kh-categories span {
+  color: #fff4e6;
+  text-shadow: 0 1px 3px rgb(0 0 0 / 75%);
 }

@@ -1,4 +1,5 @@
 from django.contrib import admin, messages
+from django.db import transaction
 from django.db.models import Q
 from django.shortcuts import redirect
 from django.urls import reverse
@@ -9,6 +10,7 @@ from unfold.decorators import action, display
 
 from apps.core.roles import is_admin_user
 
+from .admin_workflow import OrderStageFilter, stage_context
 from .models import (
     FulfillmentStatus,
     Order,
@@ -101,7 +103,8 @@ class PaymentAttemptInline(TabularInline):
 
 @admin.register(Order)
 class OrderAdmin(ModelAdmin):
-    list_before_template = "admin/kent/page_head.html"
+    list_before_template = "admin/orders/workflow.html"
+    actions = ["start_preparation", "hand_to_delivery", "out_for_delivery", "confirm_delivery"]
     kent_head_title = _("Purchase orders")
     kent_head_subtitle = _("Review order details, payment and fulfillment.")
     kent_head_count_label = _("orders")
@@ -109,6 +112,7 @@ class OrderAdmin(ModelAdmin):
 
     def get_inlines(self, request, obj=None):
         return self.inlines if obj and obj.payment_attempts.exists() else [OrderItemInline]
+
     list_display = [
         "reference",
         "name",
@@ -124,6 +128,7 @@ class OrderAdmin(ModelAdmin):
     list_display_links = ["reference", "name"]
     list_editable = ["fulfillment_status"]
     list_filter = [
+        OrderStageFilter,
         RefundFilter,
         "payment_method",
         "payment_status",
@@ -217,6 +222,74 @@ class OrderAdmin(ModelAdmin):
 
     def get_queryset(self, request):
         return super().get_queryset(request).prefetch_related("items__product")
+
+    class Media:
+        css = {"all": ("admin/kent/kent-order-workflow.css",)}
+
+    def changelist_view(self, request, extra_context=None):
+        context = {**(extra_context or {}), **stage_context(request, self.get_queryset(request))}
+        return super().changelist_view(request, extra_context=context)
+
+    def _advance_selected(self, request, queryset, source, target):
+        if not self.has_change_permission(request):
+            from django.core.exceptions import PermissionDenied
+
+            raise PermissionDenied
+        changed = skipped = 0
+        with transaction.atomic():
+            for order in queryset.select_for_update(of=("self",)):
+                eligible = (
+                    order.payment_method == PaymentMethod.COD
+                    or order.payment_status == PaymentStatus.PAID
+                )
+                if (
+                    order.fulfillment_status not in source
+                    or not eligible
+                    or not self.has_change_permission(request, order)
+                ):
+                    skipped += 1
+                    continue
+                order.fulfillment_status = target
+                order.save(update_fields=["fulfillment_status", "updated_at"])
+                self.log_change(
+                    request, order, [{"changed": {"fields": [str(_("fulfillment status"))]}}]
+                )
+                changed += 1
+        self.message_user(
+            request,
+            _(
+                "Updated %(changed)s orders; skipped %(skipped)s orders with an incompatible stage or unpaid online payment."
+            )
+            % {"changed": changed, "skipped": skipped},
+            messages.SUCCESS if not skipped else messages.WARNING,
+        )
+
+    @admin.action(description=_("Start preparing selected orders"), permissions=["change"])
+    def start_preparation(self, request, queryset):
+        self._advance_selected(
+            request, queryset, [FulfillmentStatus.NEW], FulfillmentStatus.PROCESSING
+        )
+
+    @admin.action(description=_("Hand selected orders to delivery"), permissions=["change"])
+    def hand_to_delivery(self, request, queryset):
+        self._advance_selected(
+            request, queryset, [FulfillmentStatus.PROCESSING], FulfillmentStatus.SHIPPED
+        )
+
+    @admin.action(description=_("Mark selected orders out for delivery"), permissions=["change"])
+    def out_for_delivery(self, request, queryset):
+        self._advance_selected(
+            request, queryset, [FulfillmentStatus.SHIPPED], FulfillmentStatus.IN_TRANSIT
+        )
+
+    @admin.action(description=_("Confirm delivery and move to archive"), permissions=["change"])
+    def confirm_delivery(self, request, queryset):
+        self._advance_selected(
+            request,
+            queryset,
+            [FulfillmentStatus.SHIPPED, FulfillmentStatus.IN_TRANSIT],
+            FulfillmentStatus.DELIVERED,
+        )
 
     @display(description=_("items"))
     def items_summary(self, obj):

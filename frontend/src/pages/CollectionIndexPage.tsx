@@ -1,3 +1,5 @@
+import { backdropAttributes } from '@/lib/productPresentation'
+import { studioImageUrl } from '@/lib/studioImages'
 import { BackButton } from '@/components/layout/BackButton'
 import { Link } from 'react-router-dom'
 import { ButtonLink } from '@/components/ui/Button'
@@ -35,12 +37,13 @@ export default function CollectionIndexPage() {
             <Link
               to={lp(lang, `/collections/${collection.slug}`)}
               className="collection-cover-image"
+              {...backdropAttributes(collection.cover_image)}
               tabIndex={-1}
               aria-hidden="true"
             >
               {collection.cover_image && (
                 <img
-                  src={collection.cover_image.renditions.large ?? collection.cover_image.src}
+                  src={studioImageUrl(collection.cover_image.renditions.large ?? collection.cover_image.src)}
                   alt=""
                   loading={index === 0 ? 'eager' : 'lazy'}
                 />

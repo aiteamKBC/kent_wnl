@@ -1,11 +1,20 @@
 import { SETS_TYPE } from './sets'
-import { studioImageUrl } from './studioImages'
+import { isAccessoryStudioImage, isSetStudioImage, studioImageUrl } from './studioImages'
 import type { ImagePayload } from './types'
 import type { CSSProperties } from 'react'
 import { contactShadow } from './productContactShadows'
 
 type Classification = { is_full_set: boolean; product_type: string }
 export type ProductStage = 'set' | 'accessory' | 'crystal'
+
+/** Background-only opt-in for existing layouts, using reviewed image identities. */
+export function backdropAttributes(image: ImagePayload | string | null | undefined) {
+  const source = typeof image === 'string' ? image : (image?.renditions.card ?? image?.src)
+  const stage = isSetStudioImage(source) ? 'set' : isAccessoryStudioImage(source) ? 'accessory' : undefined
+  return {
+    'data-product-backdrop': source && studioImageUrl(source) !== source ? stage : undefined,
+  }
+}
 
 // Existing catalogue type slugs, not product names or individual product IDs.
 const accessoryTypes = new Set([
@@ -35,6 +44,8 @@ export function stageAttributes(
   return {
     'data-product-stage': stage,
     'data-stage-ready': stage && ready ? 'true' : undefined,
+    'data-background-review':
+      source && (stage === 'set' || stage === 'accessory') && !ready ? 'required' : undefined,
     style: shadow
       ? ({ '--product-contact-shadow': `url("${shadow}")` } as CSSProperties)
       : undefined,

@@ -1,4 +1,4 @@
-import { studioImageUrl } from '@/lib/studioImages'
+import { categoryImageUrl } from '@/lib/categoryImageUrl'
 import type { ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { PenLine } from 'lucide-react'
@@ -13,7 +13,7 @@ export function HomeItems({ blockKey, children }: { blockKey: string; children: 
       {items
         .filter((i) => i.visible)
         .map((i, index) => {
-          const picture = i.image && <img src={blockKey === 'categories' ? studioImageUrl(i.image) : i.image} alt="" loading="lazy" />
+          const picture = i.image && <img src={blockKey === 'categories' ? categoryImageUrl(i.image) : i.image} alt="" loading="lazy" />
           const link = url(i.url, '#')
           if (blockKey === 'services')
             return (

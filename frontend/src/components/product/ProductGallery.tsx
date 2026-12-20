@@ -1,3 +1,5 @@
+import { backdropAttributes } from '@/lib/productPresentation'
+import { studioImageUrl } from '@/lib/studioImages'
 import { ZoomIn } from "lucide-react";
 import { useCallback, useState } from "react";
 import { useTranslation } from "react-i18next";
@@ -88,7 +90,7 @@ export function ProductGallery({
         size="full"
         bare
       >
-        <div className="h-full overflow-auto bg-tile [touch-action:pinch-zoom]">
+        <div className="h-full overflow-auto bg-tile [touch-action:pinch-zoom]" {...backdropAttributes(current)}>
           <button
             type="button"
             onClick={() => setZoomed((z) => !z)}
@@ -101,7 +103,7 @@ export function ProductGallery({
             aria-label={t("product.zoom")}
           >
             <img
-              src={current.renditions.zoom ?? current.src}
+              src={studioImageUrl(current.renditions.zoom ?? current.src)}
               alt={current.alt || name}
               className={cx(
                 "mix-blend-multiply",

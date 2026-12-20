@@ -1,0 +1,191 @@
+.my-orders {
+  padding-block: 120px 80px;
+  max-width: 1040px;
+}
+.my-orders-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+.my-orders-heading > svg,
+.my-orders-eyebrow {
+  color: var(--gold, #b59a6a);
+}
+.my-orders-eyebrow {
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+}
+.my-orders-heading h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+.my-orders-heading p,
+.my-orders-note,
+.my-order-card p,
+.my-order-card time {
+  color: var(--fg-muted);
+  line-height: 1.8;
+}
+.my-orders-note {
+  text-align: center;
+  font-size: 0.85rem;
+  margin-bottom: 28px;
+}
+.my-orders-list {
+  display: grid;
+  gap: 24px;
+}
+.my-order-card,
+.my-orders-empty,
+.order-review {
+  padding: clamp(18px, 3vw, 32px);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+.my-order-card header,
+.my-order-card footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.my-order-card h2 {
+  font-size: 1.1rem;
+  margin-top: 6px;
+}
+.my-order-status {
+  border: 1px solid var(--gold, #b59a6a);
+  color: var(--fg);
+  padding: 5px 14px;
+  border-radius: 24px;
+  font-size: 0.85rem;
+}
+.my-order-items {
+  display: grid;
+  gap: 16px;
+  margin-block: 24px;
+}
+.my-order-items > div {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.my-order-items img {
+  width: 80px;
+  height: 64px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+.my-order-progress {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+  margin-block: 28px;
+  padding: 0;
+  list-style: none;
+}
+.my-order-progress li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  color: var(--fg-muted);
+  font-size: 0.8rem;
+}
+.my-order-dot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+}
+.my-order-progress .is-done .my-order-dot {
+  background: var(--gold, #b59a6a);
+  color: #201710;
+  border-color: transparent;
+}
+.my-order-progress [aria-current='step'] {
+  color: var(--fg);
+  font-weight: 700;
+}
+.my-order-card footer {
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+  margin-top: 20px;
+}
+.my-order-card footer > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.my-orders-empty {
+  text-align: center;
+  display: grid;
+  justify-items: center;
+  gap: 18px;
+  padding-block: 48px;
+}
+.order-review {
+  margin-block: 24px;
+  display: grid;
+  gap: 16px;
+}
+.order-review h2 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+}
+.order-review label {
+  display: grid;
+  gap: 8px;
+}
+.order-review input,
+.order-review textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--fg);
+  border-radius: 6px;
+  padding: 10px;
+}
+.order-review-stars {
+  display: flex;
+  gap: 8px;
+  border: 0;
+  padding: 0;
+}
+.order-review-stars legend {
+  margin-bottom: 8px;
+}
+.order-review-stars button {
+  color: var(--gold, #b59a6a);
+  padding: 10px;
+  border-radius: 6px;
+}
+.order-review button:focus-visible {
+  outline: 2px solid var(--gold, #b59a6a);
+  outline-offset: 3px;
+}
+@media (max-width: 600px) {
+  .my-orders {
+    padding-top: 92px;
+  }
+  .my-order-progress {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .my-order-progress li {
+    flex-direction: row;
+    text-align: start;
+  }
+  .my-order-card footer .k-btn {
+    width: 100%;
+  }
+}

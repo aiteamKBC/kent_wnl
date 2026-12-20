@@ -1,6 +1,6 @@
 import { stageAttributes } from '@/lib/productPresentation'
 import { studioImage } from '@/lib/studioImages'
-import { ArrowLeft, ArrowRight, Search } from 'lucide-react'
+import { ArrowLeft, ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { cx, formatPrice } from '@/lib/format'
 import { setTitle } from '@/lib/shop'
@@ -64,12 +64,6 @@ export function SetCard({
               : '(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 100vw'
           }
         />
-        <span className="set-media-reveal" aria-hidden="true">
-          <span>
-            <Search size={18} strokeWidth={1.5} />
-            {tr('عرض تفاصيل الطقم', 'View the set details')}
-          </span>
-        </span>
       </Link>
       <div className="set-body">
         <h3 className="set-title">

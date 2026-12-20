@@ -19,6 +19,7 @@ import type { ImagePayload } from './types'
 import { accessoryCutouts } from './accessoryStudioImages'
 import { accessoryImageKeys } from './accessoryImageKeys'
 import { setCutouts, setImageKeys } from './setStudioImages'
+import { normalizedSetImages } from './normalizedSetImages'
 
 // Only these inspected source photographs have approved non-generative cutouts.
 // New uploads or unknown images pass through unchanged; no database mutation.
@@ -42,6 +43,8 @@ const cutouts: Record<string, string> = {
   'crystal/covers/gold-watch-cards-thick-pen-3': cutout14,
   'crystal/covers/gold-watch-black-base-2pens-2': cutout15,
   'crystal/covers/silver-watch-black-base-2pens-2': cutout16,
+  // Every reviewed set uses the same visible area and ground line, not file bounds.
+  ...normalizedSetImages,
 }
 
 /** Exact image identity from existing catalogue metadata, for shared image views. */

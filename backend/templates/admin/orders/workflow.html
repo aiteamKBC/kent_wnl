@@ -1,0 +1,17 @@
+{% load i18n %}
+{% include "admin/kent/page_head.html" %}
+<section class="kent-order-workflow" aria-label="{% translate 'Order stage' %}">
+  <nav class="kent-order-stages">
+    {% for stage in order_stages %}
+      <a href="{{ stage.url }}" {% if stage.active %}aria-current="page"{% endif %} data-stage="{{ stage.key }}">
+        <span>{{ stage.label }}</span><strong>{{ stage.count }}</strong>
+      </a>
+    {% endfor %}
+  </nav>
+  <p>{% translate "Stage totals cover all orders. Search and filters narrow the list below." %}</p>
+  {% if order_stage == 'archive' %}
+    <p>{% translate "Delivered orders appear here automatically. Their details and history remain available; nothing is deleted." %}</p>
+  {% else %}
+    <p>{% translate "Select orders, choose an action and press Run. Or change an individual status and press Save. Delivered orders move to the archive automatically." %}</p>
+  {% endif %}
+</section>

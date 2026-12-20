@@ -5,6 +5,7 @@ from django.urls import include, path, re_path
 from django.views.generic import RedirectView
 
 from apps.core.notifications import notification_inbox
+from apps.catalog.warehouse import warehouse
 from apps.core.password_change import password_change
 from apps.core.seo import robots, sitemap, storefront
 
@@ -14,6 +15,7 @@ urlpatterns = [
     # Before admin.site.urls: replaces Django's password change with the emailed-code flow.
     path(f"{settings.ADMIN_PATH}/password_change/", password_change),
     path(f"{settings.ADMIN_PATH}/notifications/", admin.site.admin_view(notification_inbox), name="admin-notifications"),
+    path(f"{settings.ADMIN_PATH}/warehouse/", admin.site.admin_view(warehouse), name="admin-warehouse"),
     path(f"{settings.ADMIN_PATH}/", admin.site.urls),
     path("i18n/", include("django.conf.urls.i18n")),  # admin language switch
     path("api/", include("apps.core.urls")),

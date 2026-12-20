@@ -64,6 +64,12 @@ class HomeEditorTests(TestCase):
             with self.subTest(name=name), self.assertRaises(ValidationError):
                 validate_video(SimpleUploadedFile(name, data))
 
+    @override_settings(
+        STORAGES={
+            "default": {"BACKEND": "django.core.files.storage.InMemoryStorage"},
+            "staticfiles": {"BACKEND": "django.contrib.staticfiles.storage.StaticFilesStorage"},
+        }
+    )
     def test_hero_slide_video_in_payload(self):
         hero = HomeSection.objects.get(key="hero")
         HomeSectionItem.objects.create(section=hero, video="home/videos/clip.mp4", order=1)
@@ -71,6 +77,12 @@ class HomeEditorTests(TestCase):
         self.assertTrue(row["items"][-1]["video"].endswith("home/videos/clip.mp4"))
         self.assertIsNone(row["items"][-1]["image"])
 
+    @override_settings(
+        STORAGES={
+            "default": {"BACKEND": "django.core.files.storage.InMemoryStorage"},
+            "staticfiles": {"BACKEND": "django.contrib.staticfiles.storage.StaticFilesStorage"},
+        }
+    )
     def test_hero_background_video_editor_and_payload(self):
         hero = HomeSection.objects.get(key="hero")
         hero.video = "home/videos/bg.mp4"

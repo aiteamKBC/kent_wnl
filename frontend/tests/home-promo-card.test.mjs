@@ -16,6 +16,9 @@ function render({
   hidden = false,
   corporate = { show: true },
   onReplay = () => {},
+  preferProductDetails = false,
+  section,
+  product,
 } = {}) {
   const jsx = (type, props) => ({ type, props })
   const mocks = {
@@ -27,7 +30,7 @@ function render({
     '@/lib/useLang': { useLang: () => lang, lp: (l, path) => `/${l}${path}` },
     '@/lib/homeContent': {
       useHomeContent: () => ({
-        block: () => undefined,
+        block: () => section,
         url: (value, fallback) => value || fallback,
       }),
     },
@@ -35,13 +38,13 @@ function render({
   }
   const context = { exports: {}, require: (name) => mocks[name] ?? {} }
   runInNewContext(source, context)
-  const lead = {
+  const lead = product ?? {
     slug: 'kardian-dimentio-set',
     name: 'Kardian Dimentio',
     subtitle: '11 pieces',
     image: { src: 'small.jpg', renditions: { large: 'large.jpg' } },
   }
-  const root = context.exports.HomePromoCard({ lead, corporate, hidden, onReplay })
+  const root = context.exports.HomePromoCard({ lead, corporate, hidden, onReplay, preferProductDetails })
   const nodes = []
   function walk(node) {
     if (Array.isArray(node)) return node.forEach(walk)
@@ -52,6 +55,25 @@ function render({
   walk(root)
   return { root, nodes }
 }
+
+test('selected replacement keeps photo, copy and destination consistent despite older promo content', () => {
+  const { nodes } = render({
+    preferProductDetails: true,
+    product: {
+      slug: 'brown-walnut-set', name: 'Brown walnut', subtitle: '11-piece office set',
+      image: { src: 'walnut.jpg', renditions: { large: 'walnut-large.jpg' } },
+    },
+    section: {
+      title: 'Previous set', subtitle: 'Previous description', image: 'previous.jpg',
+      button_url: '/ar/products/previous-set',
+      items: [{ visible: true, image: 'old-feature.jpg', title: 'Old title', body: 'Old copy', url: '/ar/old' }],
+    },
+  })
+  assert.equal(nodes.find((n) => n.type === 'img').props.src, 'walnut-large.jpg')
+  assert.equal(nodes.find((n) => n.type === 'h2').props.children, 'Brown walnut')
+  assert.ok(nodes.some((n) => n.type === 'p' && n.props.children === '11-piece office set'))
+  assert.equal(nodes.find((n) => n.props?.className === 'kh-promo-card-discover').props.to, '/ar/products/brown-walnut-set')
+})
 
 for (const lang of ['ar', 'en']) {
   test(`joined promo retains product, institutional and replay actions in ${lang}`, () => {

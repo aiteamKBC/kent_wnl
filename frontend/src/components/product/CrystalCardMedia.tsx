@@ -1,12 +1,17 @@
 import type { CSSProperties } from 'react'
 import { crystalCardAsset } from '@/lib/crystalCardAssets'
 
-/** Shared card-only presentation; originals and the detail gallery remain untouched. */
-export function CrystalCardMedia({ source, alt }: { source: string; alt: string }) {
+/** Shared crystal photography for storefront cards, details and thumbnails. */
+export function CrystalCardMedia({ source, alt, className = 'kc-card-media', loading = 'lazy' }: {
+  source: string
+  alt: string
+  className?: string
+  loading?: 'eager' | 'lazy'
+}) {
   const asset = crystalCardAsset(source)
   return (
     <div
-      className="kc-card-media"
+      className={className}
       data-product-stage="crystal"
       data-stage-ready={asset ? 'true' : undefined}
       data-stage-composite={asset?.composite ? 'true' : undefined}
@@ -16,7 +21,7 @@ export function CrystalCardMedia({ source, alt }: { source: string; alt: string 
           : undefined
       }
     >
-      <img src={asset?.src ?? source} alt={alt} loading="lazy" />
+      <img src={asset?.src ?? source} alt={alt} loading={loading} />
     </div>
   )
 }
