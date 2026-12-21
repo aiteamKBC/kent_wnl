@@ -2,7 +2,7 @@
 python manage.py seed_trust_brown [--force]
 
 Idempotent seed of the sixth real client set: "طقم مكتب تراست بني" (Trust Brown) —
-a mahogany-brown + black desk set of thirteen pieces, each with structured
+a mahogany-brown + black desk set of twelve pieces, each with structured
 centimetre measurements and a clean, arrow-free studio photo, plus the set
 components that link them.
 
@@ -244,26 +244,26 @@ PIECES = [
 SET = {
     "slug": "trust-brown-set",
     "name": ("طقم مكتب تراست بني", "Trust Brown Office Set"),
-    "subtitle": ("طقم مكتب ١٣ قطعة", "13-piece desk set"),
-    "piece_count": 13,
+    "subtitle": ("طقم مكتب ١٢ قطعة", "12-piece desk set"),
+    "piece_count": 12,
     "image": "Kent-TrustBrown-00-set-cover.png",
     "materials": MATERIALS_WOOD_LEATHER,
     "short": (
-        "طقم مكتب متكامل من ثلاث عشرة قطعة باللون البني اللامع مع قاعدة جلدية سوداء — "
+        "طقم مكتب متكامل من اثنتي عشرة قطعة باللون البني اللامع مع قاعدة جلدية سوداء — "
         "تفاصيل متناسقة تمنح مكتبك طابعًا رسميًا ومنظمًا.",
-        "A complete thirteen-piece desk set in glossy brown with a black leather base — "
+        "A complete twelve-piece desk set in glossy brown with a black leather base — "
         "coordinated details that give your desk a formal, orderly character.",
     ),
     "description": (
         "طقم مكتب تراست بني طقم متكامل يجمع أدوات المكتب الأساسية في تكوين واحد متناسق "
-        "باللون البني اللامع مع قاعدة جلدية سوداء وتفاصيل معدنية أنيقة. يضم ثلاث عشرة قطعة "
-        "لتنظيم المستندات وأدوات الكتابة والاحتياجات اليومية، إلى جانب ساعة كريستال وحامل "
+        "باللون البني اللامع مع قاعدة جلدية سوداء وتفاصيل معدنية أنيقة. يضم اثنتي عشرة قطعة "
+        "لتنظيم المستندات وأدوات الكتابة والاحتياجات اليومية، إلى جانب حامل "
         "لوحة اسم يمكن تخصيصه بالاسم أو المنصب أو الشعار، ليمنح مساحة عملك مظهرًا مرتبًا "
         "وحضورًا رسميًا.",
         "The Trust Brown office set is a complete composition that brings the essential desk "
         "pieces together in coordinated glossy brown with a black leather base and elegant "
-        "metal accents. Its thirteen pieces organize documents, writing instruments and daily "
-        "essentials — alongside a crystal clock and a nameplate holder that can be personalized "
+        "metal accents. Its twelve pieces organize documents, writing instruments and daily "
+        "essentials — alongside a nameplate holder that can be personalized "
         "with a name, title or emblem — giving your workspace a tidy look and a formal presence.",
     ),
 }
@@ -488,6 +488,8 @@ class Command(BaseCommand):
 
         # Link the pieces as the set's components (one of each), in the pieces' order.
         for order, spec in enumerate(PIECES, start=1):
+            if spec["slug"] == "trust-brown-desk-clock":
+                continue  # Kept as a standalone product, outside the brown set.
             piece = pieces[spec["slug"]]
             component = SetComponent.objects.filter(set=product, piece=piece).first()
             if component is None:

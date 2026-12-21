@@ -926,14 +926,19 @@
 }
 .set-detail-actions {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
   margin-top: 22px;
 }
 .set-detail-actions .k-btn {
+  min-width: 0;
   min-height: 48px;
   font-size: 1.0625rem;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
+.set-detail-actions .k-btn svg { flex-shrink: 0; }
+.set-detail-actions .k-btn:disabled { opacity: 0.55; cursor: not-allowed; }
 /* Personalize, try-on and 3D share one row; they wrap only when there is no room. */
 .set-detail-extras {
   grid-column: 1 / -1;
@@ -948,9 +953,8 @@
 .set-detail-buy {
   gap: 8px;
 }
-/* Until the set can be bought the button stays visible, full width, with a note under it. */
+/* Keep unavailable actions visible in the same layout as available products. */
 .set-detail-buy:disabled {
-  grid-column: 1 / -1;
   opacity: 0.55;
   cursor: not-allowed;
 }

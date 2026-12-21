@@ -1,11 +1,14 @@
 import { categoryImageUrl } from '@/lib/categoryImageUrl'
 import type { ReactNode } from 'react'
 import { Link } from 'react-router-dom'
-import { PenLine } from 'lucide-react'
+import { ArrowLeft, ArrowRight, PenLine } from 'lucide-react'
+import { useLang } from '@/lib/useLang'
 import { useHomeContent } from '@/lib/homeContent'
 
 export function HomeItems({ blockKey, children }: { blockKey: string; children: ReactNode }) {
   const { block, url } = useHomeContent()
+  const lang = useLang()
+  const Arrow = lang === 'ar' ? ArrowLeft : ArrowRight
   const items = block(blockKey)?.items
   if (!items?.length) return <>{children}</>
   return (
@@ -29,7 +32,7 @@ export function HomeItems({ blockKey, children }: { blockKey: string; children: 
               <li key={i.id}>
                 <Link to={link}>
                   {picture}
-                  <span>{i.title}</span>
+                  <span className="kh-category-caption"><strong>{i.title}</strong><Arrow size={20} aria-hidden="true" /></span>
                 </Link>
               </li>
             )

@@ -45,7 +45,7 @@ class CollectionRefSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = Collection
-        fields = ["slug", "name", "latin_name"]
+        fields = ["slug", "name", "latin_name", "color_family"]
 
 
 # --------------------------------------------------------------------------- images

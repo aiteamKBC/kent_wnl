@@ -1710,3 +1710,14 @@ html.kent-home-route:root .kh-hero {
 .kh-promo-fadein:nth-child(2) {
   animation-delay: 0.15s;
 }
+
+/* Keep the FAQ invitation beside its chat action. */
+html:root .kh-help-actions { display: flex; align-items: center; justify-content: flex-start; gap: 12px; min-width: 0; }
+html:root .kh-help-actions .kh-help-ask { flex: 0 1 auto; min-width: 0; margin: 0; }
+html:root .kh-help-actions .kh-help-button { flex: 0 0 auto; width: auto; min-width: 0; min-height: 48px; margin: 0; padding: 10px 16px; }
+html:root .kh-help-actions .kh-help-button svg { flex-shrink: 0; }
+@media (max-width: 459px) {
+  html:root .kh-help-actions { gap: 10px; }
+  html:root .kh-help-actions .kh-help-ask { font-size: 14px; }
+  html:root .kh-help-actions .kh-help-button { padding-inline: 12px; font-size: 14px; gap: 8px; }
+}

@@ -65,3 +65,35 @@ test('matching engraving merges quantities and persists its full details', () =>
   useCart.getState().remove(lines[0].key)
   assert.equal(useCart.getState().lines.length, 0)
 })
+
+test('buy now replaces an existing quantity and price with the current selection', () => {
+  const { useCart, saved } = store()
+  useCart.getState().add(piece, 1)
+  useCart.getState().openDrawer()
+  useCart.getState().buyNow({ ...piece, unitPrice: 1900 }, 3)
+  const state = useCart.getState()
+  assert.equal(state.lines.length, 1)
+  assert.equal(state.lines[0].qty, 3)
+  assert.equal(state.lines[0].unitPrice, 1900)
+  assert.equal(state.drawerOpen, false)
+  assert.equal(state.notice, null)
+  assert.equal(JSON.parse(saved.get('kent-cart')).state.lines[0].qty, 3)
+  state.buyNow(piece, 2)
+  assert.equal(useCart.getState().lines[0].qty, 2)
+})
+
+test('buy now preserves other finishes and engraved pieces and clamps quantity', () => {
+  const { useCart, MAX_QTY } = store()
+  const engraved = { ...piece, personalization: engraving }
+  const otherFinish = { ...piece, finish: { slug: 'black', name: 'Black', hex: '#000000' } }
+  useCart.getState().add(engraved, 2)
+  useCart.getState().add(otherFinish, 4)
+  useCart.getState().buyNow(piece, MAX_QTY + 1)
+  const lines = useCart.getState().lines
+  assert.equal(lines.length, 3)
+  assert.equal(lines[0].qty, 2)
+  assert.equal(lines[1].qty, 4)
+  assert.equal(lines[2].qty, MAX_QTY)
+  useCart.getState().buyNow(piece, 0)
+  assert.equal(useCart.getState().lines[2].qty, 1)
+})

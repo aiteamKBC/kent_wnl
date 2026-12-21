@@ -4,11 +4,11 @@ import type { Finish, ProductTile } from './types'
 
 /**
  * Sets that are one design made in several colours, by collection slug, in the order the
- * colours are shown. Source: the Kent desk-sets catalogue (PDF), where Trust comes in olive,
- * silver and black. A set not listed here offers its own finishes only.
+ * colours are shown. Compatibility fallback for responses cached before colour families
+ * were stored in the database. New responses use collection.color_family.
  */
 export const COLOR_FAMILIES: Record<string, string[]> = {
-  trust: ['trust', 'silver', 'trust-black'],
+  trust: ['trust', 'silver', 'trust-black', 'trust-brown'],
 }
 
 /** The family key of a collection: its group's key, or the collection itself. */
@@ -36,7 +36,12 @@ export function setColors(product: ProductTile, sets: ProductTile[]): SetColor[]
     finish,
     current: true,
   }))
-  const members = COLOR_FAMILIES[colorFamilyOf(product.collection.slug)]
+  const family = product.collection.color_family
+  const members = family
+    ? [...new Set([product.collection.slug, ...sets
+        .filter((s) => s.collection.color_family === family)
+        .map((s) => s.collection.slug)])]
+    : COLOR_FAMILIES[colorFamilyOf(product.collection.slug)]
   if (!members) return own
   const colors: SetColor[] = []
   for (const collection of members) {

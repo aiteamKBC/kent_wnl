@@ -66,6 +66,7 @@ class CurrentCatalogManager(models.Manager.from_queryset(ActiveQuerySet)):
 
 class Collection(TimeStampedModel):
     is_archived = models.BooleanField(default=False, editable=False, db_index=True)
+    color_family = models.SlugField(max_length=80, blank=True, default="", db_index=True)
     slug = models.SlugField(_("slug"), max_length=80, unique=True)
     name = models.CharField(_("name"), max_length=120)
     descriptor = models.CharField(_("descriptor"), max_length=200, blank=True)

@@ -34,6 +34,8 @@ type CartState = {
   notice: CartNotice | null
   /** Adds a line (or more of it) and shows a short note; `silent` skips the note. */
   add: (line: Omit<CartLine, 'key' | 'qty'>, qty?: number, options?: { silent?: boolean }) => void
+  /** Buy exactly the selected quantity, retaining other items and designs in the cart. */
+  buyNow: (line: Omit<CartLine, 'key' | 'qty'>, qty?: number) => void
   setQty: (key: string, qty: number) => void
   remove: (key: string) => void
   clearNotice: () => void
@@ -61,6 +63,18 @@ export const useCart = create<CartState>()(
             : [...s.lines, { ...line, key, qty: clamp(qty) }]
           const notice: CartNotice = { id: Date.now(), kind: 'added', name: line.name }
           return options?.silent ? { lines } : { lines, notice }
+        }),
+      buyNow: (line, qty = 1) =>
+        set((s) => {
+          const key = lineKey(line)
+          const next = { ...line, key, qty: clamp(qty) }
+          return {
+            lines: s.lines.some((item) => item.key === key)
+              ? s.lines.map((item) => (item.key === key ? next : item))
+              : [...s.lines, next],
+            drawerOpen: false,
+            notice: null,
+          }
         }),
       setQty: (key, qty) =>
         set((s) => ({

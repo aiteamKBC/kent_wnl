@@ -60,6 +60,12 @@
   background: #bf9e6a;
   transition: width 0.2s;
 }
+.v3d-progress .v3d-tool {
+  pointer-events: auto;
+  margin-top: 10px;
+  max-width: 100%;
+  white-space: normal;
+}
 .v3d-tools {
   position: absolute;
   top: 12px;
@@ -199,5 +205,17 @@
   .v3d-progress i,
   .v3d-hs {
     transition: none;
+  }
+}
+
+/* A compact piece selector keeps the showroom navigation within a phone/tablet. */
+.showroom-mobile-picker { display: none; }
+@media (max-width: 1023px) {
+  .showroom-pieces { display: none; }
+  .showroom-mobile-picker { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+  .showroom-mobile-picker select {
+    width: 100%; min-width: 0; max-width: 100%; min-height: 48px;
+    border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px;
+    color: var(--fg); background: var(--surface); font: inherit; font-size: 16px;
   }
 }

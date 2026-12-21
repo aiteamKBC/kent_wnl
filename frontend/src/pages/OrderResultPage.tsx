@@ -409,9 +409,9 @@ export default function OrderResultPage() {
                               </span>
                             </Link>
                           </th>
-                          <td className="num">{formatNumber(item.qty, lang)}</td>
-                          <td className="num">{money(item.unit_price)}</td>
-                          <td className="num">{money(item.line_total)}</td>
+                          <td className="num" data-label={tr('الكمية', 'Qty')}>{formatNumber(item.qty, lang)}</td>
+                          <td className="num" data-label={tr('السعر', 'Price')}>{money(item.unit_price)}</td>
+                          <td className="num" data-label={tr('الإجمالي', 'Total')}>{money(item.line_total)}</td>
                         </tr>
                       ))}
                     </tbody>

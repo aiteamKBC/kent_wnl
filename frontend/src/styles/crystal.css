@@ -203,8 +203,8 @@
 }
 @media (max-width: 600px) {
   .kc-grid {
-    grid-template-columns: 1fr;
-    gap: 18px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 10px;
   }
   .kh-crystal-grid {
     grid-template-columns: 1fr;

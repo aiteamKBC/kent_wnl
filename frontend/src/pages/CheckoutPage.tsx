@@ -18,7 +18,7 @@ import {
 } from 'lucide-react'
 import { useState, type FormEvent } from 'react'
 import { Link, Navigate, useNavigate } from 'react-router-dom'
-import { apiGet, apiPost, ApiError, errorDetail, fieldErrors } from '@/lib/api'
+import { apiGet, apiPost, ApiError, fieldErrors, formErrorMessage } from '@/lib/api'
 import { cx, formatPrice } from '@/lib/format'
 import { lp, useLang } from '@/lib/useLang'
 import { designSummary } from '@/lib/nameplate'
@@ -93,6 +93,13 @@ export default function CheckoutPage() {
       ? (mutation.error.body as Record<string, unknown> | null)
       : null
   const itemErrors = body?.items ? itemMessages(body.items) : []
+  const formError = mutation.isError
+    ? formErrorMessage(
+        mutation.error,
+        ['name', 'phone', 'email', 'governorate', 'city', 'address_line1', 'address_line2'],
+        tr('تعذّر إتمام الطلب. يرجى المحاولة مرة أخرى.', 'We could not place your order. Please try again.'),
+      )
+    : undefined
   const subtotal = cartSubtotal(lines)
   const zone = zones.data?.find((z) => String(z.id) === zoneId)
   const threshold = settings?.site.free_shipping_threshold ?? 0
@@ -377,7 +384,7 @@ export default function CheckoutPage() {
                   <span className="tile" {...backdropAttributes(l.image)}>
                     {l.image && <img className="tile-img" src={studioImageUrl(l.image)} alt="" />}
                   </span>
-                  <span>
+                  <span className="checkout-item-details">
                     <strong>{l.name}</strong>
                     <small>
                       {l.finish?.name}
@@ -388,7 +395,7 @@ export default function CheckoutPage() {
                       <small>{designSummary(l.personalization, lang)}</small>
                     )}
                   </span>
-                  {price(l.unitPrice * l.qty)}
+                  <span className="checkout-item-price">{price(l.unitPrice * l.qty)}</span>
                 </li>
               ))}
             </ul>
@@ -416,7 +423,7 @@ export default function CheckoutPage() {
                 <dd>{price(subtotal + (fee ?? 0))}</dd>
               </div>
             </dl>
-            {(itemErrors.length > 0 || (mutation.isError && !Object.keys(errors).length)) && (
+            {(itemErrors.length > 0 || formError) && (
               <div role="alert" className="text-sm text-danger">
                 {itemErrors.length > 0 ? (
                   <ul>
@@ -425,11 +432,7 @@ export default function CheckoutPage() {
                     ))}
                   </ul>
                 ) : (
-                  (errorDetail(mutation.error) ??
-                  tr(
-                    'تعذّر إتمام الطلب. يرجى المحاولة مرة أخرى.',
-                    'We could not place your order. Please try again.',
-                  ))
+                  formError
                 )}
               </div>
             )}

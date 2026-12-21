@@ -51,6 +51,29 @@ html:root:root .kent-foot::before {
 }
 
 /* Match the navbar's gold underline without moving or resizing footer links. */
+/* Navigation and its expanded menu follow the visitor's theme on every route. */
+html:root:root[data-theme='light'] header.site-header {
+  --bg: #f7f2ec;
+  --fg: #2b211b;
+  --fg-muted: #6e6258;
+  --gold: #917043;
+  --gold-text: #533827;
+  --line: rgb(43 33 27 / 16%);
+  color: var(--fg);
+  border-bottom-color: var(--line);
+}
+html:root:root[data-theme='light'] header.site-header::before {
+  background: rgb(247 242 236 / 94%);
+}
+html:root:root[data-theme='light'] header.site-header.is-menu-open::before,
+html:root:root[data-theme='light'] header.site-header .site-mobile-menu {
+  background: var(--bg);
+}
+html:root:root[data-theme='light'] header.site-header :is(.site-icon-button, .site-nav-link, .site-language-switch) {
+  color: var(--fg);
+}
+
+/* Match the navbar's gold underline without moving or resizing footer links. */
 html:root:root .kent-foot :is(.kent-foot-col, .kent-foot-bottom) :is(a, button) {
   position: relative;
   display: inline-block;

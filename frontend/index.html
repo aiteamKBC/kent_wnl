@@ -12,6 +12,15 @@
       // Match the dark references by default, preserving an explicitly saved theme.
       ;(function () {
         var d = document.documentElement
+        // A fresh visit to the homepage always starts at the hero, including reloads
+        // and shared URLs with an old section hash. In-site section links still work.
+        if (/^\/(ar\/?|en\/?)?$/.test(location.pathname)) {
+          history.scrollRestoration = 'manual'
+          if (location.hash) {
+            history.replaceState(history.state, '', location.pathname + location.search)
+          }
+          window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
+        }
         try {
           var t = localStorage.getItem('kent-theme')
           d.dataset.theme = t === 'light' ? 'light' : 'dark'

@@ -3,6 +3,7 @@ import { highPriority } from '@/lib/priority'
 import type { HomeItem } from '@/lib/types'
 import { useLang } from '@/lib/useLang'
 import { useLocation } from 'react-router-dom'
+import { finishHomeVideo, hasFinishedHomeVideo } from '@/lib/homeVideoPlayback'
 
 const IMAGE_SECONDS = 7
 
@@ -13,7 +14,7 @@ const reducedMotion = () =>
  * Background of the home hero. Each visible hero item with an image or a video (Admin → Home
  * sections → Hero → items) is one slide, in item order. Images stay IMAGE_SECONDS; a video plays
  * to its end (muted), then the next slide fades in. No slides → the section's own background:
- * its video (looping, `fallback` as poster) or the single fallback photo.
+ * its video (once per document visit, `fallback` as poster) or the single fallback photo.
  */
 export function HeroSlides({
   items,
@@ -29,7 +30,7 @@ export function HeroSlides({
   const lang = useLang()
   const { hash } = useLocation()
   const listed = items.filter((i) => i.visible && (i.image || i.video))
-  // The section's own video acts as one looping slide, so pause and reduced motion apply to it too.
+  // Completed videos become still slides for the rest of this document visit.
   const slides: HomeItem[] = listed.length
     ? listed
     : video
@@ -39,11 +40,18 @@ export function HeroSlides({
   const [remaining, setRemaining] = useState<number | null>(null)
   const [active, setActive] = useState(0)
   const [paused, setPaused] = useState(reducedMotion)
+  const [completionVersion, setCompletionVersion] = useState(0)
   const videos = useRef<(HTMLVideoElement | null)[]>([])
   const count = slides.length
   const current = slides[Math.min(active, count - 1)]
 
-  const introducing = intro && !!current?.video && !hash
+  const currentFinished = !!current?.video && hasFinishedHomeVideo(`hero:${current.video}`)
+  const introducing = intro && !!current?.video && !currentFinished && !hash
+  const finishVideo = (src: string) => {
+    finishHomeVideo(`hero:${src}`)
+    setCompletionVersion((version) => version + 1)
+    setIntro(false)
+  }
   if (hash && intro) setIntro(false)
   useEffect(() => {
     onIntroChange?.(introducing)
@@ -51,10 +59,10 @@ export function HeroSlides({
 
   // Images advance on a timer; videos advance on `ended` (see onEnded below).
   useEffect(() => {
-    if (count < 2 || paused || !current || current.video) return
+    if (count < 2 || paused || !current || (current.video && !currentFinished)) return
     const timer = window.setTimeout(() => setActive((i) => (i + 1) % count), IMAGE_SECONDS * 1000)
     return () => window.clearTimeout(timer)
-  }, [active, count, paused, current])
+  }, [active, count, paused, current, currentFinished])
 
   // Only the visible video plays.
   useEffect(() => {
@@ -67,7 +75,12 @@ export function HeroSlides({
         if (i !== active) video.currentTime = 0
       }
     })
-  }, [active, paused, count, introducing])
+  }, [active, paused, count, introducing, completionVersion, current?.video])
+
+  useEffect(() => {
+    const mountedVideos = [...videos.current]
+    return () => mountedVideos.forEach((media) => media?.pause())
+  }, [])
 
   if (!count) {
     return <img src={fallback} alt="" {...highPriority} width="1536" height="744" />
@@ -85,7 +98,7 @@ export function HeroSlides({
               className={`kh-hero-slide${shown ? ' is-active' : ''}`}
               aria-hidden={!shown}
             >
-              {slide.video ? (
+              {slide.video && !hasFinishedHomeVideo(`hero:${slide.video}`) ? (
                 <video
                   ref={(el) => {
                     videos.current[i] = el
@@ -94,7 +107,6 @@ export function HeroSlides({
                   poster={slide.image ?? undefined}
                   muted
                   playsInline
-                  loop={count === 1 && !introducing}
                   preload={i === 0 ? 'auto' : 'metadata'}
                   onLoadedMetadata={(event) => {
                     const media = event.currentTarget
@@ -107,15 +119,15 @@ export function HeroSlides({
                     const media = event.currentTarget
                     if (shown && Number.isFinite(media.duration)) setRemaining(Math.max(0, Math.ceil(media.duration - media.currentTime)))
                   }}
-                  onError={() => setIntro(false)}
+                  onError={() => finishVideo(slide.video!)}
                   onEnded={() => {
-                    setIntro(false)
+                    finishVideo(slide.video!)
                     setActive((n) => (n + 1) % count)
                   }}
                 />
               ) : (
                 <img
-                  src={slide.image!}
+                  src={slide.image || fallback}
                   alt={slide.title}
                   width="1536"
                   height="744"
@@ -127,7 +139,7 @@ export function HeroSlides({
         })}
       </div>
       {introducing && (
-        <button type="button" className="kh-hero-skip" onClick={() => setIntro(false)}>
+        <button type="button" className="kh-hero-skip" onClick={() => current?.video && finishVideo(current.video)}>
           <span>{tr('تخطّي', 'Skip')}</span>
           {remaining !== null && <span className="kh-hero-countdown">{tr(`متبقي ${remaining} ثانية`, `${remaining}s remaining`)}</span>}
         </button>

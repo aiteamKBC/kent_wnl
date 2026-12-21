@@ -31,11 +31,13 @@ export default function ProductDetailPage() {
   const { data: product, isError, error, refetch } = useProduct(slug)
   const [picked, setPicked] = useState<string | null>(null)
   const [qty, setQty] = useState(1)
-  const addToCart = useCart((s) => s.add)
+  const buyNow = useCart((s) => s.buyNow)
   // "View in 3D" in the side panel switches the media to the 3D viewer and brings it into view.
-  const [mediaView, setMediaView] = useState<MediaView>('3d')
+  const [mediaView, setMediaView] = useState<MediaView>('photos')
+  const [mediaAttempt, setMediaAttempt] = useState(0)
   const mediaRef = useRef<HTMLDivElement>(null)
   const show3d = () => {
+    setMediaAttempt((attempt) => attempt + 1)
     setMediaView('3d')
     const el = mediaRef.current
     if (!el) return
@@ -88,7 +90,7 @@ export default function ProductDetailPage() {
 
   const selectedFinish = product.finishes.find((f) => f.slug === finish)
   const tr = (ar: string, en: string) => (lang === 'ar' ? ar : en)
-  const line = cartLineFor(product, finish)
+  const line = product.in_stock !== false ? cartLineFor(product, finish) : null
 
   // Complete desk sets have their own layout (design 22): the set, then its pieces.
   if (product.is_full_set)
@@ -128,7 +130,7 @@ export default function ProductDetailPage() {
         <div className="mt-8 grid gap-12 pb-20 lg:grid-cols-12 lg:gap-16 lg:pb-28">
           <div className="lg:col-span-7" ref={mediaRef}>
             <ProductMedia
-              key={product.slug}
+              key={`${product.slug}-${mediaAttempt}`}
               product={product}
               finish={selectedFinish ?? null}
               images={images}
@@ -178,46 +180,49 @@ export default function ProductDetailPage() {
                   disabled={!line}
                   onClick={() => {
                     if (!line) return
-                    if (!cart.inCart)
-                      addToCart(line, Math.min(qty, product.stock_left ?? 20), { silent: true })
-                    useCart.getState().closeDrawer()
+                    buyNow(line, Math.min(qty, product.stock_left ?? 20))
                     navigate(lp(lang, '/checkout'))
                   }}
                 >
                   <CreditCard size={18} strokeWidth={1.5} aria-hidden="true" />
                   {tr('اشترِ الآن', 'Buy now')}
                 </button>
-                {line && (
-                  <button
-                    type="button"
-                    className="k-btn k-btn-outline"
-                    onClick={() => cart.toggle(Math.min(qty, product.stock_left ?? 20))}
-                  >
-                    {cart.inCart ? (
-                      <Trash2 size={18} strokeWidth={1.4} aria-hidden="true" />
-                    ) : (
-                      <ShoppingCart size={18} strokeWidth={1.4} aria-hidden="true" />
-                    )}
-                    {cart.inCart
-                      ? tr('إزالة من السلة', 'Remove from cart')
-                      : tr('أضف إلى السلة', 'Add to cart')}
-                  </button>
-                )}
+                <button
+                  type="button"
+                  className="k-btn k-btn-outline set-detail-cart"
+                  disabled={!line}
+                  title={!line ? tr('الشراء غير متاح لهذه القطعة حاليًا', 'Purchase is currently unavailable for this item') : undefined}
+                  onClick={() => cart.toggle(Math.min(qty, product.stock_left ?? 20))}
+                >
+                  {cart.inCart ? (
+                    <Trash2 size={18} strokeWidth={1.4} aria-hidden="true" />
+                  ) : (
+                    <ShoppingCart size={18} strokeWidth={1.4} aria-hidden="true" />
+                  )}
+                  {cart.inCart
+                    ? tr('إزالة من السلة', 'Remove from cart')
+                    : tr('أضف إلى السلة', 'Add to cart')}
+                </button>
                 <div className="set-detail-extras">
-                  {product.is_personalizable && product.product_type === 'nameplates' && (
-                  <Link
-                    className="k-btn k-btn-outline"
-                    to={lp(
-                      lang,
-                      `/personalization?${new URLSearchParams({
-                        product: product.slug,
-                        ...(finish ? { finish } : {}),
-                        qty: String(qty),
-                      })}`,
-                    )}
-                  >
-                    {tr('خصص قطعتك', 'Personalize')}
-                  </Link>
+                  {product.is_personalizable && product.product_type === 'nameplates' ? (
+                    <Link
+                      className="k-btn k-btn-outline set-detail-personalize"
+                      to={lp(
+                        lang,
+                        `/personalization?${new URLSearchParams({
+                          product: product.slug,
+                          ...(finish ? { finish } : {}),
+                          qty: String(qty),
+                        })}`,
+                      )}
+                    >
+                      {tr('خصص قطعتك', 'Personalize')}
+                    </Link>
+                  ) : (
+                    <button type="button" className="k-btn k-btn-outline set-detail-personalize" disabled
+                      title={tr('التخصيص غير متاح لهذه القطعة حاليًا', 'Personalization is currently unavailable for this item')}>
+                      {tr('خصص قطعتك', 'Personalize')}
+                    </button>
                   )}
                   <button
                     type="button"

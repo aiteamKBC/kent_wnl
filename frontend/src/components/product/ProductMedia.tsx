@@ -29,7 +29,7 @@ export function ProductMedia({
 }) {
   const lang = useLang()
   const tr = (ar: string, en: string) => (lang === 'ar' ? ar : en)
-  const [own, setOwn] = useState<MediaView>('3d')
+  const [own, setOwn] = useState<MediaView>('photos')
   const view = controlled ?? own
   const setView = (v: MediaView) => {
     setOwn(v)
@@ -42,13 +42,18 @@ export function ProductMedia({
     return (
       <div>
         {gallery}
-        {failed && (
+        {failed && failed === product.model_3d && (
+          <div>
           <p className="mt-3 text-sm text-fg-muted" role="status">
             {tr(
-              'تعذّر تشغيل العرض ثلاثي الأبعاد على هذا الجهاز، فنعرض الصور.',
-              'The 3D view could not run on this device, so the photos are shown.',
+              'نعرض الصور الآن. يمكنك إعادة محاولة تحميل العرض ثلاثي الأبعاد.',
+              'Photos are shown now. You can retry loading the 3D view.',
             )}
           </p>
+          <button type="button" className="btn btn-secondary mt-3" onClick={() => { setFailed(null); setView('3d') }}>
+            {tr('إعادة محاولة العرض ثلاثي الأبعاد', 'Retry 3D view')}
+          </button>
+          </div>
         )}
       </div>
     )

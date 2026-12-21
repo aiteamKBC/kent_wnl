@@ -135,8 +135,10 @@ test('selected set preserves its plate, finish, quantity, name, title and letter
     plate = product('set-plate', true)
   const app = page('product=set&name=Ahmed&finish=brown&qty=3', { set, 'set-plate': plate })
   assert.equal(app.preview().props.src, '/set-plate.webp')
-  const inputs = app.nodes().filter((node) => node.type === 'input')
-  inputs[1].props.onChange({ target: { value: 'Director' } })
+  app
+    .nodes()
+    .find((node) => node.props?.name === 'engravingTitle')
+    .props.onChange({ target: { value: 'Director' } })
   app.find('FontPicker').props.onChange('ruqaa')
   app.render()
   app.find('form').props.onSubmit({ preventDefault() {} })
@@ -153,6 +155,51 @@ test('selected set preserves its plate, finish, quantity, name, title and letter
 test('missing set photo never substitutes the home or another set photo', () => {
   const app = page('product=set', { set: product('set') }, [product('other', true)])
   assert.equal(app.preview(), undefined)
+})
+
+test('a new set nameplate is blank and clearing the name restores the blank preview', () => {
+  const app = page('product=set', { set: product('set'), 'set-plate': product('set-plate', true) })
+  assert.equal(app.preview().props.name, '')
+  assert.equal(app.preview().props.title, '')
+  app
+    .nodes()
+    .find((node) => node.props?.name === 'engravingName')
+    .props.onChange({ target: { value: 'Mona' } })
+  app.render()
+  assert.equal(app.preview().props.name, 'Mona')
+  app
+    .nodes()
+    .find((node) => node.props?.name === 'engravingName')
+    .props.onChange({ target: { value: '' } })
+  app.render()
+  assert.equal(app.preview().props.name, '')
+})
+
+test('virtual-keyboard input updates the preview and survives another field changing', () => {
+  const app = page('product=set', { set: product('set'), 'set-plate': product('set-plate', true) })
+  const field = (name) => app.nodes().find((node) => node.props?.name === name)
+  field('engravingName').props.onInput({ currentTarget: { value: 'حبيبة' } })
+  app.render()
+  assert.equal(app.preview().props.name, 'حبيبة')
+  field('engravingTitle').props.onInput({ currentTarget: { value: 'Director' } })
+  app.render()
+  assert.equal(field('engravingName').props.value, 'حبيبة')
+  assert.equal(app.preview().props.name, 'حبيبة')
+  assert.equal(app.preview().props.title, 'Director')
+  field('engravingName').props.onInput({ currentTarget: { value: '' } })
+  app.render()
+  assert.equal(app.preview().props.name, '')
+})
+
+test('logo and signature modes do not retain name lettering in their preview', () => {
+  const app = page('name=Mona')
+  app
+    .nodes()
+    .find((node) => node.type === 'button' && node.props.children === 'Signature')
+    .props.onClick()
+  app.render()
+  assert.equal(app.preview().props.name, '')
+  assert.equal(app.preview().props.title, '')
 })
 
 test('bespoke files without a name open a valid logo request; signature tab is preserved', async () => {

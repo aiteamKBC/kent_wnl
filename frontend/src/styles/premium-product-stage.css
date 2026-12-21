@@ -278,3 +278,28 @@ html:root:root .kent-home .kh-categories span {
   color: #fff4e6;
   text-shadow: 0 1px 3px rgb(0 0 0 / 75%);
 }
+
+/* The engraved photograph itself is the preview, with no separate sample strip. */
+html:root:root .signature-preview-stage .nameplate-photo.is-engraving-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  translate: none;
+}
+html:root:root .signature-preview-stage .nameplate-photo.is-engraving-preview > canvas {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  padding: 5%;
+  mix-blend-mode: normal;
+}
+
+/* Reviewed transparent set/piece assets only. No blend or tint on the product. */
+html:root:root :is([data-product-stage='set'], [data-product-stage='accessory'])[data-stage-ready='true'] > img,
+html:root:root :is([data-product-backdrop='set'], [data-product-backdrop='accessory']) :is(img, canvas) {
+  filter: url('#product-matte-edge');
+}

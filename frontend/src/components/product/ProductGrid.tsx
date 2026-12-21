@@ -29,7 +29,7 @@ export function ProductGrid({
   return (
     <ul
       id={id}
-      className="grid grid-cols-1 gap-x-4 gap-y-10 xs:grid-cols-2 md:gap-x-6 lg:grid-cols-3 lg:gap-y-14"
+      className="product-grid grid grid-cols-1 gap-x-4 gap-y-10 xs:grid-cols-2 md:gap-x-6 lg:grid-cols-3 lg:gap-y-14"
       aria-busy={loading || undefined}
     >
       {loading && !products ? (

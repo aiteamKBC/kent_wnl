@@ -27,7 +27,7 @@ export type ProductType = {
   /** A piece of this type to illustrate it; null until one has a photo. */
   image?: ProductImage | null
 }
-export type CollectionRef = { slug: string; name: string; latin_name: string }
+export type CollectionRef = { slug: string; name: string; latin_name: string; color_family?: string }
 
 export type ProductTile = {
   slug: string

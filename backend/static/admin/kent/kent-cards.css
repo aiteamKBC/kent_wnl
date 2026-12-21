@@ -182,3 +182,48 @@ body.model-crystalproduct #changelist.kent-cards-mode :is(.field-color, .field-p
 @media (max-width: 640px) {
   #changelist.kent-cards-mode #result_list tbody { grid-template-columns: 1fr; }
 }
+
+/* Mobile price/stock cards: keep editable values labelled and paired. */
+@media (max-width: 600px) {
+  html:root body.model-pricestock #main #changelist.kent-cards-mode #result_list tbody tr {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas: 'image name' 'kind collection' 'price original' 'show buy' 'track quantity' 'stock edit';
+    gap: 12px;
+    padding: 12px;
+    min-width: 0;
+  }
+  html:root body.model-pricestock #main #changelist.kent-cards-mode .field-primary_image { grid-area: image; }
+  html:root body.model-pricestock #main #changelist.kent-cards-mode .field-name_display { grid-area: name; }
+  html:root body.model-pricestock #main #changelist.kent-cards-mode .field-kind_display { grid-area: kind; }
+  html:root body.model-pricestock #main #changelist.kent-cards-mode .field-collection_display { grid-area: collection; }
+  html:root body.model-pricestock #main #changelist.kent-cards-mode .field-price_egp { grid-area: price; }
+  html:root body.model-pricestock #main #changelist.kent-cards-mode .field-compare_at_price { grid-area: original; }
+  html:root body.model-pricestock #main #changelist.kent-cards-mode .field-show_price { grid-area: show; }
+  html:root body.model-pricestock #main #changelist.kent-cards-mode .field-is_purchasable { grid-area: buy; }
+  html:root body.model-pricestock #main #changelist.kent-cards-mode .field-track_stock { grid-area: track; }
+  html:root body.model-pricestock #main #changelist.kent-cards-mode .field-stock_quantity { grid-area: quantity; }
+  html:root body.model-pricestock #main #changelist.kent-cards-mode .field-stock_badge { grid-area: stock; }
+  html:root body.model-pricestock #main #changelist.kent-cards-mode .field-edit_button { grid-area: edit; }
+  html:root body.model-pricestock #main #changelist.kent-cards-mode #result_list :is(td, th) {
+    min-width: 0; height: auto; padding: 0; font-size: 14px; overflow-wrap: anywhere;
+  }
+  html:root body.model-pricestock #main #changelist.kent-cards-mode #result_list td[data-label]:not(.field-name_display):not(.field-edit_button) {
+    display: grid; grid-template-rows: minmax(36px, auto) minmax(44px, auto); gap: 6px; align-self: stretch; align-items: center;
+  }
+  html:root body.model-pricestock #main #changelist.kent-cards-mode #result_list td[data-label]:not(.field-name_display):not(.field-edit_button)::before {
+    content: attr(data-label); font-size: 12px; line-height: 1.5; color: var(--kent-muted); white-space: normal;
+  }
+  html:root body.model-pricestock #main #changelist.kent-cards-mode #result_list input[type=number] {
+    width: 100%; min-width: 0; max-width: 100%; height: 44px; box-sizing: border-box; font-size: 16px; padding: 8px;
+  }
+  html:root body.model-pricestock #main #changelist.kent-cards-mode #result_list .field-edit_button { align-self: end; }
+  html:root body.model-pricestock #main #changelist.kent-cards-mode #result_list .field-edit_button a { min-height: 44px; display: flex; align-items: center; justify-content: center; width: 100%; }
+}
+
+@media (max-width: 600px) {
+  html:root body #main #changelist.kent-cards-mode #result_list { grid-template-columns: minmax(0, 1fr); }
+  html:root body #main #changelist.kent-cards-mode #result_list tbody tr { min-width: 0; }
+  html:root body #main #changelist.kent-cards-mode #result_list :is(td, th) { min-width: 0; overflow-wrap: anywhere; }
+  html:root body #main .kent-view-toggle { display: flex; flex-wrap: wrap; max-width: 100%; }
+  html:root body #main .kent-view-toggle button { min-width: 0; min-height: 44px; padding-inline: 10px; }
+}

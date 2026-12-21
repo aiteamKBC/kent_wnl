@@ -16,8 +16,7 @@ const GIVE_UP_MS = 6 * 60 * 1000
 /**
  * "Try it on your desk": the customer uploads a desk photo, taps the four corners of the desk
  * top and gives its width; the server renders the set onto the photo with Blender (apps/tryon).
- * Shown for products with a 3D model when the server has it set up (always in development, so it
- * can be tried before Blender is installed: the request then reports "not set up").
+ * Shown only for products with a 3D model when the server has the renderer set up.
  */
 export function TryOnDeskButton({
   product,
@@ -32,7 +31,7 @@ export function TryOnDeskButton({
   const tr = (ar: string, en: string) => (lang === 'ar' ? ar : en)
   const { data: settings } = useSettings()
   const [open, setOpen] = useState(false)
-  const enabled = settings?.site.features?.try_on || import.meta.env.DEV
+  const enabled = settings?.site.features?.try_on && !!product.model_3d
   if (!enabled) return null
   return (
     <>

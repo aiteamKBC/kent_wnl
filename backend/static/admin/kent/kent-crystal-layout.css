@@ -55,6 +55,33 @@ html:root body.model-crystalproduct #main #changelist.kent-cards-mode .kent-labe
 }
 @media (max-width: 600px) {
  html:root body.model-crystalproduct #main #changelist.kent-cards-mode #result_list { grid-template-columns: 1fr; }
+ html:root body.model-crystalproduct #main #changelist.kent-cards-mode #result_list tbody tr { gap: 14px 10px; padding: 12px; min-width: 0; }
+ html:root body.model-crystalproduct #main #changelist.kent-cards-mode #result_list :is(td, th) { min-width: 0; overflow-wrap: anywhere; }
+ html:root body.model-crystalproduct #main #changelist.kent-cards-mode #result_list .field-name_ar { font-size: 15px; line-height: 1.6; padding-inline-end: 22px; padding-inline-start: 0; }
+ html:root body.model-crystalproduct #main #changelist.kent-cards-mode #result_list :is(.field-color, .field-stock_display, .field-photo_count, .field-price) { flex-direction: column; align-items: stretch; gap: 6px; font-size: 13px; line-height: 1.5; }
+ html:root body.model-crystalproduct #main #changelist.kent-cards-mode #result_list :is(.kent-labelled, .field-show_price, .field-is_active, .field-is_featured, .field-order)::before { font-size: 12px; line-height: 1.5; white-space: normal; }
+ html:root body.model-crystalproduct #main #changelist.kent-cards-mode #result_list input:not([type=checkbox]):not([type=hidden]) { box-sizing: border-box; width: 100%; max-width: 100%; min-width: 0; min-height: 44px; padding: 8px 10px; font-size: 16px; }
+ html:root body.model-crystalproduct #main #changelist.kent-cards-mode #result_list .field-price { padding-bottom: 14px; }
+ html:root body.model-crystalproduct #main #changelist.kent-cards-mode #result_list .field-edit_images { align-self: end; }
+ html:root body.model-crystalproduct #main #changelist.kent-cards-mode #result_list :is(.field-show_price, .field-is_active, .field-is_featured) { align-self: stretch; }
+ html:root body.model-crystalproduct #main #changelist.kent-cards-mode #result_list :is(.field-show_price, .field-is_active, .field-is_featured)::before { min-height: 36px; }
+ html:root body.model-crystalproduct #main #changelist.kent-cards-mode #result_list .field-edit_images a { display: flex; align-items: center; justify-content: center; width: 100%; box-sizing: border-box; height: auto; min-height: 44px; padding: 8px; font-size: 13px; line-height: 1.5; white-space: normal; text-align: center; }
  html:root body.model-crystalproduct #main #crystalproduct_form .form-row { flex-direction: column; }
  html:root body.model-crystalproduct #main #crystalproduct_form .form-row > div { flex: 0 0 auto; }
+}
+
+/* Keep the original inline form and its upload/delete controls on narrow screens. */
+@media (max-width: 1023px) {
+  html:root body.model-crystalproduct #main #crystalproduct_form .kent-crystal-gallery table { display: block; min-width: 0; width: 100%; }
+  html:root body.model-crystalproduct #main #crystalproduct_form .kent-crystal-gallery thead { display: none; }
+  html:root body.model-crystalproduct #main #crystalproduct_form .kent-crystal-gallery tbody { display: block; min-width: 0; border-bottom: 1px solid #dfd2c1; }
+  html:root body.model-crystalproduct #main #crystalproduct_form .kent-crystal-gallery tbody.empty-form { display: none; }
+  html:root body.model-crystalproduct #main #crystalproduct_form .kent-crystal-gallery tr:not(.form-row):not(.form-delete) { display: block; }
+  html:root body.model-crystalproduct #main #crystalproduct_form .kent-crystal-gallery tr.form-row { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; padding: 10px; }
+  html:root body.model-crystalproduct #main #crystalproduct_form .kent-crystal-gallery td { display: block; width: auto; min-width: 0; padding: 0; border: 0; overflow-wrap: anywhere; }
+  html:root body.model-crystalproduct #main #crystalproduct_form .kent-crystal-gallery :is(.field-preview,.field-image,.field-caption) { grid-column: 1 / -1; }
+  html:root body.model-crystalproduct #main #crystalproduct_form .kent-crystal-gallery td[data-mobile-label]:not(.field-preview)::before { content: attr(data-mobile-label); display: block; font-weight: 600; margin-bottom: 6px; }
+  html:root body.model-crystalproduct #main #crystalproduct_form .kent-crystal-gallery :is(div,label) { min-width: 0; }
+  html:root body.model-crystalproduct #main #crystalproduct_form .kent-crystal-gallery td input:not([type=checkbox]):not([type=hidden]) { min-width: 0; font-size: 16px; min-height: 44px; }
+  html:root body.model-crystalproduct #main #crystalproduct_form .kent-crystal-gallery td.delete label { width: 44px; height: 44px; }
 }

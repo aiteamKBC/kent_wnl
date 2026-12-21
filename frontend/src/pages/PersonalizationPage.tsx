@@ -61,6 +61,8 @@ export default function PersonalizationPage() {
   const [notes, setNotes] = useState('')
   const [busy, setBusy] = useState(false)
   const fontLabel = useId()
+  const formId = useId()
+  const nameId = useId()
   const finishes = product?.finishes ?? []
   const finish =
     finishes.find((f) => f.slug === pickedFinish) ??
@@ -193,6 +195,7 @@ export default function PersonalizationPage() {
       </header>
       <div className="signature-workspace">
         <form
+          id={formId}
           className="signature-controls"
           onSubmit={(event) => {
             event.preventDefault()
@@ -223,25 +226,46 @@ export default function PersonalizationPage() {
           {product && <small className="signature-product">{product.name}</small>}
           {mode === 'name' ? (
             <>
-              <label className="signature-row">
+              <label className="signature-row signature-name-entry" htmlFor={nameId}>
                 <span>{tr('الاسم', 'Name')}</span>
                 <input
+                  id={nameId}
+                  name="engravingName"
+                  style={{ textAlign: lang === 'ar' ? 'right' : 'left' }}
+                  type="text"
+                  inputMode="text"
+                  autoComplete="name"
+                  enterKeyHint="done"
+                  dir="auto"
                   className="field"
                   required
                   pattern=".*\S.*"
                   maxLength={60}
-                  placeholder={tr('الاسم الكريم', 'Your name')}
+                  placeholder={tr('اكتب اسمك هنا', 'Type your name here')}
                   value={name}
+                  // Virtual keyboards can set .value before dispatching input;
+                  // onInput also catches these edits when React skips onChange.
+                  onInput={(e) => setName(e.currentTarget.value)}
                   onChange={(e) => setName(e.target.value)}
+                  onKeyDown={(event) => {
+                    if (event.key === 'Enter' && !event.nativeEvent.isComposing) {
+                      event.preventDefault()
+                      event.currentTarget.blur()
+                    }
+                  }}
                 />
               </label>
               <label className="signature-row">
                 <span>{tr('المسمى الوظيفي', 'Job title')}</span>
                 <input
+                  name="engravingTitle"
+                  dir="auto"
+                  style={{ textAlign: lang === 'ar' ? 'right' : 'left' }}
                   className="field"
                   maxLength={80}
                   placeholder={tr('المدير التنفيذي', 'Executive director')}
                   value={title}
+                  onInput={(e) => setTitle(e.currentTarget.value)}
                   onChange={(e) => setTitle(e.target.value)}
                 />
               </label>
@@ -355,8 +379,8 @@ export default function PersonalizationPage() {
                 src={hasProductContext ? plateSource : homePlateSource}
                 productPhoto={Boolean(plateSource)}
                 alt={plate?.name ?? componentPlate?.name ?? ''}
-                name={name.trim() || tr('اسمكم الكريم', 'Your name')}
-                title={title.trim()}
+                name={mode === 'name' ? name.trim() : ''}
+                title={mode === 'name' ? title.trim() : ''}
                 style={style}
               />
             ) : (

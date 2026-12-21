@@ -66,7 +66,7 @@
 .kset-filters {
   display: grid;
   grid-template-columns: minmax(0, 1.7fr) repeat(3, minmax(0, 1fr));
-  align-items: center;
+  align-items: stretch;
   gap: clamp(14px, 2vw, 24px);
   margin-bottom: clamp(28px, 3vw, 40px);
 }
@@ -342,13 +342,26 @@ a.kset-color:focus-visible {
     flex-basis: 20px;
   }
   .kset-grid {
-    grid-template-columns: minmax(0, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
-@media (max-width: 459px) {
+@media (max-width: 1023px) {
   .kset-filters {
-    grid-template-columns: minmax(0, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 10px;
   }
+  .kset-search { min-width: 0; min-height: 56px; padding-inline: 8px; gap: 4px; }
+  .kset-search button { width: 32px; flex: 0 0 32px; }
+  .kset-search input::placeholder { font-size: 13px; }
+  .kset-select .kent-select { height: 100%; }
+  html:root:root .kset-select button.kent-select-trigger {
+    height: 100%; min-height: 56px; padding: 8px; gap: 4px; font-size: 14px;
+  }
+  .kset-select .kent-select-trigger > span {
+    white-space: normal; overflow: visible; text-overflow: clip;
+  }
+  .kset-select .kent-select-trigger > svg { width: 18px; flex-shrink: 0; }
 }
 
 /* Six equal slots keep the surrounding page stationary when turning pages. */

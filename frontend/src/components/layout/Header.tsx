@@ -59,6 +59,11 @@ export function Header({ home = false }: { home?: boolean }) {
   const { pathname, search, hash } = useLocation()
   const [menu, setMenu] = useState(false)
   const menuButton = useRef<HTMLButtonElement>(null)
+  const menuDialog = useRef<HTMLDialogElement>(null)
+  function closeMenu() {
+    setMenu(false)
+    menuButton.current?.focus({ preventScroll: true })
+  }
   // Once the page moves, the bar (which follows the visitor on every page) gets a solid
   // background so it stays readable over the content beneath it.
   const [scrolled, setScrolled] = useState(() => typeof window !== 'undefined' && window.scrollY > 8)
@@ -76,7 +81,11 @@ export function Header({ home = false }: { home?: boolean }) {
   useEffect(() => {
     if (!menu) return
     const previous = document.body.style.overflow
+    const previousRoot = document.documentElement.style.overflow
     document.body.style.overflow = 'hidden'
+    document.documentElement.style.overflow = 'hidden'
+    menuDialog.current?.showModal()
+    menuDialog.current?.querySelector<HTMLButtonElement>('.site-menu-close')?.focus({ preventScroll: true })
     const desktop = window.matchMedia('(min-width: 1280px)')
     const closeOnDesktop = () => {
       if (desktop.matches) setMenu(false)
@@ -84,18 +93,9 @@ export function Header({ home = false }: { home?: boolean }) {
     desktop.addEventListener('change', closeOnDesktop)
     return () => {
       document.body.style.overflow = previous
+      document.documentElement.style.overflow = previousRoot
       desktop.removeEventListener('change', closeOnDesktop)
     }
-  }, [menu])
-  useEffect(() => {
-    if (!menu) return
-    const onKey = (event: KeyboardEvent) => {
-      if (event.key !== 'Escape') return
-      setMenu(false)
-      menuButton.current?.focus()
-    }
-    document.addEventListener('keydown', onKey)
-    return () => document.removeEventListener('keydown', onKey)
   }, [menu])
   // Path without the language prefix, e.g. "/collections/filora".
   const homeSectionLink = (to: string) => {
@@ -173,7 +173,7 @@ export function Header({ home = false }: { home?: boolean }) {
             <img src={customNav.image} alt={tr('كنت فاين تاتش', 'Kent Fine Touch')} />
           </Link>
         ) : (
-          <Wordmark variant="dark" className="site-header-logo" />
+          <Wordmark className="site-header-logo" />
         )}
         <span className="site-header-rule site-brand-rule" aria-hidden="true" />
         <nav aria-label={t('nav.main')} className="site-desktop-nav">
@@ -225,15 +225,44 @@ export function Header({ home = false }: { home?: boolean }) {
             className="site-icon-button site-menu-toggle"
             aria-expanded={menu}
             aria-controls="mobile-menu"
-            aria-label={menu ? t('nav.close') : t('nav.menu')}
+            aria-label={t('nav.menu')}
             onClick={() => setMenu(!menu)}
           >
-            {menu ? <X size={22} strokeWidth={1.4} /> : <Menu size={22} strokeWidth={1.4} />}
+            <Menu size={22} strokeWidth={1.4} />
           </button>
         </div>
       </div>
       {menu && (
-        <div id="mobile-menu" className="site-mobile-menu">
+        <dialog
+          ref={menuDialog}
+          id="mobile-menu"
+          className="site-menu-dialog"
+          aria-label={t('nav.main')}
+          onCancel={(event) => { event.preventDefault(); closeMenu() }}
+          onClick={(event) => { if (event.target === event.currentTarget) closeMenu() }}
+          onKeyDown={(event) => {
+            if (event.key !== 'Tab') return
+            const controls = Array.from(event.currentTarget.querySelectorAll<HTMLElement>(
+              'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), [tabindex="0"]',
+            )).filter((element) => element.getClientRects().length > 0)
+            const first = controls[0]
+            const last = controls[controls.length - 1]
+            if (event.shiftKey && document.activeElement === first) {
+              event.preventDefault()
+              last?.focus()
+            } else if (!event.shiftKey && document.activeElement === last) {
+              event.preventDefault()
+              first?.focus()
+            }
+          }}
+        >
+        <div className="site-mobile-menu">
+          <div className="site-mobile-menu-heading">
+            <strong>{t('nav.menu')}</strong>
+            <button type="button" className="site-icon-button site-menu-close" aria-label={t('nav.close')} onClick={closeMenu} autoFocus>
+              <X size={22} strokeWidth={1.4} />
+            </button>
+          </div>
           <nav aria-label={t('nav.main')}>
             <ul>
               {navigation()}
@@ -257,6 +286,7 @@ export function Header({ home = false }: { home?: boolean }) {
             </button>
           </nav>
         </div>
+        </dialog>
       )}
     </header>
   )
