@@ -10,6 +10,7 @@ import { KentAssistant } from '@/components/layout/KentAssistant'
 import { AnnouncementBar } from '@/components/layout/AnnouncementBar'
 import { WhatsAppFab } from '@/components/layout/WhatsAppFab'
 import { QuoteModalHost } from '@/components/product/QuoteModalHost'
+import { ProductImageFilters } from '@/components/product/ProductImageFilters'
 import { dirFor, isLang } from '@/lib/i18n-config'
 import { useHashScroll } from '@/lib/useHashScroll'
 import { useNavTrail } from '@/lib/navTrail'
@@ -51,6 +52,7 @@ export function LangLayout() {
   // A full-height column: on short pages <main> grows, so the footer always sits at the bottom.
   return (
     <div className="flex min-h-dvh flex-col">
+      <ProductImageFilters />
       <SeoHead />
       <a href="#main" className="sr-only-focusable fixed start-4 top-4 z-[60] bg-surface px-4 py-2">
         {t('nav.skip')}

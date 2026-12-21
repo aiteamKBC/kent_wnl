@@ -1,1 +1,21 @@
 [1219/170510.484:ERROR:gpu\command_buffer\service\shared_image\shared_image_manager.cc:401] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1221/114046.918:ERROR:gpu\command_buffer\service\shared_image\shared_image_manager.cc:401] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1221/114046.919:ERROR:gpu\command_buffer\service\shared_image\shared_image_manager.cc:401] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1221/122420.816:ERROR:gpu\command_buffer\service\shared_image\shared_image_manager.cc:401] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1221/122459.007:ERROR:gpu\command_buffer\service\shared_image\shared_image_manager.cc:401] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1221/140952.055:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0x721c03773000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1221/140952.829:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0x721c03773000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1221/140952.904:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0x721c03773000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1221/140952.965:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0x721c03773000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[1221/141223.754:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0x651c003c9a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1221/141224.556:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0x651c003c9a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1221/141224.629:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0x651c003c9a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1221/141224.687:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0x651c003c9a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[1221/141801.463:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0x34e4010f0800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1221/141804.845:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0x34e4010f0800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1221/141805.188:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0x34e4010f0800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1221/141809.134:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0x5bfc03d61000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[1221/141915.610:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0x684400cade00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1221/141916.524:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0x684400cade00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1221/141916.596:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0x684400cade00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1221/141916.655:ERROR:gpu\command_buffer\service\gl_utils.cc:431] [.WebGL-0x684400cade00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)

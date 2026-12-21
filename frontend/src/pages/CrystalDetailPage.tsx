@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
-import { ChevronLeft, ChevronRight } from 'lucide-react'
+import { Box, ChevronLeft, ChevronRight, CreditCard, ShoppingCart } from 'lucide-react'
 import { Helmet } from 'react-helmet-async'
 import { useCrystalProducts, type CrystalProduct } from '@/lib/crystal'
 import { CrystalCardMedia } from '@/components/product/CrystalCardMedia'
@@ -44,6 +44,25 @@ function CrystalDetail({ product }: { product: CrystalProduct }) {
                 : tr('متاح حسب الطلب', 'Available on request')}
           </p>
           <div className="kc-price"><span>{tr('السعر', 'Price')}</span><strong>{product.price === null ? tr('السعر عند الطلب', 'Price on request') : `${product.price.toLocaleString(lang)} ${tr('ج.م.', 'EGP')}`}</strong></div>
+          <div className="set-detail-actions" aria-describedby="crystal-actions-note">
+            <button type="button" className="k-btn k-btn-primary set-detail-buy" disabled>
+              <CreditCard size={18} aria-hidden="true" />{tr('اشترِ الآن', 'Buy now')}
+            </button>
+            <button type="button" className="k-btn k-btn-outline set-detail-cart" disabled>
+              <ShoppingCart size={18} aria-hidden="true" />{tr('أضف إلى السلة', 'Add to cart')}
+            </button>
+            <div className="set-detail-extras">
+              <button type="button" className="k-btn k-btn-outline set-detail-personalize" disabled>
+                {tr('خصص قطعتك', 'Personalize')}
+              </button>
+              <button type="button" className="k-btn k-btn-outline set-detail-3d" disabled>
+                <Box size={18} aria-hidden="true" />{tr('شاهد القطعة ثلاثية الأبعاد', 'View in 3D')}
+              </button>
+            </div>
+            <p id="crystal-actions-note" className="set-detail-buy-note">
+              {tr('الشراء والتخصيص والعرض ثلاثي الأبعاد غير متاحة لهذه القطعة حاليًا. يمكنكم الاستفسار عنها أدناه.', 'Purchase, personalization and 3D are currently unavailable for this piece. You can enquire below.')}
+            </p>
+          </div>
           <Link className="kc-inquiry" to={lp(lang, '/contact')}>{tr('استفسر عن القطعة', 'Enquire about this piece')}</Link>
         </section>
         <section className="kc-gallery" aria-label={tr('صور القطعة', 'Product photos')}>

@@ -1,4 +1,6 @@
 import { assetUrl } from '@/lib/assets'
+import { studioImageUrl } from '@/lib/studioImages'
+import { nameplateFace } from '@/lib/nameplateFaces'
 /**
  * Nameplate preview geometry and the PNG snapshot (spec §9.5). The photo
  * (brand/reference-mockups/9.png, engraving painted out by scripts/crop_reference_images.py)
@@ -351,6 +353,154 @@ export function fitSize(text: string, base: number, maxChars: number) {
  * The preview as a PNG file, attached to the personalization request (spec §9.5).
  * Drawn on a canvas from the same photo and text, so it matches what the visitor saw.
  */
+export async function renderNameplate(
+  name: string,
+  title: string,
+  style: EngravingStyle,
+  productPhoto?: string,
+  samplePhoto = NAMEPLATE_PHOTO.src,
+): Promise<HTMLCanvasElement | null> {
+  try {
+    const img = new Image()
+    img.crossOrigin = 'anonymous'
+    const face = productPhoto ? nameplateFace(productPhoto) : undefined
+    const source = studioImageUrl(productPhoto ?? samplePhoto)!
+    // Unknown uploads need their own reviewed engraving geometry.
+    if (productPhoto && (!face || source === productPhoto)) return null
+    img.src = source
+    await img.decode()
+    const scale = productPhoto ? Math.min(2, 1600 / img.naturalWidth) : 2
+    const w = (productPhoto ? img.naturalWidth : NAMEPLATE_PHOTO.width) * scale
+    const h = (productPhoto ? img.naturalHeight : NAMEPLATE_PHOTO.height) * scale
+    const canvas = document.createElement('canvas')
+    canvas.width = w
+    canvas.height = h
+    const ctx = canvas.getContext('2d')
+    if (!ctx) return null
+    ctx.drawImage(img, 0, 0, w, h)
+    if (face && !face.blank) {
+      ctx.save()
+      ctx.scale(w / 100, h / 100)
+      const metal = ctx.createLinearGradient(0, 20, 100, 80)
+      const colors = {
+        silver: ['#e8e6df', '#bab8af', '#e5e3dc'],
+        gold: ['#ebd47e', '#c6a340', '#e4c873'],
+        black: ['#171c20', '#090d10', '#20262a'],
+        wood: ['#b38b5e', '#94704c', '#b38b5e'],
+      }[face.tone]
+      colors.forEach((color, i) => metal.addColorStop(i / 2, color))
+      ctx.fillStyle = metal
+      ctx.fill(new Path2D(face.path))
+      ctx.restore()
+    }
+    await loadEngravingFonts(name, title, style)
+    paintNameplateText(ctx, name, title, style, productPhoto)
+    return canvas
+  } catch {
+    return null
+  }
+}
+
+/** Only the selected engraving fonts are needed, never unrelated page fonts. */
+export async function loadEngravingFonts(name: string, title: string, style: EngravingStyle) {
+  const nameFont = fontFor(style, name)
+  const titleFont = fontFor(style, title, 500)
+  const pending = [
+    { text: name, font: `${nameFont.weight} 40px ${nameFont.family}` },
+    { text: title, font: `${titleFont.weight} 40px ${titleFont.family}` },
+  ].filter(({ text, font }) => text && !document.fonts.check(font, text))
+  if (!pending.length) return false
+  try {
+    await Promise.all(pending.map(({ font, text }) => document.fonts.load(font, text)))
+    return true
+  } catch {
+    return false
+  }
+}
+
+/** Synchronous lettering keeps typing responsive while fonts finish loading. */
+export function paintNameplateText(
+  ctx: CanvasRenderingContext2D,
+  name: string,
+  title: string,
+  style: EngravingStyle,
+  productPhoto?: string,
+) {
+  const { width: w, height: h } = ctx.canvas
+  const face = productPhoto ? nameplateFace(productPhoto) : undefined
+  const panel = face
+    ? {
+        x: (face.panel[0] / 100) * w,
+        y: (face.panel[1] / 100) * h,
+        w: ((face.panel[2] - face.panel[0]) / 100) * w,
+        h: ((face.panel[3] - face.panel[1]) / 100) * h,
+      }
+    : {
+        x: PANEL.left * w,
+        y: PANEL.top * h,
+        w: (PANEL.right - PANEL.left) * w,
+        h: (PANEL.bottom - PANEL.top) * h,
+      }
+  ctx.save()
+  ctx.translate(panel.x + panel.w / 2, panel.y + panel.h / 2)
+  ctx.rotate(((face?.tilt ?? (productPhoto ? 0 : TILT_DEG)) * Math.PI) / 180)
+  const gold = ctx.createLinearGradient(0, -panel.h / 2, 0, panel.h / 2)
+  gold.addColorStop(0, '#f0d9a6')
+  gold.addColorStop(0.5, '#d2ad6a')
+  gold.addColorStop(1, '#a67f3e')
+  const draw = (text: string, sizeCqw: number, y: number, weight: number, family: string, heightLimit?: number) => {
+    const maxSize = heightLimit ?? (face ? panel.h * (title ? 0.48 : 0.85) : panel.h * (title ? 0.42 : 0.65))
+    const size = Math.min((sizeCqw / 100) * w, maxSize)
+    ctx.font = `${weight} ${size}px ${family}`
+    const fitted = Math.min(
+      size,
+      (size * panel.w * 0.94) / Math.max(1, ctx.measureText(text).width),
+    )
+    ctx.font = `${weight} ${fitted}px ${family}`
+    ctx.direction = isArabic(text) ? 'rtl' : 'ltr'
+    ctx.textAlign = 'center'
+    ctx.textBaseline = 'middle'
+    ctx.fillStyle = face && face.tone !== 'black' ? '#30271b' : gold
+    ctx.fillText(text, 0, y)
+  }
+  const nameFont = fontFor(style, name)
+  const titleFont = fontFor(style, title, 500)
+  const titleSize = Math.min(w * 0.042 * titleFont.scale, panel.h * 0.30)
+  ctx.font = `${titleFont.weight} ${titleSize}px ${titleFont.family}`
+  let titleLines = [title]
+  const words = title.trim().split(/\s+/)
+  // Split long job titles at a word boundary instead of shrinking them to tiny lettering.
+  const singleLineSize = titleSize * Math.min(1, panel.w * 0.94 / Math.max(1, ctx.measureText(title).width))
+  if (words.length > 1 && singleLineSize < Math.min(titleSize, panel.h * 0.20)) {
+    let bestWidth = Infinity
+    for (let i = 1; i < words.length; i++) {
+      const lines = [words.slice(0, i).join(' '), words.slice(i).join(' ')]
+      const width = Math.max(...lines.map((line) => ctx.measureText(line).width))
+      if (width < bestWidth) { bestWidth = width; titleLines = lines }
+    }
+  }
+  const offset = title ? panel.h * (titleLines.length > 1 ? 0.22 : 0.16) : 0
+  draw(
+    name,
+    fitSize(name, face ? 7 : 5.4, 14) * nameFont.scale,
+    -offset,
+    nameFont.weight,
+    nameFont.family,
+  )
+  if (title) titleLines.forEach((line, i) =>
+    draw(
+      line,
+      4.2 * titleFont.scale,
+      panel.h * (titleLines.length > 1 ? 0.13 + i * 0.23 : 0.27),
+      titleFont.weight,
+      titleFont.family,
+      panel.h * (titleLines.length > 1 ? 0.20 : 0.30),
+    ),
+  )
+  ctx.restore()
+}
+
+/** Export precisely the same blank surface, lettering and placement as the live preview. */
 export async function nameplateSnapshot(
   name: string,
   title: string,
@@ -358,80 +508,10 @@ export async function nameplateSnapshot(
   productPhoto?: string,
   samplePhoto = NAMEPLATE_PHOTO.src,
 ): Promise<File | null> {
-  try {
-    await document.fonts.ready
-    const img = new Image()
-    img.crossOrigin = 'anonymous'
-    img.src = productPhoto ?? samplePhoto
-    await img.decode()
-    const scale = 2
-    const w = NAMEPLATE_PHOTO.width * scale
-    const h = NAMEPLATE_PHOTO.height * scale
-    const canvas = document.createElement('canvas')
-    canvas.width = w
-    canvas.height = h
-    const ctx = canvas.getContext('2d')
-    if (!ctx) return null
-    if (productPhoto) {
-      ctx.fillStyle = '#E5D6C8'
-      ctx.fillRect(0, 0, w, h * 0.78)
-      const fit = Math.min(w / img.naturalWidth, (h * 0.78) / img.naturalHeight)
-      const iw = img.naturalWidth * fit,
-        ih = img.naturalHeight * fit
-      ctx.globalCompositeOperation = 'multiply'
-      ctx.drawImage(img, (w - iw) / 2, (h * 0.78 - ih) / 2, iw, ih)
-      ctx.globalCompositeOperation = 'source-over'
-      ctx.fillStyle = '#291e16'
-      ctx.fillRect(0, h * 0.78, w, h * 0.22)
-    } else ctx.drawImage(img, 0, 0, w, h)
-    const panel = productPhoto
-      ? { x: 0, y: h * 0.78, w, h: h * 0.22 }
-      : {
-          x: PANEL.left * w,
-          y: PANEL.top * h,
-          w: (PANEL.right - PANEL.left) * w,
-          h: (PANEL.bottom - PANEL.top) * h,
-        }
-    ctx.save()
-    ctx.translate(panel.x + panel.w / 2, panel.y + panel.h / 2)
-    ctx.rotate(productPhoto ? 0 : (TILT_DEG * Math.PI) / 180)
-    const gold = ctx.createLinearGradient(0, -panel.h / 2, 0, panel.h / 2)
-    gold.addColorStop(0, '#f0d9a6')
-    gold.addColorStop(0.5, '#d2ad6a')
-    gold.addColorStop(1, '#a67f3e')
-    const draw = (text: string, sizeCqw: number, y: number, weight: number, family: string) => {
-      ctx.font = `${weight} ${(sizeCqw / 100) * w}px ${family}`
-      ctx.direction = isArabic(text) ? 'rtl' : 'ltr'
-      ctx.textAlign = 'center'
-      ctx.textBaseline = 'middle'
-      ctx.fillStyle = 'rgba(0,0,0,.55)'
-      ctx.fillText(text, 0, y + scale)
-      ctx.fillStyle = gold
-      ctx.fillText(text, 0, y)
-    }
-    const nameFont = fontFor(style, name)
-    const titleFont = fontFor(style, title, 400)
-    // Make sure the chosen script is downloaded before drawing with it.
-    await Promise.all([
-      document.fonts.load(`${nameFont.weight} 40px ${nameFont.family}`, name),
-      title ? document.fonts.load(`${titleFont.weight} 40px ${titleFont.family}`, title) : null,
-    ])
-    const offset = title ? panel.h * 0.16 : 0
-    draw(name, fitSize(name, 5.4, 14) * nameFont.scale, -offset, nameFont.weight, nameFont.family)
-    if (title)
-      draw(
-        title,
-        fitSize(title, 2.9, 24) * titleFont.scale,
-        panel.h * 0.27,
-        titleFont.weight,
-        titleFont.family,
-      )
-    ctx.restore()
-    const blob = await new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, 'image/png'))
-    return blob ? new File([blob], 'nameplate-preview.png', { type: 'image/png' }) : null
-  } catch {
-    return null
-  }
+  const canvas = await renderNameplate(name, title, style, productPhoto, samplePhoto)
+  if (!canvas) return null
+  const blob = await new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, 'image/png'))
+  return blob ? new File([blob], 'nameplate-preview.png', { type: 'image/png' }) : null
 }
 
 /** A cart line's design in one short line: name · title · lettering (page language). */

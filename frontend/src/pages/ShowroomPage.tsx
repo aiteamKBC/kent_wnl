@@ -78,8 +78,22 @@ export default function ShowroomPage() {
 
       {items.length > 0 && (
         <>
+          <label className="showroom-mobile-picker mt-10" htmlFor="showroom-piece">
+            <span>{tr('اختر قطعة', 'Choose a piece')}</span>
+            <select
+              id="showroom-piece"
+              value={slug ?? ''}
+              onChange={(event) => setParams({ piece: event.target.value }, { replace: true })}
+            >
+              {items.map((piece) => (
+                <option key={piece.slug} value={piece.slug}>
+                  {piece.name} — {piece.collection.name}
+                </option>
+              ))}
+            </select>
+          </label>
           <div
-            className="mt-10 flex gap-3 overflow-x-auto pb-2"
+            className="showroom-pieces mt-10 flex gap-3 overflow-x-auto pb-2"
             role="group"
             aria-label={tr('اختر قطعة', 'Choose a piece')}
           >

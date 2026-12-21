@@ -19,7 +19,7 @@ import {
   VolumeX,
   SkipForward,
 } from 'lucide-react'
-import { useCallback, useEffect, useId, useLayoutEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useId, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { Availability } from '@/components/home/ShopBits'
 import { HomeSetCard } from '@/components/home/HomeSetCard'
@@ -32,11 +32,13 @@ import { useCrystalProducts } from '@/lib/crystal'
 import { SETS_TYPE } from '@/lib/sets'
 import { setImage } from '@/lib/shop'
 import { useAssistant } from '@/stores/assistant'
+import { finishHomeVideo, hasFinishedHomeVideo } from '@/lib/homeVideoPlayback'
 import { lp, useLang } from '@/lib/useLang'
 import '@/styles/home-final.css'
 import '@/styles/crystal.css'
 import '@/styles/catalogue.css'
 import '@/styles/hero-reference.css'
+import '@/styles/home-categories.css'
 
 export default function KentHomePage() {
   const { block, text: copy } = useHomeContent()
@@ -93,32 +95,43 @@ export default function KentHomePage() {
   const catalogueHighlights = catalogue?.highlights.length
     ? catalogue.highlights
     : [tr('الأطقم', 'Sets'), tr('التشطيبات', 'Finishes'), tr('تفاصيل القطع', 'Piece details')]
-  const [promoVideo, setPromoVideo] = useState(true)
+  const [promoVideo, setPromoVideo] = useState(() => !hasFinishedHomeVideo('promo'))
+  const finishPromoVideo = useCallback(() => {
+    finishHomeVideo('promo')
+    setPromoVideo(false)
+  }, [])
   const [videoMuted, setVideoMuted] = useState(true)
   const [videoRemaining, setVideoRemaining] = useState(0)
   const videoRef = useRef<HTMLVideoElement | null>(null)
+  const videoObserverRef = useRef<IntersectionObserver | null>(null)
   const videoContainerRef = useCallback(
     (node: HTMLVideoElement | null) => {
+      videoObserverRef.current?.disconnect()
+      videoRef.current?.pause()
       videoRef.current = node
       if (!node) return
       const obs = new IntersectionObserver(
         ([entry]) => {
-          if (entry.isIntersecting) {
+          if (entry.isIntersecting && videoRef.current === node) {
+            obs.disconnect()
             node.muted = false
             node.play().catch(() => {
+              if (videoRef.current !== node) return
               node.muted = true
               setVideoMuted(true)
-              node.play().catch(() => setPromoVideo(false))
+              node.play().catch(() => {
+                if (videoRef.current === node) finishPromoVideo()
+              })
             })
             setVideoMuted(false)
-            obs.disconnect()
           }
         },
         { threshold: 0.3 },
       )
+      videoObserverRef.current = obs
       obs.observe(node)
     },
-    [],
+    [finishPromoVideo],
   )
   useEffect(() => {
     if (!promoVideo) return
@@ -127,12 +140,6 @@ export default function KentHomePage() {
       if (v && v.duration) setVideoRemaining(Math.ceil(v.duration - v.currentTime))
     }, 500)
     return () => clearInterval(iv)
-  }, [promoVideo])
-  useLayoutEffect(() => {
-    if (!promoVideo) {
-      const card = document.querySelector<HTMLElement>('.kh-promo-card')
-      if (card) card.scrollIntoView({ block: 'start', behavior: 'instant' })
-    }
   }, [promoVideo])
   const toggleMute = () => {
     if (!videoRef.current) return
@@ -189,7 +196,7 @@ export default function KentHomePage() {
         <div className="kh-wrap kh-hero-inner">
           <div className="kh-hero-copy">
             <h1 id="kh-title">
-              {heroTitle.endsWith('بمقامكم') ? <>{heroTitle.slice(0, -7).trim()}<br /><span className="kh-hero-title-accent">بمقامكم</span></> : heroTitle}
+              {heroTitle.endsWith('بمقامكم') ? <>{heroTitle.slice(0, -7).trim()}{' '}<span className="kh-hero-title-accent">بمقامكم</span></> : heroTitle}
             </h1>
             <p>
               {tr(
@@ -279,8 +286,8 @@ export default function KentHomePage() {
               muted
               playsInline
               preload="auto"
-              onEnded={() => setPromoVideo(false)}
-              onError={() => setPromoVideo(false)}
+              onEnded={finishPromoVideo}
+              onError={finishPromoVideo}
             />
             <div className="kh-promo-video-controls">
               <button
@@ -294,7 +301,7 @@ export default function KentHomePage() {
               <button
                 type="button"
                 className="kh-promo-vbtn kh-promo-skip"
-                onClick={() => setPromoVideo(false)}
+                onClick={finishPromoVideo}
               >
                 <SkipForward size={14} />
                 {videoRemaining > 0 && <span>{videoRemaining}</span>}
@@ -331,6 +338,7 @@ export default function KentHomePage() {
             <input
               id={inputId}
               value={name}
+              onInput={(e) => setName(e.currentTarget.value)}
               onChange={(e) => setName(e.target.value)}
               maxLength={60}
               placeholder={tr('اكتب الاسم هنا', 'Enter your name')}
@@ -368,7 +376,7 @@ export default function KentHomePage() {
                   {t.image && (
                     <img src={categoryImageUrl(t.image.renditions.card ?? t.image.src)} alt="" loading="lazy" />
                   )}
-                  <span>{t.name}</span>
+                  <span className="kh-category-caption"><strong>{t.name}</strong><Arrow size={20} aria-hidden="true" /></span>
                 </Link>
               </li>
             ))}
@@ -579,15 +587,17 @@ export default function KentHomePage() {
                 ),
               )}
             </p>
-            <p className="kh-help-ask">{tr('لديكم سؤال آخر؟', 'Have another question?')}</p>
-            <button
-              type="button"
-              className="kh-help-button"
-              onClick={() => useAssistant.getState().setOpen(true)}
-            >
-              {copy('contact', 'button_text', tr('اسأل كنت', 'Ask Kent'))}
-              <MessageCircle size={24} strokeWidth={1.4} aria-hidden="true" />
-            </button>
+            <div className="kh-help-actions">
+              <p className="kh-help-ask">{tr('لديكم سؤال آخر؟', 'Have another question?')}</p>
+              <button
+                type="button"
+                className="kh-help-button"
+                onClick={() => useAssistant.getState().setOpen(true)}
+              >
+                {copy('contact', 'button_text', tr('اسأل كنت', 'Ask Kent'))}
+                <MessageCircle size={24} strokeWidth={1.4} aria-hidden="true" />
+              </button>
+            </div>
           </div>
           <HomeFaq tr={tr} items={block('contact')?.items} />
         </div>

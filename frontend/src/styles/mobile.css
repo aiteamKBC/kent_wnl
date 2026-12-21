@@ -35,6 +35,15 @@
 
   html:root .signature-preview {
     grid-row: 1;
+    scroll-margin-top: 0;
+  }
+
+  html:root:has(.signature-page) {
+    scroll-padding-top: calc(var(--site-header-height) + 8px);
+  }
+  /* Fixed notices return on blur; they must not cover the nameplate while typing. */
+  html:root:has(.signature-name-entry input:focus) :is(.cookie-notice, .floating-contact-actions) {
+    visibility: hidden;
   }
 
   html:root .signature-preview-stage {
@@ -44,11 +53,192 @@
 }
 
 @media (max-width: 767px) {
-  /* Listing pages: two readable cards per row, including the narrowest phones. */
-  html:root .kset-page .kset-grid,
-  html:root .catalog-page .catalog-results > div > ul.grid {
+  /* Featured sets use the same horizontal photo-and-details layout as home pieces. */
+  html:root #home-sets .kh-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  html:root #home-sets .kh-set {
+    display: grid;
+    grid-template-columns: 110px minmax(0, 1fr);
+    align-items: center;
+    gap: 12px;
+    padding: 8px;
+    border: 1px solid var(--line);
+  }
+  html:root #home-sets .kh-set-media {
+    width: 110px;
+    height: 148px;
+    min-height: 0;
+    aspect-ratio: auto;
+    border-radius: 8px;
+  }
+  html:root #home-sets .kh-set-media img { width: 100%; height: 100%; object-fit: contain; }
+  html:root #home-sets .kh-set-body { min-width: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+  html:root #home-sets .kh-set-row { flex-wrap: wrap; align-items: center; gap: 6px; margin: 0; }
+  html:root:root #home-sets .kh-set-title { width: 100%; min-width: 0; margin: 0; font-size: 1rem; line-height: 1.5; }
+  html:root:root #home-sets .kh-set-title a { font-size: inherit; }
+  html:root:root #home-sets .k-price { font-size: 0.875rem; }
+  html:root:root #home-sets .k-price strong { font-size: 0.9375rem; }
+  html:root:root #home-sets .k-avail { font-size: 0.75rem; }
+  html:root #home-sets .kh-swatches { flex-wrap: wrap; gap: 6px; }
+  html:root #home-sets .kh-set-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; margin: 0; }
+  html:root:root #home-sets .kh-set-actions .kh-button { min-width: 0; min-height: 44px; padding: 5px; gap: 4px; font-size: 0.75rem; white-space: normal; line-height: 1.5; text-align: center; }
+  html:root #home-sets .kh-set-actions svg { display: none; }
+  /* Compact chat with a scrolling conversation, leaving the underlying page visible. */
+  html:root .ka-panel {
+    inset-inline: auto;
+    inset-inline-end: 12px;
+    bottom: calc(76px + env(safe-area-inset-bottom));
+    width: min(340px, calc(100vw - 24px));
+    max-height: min(390px, 65dvh, calc(100dvh - 88px));
+    overflow-y: auto;
+    border-radius: 14px;
+  }
+  html:root .ka-head { padding: 8px 12px; gap: 8px; flex-shrink: 0; }
+  html:root:root .ka-head h2 { font-size: 1.125rem; line-height: 1.4; }
+  html:root:root .ka-head p { font-size: 0.75rem; }
+  html:root .ka-head-icon { width: 24px; height: 24px; }
+  html:root .ka-close { width: 44px; height: 44px; }
+  html:root .ka-log { min-height: 0; max-height: 150px; padding: 10px; gap: 8px; flex: 1 1 auto; }
+  html:root:root .ka-msg { font-size: 0.875rem; padding: 8px 10px; }
+  html:root .ka-compose { padding: 8px 10px; gap: 8px; flex-shrink: 0; }
+  html:root .ka-input { height: 48px; min-height: 48px; max-height: 80px; padding: 8px 10px; font-size: 1rem; }
+  html:root .ka-actions { gap: 6px; }
+  html:root:root .ka-btn { font-size: 0.8125rem; min-width: 0; min-height: 44px; padding-inline: 6px; gap: 4px; }
+  html:root .ka-foot { flex-shrink: 0; }
+  html:root:root .ka-foot a { min-height: 44px; font-size: 0.875rem; }
+
+  /* Order items: full-width product name, followed by three labelled values. */
+  html:root .order-v2-card:has(.order-v2-table) { padding: 14px; }
+  html:root:root #order-items-title { font-size: 1.125rem; margin-bottom: 12px; }
+  html:root .order-v2-table-wrap { overflow: visible; }
+  html:root .order-v2-table,
+  html:root .order-v2-table tbody { display: block; width: 100%; min-width: 0; }
+  html:root .order-v2-table thead { display: none; }
+  html:root .order-v2-table tbody tr { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px 8px; padding: 12px; }
+  html:root .order-v2-table tbody th { grid-column: 1 / -1; min-width: 0; padding: 0; border: 0; }
+  html:root .order-v2-table tbody th a { display: flex; align-items: center; gap: 10px; min-width: 0; }
+  html:root .order-v2-table .order-v2-thumb { width: 64px; height: 48px; flex: 0 0 64px; }
+  html:root:root .order-v2-table tbody th a > span:last-child { min-width: 0; font-size: 1rem; line-height: 1.6; overflow-wrap: anywhere; }
+  html:root:root .order-v2-table small { font-size: 0.8125rem; line-height: 1.5; }
+  html:root:root .order-v2-table tbody td { display: flex; flex-direction: column; gap: 4px; padding: 0; border: 0; min-width: 0; font-size: 0.875rem; white-space: normal; overflow-wrap: anywhere; }
+  html:root .order-v2-table tbody td::before { content: attr(data-label); font-size: 0.75rem; color: var(--fg-muted); }
+  html:root:root .order-v2-table:lang(ar) tbody td { text-align: right; }
+
+  /* Set details: paired pieces with photos above compact, readable specifications. */
+  html:root .set-detail .piece-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px 10px;
+  }
+  html:root .set-detail .piece-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 8px;
+    gap: 10px;
+  }
+  html:root .set-detail .piece-card-media {
+    order: -1;
+    min-height: 0;
+    aspect-ratio: 4 / 3;
+  }
+  html:root .set-detail .piece-card-body {
+    flex: 1;
+    overflow-wrap: anywhere;
+  }
+  html:root:root .set-detail .piece-card-body h3 {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  html:root:root .set-detail .piece-card-body :is(dt, dd, .k-avail) {
+    font-size: 0.875rem;
+    line-height: 1.6;
+  }
+  html:root .set-detail .piece-card-actions {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+  }
+  html:root:root .set-detail .piece-card-actions .k-btn {
+    min-height: 44px;
+    padding: 6px 4px;
+    font-size: 0.875rem;
+    white-space: normal;
+  }
+  html:root .set-detail-info {
+    padding: 16px;
+  }
+  html:root:root .set-detail-info h1 {
+    font-size: 1.5rem;
+    line-height: 1.5;
+  }
+  html:root:root .set-detail :is(.set-detail-lead, .set-contents p, .k-rule-title p) {
+    font-size: 1rem;
+  }
+  html:root:root .set-detail :is(.set-contents h2, .k-rule-title h2) {
+    font-size: 1.25rem;
+  }
+  html:root:root .set-detail-price .k-price strong {
+    font-size: 1.375rem;
+  }
+  html:root .set-detail-price {
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+    padding-block: 10px;
+  }
+  html:root .set-detail-gallery .tile.aspect-square {
+    aspect-ratio: 16 / 10;
+    min-height: 0;
+  }
+  html:root .set-detail .set-contents {
+    padding: 14px 16px;
+    margin-top: 24px;
+  }
+  html:root .set-detail-section {
+    margin-top: 28px;
+  }
+
+  /* Listing pages: two readable cards per row, including the narrowest phones. */
+  html:root .kset-page .kset-grid,
+  html:root .catalog-page .product-grid,
+  html:root .kc-page .kc-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 10px;
+  }
+
+  html:root .kc-page .kc-card {
+    min-width: 0;
+  }
+  html:root .kc-page .kc-card-media {
+    margin: 6px 6px 0;
+  }
+  html:root .kc-page .kc-card-body {
+    padding: 10px 8px 12px;
+    min-width: 0;
+  }
+  html:root:root .kc-page .kc-card-body h3 {
+    height: auto;
+    font-size: 1rem;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+  html:root:root .kc-page .kc-card-body p {
+    height: auto;
+    overflow: visible;
+    font-size: 0.875rem;
+    overflow-wrap: anywhere;
+  }
+  html:root .kc-page .kc-card-meta {
+    flex-wrap: wrap;
+    gap: 6px;
+    overflow-wrap: anywhere;
+  }
+  html:root .kc-page .kc-details-link {
+    min-height: 44px;
+    padding: 6px 4px;
+    gap: 4px;
+    font-size: 0.875rem;
+  }
+  html:root .kc-page .kc-details-link svg {
+    flex-shrink: 0;
   }
 
   html:root .kset-page .kset-card {
@@ -371,70 +561,6 @@
     overflow-wrap: anywhere;
   }
 
-  /* The intro and the 58vw video area are unchanged; only the copy below is tighter. */
-  html.kent-home-route:root:root .kh-hero:not(.is-introducing) .kh-hero-inner {
-    min-height: 0;
-    padding-block: calc(58vw + 12px) 0;
-    padding-inline: 16px;
-  }
-
-  html.kent-home-route:root:root .kh-hero:not(.is-introducing) h1 {
-    margin-block: 0 16px;
-  }
-
-  html.kent-home-route:root:root .kh-hero:not(.is-introducing) p {
-    margin-bottom: 16px;
-  }
-
-  html.kent-home-route:root:root .kh-hero:not(.is-introducing) .kh-hero-actions {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    align-items: stretch;
-    gap: 8px;
-  }
-
-  html.kent-home-route:root:root
-    .kh-hero:not(.is-introducing)
-    :is(.kh-hero-browse, .kh-hero-personalize) {
-    justify-content: center;
-    width: 100%;
-    min-width: 0;
-    min-height: 44px;
-    padding: 6px;
-    gap: 4px;
-    font-size: clamp(0.6875rem, 3.2vw, 0.875rem);
-    line-height: 1.5;
-    text-align: center;
-    overflow-wrap: anywhere;
-  }
-
-  html.kent-home-route:root:root .kh-hero:not(.is-introducing) .kh-hero-actions svg {
-    width: 16px;
-    height: 16px;
-    flex-shrink: 0;
-  }
-
-  html.kent-home-route:root:root .kh-hero:not(.is-introducing) .kh-hero-personalize span {
-    padding-bottom: 2px;
-  }
-
-  html.kent-home-route:root:root .kh-hero:not(.is-introducing) .kh-hero-hint {
-    position: relative;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    align-self: center;
-    left: auto;
-    bottom: auto;
-    transform: none;
-    margin: 12px auto 16px;
-    max-width: calc(100% - 32px);
-    min-height: 44px;
-    padding: 6px 16px;
-    text-align: center;
-    white-space: normal;
-  }
-
   html:root .kent-home .kh-promo-card {
     background-size: auto 190px;
   }
@@ -533,22 +659,32 @@
 
   html:root .kh-services {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    padding-block: 10px;
+    padding-block: 6px;
     gap: 4px;
   }
 
   html:root:root .kh-services a {
     min-width: 0;
+    min-height: 44px;
     padding-inline: 4px;
-    gap: 4px;
+    gap: 3px;
     font-size: clamp(0.6875rem, 3.1vw, 0.8125rem);
     line-height: 1.5;
     overflow-wrap: anywhere;
   }
 
   html:root .kh-services svg {
-    width: 20px;
-    height: 20px;
+    width: 18px;
+    height: 18px;
+  }
+
+  html:root:lang(ar) .kh-services {
+    grid-template-columns: minmax(0, 1.4fr) repeat(2, minmax(0, 1fr));
+  }
+
+  html:root:root:lang(ar) .kh-services li:first-child a {
+    white-space: nowrap;
+    overflow-wrap: normal;
   }
 
   html:root .kh-set-actions {
@@ -623,8 +759,8 @@
 
   html:root .kent-foot-main {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
-    padding-block: 16px 12px;
+    gap: 8px 12px;
+    padding-block: 12px 8px;
   }
 
   html:root .kent-foot-main > .kent-foot-col {
@@ -633,7 +769,7 @@
   }
 
   html:root .kent-foot-logo img {
-    height: 44px;
+    height: 38px;
   }
 
   html:root .kent-foot-brand p {
@@ -652,7 +788,7 @@
   }
 
   html:root .kent-foot-bottom {
-    padding-block: 8px;
+    padding-block: 6px;
     font-size: 0.75rem;
   }
 
@@ -692,7 +828,8 @@
   }
 
   html:root .checkout-items li {
-    grid-template-columns: 56px minmax(0, 1fr);
+    --checkout-thumb-size: 56px;
+    grid-template-columns: var(--checkout-thumb-size) minmax(0, 1fr);
     align-items: start;
   }
 

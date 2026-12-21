@@ -1,0 +1,1432 @@
+{
+  "date": "2026-12-21",
+  "environment": "Local project; Chromium with viewport and touch emulation",
+  "client": {
+    "page_language_cases": 329,
+    "layout_checks": 2632,
+    "widths": [
+      320,
+      360,
+      390,
+      430,
+      640,
+      768,
+      844,
+      1440
+    ],
+    "routes": [
+      {
+        "language": "ar",
+        "path": ""
+      },
+      {
+        "language": "ar",
+        "path": "products"
+      },
+      {
+        "language": "ar",
+        "path": "sets"
+      },
+      {
+        "language": "ar",
+        "path": "collections"
+      },
+      {
+        "language": "ar",
+        "path": "personalization"
+      },
+      {
+        "language": "ar",
+        "path": "corporate"
+      },
+      {
+        "language": "ar",
+        "path": "about"
+      },
+      {
+        "language": "ar",
+        "path": "contact"
+      },
+      {
+        "language": "ar",
+        "path": "catalogue"
+      },
+      {
+        "language": "ar",
+        "path": "showroom"
+      },
+      {
+        "language": "ar",
+        "path": "crystal"
+      },
+      {
+        "language": "ar",
+        "path": "cart"
+      },
+      {
+        "language": "ar",
+        "path": "checkout"
+      },
+      {
+        "language": "ar",
+        "path": "checkout/result"
+      },
+      {
+        "language": "ar",
+        "path": "orders"
+      },
+      {
+        "language": "ar",
+        "path": "legal/privacy"
+      },
+      {
+        "language": "ar",
+        "path": "legal/shipping-returns"
+      },
+      {
+        "language": "ar",
+        "path": "legal/terms"
+      },
+      {
+        "language": "ar",
+        "path": "not-a-page"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-desk-pad"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-tissue-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-document-tray"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-pen-stand"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-pen-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-phone-stand"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-memo-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-note-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-letter-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-stamp-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-black-desk-pad"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-black-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-black-nameplate"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-black-document-tray"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-black-tissue-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-black-pen-stand"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-black-pen-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-black-phone-stand"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-black-memo-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-black-stamp-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-black-note-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-black-letter-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-black-crystal-stand"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-brown-desk-pad"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-brown-tissue-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-brown-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-brown-document-tray"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-brown-pen-stand"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-brown-pen-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-brown-phone-stand"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-brown-memo-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-brown-note-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-brown-stamp-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-brown-letter-opener"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-brown-nameplate"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-desk-pad"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-nameplate"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-document-tray"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-pen-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-tissue-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-phone-stand"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-letter-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-memo-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-note-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-coaster-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-stamp-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-black-desk-pad"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-black-nameplate"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-black-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-black-document-tray"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-black-tissue-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-black-pen-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-black-phone-stand"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-black-letter-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-black-memo-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-black-note-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-black-coaster-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-black-stamp-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-brown-desk-pad"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-brown-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-brown-nameplate"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-brown-document-tray"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-brown-tissue-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-brown-card-tray"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-brown-pen-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-brown-letter-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-brown-memo-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-brown-stamp-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-brown-coaster-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-brown-phone-stand"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-brown-desk-clock"
+      },
+      {
+        "language": "ar",
+        "path": "products/trust-brown-letter-opener"
+      },
+      {
+        "language": "ar",
+        "path": "products/lilac-desk-pad"
+      },
+      {
+        "language": "ar",
+        "path": "products/lilac-nameplate"
+      },
+      {
+        "language": "ar",
+        "path": "products/lilac-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/lilac-document-tray"
+      },
+      {
+        "language": "ar",
+        "path": "products/lilac-note-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/lilac-tissue-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/lilac-pen-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/lilac-pen-stand"
+      },
+      {
+        "language": "ar",
+        "path": "products/lilac-coaster-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/lilac-phone-stand"
+      },
+      {
+        "language": "ar",
+        "path": "products/lilac-letter-opener"
+      },
+      {
+        "language": "ar",
+        "path": "products/lilac-stamp-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/lilac-card-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/lilac-brown-desk-pad"
+      },
+      {
+        "language": "ar",
+        "path": "products/lilac-brown-nameplate"
+      },
+      {
+        "language": "ar",
+        "path": "products/lilac-brown-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/lilac-brown-note-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/lilac-brown-document-tray"
+      },
+      {
+        "language": "ar",
+        "path": "products/lilac-brown-pen-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/lilac-brown-tissue-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/lilac-brown-pen-stand"
+      },
+      {
+        "language": "ar",
+        "path": "products/lilac-brown-phone-stand"
+      },
+      {
+        "language": "ar",
+        "path": "products/lilac-brown-coaster-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/lilac-brown-card-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/lilac-brown-stamp-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/lilac-brown-letter-opener"
+      },
+      {
+        "language": "ar",
+        "path": "products/silver-desk-pad"
+      },
+      {
+        "language": "ar",
+        "path": "products/silver-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/silver-nameplate"
+      },
+      {
+        "language": "ar",
+        "path": "products/silver-document-tray"
+      },
+      {
+        "language": "ar",
+        "path": "products/silver-pen-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/silver-tissue-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/silver-phone-stand"
+      },
+      {
+        "language": "ar",
+        "path": "products/silver-letter-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/silver-note-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/silver-memo-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/silver-coaster-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/silver-stamp-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/silver-v2-desk-pad"
+      },
+      {
+        "language": "ar",
+        "path": "products/silver-v2-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/silver-v2-nameplate"
+      },
+      {
+        "language": "ar",
+        "path": "products/silver-v2-pen-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/silver-v2-document-tray"
+      },
+      {
+        "language": "ar",
+        "path": "products/silver-v2-tissue-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/silver-v2-phone-stand"
+      },
+      {
+        "language": "ar",
+        "path": "products/silver-v2-letter-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/silver-v2-memo-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/silver-v2-note-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/silver-v2-coaster-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/silver-v2-card-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/silver-v2-letter-opener"
+      },
+      {
+        "language": "ar",
+        "path": "products/refinado-desk-pad"
+      },
+      {
+        "language": "ar",
+        "path": "products/refinado-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/refinado-nameplate"
+      },
+      {
+        "language": "ar",
+        "path": "products/refinado-document-tray"
+      },
+      {
+        "language": "ar",
+        "path": "products/refinado-desk-organizer"
+      },
+      {
+        "language": "ar",
+        "path": "products/refinado-card-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/refinado-pen-stand"
+      },
+      {
+        "language": "ar",
+        "path": "products/refinado-pen-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/refinado-tissue-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/refinado-phone-stand"
+      },
+      {
+        "language": "ar",
+        "path": "products/refinado-coaster-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/refinado-memo-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/refinado-letter-opener"
+      },
+      {
+        "language": "ar",
+        "path": "products/kardian-dimentio-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/kardian-dimentio-coaster-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/kardian-dimentio-letter-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/kardian-dimentio-phone-stand"
+      },
+      {
+        "language": "ar",
+        "path": "products/kardian-dimentio-nameplate"
+      },
+      {
+        "language": "ar",
+        "path": "products/kardian-dimentio-pen-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/kardian-dimentio-desk-pad"
+      },
+      {
+        "language": "ar",
+        "path": "products/kardian-dimentio-memo-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/kardian-dimentio-tissue-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/kardian-dimentio-document-tray"
+      },
+      {
+        "language": "ar",
+        "path": "products/kardian-dimentio-calendar-stand"
+      },
+      {
+        "language": "ar",
+        "path": "products/kardian-dimentio-card-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/cardian-bino-desk-pad"
+      },
+      {
+        "language": "ar",
+        "path": "products/cardian-bino-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/cardian-bino-nameplate"
+      },
+      {
+        "language": "ar",
+        "path": "products/cardian-bino-document-tray"
+      },
+      {
+        "language": "ar",
+        "path": "products/cardian-bino-pen-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/cardian-bino-tissue-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/cardian-bino-phone-stand"
+      },
+      {
+        "language": "ar",
+        "path": "products/cardian-bino-letter-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/cardian-bino-memo-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/cardian-bino-coaster-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/cardian-bino-note-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/cardian-bino-stamp-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/green-desk-pad"
+      },
+      {
+        "language": "ar",
+        "path": "products/green-nameplate"
+      },
+      {
+        "language": "ar",
+        "path": "products/green-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/green-document-tray"
+      },
+      {
+        "language": "ar",
+        "path": "products/green-tissue-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/green-pen-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/green-phone-stand"
+      },
+      {
+        "language": "ar",
+        "path": "products/green-letter-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/green-memo-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/green-note-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/green-coaster-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/green-card-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/green-letter-opener"
+      },
+      {
+        "language": "ar",
+        "path": "products/velora-desk-pad"
+      },
+      {
+        "language": "ar",
+        "path": "products/velora-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/velora-nameplate"
+      },
+      {
+        "language": "ar",
+        "path": "products/velora-document-tray"
+      },
+      {
+        "language": "ar",
+        "path": "products/velora-pen-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/velora-tissue-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/velora-phone-stand"
+      },
+      {
+        "language": "ar",
+        "path": "products/velora-letter-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/velora-memo-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/velora-card-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/velora-coaster-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/velora-letter-opener"
+      },
+      {
+        "language": "ar",
+        "path": "products/linora-desk-pad"
+      },
+      {
+        "language": "ar",
+        "path": "products/linora-nameplate"
+      },
+      {
+        "language": "ar",
+        "path": "products/linora-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/linora-document-tray"
+      },
+      {
+        "language": "ar",
+        "path": "products/linora-pen-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/linora-tissue-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/linora-phone-stand"
+      },
+      {
+        "language": "ar",
+        "path": "products/linora-letter-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/linora-memo-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/linora-coaster-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/linora-letter-opener"
+      },
+      {
+        "language": "ar",
+        "path": "products/quadrad-desk-pad"
+      },
+      {
+        "language": "ar",
+        "path": "products/quadrad-nameplate"
+      },
+      {
+        "language": "ar",
+        "path": "products/quadrad-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/quadrad-double-tray"
+      },
+      {
+        "language": "ar",
+        "path": "products/quadrad-document-tray"
+      },
+      {
+        "language": "ar",
+        "path": "products/quadrad-tissue-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/quadrad-pen-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/quadrad-letter-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/quadrad-memo-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/quadrad-coaster-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/quadrad-card-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/quadrad-phone-stand"
+      },
+      {
+        "language": "ar",
+        "path": "products/quadrad-letter-opener"
+      },
+      {
+        "language": "ar",
+        "path": "products/doba-desk-pad"
+      },
+      {
+        "language": "ar",
+        "path": "products/doba-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/doba-document-tray"
+      },
+      {
+        "language": "ar",
+        "path": "products/doba-nameplate"
+      },
+      {
+        "language": "ar",
+        "path": "products/doba-phone-stand"
+      },
+      {
+        "language": "ar",
+        "path": "products/doba-pen-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/doba-tissue-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/doba-coaster-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/doba-letter-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/doba-memo-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/doba-note-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/doba-letter-opener"
+      },
+      {
+        "language": "ar",
+        "path": "products/doba-stamp-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/brown-walnut-pen-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/brown-walnut-tissue-box"
+      },
+      {
+        "language": "ar",
+        "path": "products/brown-walnut-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/brown-walnut-desk-clock"
+      },
+      {
+        "language": "ar",
+        "path": "products/brown-walnut-document-tray"
+      },
+      {
+        "language": "ar",
+        "path": "products/brown-walnut-nameplate"
+      },
+      {
+        "language": "ar",
+        "path": "products/brown-walnut-desk-pad"
+      },
+      {
+        "language": "ar",
+        "path": "products/brown-walnut-coaster-set"
+      },
+      {
+        "language": "ar",
+        "path": "products/brown-walnut-memo-holder"
+      },
+      {
+        "language": "ar",
+        "path": "products/brown-walnut-pen-stand"
+      },
+      {
+        "language": "ar",
+        "path": "products/brown-walnut-phone-stand"
+      },
+      {
+        "language": "ar",
+        "path": "products/brown-walnut-letter-opener"
+      },
+      {
+        "language": "ar",
+        "path": "collections/leyenda"
+      },
+      {
+        "language": "ar",
+        "path": "collections/leyenda-black"
+      },
+      {
+        "language": "ar",
+        "path": "collections/leyenda-brown"
+      },
+      {
+        "language": "ar",
+        "path": "collections/trust"
+      },
+      {
+        "language": "ar",
+        "path": "collections/trust-black"
+      },
+      {
+        "language": "ar",
+        "path": "collections/trust-brown"
+      },
+      {
+        "language": "ar",
+        "path": "collections/lilac"
+      },
+      {
+        "language": "ar",
+        "path": "collections/lilac-brown"
+      },
+      {
+        "language": "ar",
+        "path": "collections/silver-v2"
+      },
+      {
+        "language": "ar",
+        "path": "collections/silver"
+      },
+      {
+        "language": "ar",
+        "path": "collections/refinado"
+      },
+      {
+        "language": "ar",
+        "path": "collections/cardian-bino"
+      },
+      {
+        "language": "ar",
+        "path": "collections/kardian-dimentio"
+      },
+      {
+        "language": "ar",
+        "path": "collections/green"
+      },
+      {
+        "language": "ar",
+        "path": "collections/velora"
+      },
+      {
+        "language": "ar",
+        "path": "collections/quadrad"
+      },
+      {
+        "language": "ar",
+        "path": "collections/linora"
+      },
+      {
+        "language": "ar",
+        "path": "collections/doba"
+      },
+      {
+        "language": "ar",
+        "path": "crystal/gold-crystal-watch"
+      },
+      {
+        "language": "ar",
+        "path": "collections/brown-walnut"
+      },
+      {
+        "language": "ar",
+        "path": "crystal/gold-watch-cards-thick-pen"
+      },
+      {
+        "language": "ar",
+        "path": "crystal/gold-watch-black-base-2pens"
+      },
+      {
+        "language": "ar",
+        "path": "crystal/silver-watch-black-base-2pens"
+      },
+      {
+        "language": "ar",
+        "path": "crystal/gold-watch-cards-thin-pen"
+      },
+      {
+        "language": "ar",
+        "path": "crystal/gold-watch-black-pen"
+      },
+      {
+        "language": "ar",
+        "path": "crystal/gold-watch-cards-pen"
+      },
+      {
+        "language": "ar",
+        "path": "crystal/gold-crystal-watch-black-base-pens"
+      },
+      {
+        "language": "ar",
+        "path": "crystal/silver-watch-cards-thin"
+      },
+      {
+        "language": "ar",
+        "path": "crystal/silver-watch-black-base-2black-pens"
+      },
+      {
+        "language": "ar",
+        "path": "crystal/silver-watch-cards-thick-pen"
+      },
+      {
+        "language": "en",
+        "path": ""
+      },
+      {
+        "language": "ar",
+        "path": "crystal/silver-watch-black-pen-card"
+      },
+      {
+        "language": "en",
+        "path": "sets"
+      },
+      {
+        "language": "en",
+        "path": "collections"
+      },
+      {
+        "language": "en",
+        "path": "personalization"
+      },
+      {
+        "language": "en",
+        "path": "products"
+      },
+      {
+        "language": "en",
+        "path": "corporate"
+      },
+      {
+        "language": "en",
+        "path": "about"
+      },
+      {
+        "language": "en",
+        "path": "contact"
+      },
+      {
+        "language": "en",
+        "path": "catalogue"
+      },
+      {
+        "language": "en",
+        "path": "crystal"
+      },
+      {
+        "language": "en",
+        "path": "showroom"
+      },
+      {
+        "language": "en",
+        "path": "cart"
+      },
+      {
+        "language": "en",
+        "path": "checkout/result"
+      },
+      {
+        "language": "en",
+        "path": "checkout"
+      },
+      {
+        "language": "en",
+        "path": "orders"
+      },
+      {
+        "language": "en",
+        "path": "legal/shipping-returns"
+      },
+      {
+        "language": "en",
+        "path": "legal/privacy"
+      },
+      {
+        "language": "en",
+        "path": "legal/terms"
+      },
+      {
+        "language": "en",
+        "path": "not-a-page"
+      },
+      {
+        "language": "ar",
+        "path": "products/leyenda-black-letter-opener"
+      },
+      {
+        "language": "en",
+        "path": "products/leyenda-set"
+      },
+      {
+        "language": "en",
+        "path": "products/leyenda-black-set"
+      },
+      {
+        "language": "en",
+        "path": "products/leyenda-brown-set"
+      },
+      {
+        "language": "en",
+        "path": "products/trust-set"
+      },
+      {
+        "language": "en",
+        "path": "products/trust-black-set"
+      },
+      {
+        "language": "en",
+        "path": "products/trust-brown-set"
+      },
+      {
+        "language": "en",
+        "path": "products/lilac-set"
+      },
+      {
+        "language": "en",
+        "path": "products/lilac-brown-set"
+      },
+      {
+        "language": "en",
+        "path": "products/silver-set"
+      },
+      {
+        "language": "en",
+        "path": "products/refinado-set"
+      },
+      {
+        "language": "en",
+        "path": "products/silver-v2-set"
+      },
+      {
+        "language": "en",
+        "path": "products/kardian-dimentio-set"
+      },
+      {
+        "language": "en",
+        "path": "products/cardian-bino-set"
+      },
+      {
+        "language": "en",
+        "path": "products/green-set"
+      },
+      {
+        "language": "en",
+        "path": "products/velora-set"
+      },
+      {
+        "language": "en",
+        "path": "products/linora-set"
+      },
+      {
+        "language": "en",
+        "path": "products/quadrad-set"
+      },
+      {
+        "language": "en",
+        "path": "products/doba-set"
+      },
+      {
+        "language": "en",
+        "path": "products/brown-walnut-set"
+      },
+      {
+        "language": "en",
+        "path": "products/leyenda-desk-pad"
+      },
+      {
+        "language": "en",
+        "path": "products/leyenda-black-nameplate"
+      },
+      {
+        "language": "en",
+        "path": "crystal/gold-crystal-watch"
+      },
+      {
+        "language": "en",
+        "path": "collections/leyenda"
+      }
+    ],
+    "resolved_findings": [
+      "Showroom horizontal selector replaced by a mobile/tablet select; verified separately after fix."
+    ]
+  },
+  "admin": {
+    "routes": [
+      "/admin/",
+      "/admin/auth/group/",
+      "/admin/auth/group/1/change/",
+      "/admin/auth/group/add/",
+      "/admin/auth/user/",
+      "/admin/auth/user/5/change/",
+      "/admin/auth/user/add/",
+      "/admin/axes/accessattempt/",
+      "/admin/catalog/collection/",
+      "/admin/catalog/collection/24/change/",
+      "/admin/catalog/collection/add/",
+      "/admin/catalog/crystalproduct/",
+      "/admin/catalog/crystalproduct/1/change/",
+      "/admin/catalog/crystalproduct/add/",
+      "/admin/catalog/deskset/",
+      "/admin/catalog/deskset/349/change/",
+      "/admin/catalog/deskset/add/",
+      "/admin/catalog/finish/",
+      "/admin/catalog/finish/34/change/",
+      "/admin/catalog/finish/add/",
+      "/admin/catalog/piece/",
+      "/admin/catalog/piece/216/change/",
+      "/admin/catalog/piece/add/",
+      "/admin/catalog/pricestock/",
+      "/admin/catalog/product/",
+      "/admin/catalog/product/349/change/",
+      "/admin/catalog/product/add/",
+      "/admin/catalog/producttype/",
+      "/admin/catalog/producttype/1/change/",
+      "/admin/catalog/producttype/add/",
+      "/admin/core/catalogue/",
+      "/admin/core/cataloguepage/",
+      "/admin/core/cataloguepage/14/change/",
+      "/admin/core/cataloguepage/add/",
+      "/admin/core/homepage/",
+      "/admin/core/homesection/",
+      "/admin/core/homesection/1/change/",
+      "/admin/core/homesection/add/",
+      "/admin/core/mediaslot/",
+      "/admin/core/mediaslot/11/change/",
+      "/admin/core/mediaslot/add/",
+      "/admin/core/page/",
+      "/admin/core/page/1/change/",
+      "/admin/core/page/add/",
+      "/admin/core/sitesettings/",
+      "/admin/core/truststat/",
+      "/admin/core/truststat/1/change/",
+      "/admin/core/truststat/add/",
+      "/admin/django_q/failure/",
+      "/admin/leads/contactmessage/",
+      "/admin/leads/quoterequest/",
+      "/admin/leads/quoterequest/5/change/",
+      "/admin/orders/order/",
+      "/admin/orders/order/24/change/",
+      "/admin/orders/shippingzone/",
+      "/admin/orders/shippingzone/1/change/",
+      "/admin/orders/shippingzone/add/",
+      "/admin/password_change/",
+      "/admin/reviews/review/",
+      "/admin/reviews/review/3/change/",
+      "/admin/tryon/tryon/",
+      "/admin/warehouse/"
+    ],
+    "route_count": 62,
+    "remaining_mobile_layout_findings": 0,
+    "remaining_desktop_internal_scrollers": [
+      "/admin/catalog/pricestock/",
+      "/admin/catalog/crystalproduct/1/change/",
+      "/admin/catalog/crystalproduct/add/"
+    ]
+  },
+  "additional_checks": {
+    "showroom_layout_language_theme_cases": 32,
+    "theme_layout_cases": 64,
+    "touch_device_route_cases": 16,
+    "loaded_listing_layout_cases": 24,
+    "admin_dropdown_page_language_cases": 8,
+    "admin_dropdown_controls": 20,
+    "public_image_urls": 961,
+    "public_image_http_failures": 0,
+    "unit_tests_passed": 60,
+    "production_build": "passed",
+    "live_save_or_purchase": "not performed"
+  },
+  "limits": [
+    "Real iOS/Safari/Android hardware, OS keyboard, camera/AR and native app not tested.",
+    "No actual payments, uploads, message sending or database saves.",
+    "No claim of full performance benchmarking or every possible filter/record combination."
+  ],
+  "report": "docs/mobile-audit-2026-12-21.md",
+  "raw_evidence_directory": ".qa/mobile-full-audit"
+}

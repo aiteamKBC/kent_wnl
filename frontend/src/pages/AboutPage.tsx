@@ -57,7 +57,7 @@ export default function AboutPage() {
               'Kent specializes in wood and leather accessories for executive desks. Considered materials and balanced details create an elegant, organized workspace with a personal character.',
             )}
           </p>
-          <div className="mt-7 flex flex-wrap gap-3">
+          <div className="about-hero-actions mt-7">
             <ButtonLink to={lp(lang, '/corporate')}>
               {tr('استفسار مؤسسي', 'Corporate enquiry')}
             </ButtonLink>

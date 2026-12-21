@@ -109,8 +109,8 @@ export default function SetsPage() {
               "Search by set or collection",
             )}
             placeholder={tr(
-              "ابحث باسم الطقم أو المجموعة",
-              "Search by set or collection",
+              "ابحث عن طقم",
+              "Search sets",
             )}
             defaultValue={params.get("q") ?? ""}
             maxLength={120}

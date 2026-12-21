@@ -130,8 +130,9 @@ function CartToggleButton({
   return (
     <button
       type="button"
-      className={cx("k-btn k-btn-outline", inCart && "is-in-cart")}
+      className={cx("k-btn k-btn-outline set-detail-cart", inCart && "is-in-cart")}
       disabled={disabled}
+      title={disabled ? tr("الشراء غير متاح لهذه القطعة حاليًا", "Purchase is currently unavailable for this item") : undefined}
       aria-label={
         inCart
           ? tr(`إزالة ${label} من السلة`, `Remove ${label} from cart`)
@@ -269,7 +270,7 @@ export function SetDetail({ product }: { product: ProductDetail }) {
   const lang = useLang();
   const tr = (ar: string, en: string) => (lang === "ar" ? ar : en);
   const { t } = useTranslation();
-  const add = useCart((s) => s.add);
+  const buyNow = useCart((s) => s.buyNow);
   // Its own finishes plus the other colours the same set comes in (each opens its own page).
   const colors = useSetColors(product);
   const [params] = useSearchParams();
@@ -355,7 +356,9 @@ export function SetDetail({ product }: { product: ProductDetail }) {
   };
   // The shared 3D button converts the currently selected set or piece.
   const [mediaView, setMediaView] = useState<MediaView>("photos");
+  const [mediaAttempt, setMediaAttempt] = useState(0);
   const show3d = () => {
+    setMediaAttempt((attempt) => attempt + 1);
     setSignature(false);
     setMediaView("3d");
     bringGalleryIntoView();
@@ -504,47 +507,37 @@ export function SetDetail({ product }: { product: ProductDetail }) {
               aria-describedby={line ? undefined : "set-buy-note"}
               onClick={() => {
                 if (!line) return;
-                if (!heroCart.inCart)
-                  add(line, Math.min(qty, product.stock_left ?? 20), {
-                    silent: true,
-                  });
-                useCart.getState().closeDrawer();
+                buyNow(line, Math.min(qty, product.stock_left ?? 20));
                 navigate(lp(lang, "/checkout?pay=card"));
               }}
             >
               <CreditCard size={18} strokeWidth={1.5} aria-hidden="true" />
               {tr("اشترِ الآن", "Buy now")}
             </button>
-            {line && (
-              <CartToggleButton
-                inCart={heroCart.inCart}
-                onClick={() =>
-                  heroCart.toggle(Math.min(qty, product.stock_left ?? 20))
-                }
-                label={product.name}
-              />
-            )}
-            {!line && (
-              <p id="set-buy-note" className="set-detail-buy-note">
-                {inStock
-                  ? tr(
-                      "الشراء أونلاين لهذا الطقم يتاح فور تحديد سعره.",
-                      "Online purchase opens for this set once its price is set.",
-                    )
-                  : tr(
-                      "هذا الطقم غير متوفر حاليًا.",
-                      "This set is currently out of stock.",
-                    )}
-              </p>
-            )}
+            <CartToggleButton
+              inCart={heroCart.inCart}
+              disabled={!line}
+              onClick={() =>
+                heroCart.toggle(Math.min(qty, product.stock_left ?? 20))
+              }
+              label={product.name}
+            />
             <div className="set-detail-extras">
               {/* Opens the design page for this set, with the chosen finish and quantity. */}
-              <Link
-                className="k-btn k-btn-outline set-detail-personalize"
-                to={personalizationUrl}
-              >
-                {tr("خصص طقمك", "Personalize your set")}
-              </Link>
+              {product.is_personalizable ? (
+                <Link className="k-btn k-btn-outline set-detail-personalize" to={personalizationUrl}>
+                  {tr("خصص طقمك", "Personalize your set")}
+                </Link>
+              ) : (
+                <button
+                  type="button"
+                  className="k-btn k-btn-outline set-detail-personalize"
+                  disabled
+                  title={tr("التخصيص غير متاح لهذا الطقم حاليًا", "Personalization is currently unavailable for this set")}
+                >
+                  {tr("خصص طقمك", "Personalize your set")}
+                </button>
+              )}
               {/* Use the selected piece's model, or the full set when no piece is selected. */}
               <button
                 type="button"
@@ -569,6 +562,13 @@ export function SetDetail({ product }: { product: ProductDetail }) {
                 className="k-btn k-btn-outline set-detail-3d"
               />
             </div>
+            {!line && (
+              <p id="set-buy-note" className="set-detail-buy-note">
+                {inStock
+                  ? tr("الشراء أونلاين لهذا الطقم غير متاح حاليًا.", "Online purchase is currently unavailable for this set.")
+                  : tr("هذا الطقم غير متوفر حاليًا.", "This set is currently out of stock.")}
+              </p>
+            )}
           </div>
         </div>
         <div className="set-detail-gallery" ref={galleryRef}>
@@ -634,7 +634,7 @@ export function SetDetail({ product }: { product: ProductDetail }) {
             />
           ) : (
             <ProductMedia
-              key={shown?.slug ?? product.slug}
+              key={`${displayedProduct.slug}-${mediaAttempt}`}
               product={displayedProduct}
               finish={shown ? shown.finish : product.finishes.find((f) => f.slug === finish) ?? null}
               images={galleryImages}

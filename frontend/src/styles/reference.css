@@ -788,3 +788,17 @@ header nav > ul {
  .catalog-filters-inline .catalog-filter-options { width: 220px; }
  .catalog-filters-inline .catalog-filter-dropdown:nth-of-type(odd) .catalog-filter-options { inset-inline-end: auto; inset-inline-start: 0; }
 }
+
+/* Keep the two About-page destinations together, including narrow phones. */
+html:root .about-page .about-hero-actions {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px; width: 100%; max-width: 400px;
+}
+html:root .about-page .about-hero-actions .btn {
+  min-width: 0; width: 100%; height: auto; min-height: 48px;
+  padding: 10px 8px; white-space: normal; text-align: center;
+}
+@media (max-width: 767px) {
+  html:root .about-page .about-hero-actions { gap: 10px; }
+  html:root .about-page .about-hero-actions .btn { font-size: 14px; }
+}

@@ -10,10 +10,11 @@ const pagePath = (pathname: string) => pathname.replace(/^\/(ar|en)(?=\/|$)/, ''
  * - Opening another page (a link, a button, a card): always its top, under the header. React
  *   Router's ScrollRestoration (keyed by path in LangLayout) would otherwise put a page the
  *   visitor saw before back where they left it, often in its middle or at its end.
- * - Browser back / forward: ScrollRestoration returns to where the visitor was.
+ * - Fresh homepage loads and plain homepage links start at the hero, even if restoration
+ *   has a saved position. Browser back / forward on other pages keeps its saved position.
  * - A language switch or a filter change on the same page: the window stays where it is.
  * - A `#id` link on the same page (e.g. the home hero's “explore the sets”): scroll to it once
- *   it exists, below the sticky header. Also on a fresh load of a URL that carries a `#id`.
+ *   it exists, below the sticky header. Fresh homepage visits always start at the hero.
  */
 export function useHashScroll() {
   const location = useLocation()
@@ -29,6 +30,14 @@ export function useHashScroll() {
 
     const id = decodeURIComponent(location.hash.slice(1))
     const hasTarget = Boolean(id) && id !== 'main'
+    const home = pagePath(location.pathname) === '/'
+
+    // ScrollRestoration runs in a layout effect and may restore a previous home visit.
+    // Override it after restoration; section links clicked inside the site still work.
+    if (home && (firstLoad || !hasTarget)) {
+      window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
+      return
+    }
 
     if (!firstLoad && !samePage) {
       // Back / forward is left to ScrollRestoration.

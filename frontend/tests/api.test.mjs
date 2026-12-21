@@ -91,3 +91,15 @@ test('form errors retain server messages and a network fallback', () => {
   )
   assert.equal(formErrorMessage(new Error('Offline'), ['phone'], 'Try again.'), 'Try again.')
 })
+
+test('checkout displays general 400 errors and errors without a rendered field', () => {
+  const { ApiError, formErrorMessage } = loadApi()
+  const fields = ['name', 'phone', 'email', 'governorate', 'city', 'address_line1', 'address_line2']
+  for (const body of [
+    { detail: 'Please check the order.' },
+    { non_field_errors: ['Please check the order.'] },
+    { payment_method: ['Please check the order.'] },
+  ]) {
+    assert.equal(formErrorMessage(new ApiError(400, body), fields, 'Try again.'), 'Please check the order.')
+  }
+})

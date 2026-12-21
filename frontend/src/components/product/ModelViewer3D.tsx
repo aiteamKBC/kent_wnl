@@ -2,10 +2,13 @@ import { Box, Maximize2, Minimize2, Rotate3d } from 'lucide-react'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import type { Finish, ProductHotspot, ProductImage } from '@/lib/types'
 import { useLang } from '@/lib/useLang'
+import { modelSourceForAttempt, recordModelLoadFailure } from '@/lib/modelLoadAttempts'
+import { optimizedModelSource } from '@/lib/optimizedModels'
 import '@/styles/viewer3d.css'
 
 /** What model-viewer exposes that this component uses (the library ships no React types). */
 type ModelViewerElement = HTMLElement & {
+  loaded?: boolean
   model?: {
     materials: {
       name: string
@@ -56,10 +59,22 @@ export function ModelViewer3D({
   const [ready, setReady] = useState(false)
   const [progress, setProgress] = useState(0)
   const [loaded, setLoaded] = useState(false)
+  const [slow, setSlow] = useState(false)
+  const lastProgressAt = useRef(0)
+  const latestProgress = useRef(0)
   const [spinning, setSpinning] = useState(!reducedMotion())
   const [open, setOpen] = useState<number | null>(null)
   const [full, setFull] = useState<'none' | 'native' | 'window'>('none')
   const failRef = useRef(onFail)
+  const failedRef = useRef(false)
+  const modelAsset = optimizedModelSource(product.model_3d ?? '')
+  const [modelSource] = useState(() => modelSourceForAttempt(modelAsset))
+  const fail = useCallback(() => {
+    if (failedRef.current) return
+    failedRef.current = true
+    if (modelAsset) recordModelLoadFailure(modelAsset)
+    failRef.current()
+  }, [modelAsset])
   useEffect(() => {
     failRef.current = onFail
   })
@@ -87,11 +102,28 @@ export function ModelViewer3D({
     let alive = true
     import('@google/model-viewer')
       .then(() => alive && setReady(true))
-      .catch(() => alive && failRef.current())
+      .catch(() => alive && fail())
     return () => {
       alive = false
     }
-  }, [near])
+  }, [near, fail])
+
+  // Stop stalled downloads, but allow a large model to keep downloading on a slow
+  // mobile connection while progress is still arriving. Photos remain available.
+  useEffect(() => {
+    if (!near || loaded) return
+    lastProgressAt.current = Date.now()
+    const notice = window.setTimeout(() => setSlow(true), 10000)
+    const stalled = window.setInterval(() => {
+      if (Date.now() - lastProgressAt.current >= 45000) fail()
+    }, 1000)
+    const timeout = window.setTimeout(fail, 120000)
+    return () => {
+      window.clearTimeout(notice)
+      window.clearInterval(stalled)
+      window.clearTimeout(timeout)
+    }
+  }, [near, loaded, fail])
 
   // model-viewer's events are DOM events; React 18 does not bind them from props.
   const attach = useCallback((node: HTMLElement | null) => {
@@ -100,9 +132,16 @@ export function ModelViewer3D({
   useEffect(() => {
     const mv = viewerRef.current
     if (!mv || !ready) return
-    const onProgress = (e: Event) => setProgress((e as CustomEvent<{ totalProgress: number }>).detail.totalProgress)
+    const onProgress = (e: Event) => {
+      const next = (e as CustomEvent<{ totalProgress: number }>).detail.totalProgress
+      if (next > latestProgress.current) {
+        latestProgress.current = next
+        lastProgressAt.current = Date.now()
+      }
+      setProgress(next)
+    }
     const onLoad = () => setLoaded(true)
-    const onError = () => failRef.current()
+    const onError = fail
     const onCamera = (e: Event) => {
       if ((e as CustomEvent<{ source: string }>).detail.source === 'user-interaction') setSpinning(false)
     }
@@ -110,13 +149,15 @@ export function ModelViewer3D({
     mv.addEventListener('load', onLoad)
     mv.addEventListener('error', onError)
     mv.addEventListener('camera-change', onCamera)
+    // A cached model can finish before React installs the event listeners.
+    if (mv.loaded) onLoad()
     return () => {
       mv.removeEventListener('progress', onProgress)
       mv.removeEventListener('load', onLoad)
       mv.removeEventListener('error', onError)
       mv.removeEventListener('camera-change', onCamera)
     }
-  }, [ready])
+  }, [ready, fail])
 
   // Live finish: the finish's swatch colour on the model's finish material.
   useEffect(() => {
@@ -191,7 +232,7 @@ export function ModelViewer3D({
       {ready && product.model_3d && (
         <model-viewer
           ref={attach}
-          src={product.model_3d}
+          src={modelSource}
           alt={tr(`نموذج ثلاثي الأبعاد: ${product.name}`, `3D model: ${product.name}`)}
           loading="eager"
           camera-controls=""
@@ -255,6 +296,11 @@ export function ModelViewer3D({
                 ? tr('جارٍ تحضير العرض ثلاثي الأبعاد…', 'Preparing the 3D view…')
                 : tr(`جارٍ تحميل النموذج ${pct}%`, `Loading the model ${pct}%`)}
           </span>
+          {slow && (
+            <button type="button" className="v3d-tool" onClick={fail}>
+              {tr('عرض الصور بدلًا من الانتظار', 'Show photos instead of waiting')}
+            </button>
+          )}
         </div>
       )}
 

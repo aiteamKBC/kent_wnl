@@ -291,6 +291,11 @@ fieldset.signature-row legend {
   display: grid;
   grid-template-rows: auto minmax(0, 1fr) auto;
 }
+html:root:root .signature-controls input:is([name='engravingName'], [name='engravingTitle']) {
+  --fs-ui: 1.25rem;
+  font-size: var(--fs-ui);
+  line-height: 1.6;
+}
 .signature-preview > h2 {
   padding: 14px 22px;
   border-bottom: 1px solid var(--k-outline);
@@ -624,26 +629,41 @@ fieldset.signature-row legend {
   padding-bottom: 16px;
 }
 .checkout-reference .checkout-items li {
-  grid-template-columns: 90px minmax(0, 1fr);
+  --checkout-thumb-size: 90px;
+  grid-template-columns: var(--checkout-thumb-size) minmax(0, 1fr);
   gap: 10px 14px;
   border-bottom: 1px solid var(--k-outline);
   padding: 14px 0;
 }
 .checkout-reference .checkout-items .tile {
-  width: 90px;
-  height: 85px;
-  grid-row: span 2;
+  width: var(--checkout-thumb-size);
+  height: var(--checkout-thumb-size);
+  max-width: 100%;
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  align-self: start;
   border-radius: 7px;
   overflow: hidden;
   background-color: var(--kent-product-media-bg);
 }
 .checkout-reference .checkout-items .tile-img {
+  inset: 0;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
 }
-.checkout-reference .checkout-items li > .num {
+.checkout-reference .checkout-item-details {
   grid-column: 2;
+  grid-row: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.checkout-reference .checkout-item-price {
+  grid-column: 2;
+  grid-row: 2;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
   font-size: 1.4375rem;
 }
 .checkout-reference .cart-summary-total {

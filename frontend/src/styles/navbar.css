@@ -27,3 +27,31 @@ html:root:root:root .site-mobile-menu { height: calc(100dvh - var(--site-header-
  html:root:root:root .site-header-actions { gap: 0; }
  html:root:root:root .site-header .site-language-switch { font-size: 13px; }
 }
+
+/* Modal side navigation: the native dialog keeps focus and background interaction contained. */
+html:root:root:root .site-menu-dialog {
+  position: fixed; inset: 0; margin: 0; padding: 0; border: 0;
+  width: 100%; max-width: none; height: 100dvh; max-height: none;
+  background: transparent; color: var(--fg); overflow: hidden;
+}
+.site-menu-dialog::backdrop { background: rgb(0 0 0 / 48%); }
+html:root:root:root .site-menu-dialog .site-mobile-menu {
+  position: absolute; top: 0; right: 0; bottom: 0;
+  box-sizing: border-box; width: min(360px, calc(100% - 48px)); height: 100%;
+  padding: max(16px, env(safe-area-inset-top)) 20px max(24px, env(safe-area-inset-bottom));
+  border: 0; border-inline-start: 1px solid var(--line);
+  background: var(--surface); color: var(--fg); overflow-y: auto;
+  overscroll-behavior: contain; box-shadow: -12px 0 40px rgb(0 0 0 / 18%);
+  animation: site-menu-enter 180ms ease-out;
+}
+html:root:root:root .site-mobile-menu-heading {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--line);
+}
+html:root:root:root .site-menu-close { width: 44px; height: 44px; flex: 0 0 44px; }
+html:root:root:root .site-menu-dialog .site-nav-link { min-height: 44px; padding-block: 10px; }
+html:root:root:root .site-menu-dialog .site-quote-btn { margin-top: 16px; }
+@keyframes site-menu-enter { from { transform: translateX(100%); } to { transform: translateX(0); } }
+@media (prefers-reduced-motion: reduce) {
+  html:root:root:root .site-menu-dialog .site-mobile-menu { animation: none; }
+}
