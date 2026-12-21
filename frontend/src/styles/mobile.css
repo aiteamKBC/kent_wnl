@@ -561,70 +561,6 @@
     overflow-wrap: anywhere;
   }
 
-  /* The intro and the 58vw video area are unchanged; only the copy below is tighter. */
-  html.kent-home-route:root:root .kh-hero:not(.is-introducing) .kh-hero-inner {
-    min-height: 0;
-    padding-block: calc(58vw + 12px) 0;
-    padding-inline: 16px;
-  }
-
-  html.kent-home-route:root:root .kh-hero:not(.is-introducing) h1 {
-    margin-block: 0 16px;
-  }
-
-  html.kent-home-route:root:root .kh-hero:not(.is-introducing) p {
-    margin-bottom: 16px;
-  }
-
-  html.kent-home-route:root:root .kh-hero:not(.is-introducing) .kh-hero-actions {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    align-items: stretch;
-    gap: 8px;
-  }
-
-  html.kent-home-route:root:root
-    .kh-hero:not(.is-introducing)
-    :is(.kh-hero-browse, .kh-hero-personalize) {
-    justify-content: center;
-    width: 100%;
-    min-width: 0;
-    min-height: 44px;
-    padding: 6px;
-    gap: 4px;
-    font-size: clamp(0.6875rem, 3.2vw, 0.875rem);
-    line-height: 1.5;
-    text-align: center;
-    overflow-wrap: anywhere;
-  }
-
-  html.kent-home-route:root:root .kh-hero:not(.is-introducing) .kh-hero-actions svg {
-    width: 16px;
-    height: 16px;
-    flex-shrink: 0;
-  }
-
-  html.kent-home-route:root:root .kh-hero:not(.is-introducing) .kh-hero-personalize span {
-    padding-bottom: 2px;
-  }
-
-  html.kent-home-route:root:root .kh-hero:not(.is-introducing) .kh-hero-hint {
-    position: relative;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    align-self: center;
-    left: auto;
-    bottom: auto;
-    transform: none;
-    margin: 12px auto 16px;
-    max-width: calc(100% - 32px);
-    min-height: 44px;
-    padding: 6px 16px;
-    text-align: center;
-    white-space: normal;
-  }
-
   html:root .kent-home .kh-promo-card {
     background-size: auto 190px;
   }
@@ -723,22 +659,32 @@
 
   html:root .kh-services {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    padding-block: 10px;
+    padding-block: 6px;
     gap: 4px;
   }
 
   html:root:root .kh-services a {
     min-width: 0;
+    min-height: 44px;
     padding-inline: 4px;
-    gap: 4px;
+    gap: 3px;
     font-size: clamp(0.6875rem, 3.1vw, 0.8125rem);
     line-height: 1.5;
     overflow-wrap: anywhere;
   }
 
   html:root .kh-services svg {
-    width: 20px;
-    height: 20px;
+    width: 18px;
+    height: 18px;
+  }
+
+  html:root:lang(ar) .kh-services {
+    grid-template-columns: minmax(0, 1.4fr) repeat(2, minmax(0, 1fr));
+  }
+
+  html:root:root:lang(ar) .kh-services li:first-child a {
+    white-space: nowrap;
+    overflow-wrap: normal;
   }
 
   html:root .kh-set-actions {

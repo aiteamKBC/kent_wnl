@@ -14,7 +14,7 @@ const reducedMotion = () =>
  * Background of the home hero. Each visible hero item with an image or a video (Admin → Home
  * sections → Hero → items) is one slide, in item order. Images stay IMAGE_SECONDS; a video plays
  * to its end (muted), then the next slide fades in. No slides → the section's own background:
- * its video (once per document visit, `fallback` as poster) or the single fallback photo.
+ * its video (one opening presentation, then a looping background) or the fallback photo.
  */
 export function HeroSlides({
   items,
@@ -30,7 +30,7 @@ export function HeroSlides({
   const lang = useLang()
   const { hash } = useLocation()
   const listed = items.filter((i) => i.visible && (i.image || i.video))
-  // Completed videos become still slides for the rest of this document visit.
+  // Remember the opening presentation separately from background playback.
   const slides: HomeItem[] = listed.length
     ? listed
     : video
@@ -66,21 +66,29 @@ export function HeroSlides({
 
   // Only the visible video plays.
   useEffect(() => {
-    videos.current.forEach((video, i) => {
+    let activeEffect = true
+    const mountedVideos = [...videos.current]
+    mountedVideos.forEach((video, i) => {
       if (!video) return
       if (i === active && !paused) {
-        void video.play().catch(() => { setPaused(true); setIntro(false) })
+        if (video.ended) video.currentTime = 0
+        void video.play().catch(() => {
+          // Cleanup interrupts an outstanding play() promise (including StrictMode's
+          // initial replay). That old rejection must not stop the current player.
+          if (!activeEffect) return
+          setPaused(true)
+          setIntro(false)
+        })
       } else {
         video.pause()
         if (i !== active) video.currentTime = 0
       }
     })
+    return () => {
+      activeEffect = false
+      mountedVideos.forEach((media) => media?.pause())
+    }
   }, [active, paused, count, introducing, completionVersion, current?.video])
-
-  useEffect(() => {
-    const mountedVideos = [...videos.current]
-    return () => mountedVideos.forEach((media) => media?.pause())
-  }, [])
 
   if (!count) {
     return <img src={fallback} alt="" {...highPriority} width="1536" height="744" />
@@ -98,28 +106,29 @@ export function HeroSlides({
               className={`kh-hero-slide${shown ? ' is-active' : ''}`}
               aria-hidden={!shown}
             >
-              {slide.video && !hasFinishedHomeVideo(`hero:${slide.video}`) ? (
+              {slide.video && !paused && !hasFinishedHomeVideo(`hero-error:${slide.video}`) && (count === 1 || !hasFinishedHomeVideo(`hero:${slide.video}`)) ? (
                 <video
                   ref={(el) => {
                     videos.current[i] = el
                   }}
                   src={slide.video}
-                  poster={slide.image ?? undefined}
+                  poster={slide.image || fallback}
                   muted
                   playsInline
+                  loop={count === 1 && !introducing}
                   preload={i === 0 ? 'auto' : 'metadata'}
                   onLoadedMetadata={(event) => {
                     const media = event.currentTarget
                     if (shown && media.videoWidth && media.videoHeight) {
                       media.closest<HTMLElement>('.kh-hero')?.style.setProperty('--hero-video-ratio', `${media.videoWidth} / ${media.videoHeight}`)
                     }
-                    if (shown && Number.isFinite(media.duration)) setRemaining(Math.ceil(media.duration - media.currentTime))
+                    if (shown && introducing && Number.isFinite(media.duration)) setRemaining(Math.ceil(media.duration - media.currentTime))
                   }}
                   onTimeUpdate={(event) => {
                     const media = event.currentTarget
-                    if (shown && Number.isFinite(media.duration)) setRemaining(Math.max(0, Math.ceil(media.duration - media.currentTime)))
+                    if (shown && introducing && Number.isFinite(media.duration)) setRemaining(Math.max(0, Math.ceil(media.duration - media.currentTime)))
                   }}
-                  onError={() => finishVideo(slide.video!)}
+                  onError={() => { finishHomeVideo(`hero-error:${slide.video}`); setPaused(true); finishVideo(slide.video!) }}
                   onEnded={() => {
                     finishVideo(slide.video!)
                     setActive((n) => (n + 1) % count)

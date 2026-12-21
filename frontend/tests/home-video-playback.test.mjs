@@ -22,6 +22,7 @@ function visit() {
 
 function mount(source, playback, exportName, props = {}) {
   const state = []
+  const effects = []
   let cursor = 0
   const jsx = (type, props) => ({ type, props })
   const mocks = {
@@ -37,7 +38,7 @@ function mount(source, playback, exportName, props = {}) {
         ]
       },
       useRef: (value) => ({ current: value }),
-      useEffect() {},
+      useEffect(effect) { effects.push(effect) },
       useCallback: (callback) => callback,
       useId: () => 'test-id',
     },
@@ -71,8 +72,9 @@ function mount(source, playback, exportName, props = {}) {
     window: { matchMedia: () => ({ matches: false }) },
   }
   runInNewContext(source, context)
-  return () => {
+  const render = () => {
     cursor = 0
+    effects.length = 0
     const root = context.exports[exportName](props)
     const nodes = []
     function walk(node) {
@@ -84,38 +86,80 @@ function mount(source, playback, exportName, props = {}) {
     walk(root)
     return nodes
   }
+  render.effects = effects
+  return render
 }
 
 const heroProps = { items: [], fallback: '/poster.jpg', video: '/hero.webm' }
 
-test('hero plays without looping, then shows a still image across home remounts', () => {
+test('StrictMode cleanup cannot turn an old play rejection into a paused hero', async () => {
+  const render = mount(heroSource, visit(), 'HeroSlides', heroProps)
+  const video = render().find((node) => node.type === 'video')
+  const rejections = []
+  let plays = 0
+  video.props.ref({
+    play: () => { plays++; return new Promise((_, reject) => rejections.push(reject)) },
+    pause: () => {},
+    currentTime: 0,
+  })
+  const playbackEffect = render.effects[2]
+  const cleanup = playbackEffect()
+  cleanup()
+  const cleanupCurrent = playbackEffect()
+  rejections[0](new Error('The play request was interrupted by a call to pause'))
+  await Promise.resolve()
+  assert.equal(plays, 2)
+  assert.ok(render().some((node) => node.type === 'video'))
+  cleanupCurrent()
+})
+
+test('a genuine autoplay rejection shows the hero image instead of a frozen frame', async () => {
+  const render = mount(heroSource, visit(), 'HeroSlides', heroProps)
+  const video = render().find((node) => node.type === 'video')
+  video.props.ref({ play: () => Promise.reject(new Error('Autoplay blocked')), pause() {} })
+  render.effects[2]()
+  await Promise.resolve()
+  const nodes = render()
+  assert.ok(!nodes.some((node) => node.type === 'video'))
+  assert.ok(nodes.some((node) => node.type === 'img' && node.props.src === '/poster.jpg'))
+})
+
+test('an admin video without its own image uses the hero fallback as its poster', () => {
+  const nodes = mount(heroSource, visit(), 'HeroSlides', {
+    ...heroProps, items: [{ id: 1, visible: true, video: '/admin.mp4' }],
+  })()
+  assert.equal(nodes.find((node) => node.type === 'video').props.poster, '/poster.jpg')
+})
+
+test('hero introduction ends into a looping video and does not repeat across home remounts', () => {
   const memory = visit()
   const render = mount(heroSource, memory, 'HeroSlides', heroProps)
   const video = render().find((node) => node.type === 'video')
   assert.ok(video)
   assert.ok(!video.props.loop)
   video.props.onEnded()
-  assert.ok(!render().some((node) => node.type === 'video'))
-  assert.ok(render().some((node) => node.type === 'img' && node.props.src === '/poster.jpg'))
-  assert.ok(
-    !mount(heroSource, memory, 'HeroSlides', heroProps)().some((node) => node.type === 'video'),
-  )
-  assert.ok(
-    mount(heroSource, visit(), 'HeroSlides', heroProps)().some((node) => node.type === 'video'),
-  )
+  assert.ok(render().find((node) => node.type === 'video').props.loop)
+  assert.ok(!render().some((node) => node.props?.className === 'kh-hero-skip'))
+  const revisited = mount(heroSource, memory, 'HeroSlides', heroProps)()
+  assert.ok(revisited.find((node) => node.type === 'video').props.loop)
+  assert.ok(!revisited.some((node) => node.props?.className === 'kh-hero-skip'))
+  const fresh = mount(heroSource, visit(), 'HeroSlides', heroProps)()
+  assert.ok(!fresh.find((node) => node.type === 'video').props.loop)
+  assert.ok(fresh.some((node) => node.props?.className === 'kh-hero-skip'))
 })
 
 for (const action of ['skip', 'error']) {
-  test(`hero ${action} does not restart the video on a later home visit`, () => {
+  test(`hero ${action} does not repeat the introduction on a later home visit`, () => {
     const memory = visit()
     const render = mount(heroSource, memory, 'HeroSlides', heroProps)
     const nodes = render()
     if (action === 'skip')
       nodes.find((node) => node.props?.className === 'kh-hero-skip').props.onClick()
     else nodes.find((node) => node.type === 'video').props.onError()
-    assert.ok(
-      !mount(heroSource, memory, 'HeroSlides', heroProps)().some((node) => node.type === 'video'),
-    )
+    const revisited = mount(heroSource, memory, 'HeroSlides', heroProps)()
+    assert.ok(!revisited.some((node) => node.props?.className === 'kh-hero-skip'))
+    if (action === 'skip') assert.ok(revisited.find((node) => node.type === 'video').props.loop)
+    else assert.ok(!revisited.some((node) => node.type === 'video'))
   })
 }
 

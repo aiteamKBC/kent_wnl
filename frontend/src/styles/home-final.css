@@ -446,7 +446,7 @@ html.kent-home-route:root .kh-hero {
   list-style: none;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  padding: 24px 0;
+  padding: 18px 0;
 }
 .kh-services li + li {
   border-inline-start: 1px solid var(--line-strong);
@@ -455,12 +455,14 @@ html.kent-home-route:root .kh-hero {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 20px;
+  gap: 14px;
   font-weight: 500;
 }
 .kh-services svg {
   color: var(--kh-band-icon);
   flex-shrink: 0;
+  width: 26px;
+  height: 26px;
 }
 .kh-promos {
   display: grid;
