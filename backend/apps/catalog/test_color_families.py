@@ -1,0 +1,112 @@
+from django.test import TestCase
+
+from .models import Collection, Finish, Product, ProductType, SetComponent
+
+
+class ColorFamilyTests(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        sets = ProductType.objects.create(slug="full-sets", name_en="Sets")
+        pads = ProductType.objects.create(slug="desk-pads", name_en="Pads")
+        for index, slug in enumerate(
+            ("trust", "silver", "trust-black", "trust-brown", "doba", "green")
+        ):
+            collection = Collection.objects.create(slug=slug, name_en=slug, order=index)
+            finish = Finish.objects.create(slug=slug, name_en=slug, swatch_hex="#123456")
+            for suffix, kind, full in (("set", sets, True), ("desk-pad", pads, False)):
+                product = Product.objects.create(
+                    slug=f"{slug}-{suffix}",
+                    name_en=f"{slug} {suffix}",
+                    collection=collection,
+                    product_type=kind,
+                    is_full_set=full,
+                    default_finish=finish,
+                    price_egp=100 + index,
+                    show_price=True,
+                )
+                product.finishes.add(finish)
+
+    def listing(self, **params):
+        response = self.client.get("/api/products/", params)
+        self.assertEqual(response.status_code, 200)
+        return response.json()
+
+    def test_grouping_precedes_pagination_and_preserves_individual_sets(self):
+        page = self.listing(type="full-sets", group_colors="1", page_size=1)
+        self.assertEqual(page["count"], 2)
+        self.assertIsNotNone(page["next"])
+        self.assertEqual(self.listing(type="full-sets")["count"], 6)
+        self.assertEqual(self.listing(pieces_only="1")["count"], 6)
+
+    def test_filtered_colour_remains_available(self):
+        page = self.listing(type="full-sets", group_colors="1", collection="trust-brown")
+        self.assertEqual([item["slug"] for item in page["results"]], ["trust-brown-set"])
+
+    def test_piece_cards_offer_the_same_colors_as_piece_details(self):
+        cards = self.listing(pieces_only='1')['results']
+        card = next(item for item in cards if item['slug'] == 'trust-desk-pad')
+        detail = self.client.get('/api/products/trust-desk-pad/').json()
+        self.assertEqual(card['color_variants'], detail['color_variants'])
+        self.assertEqual(len(card['color_variants']), 4)
+
+    def test_grouping_does_not_load_galleries_before_pagination(self):
+        from .color_families import grouped_sets
+        from .views import product_queryset
+
+        with self.assertNumQueries(1):
+            grouped = grouped_sets(product_queryset().filter(is_full_set=True))
+        self.assertEqual(grouped.count(), 2)
+
+    def test_piece_links_match_component_and_keep_independent_prices(self):
+        for slug, count in (("trust", 4), ("doba", 2)):
+            response = self.client.get(f"/api/products/{slug}-desk-pad/")
+            self.assertEqual(response.status_code, 200)
+            variants = response.json()["color_variants"]
+            self.assertEqual(len(variants), count)
+            self.assertTrue(all(item["slug"].endswith("-desk-pad") for item in variants))
+        self.assertEqual(Product.objects.get(slug="trust-brown-desk-pad").price_egp, 103)
+        Product.objects.filter(slug="silver-desk-pad").update(is_active=False)
+        variants = self.client.get("/api/products/trust-desk-pad/").json()["color_variants"]
+        self.assertEqual(len(variants), 3)
+
+    def test_crystal_is_excluded_before_piece_pagination(self):
+        pad = Product.objects.get(slug="trust-desk-pad")
+        Product.objects.create(
+            slug="trust-crystal-stand",
+            name_en="Crystal stand",
+            collection=pad.collection,
+            product_type=pad.product_type,
+        )
+        self.assertEqual(self.listing(pieces_only="1", page_size=1)["count"], 6)
+        self.assertEqual(self.client.get("/api/products/trust-crystal-stand/").status_code, 200)
+
+    def test_set_components_share_standalone_colors_and_variant_prices(self):
+        for collection in ('trust', 'doba'):
+            parent = Product.objects.get(slug=f'{collection}-set')
+            piece = Product.objects.get(slug=f'{collection}-desk-pad')
+            SetComponent.objects.create(set=parent, piece=piece, finish=piece.default_finish, quantity=1)
+            response = self.client.get(f'/api/products/{parent.slug}/').json()
+            colors = response['components'][0]['color_variants']
+            self.assertEqual(colors, self.client.get(f'/api/products/{piece.slug}/').json()['color_variants'])
+            for color in colors:
+                variant = self.client.get(f"/api/products/{color['slug']}/").json()
+                self.assertEqual(variant['slug'], color['slug'])
+                self.assertEqual(variant['price'], float(Product.objects.get(slug=color['slug']).price_egp))
+                self.assertIn(color['finish']['slug'], [f['slug'] for f in variant['finishes']])
+
+    def test_hidden_collections_are_not_offered_as_piece_colors(self):
+        Collection.objects.filter(slug='silver').update(is_active=False)
+        colors = self.client.get('/api/products/trust-desk-pad/').json()['color_variants']
+        self.assertNotIn('silver-desk-pad', [item['slug'] for item in colors])
+
+    def test_inline_color_keeps_product_and_purchase_data_without_related_queries(self):
+        from django.db import connection
+        from django.test.utils import CaptureQueriesContext
+        with CaptureQueriesContext(connection) as full_queries:
+            full = self.client.get('/api/products/trust-desk-pad/').json()
+        with CaptureQueriesContext(connection) as inline_queries:
+            inline = self.client.get('/api/products/trust-desk-pad/?inline_color=1').json()
+        for key in ('slug', 'price', 'finishes', 'color_variants', 'images', 'images_by_finish', 'in_stock', 'is_purchasable'):
+            self.assertEqual(inline[key], full[key])
+        self.assertEqual(inline['related'], [])
+        self.assertLess(len(inline_queries), len(full_queries))

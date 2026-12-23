@@ -1,0 +1,10 @@
+[
+  {
+    "path": "frontend/src/main.tsx",
+    "sha256": "3cea980799015a97357479fd7e26d18d0701d20723b80a2377c5cc1551be9ba3"
+  },
+  {
+    "path": "frontend/src/pages/KentHomePage.tsx",
+    "sha256": "043a038776ddbe983f1dcc2923c5713931847e90655578eec61dcea8f026da59"
+  }
+]

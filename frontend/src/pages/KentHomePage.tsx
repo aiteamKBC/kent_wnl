@@ -1,3 +1,5 @@
+import { EngravingPicker } from '@/components/product/EngravingPicker'
+import { CatalogImage } from '@/components/product/CatalogImage'
 import { stageAttributes } from '@/lib/productPresentation'
 import { CrystalCardMedia } from '@/components/product/CrystalCardMedia'
 import { studioImageUrl } from '@/lib/studioImages'
@@ -28,6 +30,7 @@ import { HomePromoCard } from '@/components/home/HomePromoCard'
 import { HeroSlides } from '@/components/home/HeroSlides'
 import { NameplatePhoto } from '@/components/product/NameplatePhoto'
 import { useProduct, useProducts, useProductTypes, useSettings } from '@/lib/queries'
+import { uniqueSetFamilies, isCrystalPiece } from '@/lib/setColors'
 import { useCrystalProducts } from '@/lib/crystal'
 import { SETS_TYPE } from '@/lib/sets'
 import { setImage } from '@/lib/shop'
@@ -40,23 +43,30 @@ import '@/styles/catalogue.css'
 import '@/styles/hero-reference.css'
 import '@/styles/home-categories.css'
 
+function HomeCardPlaceholders() {
+  return <>{[0, 1, 2].map((key) => <div key={key} aria-hidden="true" className="rounded-lg border border-line bg-surface" style={{ minHeight: 'clamp(280px, 30vw, 420px)' }} />)}</>
+}
+
 export default function KentHomePage() {
   const { block, text: copy } = useHomeContent()
   const lang = useLang()
   const tr = (ar: string, en: string) => (lang === 'ar' ? ar : en)
   const Arrow = lang === 'ar' ? ArrowLeft : ArrowRight
-  const { data: settings } = useSettings()
-  const { data: crystalProducts = [] } = useCrystalProducts()
-  const { data: types } = useProductTypes()
+  const settingsQuery = useSettings()
+  const { data: settings } = settingsQuery
+  const crystalQuery = useCrystalProducts()
+  const { data: crystalProducts = [] } = crystalQuery
+  const typeQuery = useProductTypes()
+  const { data: types } = typeQuery
   const promoProduct = useProduct('kardian-dimentio-set')
-  const sets = useProducts({ type: SETS_TYPE, sort: 'position', pageSize: 12 })
+  const sets = useProducts({ type: SETS_TYPE, groupColors: true, sort: 'position', pageSize: 12 })
   const featured = useProducts({ featured: true, sort: 'position', pageSize: 30 })
   const catalog = useProducts({ sort: 'position', pageSize: 60 })
   const lead = promoProduct.data
-  const autoGrid = [
+  const autoGrid = uniqueSetFamilies([
     ...(featured.data?.results ?? []).filter((p) => p.is_full_set),
     ...(sets.data?.results ?? []),
-  ]
+  ])
     .filter(
       (p, i, all) =>
         p.collection.slug !== lead?.collection.slug &&
@@ -66,7 +76,7 @@ export default function KentHomePage() {
   const autoPieces = [...(featured.data?.results ?? []), ...(catalog.data?.results ?? [])]
     .filter(
       (p, i, all) =>
-        !p.is_full_set &&
+        !p.is_full_set && !isCrystalPiece(p) &&
         all.findIndex((x) => !x.is_full_set && x.product_type === p.product_type) === i,
     )
     .sort((a, b) => {
@@ -81,12 +91,14 @@ export default function KentHomePage() {
       return order.indexOf(a.product_type) - order.indexOf(b.product_type)
     })
     .slice(0, 3)
-  const grid = block('sets')?.products_selected
+  const setsPending = !block('sets')?.products_selected && (sets.isPending || featured.isPending || promoProduct.isPending)
+  const piecesPending = !block('pieces')?.products_selected && (featured.isPending || catalog.isPending)
+  const grid = uniqueSetFamilies(block('sets')?.products_selected
     ? block('sets')!.products.filter((p) => p.is_full_set)
-    : autoGrid
+    : setsPending ? [] : autoGrid)
   const pieces = block('pieces')?.products_selected
-    ? block('pieces')!.products.filter((p) => !p.is_full_set)
-    : autoPieces
+    ? block('pieces')!.products.filter((p) => !p.is_full_set && !isCrystalPiece(p))
+    : piecesPending ? [] : autoPieces
   const categories = (types ?? []).filter((t) => t.slug !== SETS_TYPE).slice(0, 6)
   const slot = (key: string, fallback: string) =>
     settings?.media_slots[key]?.renditions.large ?? settings?.media_slots[key]?.src ?? fallback
@@ -151,6 +163,7 @@ export default function KentHomePage() {
     setVideoMuted(true)
   }
   const [name, setName] = useState('')
+  const [engraving, setEngraving] = useState('gold')
   const inputId = useId()
   const navigate = useNavigate()
   const materials = [
@@ -184,6 +197,9 @@ export default function KentHomePage() {
     hero?.video ||
     hero?.items?.some((i) => i.visible && (i.image || i.video))
   )
+  // Fetch in parallel, but mount sections only once their configured order and
+  // visibility are known. This prevents fallback videos and sections flashing.
+  if (!settings && settingsQuery.isPending) return <div className="container-k min-h-screen pt-40" role="status" aria-busy="true">{tr('جارٍ تحميل الصفحة…', 'Loading page…')}</div>
   return (
     <HomeLayout>
       <HomeBlock blockKey="hero" className={`kh-hero${heroIntro ? ' is-introducing' : ''}`} aria-labelledby="kh-title">
@@ -195,7 +211,7 @@ export default function KentHomePage() {
         />
         <div className="kh-wrap kh-hero-inner">
           <div className="kh-hero-copy">
-            <h1 id="kh-title">
+            <h1 id="kh-title" className="kent-marketing-heading">
               {heroTitle.endsWith('بمقامكم') ? <>{heroTitle.slice(0, -7).trim()}{' '}<span className="kh-hero-title-accent">بمقامكم</span></> : heroTitle}
             </h1>
             <p>
@@ -226,7 +242,7 @@ export default function KentHomePage() {
                 to: '/personalization',
               },
               { Icon: Layers, text: tr('طلبات بالكميات', 'Bulk orders'), to: '/corporate' },
-              { Icon: Armchair, text: tr('تجهيز المكاتب', 'Office fit-out'), to: '/corporate' },
+              { Icon: Armchair, text: tr('تجهيز المكاتب', 'Office fit-out'), to: '/office-setup' },
             ].map(({ Icon, text, to }) => (
               <li key={to + text}>
                 <Link to={lp(lang, to)}>
@@ -255,7 +271,8 @@ export default function KentHomePage() {
             )}
           </p>
         </div>
-        <div className="kh-grid" aria-busy={sets.isFetching}>
+        <div className="kh-grid" aria-busy={setsPending}>
+          {setsPending && <HomeCardPlaceholders />}
           {grid.map((p) => (
             <HomeSetCard product={p} key={p.slug} />
           ))}
@@ -324,7 +341,7 @@ export default function KentHomePage() {
               navigate(
                 lp(
                   lang,
-                  `/personalization?${new URLSearchParams({ mode: 'name', name: name.trim() })}`,
+                  `/personalization?${new URLSearchParams({ mode: 'name', name: name.trim(), engraving })}`,
                 ),
               )
             }}
@@ -343,6 +360,7 @@ export default function KentHomePage() {
               maxLength={60}
               placeholder={tr('اكتب الاسم هنا', 'Enter your name')}
             />
+            <EngravingPicker value={engraving} onChange={setEngraving} />
             <div className="kh-signature-actions">
               <button className="kh-button kh-champagne" type="submit">
                 {tr('معاينة التخصيص', 'Preview personalization')}
@@ -354,7 +372,8 @@ export default function KentHomePage() {
           </form>
           <NameplatePhoto
             src={block('signature')?.image || undefined}
-            name={name.trim() || tr('الاسم الكريم', 'Your Name')}
+            name={name.trim()}
+            engraving={engraving}
           />
         </div>
       </HomeBlock>
@@ -368,13 +387,14 @@ export default function KentHomePage() {
             {copy('categories', 'title', tr('اختاروا حسب القطعة', 'Shop by piece'))}
           </h2>
         </div>
-        <ul className="kh-categories">
+        <ul className="kh-categories" aria-busy={typeQuery.isPending}>
+          {typeQuery.isPending && !block('categories')?.items?.length && [0, 1, 2, 3, 4, 5].map((key) => <li key={key} aria-hidden="true" className="rounded-lg border border-line bg-surface" style={{ minHeight: 180 }} />)}
           <HomeItems blockKey="categories">
             {categories.map((t) => (
               <li key={t.slug}>
                 <Link to={lp(lang, `/products?type=${t.slug}`)}>
                   {t.image && (
-                    <img src={categoryImageUrl(t.image.renditions.card ?? t.image.src)} alt="" loading="lazy" />
+                    <CatalogImage source={t.image.renditions.card ?? t.image.src} src={categoryImageUrl(t.image.renditions.card ?? t.image.src)} alt="" loading="lazy" />
                   )}
                   <span className="kh-category-caption"><strong>{t.name}</strong><Arrow size={20} aria-hidden="true" /></span>
                 </Link>
@@ -395,13 +415,14 @@ export default function KentHomePage() {
             )}
           </p>
         </div>
-        <div className="kh-grid">
+        <div className="kh-grid" aria-busy={piecesPending}>
+          {piecesPending && <HomeCardPlaceholders />}
           {pieces.map((p) => (
             <article className="kh-piece" key={p.slug}>
               <Link to={lp(lang, `/products/${p.slug}`)}>
                 {setImage(p) && (
                   <span className="kh-piece-media" {...stageAttributes(p, setImage(p))}>
-                    <img
+                    <CatalogImage
                       src={studioImageUrl(setImage(p)?.renditions.card ?? setImage(p)?.src)}
                       alt={p.name}
                       loading="lazy"
@@ -435,7 +456,8 @@ export default function KentHomePage() {
               )}
             </p>
         </div>
-        <div className="kh-crystal-grid">
+        <div className="kh-crystal-grid" aria-busy={crystalQuery.isPending}>
+          {crystalQuery.isPending && <HomeCardPlaceholders />}
           {crystalProducts.filter((p) => p.featured).map((p) => (
             <Link
               key={p.slug}
@@ -506,7 +528,7 @@ export default function KentHomePage() {
             </div>
           </div>
           <div className="kh-catalogue-media">
-            <img
+            <CatalogImage
               src={
                 catalogue.showcase_image?.renditions.large ??
                 catalogue.showcase_image?.src ??
@@ -522,7 +544,7 @@ export default function KentHomePage() {
       )}
       <HomeBlock blockKey="story" className="kh-story kh-section" aria-labelledby="kh-story-title">
         <div className="kh-wrap kh-story-inner">
-          <img
+          <CatalogImage
             src={block('story')?.image || slot('CRAFT_LEATHER', assetUrl('/images/ref/craft-leather.webp'))}
             alt={tr('تفاصيل الجلد والخياطة', 'Leather and stitching detail')}
             loading="lazy"
@@ -558,7 +580,7 @@ export default function KentHomePage() {
             <HomeItems blockKey="materials">
               {materials.map((m) => (
                 <article key={m.key}>
-                  <img src={slot(m.key, assetUrl(`/images/ref/craft-${m.src}.webp`))} alt="" loading="lazy" />
+                  <CatalogImage src={slot(m.key, assetUrl(`/images/ref/craft-${m.src}.webp`))} alt="" loading="lazy" />
                   <h3>{m.title}</h3>
                   <p>{m.copy}</p>
                 </article>

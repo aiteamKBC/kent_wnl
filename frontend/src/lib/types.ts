@@ -30,6 +30,7 @@ export type ProductType = {
 export type CollectionRef = { slug: string; name: string; latin_name: string; color_family?: string }
 
 export type ProductTile = {
+  color_variants?: { slug: string; finish: Finish }[]
   slug: string
   name: string
   /** Short card line under the collection name, e.g. “14-piece set”; may be empty. */
@@ -73,6 +74,8 @@ export type ProductHotspot = {
 export type Seo = { title: string; description: string }
 
 export type SetComponent = {
+  collection?: CollectionRef
+  color_variants?: { slug: string; finish: Finish }[]
   model_3d?: string | null
   model_material?: string
   finishes?: Finish[]
@@ -91,6 +94,7 @@ export type SetComponent = {
 }
 
 export type ProductDetail = ProductTile & {
+  color_variants?: { slug: string; finish: Finish }[]
   short_description: string
   description: string
   materials: string

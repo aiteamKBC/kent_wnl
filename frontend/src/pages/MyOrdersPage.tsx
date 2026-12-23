@@ -1,3 +1,5 @@
+import { BackButton } from '@/components/layout/BackButton'
+import { CatalogImage } from '@/components/product/CatalogImage'
 import { backdropAttributes } from '@/lib/productPresentation'
 import { studioImageUrl } from '@/lib/studioImages'
 import { useQuery } from '@tanstack/react-query'
@@ -67,7 +69,7 @@ function OrderCard({ saved }: { saved: RememberedOrder }) {
           <div className="my-order-items">
             {order.items.map((item, i) => (
               <div key={`${item.product_slug}-${i}`}>
-                {item.image && <img {...backdropAttributes(item.image)} src={studioImageUrl(item.image)} alt="" loading="lazy" />}
+                {item.image && <CatalogImage {...backdropAttributes(item.image)} src={studioImageUrl(item.image)} alt="" loading="lazy" />}
                 <div>
                   <strong>{item.name}</strong>
                   <p>
@@ -127,6 +129,7 @@ export default function MyOrdersPage() {
   const orders = useMyOrders((s) => s.orders)
   return (
     <main className="my-orders container-k">
+      <BackButton fallback="/sets" />
       <Helmet>
         <title>{tr('طلباتي | كنت', 'My orders | Kent')}</title>
         <meta name="robots" content="noindex, nofollow" />

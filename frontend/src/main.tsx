@@ -24,6 +24,8 @@ import '@/styles/product-stage.css'
 import '@/styles/premium-product-stage.css'
 import '@/styles/glass-motion.css'
 import '@/styles/mobile.css'
+import '@/styles/approved-type-refinement.css'
+import '@/styles/arabic-luxury-type.css'
 
 captureUtm()
 configureAssetBackgrounds()

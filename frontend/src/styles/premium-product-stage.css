@@ -303,3 +303,9 @@ html:root:root :is([data-product-stage='set'], [data-product-stage='accessory'])
 html:root:root :is([data-product-backdrop='set'], [data-product-backdrop='accessory']) :is(img, canvas) {
   filter: url('#product-matte-edge');
 }
+
+/* Strengthen contact with the tabletop without moving photos or video frames. */
+html:root:root [data-product-stage='set'][data-stage-ready='true']::before {
+  opacity: 0.9;
+  background-color: #291a12;
+}

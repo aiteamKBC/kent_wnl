@@ -1,3 +1,4 @@
+import { CatalogImage } from '@/components/product/CatalogImage'
 import { backdropAttributes } from '@/lib/productPresentation'
 import { studioImageUrl } from '@/lib/studioImages'
 import { BackButton } from '@/components/layout/BackButton'
@@ -42,7 +43,7 @@ export default function CollectionIndexPage() {
               aria-hidden="true"
             >
               {collection.cover_image && (
-                <img
+                <CatalogImage
                   src={studioImageUrl(collection.cover_image.renditions.large ?? collection.cover_image.src)}
                   alt=""
                   loading={index === 0 ? 'eager' : 'lazy'}

@@ -1,3 +1,4 @@
+import { CatalogImage } from '@/components/product/CatalogImage'
 import type { ImagePayload } from '@/lib/types'
 import { cx } from '@/lib/format'
 import { highPriority } from '@/lib/priority'
@@ -37,7 +38,7 @@ export function TileImage({
       className={cx('tile', className)}
     >
       {image && (
-        <img
+        <CatalogImage
           src={image.renditions.card ?? image.src}
           srcSet={image.srcset || undefined}
           sizes={sizes}

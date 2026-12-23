@@ -1,3 +1,4 @@
+import { CatalogImage } from '@/components/product/CatalogImage'
 import { Box, Maximize2, Minimize2, Rotate3d } from 'lucide-react'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import type { Finish, ProductHotspot, ProductImage } from '@/lib/types'
@@ -226,7 +227,7 @@ export function ModelViewer3D({
       }}
     >
       {!loaded && poster && (
-        <img className="v3d-poster" src={poster.renditions.large ?? poster.src} alt="" aria-hidden="true" />
+        <CatalogImage className="v3d-poster" src={poster.renditions.large ?? poster.src} alt="" aria-hidden="true" />
       )}
 
       {ready && product.model_3d && (

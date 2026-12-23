@@ -359,19 +359,21 @@ export async function renderNameplate(
   style: EngravingStyle,
   productPhoto?: string,
   samplePhoto = NAMEPLATE_PHOTO.src,
+  engraving?: string,
 ): Promise<HTMLCanvasElement | null> {
   try {
     const img = new Image()
     img.crossOrigin = 'anonymous'
-    const face = productPhoto ? nameplateFace(productPhoto) : undefined
-    const source = studioImageUrl(productPhoto ?? samplePhoto)!
+    const photo = productPhoto ?? (nameplateFace(samplePhoto) ? samplePhoto : undefined)
+    const face = photo ? nameplateFace(photo) : undefined
+    const source = studioImageUrl(photo ?? samplePhoto)!
     // Unknown uploads need their own reviewed engraving geometry.
-    if (productPhoto && (!face || source === productPhoto)) return null
+    if (photo && (!face || source === photo)) return null
     img.src = source
     await img.decode()
-    const scale = productPhoto ? Math.min(2, 1600 / img.naturalWidth) : 2
-    const w = (productPhoto ? img.naturalWidth : NAMEPLATE_PHOTO.width) * scale
-    const h = (productPhoto ? img.naturalHeight : NAMEPLATE_PHOTO.height) * scale
+    const scale = photo ? Math.min(2, 1600 / img.naturalWidth) : 2
+    const w = (photo ? img.naturalWidth : NAMEPLATE_PHOTO.width) * scale
+    const h = (photo ? img.naturalHeight : NAMEPLATE_PHOTO.height) * scale
     const canvas = document.createElement('canvas')
     canvas.width = w
     canvas.height = h
@@ -381,20 +383,20 @@ export async function renderNameplate(
     if (face && !face.blank) {
       ctx.save()
       ctx.scale(w / 100, h / 100)
-      const metal = ctx.createLinearGradient(0, 20, 100, 80)
-      const colors = {
-        silver: ['#e8e6df', '#bab8af', '#e5e3dc'],
-        gold: ['#ebd47e', '#c6a340', '#e4c873'],
-        black: ['#171c20', '#090d10', '#20262a'],
-        wood: ['#b38b5e', '#94704c', '#b38b5e'],
-      }[face.tone]
-      colors.forEach((color, i) => metal.addColorStop(i / 2, color))
-      ctx.fillStyle = metal
-      ctx.fill(new Path2D(face.path))
+      // Clear the old lettering while retaining each product's metal finish.
+      // The plate finish is independent of the selected lettering colour.
+      const surface = ctx.createLinearGradient(0, face.panel[1], 0, face.panel[3])
+      const colors = face.tone === 'gold'
+        ? ['#ead88a', '#c9ad48', '#e1c76c']
+        : ['#e0dfd7', '#bdbcb4', '#d6d5cc']
+      colors.forEach((color, i) => surface.addColorStop(i / 2, color))
+      const outline = new Path2D(face.path)
+      ctx.fillStyle = surface
+      ctx.fill(outline)
       ctx.restore()
     }
     await loadEngravingFonts(name, title, style)
-    paintNameplateText(ctx, name, title, style, productPhoto)
+    paintNameplateText(ctx, name, title, style, photo, engraving)
     return canvas
   } catch {
     return null
@@ -425,6 +427,7 @@ export function paintNameplateText(
   title: string,
   style: EngravingStyle,
   productPhoto?: string,
+  engraving?: string,
 ) {
   const { width: w, height: h } = ctx.canvas
   const face = productPhoto ? nameplateFace(productPhoto) : undefined
@@ -448,8 +451,16 @@ export function paintNameplateText(
   gold.addColorStop(0, '#f0d9a6')
   gold.addColorStop(0.5, '#d2ad6a')
   gold.addColorStop(1, '#a67f3e')
-  const draw = (text: string, sizeCqw: number, y: number, weight: number, family: string, heightLimit?: number) => {
-    const maxSize = heightLimit ?? (face ? panel.h * (title ? 0.48 : 0.85) : panel.h * (title ? 0.42 : 0.65))
+  const draw = (
+    text: string,
+    sizeCqw: number,
+    y: number,
+    weight: number,
+    family: string,
+    heightLimit?: number,
+  ) => {
+    const maxSize =
+      heightLimit ?? (face ? panel.h * (title ? 0.48 : 0.85) : panel.h * (title ? 0.42 : 0.65))
     const size = Math.min((sizeCqw / 100) * w, maxSize)
     ctx.font = `${weight} ${size}px ${family}`
     const fitted = Math.min(
@@ -460,23 +471,40 @@ export function paintNameplateText(
     ctx.direction = isArabic(text) ? 'rtl' : 'ltr'
     ctx.textAlign = 'center'
     ctx.textBaseline = 'middle'
-    ctx.fillStyle = face && face.tone !== 'black' ? '#30271b' : gold
+    ctx.fillStyle =
+      engraving === 'silver'
+        ? '#c0c5ce'
+        : engraving === 'black'
+          ? '#151515'
+          : engraving === 'gold'
+            ? gold
+            : face && face.tone !== 'black'
+              ? '#30271b'
+              : gold
+    // A fine engraved edge keeps black lettering readable on a dark holder.
+    ctx.shadowColor = engraving === 'black' ? 'rgba(255,255,255,0.45)' : 'rgba(0,0,0,0.45)'
+    ctx.shadowBlur = Math.max(0.5, w / 1600)
+    ctx.shadowOffsetY = Math.max(0.5, w / 1800)
     ctx.fillText(text, 0, y)
   }
   const nameFont = fontFor(style, name)
   const titleFont = fontFor(style, title, 500)
-  const titleSize = Math.min(w * 0.042 * titleFont.scale, panel.h * 0.30)
+  const titleSize = Math.min(w * 0.042 * titleFont.scale, panel.h * 0.3)
   ctx.font = `${titleFont.weight} ${titleSize}px ${titleFont.family}`
   let titleLines = [title]
   const words = title.trim().split(/\s+/)
   // Split long job titles at a word boundary instead of shrinking them to tiny lettering.
-  const singleLineSize = titleSize * Math.min(1, panel.w * 0.94 / Math.max(1, ctx.measureText(title).width))
-  if (words.length > 1 && singleLineSize < Math.min(titleSize, panel.h * 0.20)) {
+  const singleLineSize =
+    titleSize * Math.min(1, (panel.w * 0.94) / Math.max(1, ctx.measureText(title).width))
+  if (words.length > 1 && singleLineSize < Math.min(titleSize, panel.h * 0.2)) {
     let bestWidth = Infinity
     for (let i = 1; i < words.length; i++) {
       const lines = [words.slice(0, i).join(' '), words.slice(i).join(' ')]
       const width = Math.max(...lines.map((line) => ctx.measureText(line).width))
-      if (width < bestWidth) { bestWidth = width; titleLines = lines }
+      if (width < bestWidth) {
+        bestWidth = width
+        titleLines = lines
+      }
     }
   }
   const offset = title ? panel.h * (titleLines.length > 1 ? 0.22 : 0.16) : 0
@@ -487,16 +515,17 @@ export function paintNameplateText(
     nameFont.weight,
     nameFont.family,
   )
-  if (title) titleLines.forEach((line, i) =>
-    draw(
-      line,
-      4.2 * titleFont.scale,
-      panel.h * (titleLines.length > 1 ? 0.13 + i * 0.23 : 0.27),
-      titleFont.weight,
-      titleFont.family,
-      panel.h * (titleLines.length > 1 ? 0.20 : 0.30),
-    ),
-  )
+  if (title)
+    titleLines.forEach((line, i) =>
+      draw(
+        line,
+        4.2 * titleFont.scale,
+        panel.h * (titleLines.length > 1 ? 0.13 + i * 0.23 : 0.27),
+        titleFont.weight,
+        titleFont.family,
+        panel.h * (titleLines.length > 1 ? 0.2 : 0.3),
+      ),
+    )
   ctx.restore()
 }
 
@@ -507,8 +536,9 @@ export async function nameplateSnapshot(
   style: EngravingStyle,
   productPhoto?: string,
   samplePhoto = NAMEPLATE_PHOTO.src,
+  engraving?: string,
 ): Promise<File | null> {
-  const canvas = await renderNameplate(name, title, style, productPhoto, samplePhoto)
+  const canvas = await renderNameplate(name, title, style, productPhoto, samplePhoto, engraving)
   if (!canvas) return null
   const blob = await new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, 'image/png'))
   return blob ? new File([blob], 'nameplate-preview.png', { type: 'image/png' }) : null
@@ -516,9 +546,16 @@ export async function nameplateSnapshot(
 
 /** A cart line's design in one short line: name · title · lettering (page language). */
 export function designSummary(
-  design: { line1?: string; line2?: string; style?: string },
+  design: { line1?: string; line2?: string; style?: string; engraving?: string },
   lang: 'ar' | 'en',
 ): string {
   const lettering = design.style ? engravingFont(design.style)[lang] : ''
-  return [design.line1, design.line2, lettering].filter(Boolean).join(' · ')
+  const colors: Record<string, { ar: string; en: string }> = {
+    gold: { ar: 'نقش ذهبي', en: 'Gold engraving' },
+    silver: { ar: 'نقش فضي', en: 'Silver engraving' },
+    black: { ar: 'نقش أسود', en: 'Black engraving' },
+  }
+  return [design.line1, design.line2, lettering, colors[design.engraving ?? '']?.[lang]]
+    .filter(Boolean)
+    .join(' · ')
 }

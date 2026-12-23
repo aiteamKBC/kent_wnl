@@ -216,3 +216,10 @@ html.kent-home-route:root:root .kh-hero-skip { inset-inline-end: auto; inset-inl
 @media (max-width: 760px) {
  html.kent-home-route:root:root .kh-hero-skip { right: 18px; }
 }
+
+/* Desktop actions share the inline edge of the heading and copy. */
+@media (min-width: 761px) {
+ html.kent-home-route:root:root .kh-hero-copy { text-align: start; }
+ html.kent-home-route:root:root .kh-hero-actions { width: 100%; flex-direction: row; justify-content: flex-start; align-items: center; margin-inline: 0; gap: 18px; }
+ html.kent-home-route:root:root .kh-hero-actions > * { flex: 0 1 auto; width: auto; max-width: 100%; }
+}

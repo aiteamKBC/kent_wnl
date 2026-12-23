@@ -145,7 +145,7 @@ export default function QuoteModal() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [open])
 
-  const subject = [context.product?.name ?? context.collection?.name, context.finish?.name]
+  const subject = [context.subject ?? context.product?.name ?? context.collection?.name, context.finish?.name]
     .filter(Boolean)
     .join(' · ')
   const reference = mutation.data?.reference

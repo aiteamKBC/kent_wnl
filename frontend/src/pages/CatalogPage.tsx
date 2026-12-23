@@ -101,7 +101,7 @@ export default function CatalogPage() {
             <SlidersHorizontal size={20} />
             {tr('تصفية النتائج', 'Refine results')}
           </h2>
-          <details className="catalog-filter-dropdown">
+          <details name="catalog-filters" className="catalog-filter-dropdown">
             <summary>{tr('المجموعة', 'Collection')}<span className="catalog-filter-count">{(params.get('collection') ?? '').split(',').filter(Boolean).length || ''}</span></summary>
             <div className="catalog-filter-options">
             {collections?.map((collection) => (
@@ -116,7 +116,7 @@ export default function CatalogPage() {
             ))}
             </div>
           </details>
-          <details className="catalog-filter-dropdown">
+          <details name="catalog-filters" className="catalog-filter-dropdown">
             <summary>{tr('التشطيب', 'Finish')}<span className="catalog-filter-count">{(params.get('finish') ?? '').split(',').filter(Boolean).length || ''}</span></summary>
             <div className="catalog-filter-options">
             {finishes?.map((finish) => (
@@ -132,7 +132,7 @@ export default function CatalogPage() {
             ))}
             </div>
           </details>
-          <details className="catalog-filter-dropdown">
+          <details name="catalog-filters" className="catalog-filter-dropdown">
             <summary>{tr('التخصيص', 'Personalization')}<span className="catalog-filter-count">{Number(params.get('personalizable') === '1') + Number(params.get('type') === 'nameplates') || ''}</span></summary>
             <div className="catalog-filter-options">
             <label>

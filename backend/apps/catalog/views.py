@@ -5,6 +5,7 @@ from rest_framework.pagination import PageNumberPagination
 
 from apps.core.api import PublicReadMixin
 
+from .color_families import grouped_sets
 from .models import Collection, Finish, Product, ProductImage, ProductType
 from .serializers import (
     CollectionDetailSerializer,
@@ -100,7 +101,10 @@ class ProductListView(PublicReadMixin, generics.ListAPIView):
         qs = product_queryset()
         params = self.request.query_params
         if params.get("pieces_only", "").lower() in TRUTHY:
-            qs = qs.filter(is_full_set=False).exclude(product_type__slug="full-sets")
+            qs = qs.filter(is_full_set=False).exclude(product_type__slug="full-sets").exclude(
+                Q(product_type__slug__icontains="crystal")
+                | Q(slug__icontains="crystal")
+            )
         if product_type := params.get("type"):
             qs = qs.filter(product_type__slug=product_type)
         if collection := params.get("collection"):
@@ -129,6 +133,8 @@ class ProductListView(PublicReadMixin, generics.ListAPIView):
         # 3D showroom: only products that have a model.
         if params.get("has_3d", "").lower() in TRUTHY:
             qs = qs.exclude(model_3d="")
+        if params.get("group_colors", "").lower() in TRUTHY:
+            qs = grouped_sets(qs)
         return qs
 
 
@@ -140,24 +146,23 @@ class ProductDetailView(PublicReadMixin, generics.RetrieveAPIView):
         return product_queryset()
 
     def get_object(self):
+        if hasattr(self, '_detail_product'):
+            return self._detail_product
         try:
-            return super().get_object()
+            self._detail_product = super().get_object()
+            return self._detail_product
         except Product.DoesNotExist as exc:  # pragma: no cover - get_object raises Http404
             raise Http404 from exc
 
     def get_serializer_context(self):
         context = super().get_serializer_context()
-        if "slug" in self.kwargs:
+        if "slug" in self.kwargs and self.request.query_params.get('inline_color') != '1':
             context["related"] = self.related_products()
         return context
 
     def related_products(self):
         """Manual "completes the set" relation, falling back to the same collection."""
-        product = (
-            Product.objects.filter(slug=self.kwargs["slug"]).only("id", "collection_id").first()
-        )
-        if product is None:
-            return []
+        product = self.get_object()
         manual = list(
             product_queryset().filter(pk__in=product.related_products.values("pk"))[:RELATED_LIMIT]
         )

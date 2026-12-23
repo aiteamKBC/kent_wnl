@@ -1,8 +1,9 @@
+import { CatalogImage } from '@/components/product/CatalogImage'
 import { categoryImageUrl } from '@/lib/categoryImageUrl'
 import type { ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowLeft, ArrowRight, PenLine } from 'lucide-react'
-import { useLang } from '@/lib/useLang'
+import { lp, useLang } from '@/lib/useLang'
 import { useHomeContent } from '@/lib/homeContent'
 
 export function HomeItems({ blockKey, children }: { blockKey: string; children: ReactNode }) {
@@ -16,8 +17,9 @@ export function HomeItems({ blockKey, children }: { blockKey: string; children: 
       {items
         .filter((i) => i.visible)
         .map((i, index) => {
-          const picture = i.image && <img src={blockKey === 'categories' ? categoryImageUrl(i.image) : i.image} alt="" loading="lazy" />
-          const link = url(i.url, '#')
+          const picture = i.image && <CatalogImage source={i.image} src={blockKey === 'categories' ? categoryImageUrl(i.image) : i.image} alt="" loading="lazy" />
+          const officeSetup = blockKey === 'services' && /تجهيز\s*المكاتب|office[\s-]*fit[\s-]*out/i.test(i.title)
+          const link = officeSetup ? lp(lang, '/office-setup') : url(i.url, '#')
           if (blockKey === 'services')
             return (
               <li key={i.id}>

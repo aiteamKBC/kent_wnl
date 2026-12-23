@@ -1,0 +1,16 @@
+/* Isolated approved typography refinement; no data or widget behavior changes. */
+html:root body #main .kent-admin-page-heading h1 { font-size: 22px; line-height: 1.5; }
+html:root body:is(.model-deskset, .model-piece) #main .kent-set-form-grid label,
+html:root body.model-crystalproduct #main #crystalproduct_form label {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+html:root body #main .kent-overview-ref .kent-overview-panel-head h2 { font-size: 16px; line-height: 1.6; }
+html:root body #main .kent-overview-ref :is(.kent-stat-label, .kent-table td, .kent-table th, .kent-insight-links a) { font-size: 13px; line-height: 1.65; }
+html:root body #main .kent-overview-ref .kent-insight-note { font-size: 13px; }
+html:root body #main #result_list :is(td, th) { line-height: 1.65; }
+html:root body #main :is(.kent-table, #result_list) { font-variant-numeric: tabular-nums; }
+@media (max-width: 1023px) {
+  html:root body #main .kent-overview-ref :is(.kent-table td, .kent-table th, .kent-insight-links a) { font-size: 14px; }
+}

@@ -221,8 +221,8 @@ a.kc-card { display: flex; flex-direction: column; color: inherit; text-decorati
 .kc-card-media,
 [data-theme='dark'] .kc-card-media { background: #fff; }
 .kc-card-body { flex: 1; display: flex; flex-direction: column; }
-.kc-grid .kc-card-body h3 { height: 4.5em; line-height: 1.5; }
-.kc-grid .kc-card-body p { height: 5.1em; overflow: hidden; }
+.kc-grid .kc-card-body h3 { min-height: 3em; line-height: 1.5; }
+.kc-grid .kc-card-body p { margin-block: 8px 14px; }
 .kc-card-meta { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: .8rem; margin-top: auto; }
 .kc-details-link { display: flex; align-items: center; justify-content: center; gap: 8px; border: 1px solid var(--line); border-radius: 5px; padding: 8px; margin-top: 14px; }
 .kc-empty-slot { visibility: hidden; pointer-events: none; }
@@ -286,3 +286,9 @@ html:root .kc-thumbnails button {
 /* Compact finish labels share the bottom baseline without resizing product cards. */
 .kc-color-tag { width: fit-content; flex: 0 0 auto; white-space: nowrap; }
 .kh-crystal-grid .kc-card-body > .kc-color-tag { align-self: flex-start; margin-top: auto; }
+
+@media (min-width: 701px) {
+ .kc-grid { gap: 22px; }
+ .kc-grid .kc-card-body { padding: 14px 16px 16px; gap: 4px; }
+ .kc-grid .kc-card-body h3 { font-size: 1rem; }
+}

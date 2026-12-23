@@ -1,0 +1,10 @@
+[
+  {
+    "file": "frontend/src/main.tsx",
+    "sha256": "5b2dead47e734bc4eb6a6c8a2e2dffad33b27ed60b8fb2bcdb090db0b93301b7"
+  },
+  {
+    "file": "backend/templates/admin/base_site.html",
+    "sha256": "2c1e39ae87fdca4ee0bdd6282b616759108e221796446c637f329d5fb39d5e98"
+  }
+]

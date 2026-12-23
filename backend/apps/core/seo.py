@@ -20,11 +20,18 @@ BRAND = "Kent Fine Touch"
 # The brand as visitors read it in the tab title: each page stays in one language.
 BRAND_TITLE = {"ar": "كنت فاين تاتش", "en": BRAND}
 PAGES = {
+    "office-setup": (
+        ("جرّب الطقم على مكتبك", "Try a set on your desk"),
+        (
+            "اختر طقم مكتب ثم التقط أو ارفع صورة مكتبك لمعاينة الطقم عليه، للأطقم المتاحة للتجربة.",
+            "Choose an eligible desk set, then take or upload a desk photo to preview the set in your space.",
+        ),
+    ),
     "": (
         ("أطقم وإكسسوارات مكاتب تنفيذية", "Executive desk sets and accessories"),
         (
-            "اكتشف أطقم وإكسسوارات المكاتب من كنت: خشب وجلد وتفاصيل معدنية، مع تخصيص لوحات الأسماء وطلبات الشركات في مصر.",
-            "Explore Kent wood and leather desk sets, executive accessories, personalized nameplates and corporate orders in Egypt.",
+            "اكتشف أطقم وإكسسوارات المكاتب من كنت، وخصص لوحة اسمك بنقش ذهبي أو فضي أو أسود، مع طلبات الشركات في مصر.",
+            "Explore Kent desk sets and accessories, nameplates with gold, silver or black engraving, and corporate orders in Egypt.",
         ),
     ),
     "sets": (
@@ -51,8 +58,8 @@ PAGES = {
     "personalization": (
         ("تخصيص لوحات الأسماء", "Personalized nameplates"),
         (
-            "صمم لوحة اسمك مع كنت، واختر النص والشعار المناسبين لمكتبك مع مراجعة التصميم قبل التنفيذ.",
-            "Personalize your Kent nameplate with your name and emblem, with artwork reviewed before production.",
+            "صمم لوحة اسمك مع كنت بنقش ذهبي أو فضي أو أسود على اللوحة الأصلية، واختر الاسم والمسمى أو الشعار مع مراجعة التصميم قبل التنفيذ.",
+            "Personalize your Kent nameplate with gold, silver or black lettering on its original plate. Add your name, title or logo, with artwork reviewed before production.",
         ),
     ),
     "corporate": (
@@ -142,6 +149,12 @@ def metadata(path):
                     or product.description
                     or product.name
                 )
+                if product.can_personalize:
+                    engraving_description = (
+                        'تخصيص لوحة الاسم بنقش ذهبي أو فضي أو أسود.'
+                        if lang == 'ar' else 'Nameplate personalization with gold, silver or black engraving.'
+                    )
+                    description = f'{engraving_description} {description}'
                 photo = next((p for p in product.images.all() if p.is_primary), None) or next(
                     iter(product.images.all()), None
                 )

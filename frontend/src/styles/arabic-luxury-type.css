@@ -1,0 +1,128 @@
+/* Arabic storefront only. Admin and English retain their current typography.
+   Aref Ruqaa is opt-in on marketing headings, never on product/checkout H1s. */
+@font-face {
+  font-family: 'Kent Aref Ruqaa';
+  src: url('@fontsource/aref-ruqaa/files/aref-ruqaa-arabic-400-normal.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+html:root:root:lang(ar) {
+  --font-marketing-ar: 'Kent Aref Ruqaa', 'Noto Naskh Arabic', serif;
+  --fs-marketing: clamp(3rem, 4vw, 4rem);
+  --fs-h2: clamp(1.875rem, 2.35vw, 2.25rem);
+  --fs-h3: clamp(1.375rem, 1.6vw, 1.5rem);
+  --fs-name: clamp(1rem, 1.2vw, 1.125rem);
+  --fs-price: clamp(1.125rem, 1.3vw, 1.25rem);
+  --fs-price-lg: var(--fs-price);
+  --fs-body: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+  --fs-ui: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+  --fs-small: clamp(0.8125rem, 0.78rem + 0.12vw, 0.875rem);
+  --body-leading: 1.75;
+  --ui-leading: 1.65;
+  --display-leading: 1.5;
+  --heading-leading: 1.45;
+  --section-weight: 600;
+  --kent-type-ivory: #f3ebdd;
+  --kent-type-champagne: #d4c7b3;
+  --kent-type-rule: #b59a6a;
+}
+html:root:root:lang(ar) main h1.kent-marketing-heading {
+  font-family: var(--font-marketing-ar);
+  font-size: var(--fs-marketing);
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.5;
+  letter-spacing: normal;
+  padding-block: 0.12em;
+  height: auto;
+  max-height: none;
+  overflow: visible;
+  text-wrap: balance;
+  color: var(--kent-type-ivory);
+}
+html:root:root:lang(ar) main :is(.kh-heading h2, .k-rule-title h2, .set-contents h2) {
+  font-size: var(--fs-h2);
+  font-weight: 600;
+  line-height: 1.45;
+  height: auto;
+  overflow: visible;
+}
+html:root:root:lang(ar) main h3 {
+  font-size: var(--fs-h3);
+  font-weight: 600;
+  line-height: 1.5;
+}
+html:root:root:lang(ar) main :is(.product-card-name, .kset-title, .kh-set-title, .set-title, .shop-card-title, .kh-piece h3, .kc-card-body h3),
+html:root:root:lang(ar) #home-pieces .kh-piece h3 {
+  font-size: var(--fs-name);
+  font-weight: 600;
+  line-height: 1.7;
+  height: auto;
+  max-height: none;
+  overflow: visible;
+  white-space: normal;
+  -webkit-line-clamp: unset;
+  overflow-wrap: anywhere;
+}
+html:root:root:lang(ar) main :is(.product-card-name, .kc-card-body h3) { min-height: 3.4em; }
+html:root:root:lang(ar) main :is(.k-price strong, .set-price, .kset-price, .product-card-price, .signature-price dd),
+html:root:root:lang(ar) .set-detail-price .k-price strong {
+  font-size: var(--fs-price);
+  font-weight: 600;
+  line-height: 1.5;
+}
+html:root:root:lang(ar) main p:not(.editorial-kicker, .results-count, .t-small, .kh-help-eyebrow, .kc-eyebrow, .t-eyebrow) {
+  font-size: var(--fs-body);
+  font-weight: 400;
+  line-height: 1.75;
+}
+html:root:root:lang(ar) main :is(.k-btn, .kh-button, .kset-btn, .kc-button, .page-back-button, .kh-text-link),
+html:root:root:lang(ar) .kh-signature-actions :is(button, a) {
+  font-size: var(--fs-ui);
+  font-weight: 500;
+  line-height: 1.6;
+}
+html:root:root:lang(ar) main :is(small, .signature-hint, .signature-product, .product-collection-label, .kset-subtitle) {
+  font-size: var(--fs-small);
+  line-height: 1.75;
+}
+/* Only dark editorial surfaces: never recolor light cards or input states. */
+html:root:root:lang(ar) .kent-home :is(.kh-heading, .kh-story-inner, .kh-materials) h2 { color: var(--kent-type-ivory); }
+html:root:root:lang(ar) .kent-home :is(.kh-heading, .kh-story-inner, .kh-materials) p { color: var(--kent-type-champagne); }
+html:root:root:lang(ar) .kent-home .kh-heading-center { gap: 8px; margin-bottom: clamp(20px, 2.4vw, 32px); }
+html:root:root:lang(ar) .kent-home .kh-heading-center h2 {
+  max-width: 100%;
+  gap: clamp(10px, 1.5vw, 24px);
+  margin-block: 0;
+  text-align: center;
+}
+html:root:root:lang(ar) .kh-heading-center h2::before,
+html:root:root:lang(ar) .kh-heading-center h2::after,
+html:root:root:lang(ar) .k-rule-title > div > span {
+  width: clamp(22px, 6vw, 88px);
+  height: 1px;
+  flex-shrink: 0;
+  background: linear-gradient(90deg, transparent, var(--kent-type-rule), transparent);
+  opacity: 0.8;
+}
+html:root:root:lang(ar) .k-rule-title p { margin-top: 8px; }
+@media (max-width: 767px) {
+  html:root:root:lang(ar) {
+    --fs-marketing: clamp(2rem, 5.2vw, 2.5rem);
+    --fs-h2: clamp(1.5rem, 3.65vw, 1.75rem);
+    --fs-h3: clamp(1.25rem, 2.9vw, 1.375rem);
+    --fs-name: clamp(0.9375rem, 2.1vw, 1rem);
+    --fs-price: clamp(1rem, 2.35vw, 1.125rem);
+    --fs-ui: clamp(0.875rem, 0.8rem + 0.4vw, 1rem);
+  }
+  html:root:root:lang(ar) #home-pieces :is(.k-avail, .kh-piece > .kh-text-link) { font-size: var(--fs-small); }
+  html:root:root:lang(ar) .kh-signature .signature-engraving-option { font-size: var(--fs-ui); }
+}
+/* Respect the existing large-reading accessibility mode instead of capping it. */
+html.kent-large-reading:root:root:lang(ar) {
+  --fs-body: 1.25rem;
+  --fs-ui: 1.125rem;
+  --fs-small: 1rem;
+  --fs-name: 1.25rem;
+}

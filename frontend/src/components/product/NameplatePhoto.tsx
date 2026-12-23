@@ -3,6 +3,8 @@ import { useEffect, useRef, useState } from 'react'
 import { useLang } from '@/lib/useLang'
 import { backdropAttributes } from '@/lib/productPresentation'
 import { studioImageUrl } from '@/lib/studioImages'
+import { nameplateFace } from '@/lib/nameplateFaces'
+import { engravingOptions } from '@/lib/engravingOptions'
 import {
   fitSize,
   fontFor,
@@ -21,6 +23,7 @@ export function NameplatePhoto({
   title,
   style = 'classic',
   className,
+  engraving,
   compact = false,
   src = NAMEPLATE_PHOTO.src,
   productPhoto = false,
@@ -29,23 +32,28 @@ export function NameplatePhoto({
   name: string
   title?: string
   style?: EngravingStyle
+  engraving?: string
   className?: string
   compact?: boolean
   src?: string
   productPhoto?: boolean
   alt?: string
 }) {
+  const lang = useLang()
+  const colorLabel = engravingOptions.find((option) => option.value === engraving)?.[lang]
+  const previewAlt = [alt || (lang === 'ar' ? 'معاينة لوحة الاسم' : 'Nameplate preview'), colorLabel].filter(Boolean).join(' — ')
   const nameFont = fontFor(style, name)
   const titleFont = fontFor(style, title ?? '', 400)
-  if (productPhoto) {
+  if (productPhoto || nameplateFace(src)) {
     return (
       <ProductNameplatePhoto
         name={name}
         title={title ?? ''}
         style={style}
         src={src}
-        alt={alt}
+        alt={previewAlt}
         className={className}
+        engraving={engraving}
       />
     )
   }
@@ -58,7 +66,7 @@ export function NameplatePhoto({
         src={studioImageUrl(src)}
         width={NAMEPLATE_PHOTO.width}
         height={NAMEPLATE_PHOTO.height}
-        alt={alt}
+        alt={previewAlt}
         loading="lazy"
         decoding="async"
       />
@@ -76,6 +84,14 @@ export function NameplatePhoto({
           dir="auto"
           className="nameplate-photo-line"
           style={{
+            color:
+              engraving === 'silver'
+                ? '#c0c5ce'
+                : engraving === 'black'
+                  ? '#151515'
+                  : engraving === 'gold'
+                    ? '#d2ad6a'
+                    : undefined,
             fontFamily: nameFont.family,
             fontWeight: nameFont.weight,
             lineHeight: nameFont.leading,
@@ -89,6 +105,14 @@ export function NameplatePhoto({
             dir="auto"
             className="nameplate-photo-line is-title"
             style={{
+              color:
+                engraving === 'silver'
+                  ? '#c0c5ce'
+                  : engraving === 'black'
+                    ? '#151515'
+                    : engraving === 'gold'
+                      ? '#d2ad6a'
+                      : undefined,
               fontFamily: titleFont.family,
               fontWeight: titleFont.weight,
               lineHeight: titleFont.leading,
@@ -110,12 +134,14 @@ function ProductNameplatePhoto({
   src,
   alt,
   className,
+  engraving,
 }: {
   name: string
   title: string
   style: EngravingStyle
   src: string
   alt: string
+  engraving?: string
   className?: string
 }) {
   const lang = useLang()
@@ -148,7 +174,7 @@ function ProductNameplatePhoto({
       if (!ctx) return
       ctx.clearRect(0, 0, canvas.width, canvas.height)
       ctx.drawImage(preview.canvas, 0, 0)
-      paintNameplateText(ctx, name, title, style, src)
+      paintNameplateText(ctx, name, title, style, src, engraving)
     }
     const scheduleDraw = () => {
       if (!active) return
@@ -163,7 +189,7 @@ function ProductNameplatePhoto({
       active = false
       cancelAnimationFrame(frame)
     }
-  }, [preview, name, title, style, src])
+  }, [preview, name, title, style, src, engraving])
   return (
     <figure
       {...backdropAttributes(src)}

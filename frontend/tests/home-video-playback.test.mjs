@@ -20,7 +20,7 @@ function visit() {
   return memory.exports
 }
 
-function mount(source, playback, exportName, props = {}) {
+function mount(source, playback, exportName, props = {}, queryMocks = {}) {
   const state = []
   const effects = []
   let cursor = 0
@@ -58,8 +58,10 @@ function mount(source, playback, exportName, props = {}) {
       useProducts: () => ({}),
       useProductTypes: () => ({}),
       useSettings: () => ({}),
+      ...queryMocks,
     },
     '@/lib/crystal': { useCrystalProducts: () => ({ data: [] }) },
+    '@/lib/setColors': { uniqueSetFamilies: (products) => products, isCrystalPiece: () => false },
     '@/stores/assistant': { useAssistant: () => () => {} },
     '@/lib/assets': { assetUrl: (path) => path },
     '@/lib/studioImages': { studioImageUrl: (path) => path },
@@ -91,6 +93,20 @@ function mount(source, playback, exportName, props = {}) {
 }
 
 const heroProps = { items: [], fallback: '/poster.jpg', video: '/hero.webm' }
+
+test('home waits for configuration once and retains content during background refresh', () => {
+  let settings = { isPending: true }
+  const render = mount(homeSource, visit(), 'default', {}, { useSettings: () => settings })
+  const loading = render()
+  assert.ok(loading.some((node) => node.props?.role === 'status'))
+  assert.ok(!loading.some((node) => node.props?.blockKey === 'hero'))
+  settings = { data: { media_slots: {} }, isPending: false }
+  const ready = render()
+  const blocks = ready.filter((node) => node.props?.blockKey).map((node) => node.props.blockKey)
+  assert.ok(blocks.includes('hero') && blocks.includes('sets') && blocks.includes('crystal'))
+  settings = { data: { media_slots: {} }, isPending: false, isFetching: true }
+  assert.deepEqual(render().filter((node) => node.props?.blockKey).map((node) => node.props.blockKey), blocks)
+})
 
 test('StrictMode cleanup cannot turn an old play rejection into a paused hero', async () => {
   const render = mount(heroSource, visit(), 'HeroSlides', heroProps)

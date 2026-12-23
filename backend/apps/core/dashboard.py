@@ -11,6 +11,7 @@ from django.templatetags.static import static
 from django.urls import reverse
 from django.utils import timezone
 from django.utils.translation import gettext_lazy as _
+from django.utils.translation import get_language
 
 from apps.catalog.models import MISSING, CrystalProduct, Product, ProductImage
 from apps.core.models import HomeSection
@@ -136,6 +137,7 @@ def _sales(user, period="month", query=""):
     if query:
         latest = latest.filter(Q(reference__icontains=query) | Q(name__icontains=query))
     return {
+        "paid_total": _egp(period_orders.filter(payment_status=PaymentStatus.PAID).aggregate(value=Sum("total"))["value"]),
         "total": _egp(totals["revenue"]),
         "count": totals["count"],
         "order_count": period_orders.count(),
@@ -531,4 +533,67 @@ def dashboard_callback(request, context):
     if user.has_perm("core.view_catalogue"):
         catalog.append({"label": _("Catalogue"), "icon": "menu_book", "value": _("Manage"), "url": reverse("admin:core_catalogue_changelist")})
     context["kent_catalog_overview"] = catalog
+    _overview_details(user, context)
     return context
+
+
+def _overview_details(user, context):
+    """Operational summaries use live records and the same permissions as their links."""
+    from django_q.models import Failure
+    from apps.reviews.models import Review
+    from apps.core.models import CataloguePage
+
+    def label(ar, en):
+        return ar if (get_language() or '').startswith('ar') else en
+
+    attention = context['kent_attention']
+    sales = context['kent_sales']
+    if sales:
+        context['kent_overview_stats'].insert(1, {
+            'label': label('المبالغ المدفوعة', 'Paid order value'),
+            'value': sales['paid_total'], 'icon': 'account_balance_wallet',
+            'hint': label('طلبات الفترة المحددة المسجلة كمدفوعة', 'Selected-period orders marked paid'),
+            'url': _url('admin:orders_order_changelist', 'stage=all&payment_status__exact=PAID' + (
+                '' if context['kent_period'] == 'all' else '&created_at__date__gte=' + str(
+                    timezone.localdate() if context['kent_period'] == 'today' else timezone.localdate().replace(day=1)
+                )
+            )),
+        })
+        pending = Order.objects.filter(payment_status=PaymentStatus.PENDING).exclude(fulfillment_status=FulfillmentStatus.CANCELLED)
+        attention.append({
+            'label': label('طلبات في انتظار الدفع', 'Orders awaiting payment'),
+            'value': pending.count(), 'icon': 'credit_card', 'tone': 'new',
+            'hint': label('كل الفترات، باستثناء الملغي', 'All time, excluding cancelled orders'),
+            'url': _url('admin:orders_order_changelist', 'payment_status__exact=PENDING&fulfillment_status__in=NEW,PROCESSING,SHIPPED,IN_TRANSIT,DELIVERED'),
+        })
+        delivery = context['kent_delivery']
+        item = {
+            'label': label('لم يتم التوصيل', 'Not delivered yet'),
+            'value': delivery['not_delivered'], 'icon': 'local_shipping', 'tone': 'sent',
+            'hint': label('طلبات مفتوحة من كل الفترات', 'Open orders, all time'),
+            'url': _url('admin:orders_order_changelist', 'fulfillment_status__in=NEW,PROCESSING,SHIPPED,IN_TRANSIT'),
+        }
+        context['kent_overview_stats'].append(item)
+        attention.append(item)
+    for permission, model, filters, ar, en, icon, url, query in [
+        ('reviews.view_review', Review, {'is_published': False}, 'آراء غير منشورة', 'Unpublished reviews', 'star', 'admin:reviews_review_changelist', 'is_published__exact=0'),
+        ('django_q.view_failure', Failure, {}, 'مهام فاشلة', 'Failed tasks', 'error', 'admin:django_q_failure_changelist', ''),
+    ]:
+        if user.has_perm(permission):
+            attention.append({'label': label(ar, en), 'value': model.objects.filter(**filters).count(), 'icon': icon, 'tone': 'new', 'url': _url(url, query)})
+
+    content = []
+    for permission, model, ar, en, icon, url in [
+        ('core.view_homesection', HomeSection, 'أقسام الصفحة الرئيسية', 'Home page sections', 'home', 'admin:core_homesection_changelist'),
+        ('core.view_cataloguepage', CataloguePage, 'صفحات الكتالوج', 'Catalogue pages', 'menu_book', 'admin:core_cataloguepage_changelist'),
+    ]:
+        if user.has_perm(permission):
+            counts = model.objects.aggregate(total=Count('pk'), visible=Count('pk', filter=Q(is_visible=True)))
+            content.append({'label': label(ar, en), 'icon': icon, 'url': _url(url),
+                            'text': label(f"{counts['visible']} ظاهر / {counts['total']} إجمالي", f"{counts['visible']} visible / {counts['total']} total")})
+    if user.has_perm('catalog.view_piece'):
+        pieces = Product.objects.filter(is_full_set=False)
+        for key, ar, en, icon in [('images', 'قطع بدون صور', 'Pieces missing photos', 'image'), ('english', 'قطع تحتاج ترجمة', 'Pieces missing English copy', 'translate')]:
+            content.append({'label': label(ar, en), 'text': pieces.filter(MISSING[key]).count(), 'icon': icon,
+                            'url': _url('admin:catalog_piece_changelist', f'missing={key}')})
+    context['kent_content_status'] = content

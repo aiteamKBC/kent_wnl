@@ -26,6 +26,7 @@ export default function SetsPage() {
   const pageSize = 6;
   const sets = useProducts({
     type: SETS_TYPE,
+    groupColors: true,
     collection: collection || undefined,
     finish: params.get("finish") || undefined,
     // Default = the order the sets are dragged into in the admin.

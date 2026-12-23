@@ -1,3 +1,4 @@
+import { CatalogImage } from '@/components/product/CatalogImage'
 import { X } from 'lucide-react'
 import { useEffect, useRef } from 'react'
 import { Link } from 'react-router-dom'
@@ -55,7 +56,7 @@ export function CartDrawer() {
           {lines.map((l) => (
             <li key={l.key}>
               <span className="tile">
-                {l.image && <img className="tile-img" src={l.image} alt="" />}
+                {l.image && <CatalogImage className="tile-img" src={l.image} alt="" />}
               </span>
               <span>
                 <Link to={lp(lang, `/products/${l.slug}`)} onClick={closeDrawer}>

@@ -83,21 +83,24 @@
   font-size: clamp(15px, 1.4vw, 19px);
   line-height: 1.7;
 }
-.kh-promo-card-actions {
+.kent-home .kh-promo-card-actions {
   display: flex;
   direction: ltr;
   align-items: stretch;
-  justify-content: center;
-  flex-wrap: nowrap;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  width: 100%;
   gap: clamp(8px, 2vw, 20px);
   margin-top: 10px;
 }
-.kh-promo-card-actions > :is(a, button) {
-  flex: 0 1 auto;
-  min-width: 0;
+.kent-home .kh-promo-card-actions > :is(a, button) {
+  flex: 0 0 auto;
+  width: max-content;
+  min-width: max-content;
   min-height: 44px;
+  white-space: nowrap;
 }
-.kh-promo-card-actions > :is(a, button) > span:last-child { min-width: 0; }
+.kent-home .kh-promo-card-actions > :is(a, button) > span { white-space: nowrap; }
 .kh-promo-card-actions svg { flex-shrink: 0; }
 .kh-promo-card-discover,
 .kh-promo-card-request,

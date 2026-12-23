@@ -7,6 +7,8 @@
 <script src="{% static 'admin/kent/kent-mobile-cards.js' %}?v=3" defer></script>
 <link rel="stylesheet" href="{% static 'admin/kent/kent-save-actions.css' %}?v=20261219">
 <script src="{% static 'admin/kent/kent-save-actions.js' %}?v=20261219" defer></script>
+<link rel="stylesheet" href="{% static 'admin/kent/kent-field-layout.css' %}?v=20261222-select-alignment">
+<link rel="stylesheet" href="{% static 'admin/kent/kent-approved-type-refinement.css' %}?v=20261222">
 {% if cl %}<meta name="kent-list-page" content="{{ cl.page_num }}"><meta name="kent-list-size" content="{{ cl.list_per_page }}">{% endif %}<script>try { localStorage.setItem('adminTheme', JSON.stringify('light')); if (!localStorage.getItem('sidebarWidth')) localStorage.setItem('sidebarWidth', '248'); document.documentElement.classList.remove('dark'); } catch (e) {}</script>{% endblock %}
 
 {% comment %}

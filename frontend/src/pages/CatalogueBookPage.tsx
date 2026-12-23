@@ -1,3 +1,4 @@
+import { CatalogImage } from '@/components/product/CatalogImage'
 import { studioImage, studioImageUrl } from '@/lib/studioImages'
 import { stageAttributes } from '@/lib/productPresentation'
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
@@ -18,7 +19,6 @@ import { cx, formatNumber } from "@/lib/format";
 import {
   useCatalogue,
   useProduct,
-  useProductDetails,
   useProducts,
 } from "@/lib/queries";
 import { COLOR_FAMILIES } from "@/lib/setColors";
@@ -108,15 +108,12 @@ export default function CatalogueBookPage() {
 
   const detail = useProduct(current?.slug);
   const components = detail.data?.components ?? [];
-  // Every set's pieces load up front, so stepping shows the next set at once, and the grid keeps
-  // room for the largest set: the card stays the same size whichever set is showing.
-  const allDetails = useProductDetails(
-    useMemo(() => ordered.map((s) => s.slug), [ordered]),
-  );
+  // Tile counts reserve room without fetching every set's complete gallery and pieces.
+  // Details load only for the selected set and remain in the shared query cache.
   const slots = Math.max(
     6,
     components.length,
-    ...allDetails.map((q) => q.data?.components?.length ?? 0),
+    ...ordered.map((set) => set.piece_count ?? 0),
   );
   // On wide screens the pieces sit in a fixed number of rows that fill the card's height; a set
   // with more pieces gets one more column instead of a taller card.
@@ -483,7 +480,7 @@ export default function CatalogueBookPage() {
 
                   <figure className="kcat-hero" {...(shown ? stageAttributes({is_full_set:false,product_type:shown.product_type}, heroImage) : current ? stageAttributes(current, heroImage) : {})}>
                     {heroImage ? (
-                      <img
+                      <CatalogImage
                         key={heroImage.src}
                         src={
                           studioImageUrl(heroImage.renditions.large ?? heroImage.renditions.card ?? heroImage.src)
@@ -607,7 +604,7 @@ export default function CatalogueBookPage() {
                       >
                         <span className="kcat-piece-media" {...stageAttributes({is_full_set:false,product_type:c.product_type}, c.image)}>
                           {c.image ? (
-                            <img
+                            <CatalogImage
                               src={studioImageUrl(c.image.renditions.card ?? c.image.src)}
                               srcSet={studioImage(c.image)?.srcset || undefined}
                               sizes="150px"

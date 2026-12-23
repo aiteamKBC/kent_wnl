@@ -20,6 +20,7 @@ import { accessoryCutouts } from './accessoryStudioImages'
 import { accessoryImageKeys } from './accessoryImageKeys'
 import { setCutouts, setImageKeys } from './setStudioImages'
 import { normalizedSetImages } from './normalizedSetImages'
+import { nameplateFace } from './nameplateFaces'
 
 // Only these inspected source photographs have approved non-generative cutouts.
 // New uploads or unknown images pass through unchanged; no database mutation.
@@ -87,6 +88,18 @@ export function studioImageUrl(src: string | undefined): string | undefined {
   const original = path.match(/\/((?:products\/[^/]+|crystal\/covers)\/[^/]+)\.[^/.]+$/)
   const key = rendition?.[1] ?? original?.[1]
   return (key && cutouts[key]) || src
+}
+
+/** Recover reviewed nameplate identity even after a card has resolved its local asset. */
+export function nameplateImageSource(src: string | undefined): string | undefined {
+  if (!src) return undefined
+  const resolved = studioImageUrl(src)
+  for (const [key, asset] of Object.entries(cutouts)) {
+    if (asset !== resolved) continue
+    const original = `/${key}.png`
+    if (nameplateFace(original)) return original
+  }
+  return undefined
 }
 
 /** A presentation copy keeps metadata/original URLs and never mutates API data. */

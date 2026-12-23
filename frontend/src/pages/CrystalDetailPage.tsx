@@ -1,27 +1,29 @@
+import { BackButton } from '@/components/layout/BackButton'
+import { useQuote } from '@/stores/quote'
 import { useState } from 'react'
-import { Link, useParams } from 'react-router-dom'
-import { Box, ChevronLeft, ChevronRight, CreditCard, ShoppingCart } from 'lucide-react'
+import { useParams } from 'react-router-dom'
+import { Box } from 'lucide-react'
 import { Helmet } from 'react-helmet-async'
 import { useCrystalProducts, type CrystalProduct } from '@/lib/crystal'
 import { CrystalCardMedia } from '@/components/product/CrystalCardMedia'
 import { crystalPresentationImages } from '@/lib/crystalPresentation'
-import { lp, useLang } from '@/lib/useLang'
+import { useLang } from '@/lib/useLang'
 import NotFoundPage from '@/pages/NotFoundPage'
 import '@/styles/crystal.css'
 
 function CrystalDetail({ product }: { product: CrystalProduct }) {
+  const openQuote = useQuote((state) => state.openQuote)
   const lang = useLang()
   const tr = (ar: string, en: string) => lang === 'ar' ? ar : en
   const images = crystalPresentationImages(product.cover, product.images)
   const [selected, setSelected] = useState(product.cover)
-  const Arrow = lang === 'ar' ? ChevronRight : ChevronLeft
   return (
     <div className="kc-page container-k">
       <Helmet>
         <title>{product.seo?.title[lang] || product.name[lang]} | Kent</title>
         <meta name="description" content={product.seo?.description[lang] || product.description[lang]} />
       </Helmet>
-      <Link className="kc-back" to={lp(lang, '/crystal')}><Arrow size={18} />{tr('كل قطع الكريستال', 'All crystal pieces')}</Link>
+      <BackButton sticky fallback="/crystal" label={tr('رجوع لكل قطع الكريستال', 'Back to all crystal pieces')} />
       <div className="kc-detail">
         <section className="kc-detail-copy">
           <span className={`kc-color-tag kc-${product.color}`}>{product.color === 'gold' ? tr('ذهبي', 'Gold') : tr('فضي', 'Silver')}</span>
@@ -45,25 +47,20 @@ function CrystalDetail({ product }: { product: CrystalProduct }) {
           </p>
           <div className="kc-price"><span>{tr('السعر', 'Price')}</span><strong>{product.price === null ? tr('السعر عند الطلب', 'Price on request') : `${product.price.toLocaleString(lang)} ${tr('ج.م.', 'EGP')}`}</strong></div>
           <div className="set-detail-actions" aria-describedby="crystal-actions-note">
-            <button type="button" className="k-btn k-btn-primary set-detail-buy" disabled>
-              <CreditCard size={18} aria-hidden="true" />{tr('اشترِ الآن', 'Buy now')}
+            <button type="button" className="k-btn k-btn-primary" onClick={() => openQuote({
+              subject: product.name[lang],
+              requestDetails: { crystal_slug: product.slug, crystal_name: product.name[lang] },
+              quantity: 1,
+            })}>
+              {tr('اطلب عرض سعر', 'Request a price quote')}
             </button>
-            <button type="button" className="k-btn k-btn-outline set-detail-cart" disabled>
-              <ShoppingCart size={18} aria-hidden="true" />{tr('أضف إلى السلة', 'Add to cart')}
+            <button type="button" className="k-btn k-btn-outline" disabled>
+              <Box size={18} aria-hidden="true" />{tr('شاهد القطعة 3D', 'View piece in 3D')}
             </button>
-            <div className="set-detail-extras">
-              <button type="button" className="k-btn k-btn-outline set-detail-personalize" disabled>
-                {tr('خصص قطعتك', 'Personalize')}
-              </button>
-              <button type="button" className="k-btn k-btn-outline set-detail-3d" disabled>
-                <Box size={18} aria-hidden="true" />{tr('شاهد القطعة ثلاثية الأبعاد', 'View in 3D')}
-              </button>
-            </div>
             <p id="crystal-actions-note" className="set-detail-buy-note">
-              {tr('الشراء والتخصيص والعرض ثلاثي الأبعاد غير متاحة لهذه القطعة حاليًا. يمكنكم الاستفسار عنها أدناه.', 'Purchase, personalization and 3D are currently unavailable for this piece. You can enquire below.')}
+              {tr('اطلب عرض سعر لتأكيد السعر والتوفر قبل الشراء. العرض ثلاثي الأبعاد يتاح عند إضافة ملف القطعة.', 'Request a quote to confirm price and availability before purchase. 3D viewing will be available once the model is added.')}
             </p>
           </div>
-          <Link className="kc-inquiry" to={lp(lang, '/contact')}>{tr('استفسر عن القطعة', 'Enquire about this piece')}</Link>
         </section>
         <section className="kc-gallery" aria-label={tr('صور القطعة', 'Product photos')}>
           <CrystalCardMedia className="kc-detail-image" source={images.includes(selected) ? selected : images[0] ?? product.cover} alt={product.name[lang]} loading="eager" />

@@ -1,4 +1,7 @@
-import { Select } from '@/components/ui/Select'
+import { EngravingPicker } from '@/components/product/EngravingPicker'
+import { BackButton } from '@/components/layout/BackButton'
+import { TryOnDeskButton } from '@/components/product/TryOnDesk'
+import { SETS_TYPE } from '@/lib/sets'
 import { Check, CheckCheck, Package, ShoppingCart, SlidersHorizontal } from 'lucide-react'
 import { useId, useState } from 'react'
 import { Link, Navigate, useNavigate, useSearchParams } from 'react-router-dom'
@@ -51,6 +54,8 @@ export default function PersonalizationPage() {
   const navigate = useNavigate()
   const [name, setName] = useState(() => (params.get('name') ?? '').slice(0, 60))
   const [title, setTitle] = useState('')
+  const [engraving, setEngraving] = useState(() => ['gold', 'silver', 'black'].includes(params.get('engraving') ?? '') ? params.get('engraving')! : 'gold')
+  const [showPrice, setShowPrice] = useState(false)
   const [mode, setMode] = useState(() =>
     ['logo', 'signature'].includes(params.get('mode') ?? '') ? params.get('mode')! : 'name',
   )
@@ -100,17 +105,29 @@ export default function PersonalizationPage() {
       ? cartLineFor(product, finish?.slug)
       : null
   const canBuy = mode === 'name' && !files.length && !notes.trim() && line && fee != null
+  const quantity = Math.max(
+    1,
+    Math.min(product?.stock_left ?? MAX_QTY, MAX_QTY, Math.floor(Number(params.get('qty')) || 1)),
+  )
   function buyWithoutEngraving() {
     if (!line) return
     const qty = Math.max(
       1,
       Math.min(product?.stock_left ?? MAX_QTY, MAX_QTY, Number(params.get('qty')) || 1),
     )
-    add(line, qty, { silent: true })
+    useCart.getState().buyNow(line, qty)
     useCart.getState().closeDrawer()
     navigate(lp(lang, '/checkout'))
   }
   const isSet = Boolean(product?.is_full_set)
+  // A standalone nameplate previews its parent set, never just the nameplate.
+  const relatedSets = useProducts({ type: SETS_TYPE, collection: product?.collection.slug ?? collectionSlug, pageSize: 100 })
+  const matchingSets = relatedSets.data?.results.filter((item) => item.collection.slug === (product?.collection.slug ?? collectionSlug)) ?? []
+  const parentSet = useProduct(!isSet && matchingSets.length === 1 ? matchingSets[0].slug : undefined)
+  const deskSet = isSet ? product : parentSet.data
+  const deskFinish = deskSet?.finishes.find((item) => item.slug === finish?.slug)
+    ?? deskSet?.finishes.find((item) => item.slug === deskSet.default_finish)
+    ?? deskSet?.finishes[0] ?? null
   /** “Done”: the designed set goes to the cart, in place of the same set without a design,
    * and the visitor continues straight to checkout. */
   function finishDesign() {
@@ -137,7 +154,8 @@ export default function PersonalizationPage() {
     style,
     style_name: engravingFont(style).ar,
     base_finish: finish?.slug ?? '',
-    engraving: 'gold',
+    engraving,
+    surface: 'original',
     nameplate_product: plateSlug ?? '',
     nameplate_image:
       plateImage?.original ?? plateSource ?? (!hasProductContext ? homePlateSource : ''),
@@ -147,7 +165,14 @@ export default function PersonalizationPage() {
     try {
       const preview =
         mode === 'name' && name.trim() && (!hasProductContext || plateSource)
-          ? await nameplateSnapshot(name.trim(), title.trim(), style, plateSource, homePlateSource)
+          ? await nameplateSnapshot(
+              name.trim(),
+              title.trim(),
+              style,
+              plateSource,
+              homePlateSource,
+              engraving,
+            )
           : null
       openQuote({
         requestKind: 'personalization',
@@ -176,6 +201,17 @@ export default function PersonalizationPage() {
   }
   return (
     <div className="signature-page container-k">
+      <BackButton
+        sticky
+        label={productSlug ? (isSet ? tr('رجوع للطقم', 'Back to set') : tr('رجوع للمنتج', 'Back to product')) : tr('رجوع للتصفح', 'Back to browsing')}
+        fallback={
+          productSlug
+            ? `/products/${productSlug}${finish ? `?${new URLSearchParams({ finish: finish.slug })}` : ''}`
+            : collectionSlug
+              ? `/collections/${collectionSlug}`
+              : '/sets'
+        }
+      />
       <nav aria-label={tr('مسار التصفح', 'Breadcrumb')} className="k-breadcrumb signature-crumb">
         <ol>
           <li>
@@ -224,6 +260,17 @@ export default function PersonalizationPage() {
             ))}
           </div>
           {product && <small className="signature-product">{product.name}</small>}
+          <div className="signature-desk-preview">
+            {deskSet ? <TryOnDeskButton
+              product={deskSet}
+              finish={deskFinish}
+              label={tr('شوف طقمك على مكتبك', 'See your set on your desk')}
+              showUnavailable
+              className="k-btn k-btn-outline"
+            /> : <Link className="k-btn k-btn-outline" to={lp(lang, '/office-setup')}>
+              {tr('اختار طقمك وشوفه على مكتبك', 'Choose a set to see on your desk')}
+            </Link>}
+          </div>
           {mode === 'name' ? (
             <>
               <label className="signature-row signature-name-entry" htmlFor={nameId}>
@@ -311,38 +358,52 @@ export default function PersonalizationPage() {
               </div>
             </fieldset>
           )}
-          <label className="signature-row">
-            <span>{tr('طريقة النقش', 'Engraving')}</span>
-            <Select className="field" value="gold" onChange={() => {}}>
-              <option value="gold">{tr('نقش ذهبي', 'Gold engraving')}</option>
-            </Select>
-          </label>
-          <dl className="signature-price">
-            <div>
-              <dt>{isSet ? tr('سعر الطقم', 'Set price') : tr('سعر القطعة', 'Piece price')}</dt>
-              <dd>
-                {product?.price != null
-                  ? formatPrice(product.price, lang)
-                  : tr('حسب القطعة المختارة', 'Based on the selected piece')}
-              </dd>
-            </div>
-            <div>
-              <dt>{tr('تخصيص الاسم', 'Name engraving')}</dt>
-              <dd>
-                {mode === 'name' && fee != null
-                  ? formatPrice(fee, lang)
-                  : tr('حسب عرض السعر', 'On quotation')}
-              </dd>
-            </div>
-            <div>
-              <dt>{tr('الإجمالي', 'Total')}</dt>
-              <dd>
-                {canBuy
-                  ? formatPrice(line.unitPrice + fee!, lang)
-                  : tr('حسب عرض السعر', 'On quotation')}
-              </dd>
-            </div>
-          </dl>
+          <fieldset className="signature-row">
+            <legend>{tr('لون النقش', 'Engraving color')}</legend>
+            <EngravingPicker value={engraving} onChange={setEngraving} />
+            <small className="signature-hint">
+              {tr(
+                'لون الكتابة فقط يتغير؛ اللوحة الأصلية تظل كما هي وفارغة من الكتابة القديمة.',
+                'Only the lettering color changes; the original plate is retained with the old lettering removed.',
+              )}
+            </small>
+          </fieldset>
+          <button
+            type="button"
+            className="k-btn k-btn-outline"
+            aria-expanded={showPrice}
+            onClick={() => setShowPrice(!showPrice)}
+          >
+            {tr('عرض قيمة التخصيص والإجمالي', 'View personalization price and total')}
+          </button>
+          {showPrice && (
+            <dl className="signature-price" aria-live="polite">
+              <div>
+                <dt>{isSet ? tr('سعر الطقم', 'Set price') : tr('سعر القطعة', 'Piece price')}</dt>
+                <dd>
+                  {product?.price != null
+                    ? formatPrice(product.price, lang)
+                    : tr('حسب القطعة المختارة', 'Based on the selected piece')}
+                </dd>
+              </div>
+              <div>
+                <dt>{tr('تخصيص الاسم', 'Name engraving')}</dt>
+                <dd>
+                  {mode === 'name' && fee != null
+                    ? formatPrice(fee, lang)
+                    : tr('حسب عرض السعر', 'On quotation')}
+                </dd>
+              </div>
+              <div>
+                <dt>{tr('الإجمالي', 'Total')}</dt>
+                <dd>
+                  {canBuy
+                    ? formatPrice((line.unitPrice + fee!) * quantity, lang)
+                    : tr('حسب عرض السعر', 'On quotation')}
+                </dd>
+              </div>
+            </dl>
+          )}
           {selected.isError && (
             <p role="alert">
               {tr(
@@ -354,16 +415,6 @@ export default function PersonalizationPage() {
               </button>
             </p>
           )}
-          <button
-            className="k-btn k-btn-primary"
-            type="submit"
-            disabled={busy || Boolean(productSlug && !selected.data)}
-          >
-            {canBuy && <ShoppingCart size={23} />}
-            {canBuy
-              ? tr('تم، إتمام الشراء', 'Done, continue to checkout')
-              : tr('اطلب عرض سعر للتخصيص', 'Request personalization quote')}
-          </button>
           {line && (
             <button type="button" className="k-btn k-btn-outline" onClick={buyWithoutEngraving}>
               {tr('شراء بدون تخصيص الاسم', 'Buy without name engraving')}
@@ -382,6 +433,7 @@ export default function PersonalizationPage() {
                 name={mode === 'name' ? name.trim() : ''}
                 title={mode === 'name' ? title.trim() : ''}
                 style={style}
+                engraving={engraving}
               />
             ) : (
               <p className="signature-plate-status" role="status">
@@ -424,12 +476,16 @@ export default function PersonalizationPage() {
           />
         </div>
         <button
-          type="button"
+          type={canBuy ? 'submit' : 'button'}
+          form={formId}
           className="k-btn k-btn-primary signature-custom-submit"
           disabled={busy || Boolean(productSlug && !selected.data)}
-          onClick={() => void requestDesign(true)}
+          onClick={canBuy ? undefined : () => void requestDesign(true)}
         >
-          {tr('طلب عرض سعر للتصميم الخاص', 'Request a quote for the bespoke design')}
+          {canBuy && <ShoppingCart size={23} />}
+          {canBuy
+            ? tr('إكمال خطوات الشراء', 'Continue to checkout')
+            : tr('طلب عرض سعر للتصميم الخاص', 'Request a quote for the bespoke design')}
         </button>
       </section>
       <section className="signature-process">

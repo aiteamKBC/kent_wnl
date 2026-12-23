@@ -1,3 +1,4 @@
+import { CatalogImage } from '@/components/product/CatalogImage'
 import { backdropAttributes } from '@/lib/productPresentation'
 import { studioImageUrl } from '@/lib/studioImages'
 import { BackButton } from '@/components/layout/BackButton'
@@ -49,7 +50,7 @@ export default function CartPage() {
               <li key={line.key} className="cart-line">
                 <Link to={lp(lang, `/products/${line.slug}`)} className="cart-line-image tile" {...backdropAttributes(line.image)}>
                   {line.image && (
-                    <img className="tile-img" src={studioImageUrl(line.image)} alt="" loading="lazy" />
+                    <CatalogImage className="tile-img" src={studioImageUrl(line.image)} alt="" loading="lazy" />
                   )}
                 </Link>
                 <div className="cart-line-info">

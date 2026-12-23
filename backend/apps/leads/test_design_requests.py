@@ -78,6 +78,18 @@ class DesignRequestTests(TestCase):
         self.assertEqual(quote.personalization["line1"], "Test Name")
         self.assertEqual(quote.request_details, quote.personalization)
 
+    def test_original_plate_engraving_preserves_surface_and_color(self):
+        for color in ('gold', 'silver', 'black'):
+            with self.subTest(color=color):
+                data = self.payload()
+                data['request_details'].update(surface='original', engraving=color)
+                response = self.post(data)
+                self.assertEqual(response.status_code, 201, response.content)
+                quote = QuoteRequest.objects.get(reference=response.json()['reference'])
+                self.assertEqual(quote.personalization['surface'], 'original')
+                self.assertEqual(quote.personalization['engraving'], color)
+                self.assertEqual(quote.personalization['line1'], 'Test Name')
+
     def test_consent_and_valid_design_are_required(self):
         data = self.payload()
         data["privacy_consent"] = False

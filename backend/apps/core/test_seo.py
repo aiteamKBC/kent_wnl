@@ -39,6 +39,16 @@ class SeoTests(TestCase):
         self.assertEqual(ar["alternates"], en["alternates"])
         self.assertEqual(en["canonical"], "https://kent.example/en/products/desk-pad")
 
+    def test_nameplate_metadata_includes_all_engraving_colors(self):
+        plate_type = ProductType.objects.create(slug="nameplates", name="Nameplates")
+        self.product.product_type = plate_type
+        self.product.is_personalizable = True
+        self.product.save()
+        result = metadata("/en/products/desk-pad")
+        for color in ("gold", "silver", "black"):
+            self.assertIn(color, result["description"])
+            self.assertIn(color, result["schema"][0]["description"])
+
     def test_filters_noindex_but_tracking_preserves_indexability(self):
         result = metadata("/en/products?finish=black&utm_source=test")
         self.assertEqual(result["canonical"], "https://kent.example/en/products")

@@ -1,3 +1,4 @@
+import { CatalogImage } from '@/components/product/CatalogImage'
 import { backdropAttributes } from '@/lib/productPresentation'
 import { studioImageUrl } from '@/lib/studioImages'
 import { assetUrl } from '@/lib/assets'
@@ -194,7 +195,7 @@ export default function OrderResultPage() {
     <div className="order-v2">
       <Helmet><meta name="robots" content="noindex, nofollow" /></Helmet>
       <div className="order-v2-banner" aria-hidden="true">
-        <img
+        <CatalogImage
           src={hero?.renditions.large ?? hero?.src ?? assetUrl(`/images/ref/hero-${theme}.webp`)}
           alt=""
           decoding="async"
@@ -396,7 +397,7 @@ export default function OrderResultPage() {
                           <th scope="row">
                             <Link to={lp(lang, `/products/${item.product_slug}`)}>
                               <span className="order-v2-thumb" {...backdropAttributes(item.image)}>
-                                {item.image && <img src={studioImageUrl(item.image)} alt="" loading="lazy" />}
+                                {item.image && <CatalogImage src={studioImageUrl(item.image)} alt="" loading="lazy" />}
                               </span>
                               <span>
                                 {item.name}

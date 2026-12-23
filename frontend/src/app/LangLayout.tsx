@@ -1,6 +1,6 @@
 import { Suspense, useEffect } from 'react'
 import { useTranslation } from 'react-i18next'
-import { Outlet, ScrollRestoration, useParams, useLocation } from 'react-router-dom'
+import { Outlet, ScrollRestoration, useParams, useLocation, useNavigation } from 'react-router-dom'
 import { CartDrawer } from '@/components/layout/CartDrawer'
 import { CartToast } from '@/components/layout/CartToast'
 import { CookieNotice } from '@/components/layout/CookieNotice'
@@ -30,6 +30,7 @@ export function LangLayout() {
     }
   }, [])
   const { lang } = useParams()
+  const navigation = useNavigation()
   const { pathname } = useLocation()
   const home = pathname.replace(/\/$/, '') === `/${lang}`
   useEffect(() => {
@@ -59,6 +60,7 @@ export function LangLayout() {
       </a>
       <AnnouncementBar />
       <Header home={home} />
+      {navigation.state === 'loading' && <div role="status" className="fixed bottom-4 start-1/2 z-50 -translate-x-1/2 rounded-lg border border-line bg-surface px-4 py-2 text-text">{lang === 'ar' ? 'جارٍ فتح الصفحة…' : 'Opening page…'}</div>}
       <main id="main" tabIndex={-1} className="flex-1 outline-none">
         <Suspense fallback={<div className="min-h-screen" aria-busy="true" />}>
           <Outlet />

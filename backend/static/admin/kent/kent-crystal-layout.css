@@ -34,8 +34,8 @@ html:root body.model-crystalproduct #main #crystalproduct_form .kent-crystal-gal
 html:root body.model-crystalproduct #main #result_list :is(th, td) { font-size: 12px; padding: 10px 8px; }
 html:root body.model-crystalproduct #main #result_list input:not([type=checkbox]):not([type=hidden]) { min-height: 32px; padding: 5px 7px; font-size: 12px; width: 85px; }
 html:root body.model-crystalproduct #main #result_list :is(img, .kent-thumb) { width: 54px !important; height: 54px !important; object-fit: contain; }
-html:root body.model-crystalproduct #main #changelist.kent-cards-mode #result_list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-html:root body.model-crystalproduct #main #changelist.kent-cards-mode #result_list tbody tr { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-areas: 'image name name' 'f-color f-stock photos' 'f-price f-price f-price' 'show active featured' 'edit edit ordering'; gap: 10px; padding: 14px; border-radius: 9px; box-shadow: none; background: #fffefa; }
+html:root body.model-crystalproduct #main #changelist.kent-cards-mode #result_list { grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: 12px; }
+html:root body.model-crystalproduct #main #changelist.kent-cards-mode #result_list tbody tr { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-areas: 'image name name' 'f-color f-stock photos' 'f-price f-price ordering' 'show active featured' 'edit edit edit'; gap: 10px; padding: 14px; border-radius: 9px; box-shadow: none; background: #fffefa; }
 html:root body.model-crystalproduct #main #changelist.kent-cards-mode #result_list :is(td, th) { height: auto; min-height: 0; padding: 0; border: 0; overflow: visible; }
 html:root body.model-crystalproduct #main #changelist.kent-cards-mode #result_list input[type=checkbox] { flex-shrink: 0; }
 html:root body.model-crystalproduct #main #changelist.kent-cards-mode .field-preview { display: flex; min-height: 60px; }
@@ -47,9 +47,16 @@ html:root body.model-crystalproduct #main #changelist.kent-cards-mode .field-is_
 html:root body.model-crystalproduct #main #changelist.kent-cards-mode .field-order { display: flex !important; grid-area: ordering; }
 html:root body.model-crystalproduct #main #changelist.kent-cards-mode :is(.field-show_price, .field-is_active, .field-is_featured, .field-order) { flex-direction: column; align-items: start; gap: 5px; }
 html:root body.model-crystalproduct #main #changelist.kent-cards-mode :is(.field-show_price, .field-is_active, .field-is_featured, .field-order)::before { content: attr(data-label); font-size: 11px; color: #897963; }
-html:root body.model-crystalproduct #main #changelist.kent-cards-mode .field-price { border-bottom: 1px solid #e8dfd1 !important; padding-bottom: 10px; }
+html:root body.model-crystalproduct #main #changelist.kent-cards-mode .field-price { border-bottom: 0 !important; padding-bottom: 0; }
 html:root body.model-crystalproduct #main #changelist.kent-cards-mode .field-edit_images a { font-size: 12px; height: 34px; }
 html:root body.model-crystalproduct #main #changelist.kent-cards-mode .kent-labelled::before { font-size: 11px; }
+@media (min-width: 1024px) {
+ html:root body.model-crystalproduct #main #changelist.kent-cards-mode #result_list :is(.field-price, .field-order) { display: flex; flex-direction: column; align-items: stretch; justify-content: start; gap: 4px; }
+ html:root body.model-crystalproduct #main #changelist.kent-cards-mode #result_list :is(.field-price, .field-order)::before { min-height: 18px; line-height: 18px; }
+ html:root body.model-crystalproduct #main #changelist.kent-cards-mode #result_list input[type=number] { height: 32px; min-height: 32px; width: 100%; padding: 3px 8px; border-radius: 5px; }
+ html:root body.model-crystalproduct #main #changelist.kent-cards-mode #result_list :is(.field-price, .field-order) > div { width: 100%; min-width: 0; }
+ html:root body.model-crystalproduct #main #changelist.kent-cards-mode #result_list .field-name_ar { line-height: 1.6; overflow-wrap: anywhere; }
+}
 @media (max-width: 900px) {
  .kent-crystal-form-grid, .kent-crystal-media-grid { grid-template-columns: 1fr; }
 }

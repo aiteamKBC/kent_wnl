@@ -16,6 +16,7 @@ import { AccordionItem } from '@/components/ui/Accordion'
 import { ErrorState } from '@/components/ui/States'
 import { ApiError } from '@/lib/api'
 import { useProduct } from '@/lib/queries'
+import { useInlineColor } from '@/lib/useInlineColor'
 import { lp, useLang } from '@/lib/useLang'
 import { QtyStepper } from '@/components/ui/QtyStepper'
 import { useCart } from '@/stores/cart'
@@ -28,8 +29,13 @@ export default function ProductDetailPage() {
   const { slug } = useParams()
   const { t } = useTranslation()
   const lang = useLang()
-  const { data: product, isError, error, refetch } = useProduct(slug)
-  const [picked, setPicked] = useState<string | null>(null)
+  const { data: originalProduct, isError, error, refetch } = useProduct(slug)
+  const color = useInlineColor(slug)
+  const product = color.selected?.product ?? originalProduct
+  const colorKey = `${slug}:${searchParams.get('finish') ?? ''}`
+  const [choice, setChoice] = useState<{ key: string; finish: string | null } | null>(null)
+  const picked = choice?.key === colorKey ? choice.finish : null
+  const setPicked = (finish: string | null) => setChoice({ key: colorKey, finish })
   const [qty, setQty] = useState(1)
   const buyNow = useCart((s) => s.buyNow)
   // "View in 3D" in the side panel switches the media to the 3D viewer and brings it into view.
@@ -51,9 +57,9 @@ export default function ProductDetailPage() {
   const finish =
     picked && product?.finishes.some((f) => f.slug === picked)
       ? picked
-      : product?.finishes.some((f) => f.slug === searchParams.get('finish'))
+      : color.selected?.finish ?? (product?.finishes.some((f) => f.slug === searchParams.get('finish'))
         ? searchParams.get('finish')
-        : (product?.default_finish ?? product?.finishes[0]?.slug ?? null)
+        : (product?.default_finish ?? product?.finishes[0]?.slug ?? null))
 
   const images = useMemo(() => {
     if (!product) return []
@@ -86,7 +92,7 @@ export default function ProductDetailPage() {
         <ErrorState onRetry={() => refetch()} />
       </div>
     )
-  if (!product) return <div className="min-h-screen" aria-busy="true" />
+  if (!product) return <div className="container-k min-h-screen pt-28 lg:pt-32" aria-busy="true"><BackButton fallback="/products" /></div>
 
   const selectedFinish = product.finishes.find((f) => f.slug === finish)
   const tr = (ar: string, en: string) => (lang === 'ar' ? ar : en)
@@ -103,7 +109,7 @@ export default function ProductDetailPage() {
   return (
     <>
       <div className="product-editorial container-k pt-28 lg:pt-32">
-        <BackButton />
+        <BackButton sticky fallback="/products" label={tr('رجوع لكل القطع', 'Back to all pieces')} />
         <nav aria-label={t('product.breadcrumb')} className="text-sm text-fg-muted">
           <ol className="flex flex-wrap items-center gap-2">
             <li>
@@ -161,7 +167,21 @@ export default function ProductDetailPage() {
 
               <div className="mt-8">
                 <Availability inStock={product.in_stock !== false} stockLeft={product.stock_left} />
-                <FinishPicker finishes={product.finishes} value={finish} onChange={setPicked} />
+                {product.color_variants && product.color_variants.length > 1 ? (
+                  <div className="flex flex-wrap gap-3" aria-label={tr('الألوان المتاحة', 'Available colors')}>
+                    {product.color_variants.map((variant) => (
+                      <button type="button" key={`${variant.slug}:${variant.finish.slug}`}
+                        onClick={() => { setChoice(null); setMediaView('photos'); void color.select(variant.slug, variant.finish.slug) }}
+                        className="k-btn k-btn-outline"
+                        aria-pressed={variant.slug === product.slug && variant.finish.slug === finish}>
+                        <i className="h-5 w-5 rounded-full border" style={{ background: variant.finish.swatch_hex }} />
+                        {variant.finish.name}
+                      </button>
+                    ))}
+                  </div>
+                ) : <FinishPicker finishes={product.finishes} value={finish} onChange={setPicked} />}
+                {color.busy && <small role="status">{tr('جارٍ تحديث لون القطعة…', 'Updating piece color…')}</small>}
+                {color.error && <small role="alert">{tr('تعذر تحميل اللون. اضغطي عليه للمحاولة مرة أخرى.', 'Unable to load this color. Select it to retry.')}</small>}
               </div>
 
               {/* ── Action buttons (matches the set-detail layout) ── */}
@@ -177,7 +197,7 @@ export default function ProductDetailPage() {
                 <button
                   type="button"
                   className="k-btn k-btn-primary set-detail-buy"
-                  disabled={!line}
+                  disabled={!line || color.busy}
                   onClick={() => {
                     if (!line) return
                     buyNow(line, Math.min(qty, product.stock_left ?? 20))
@@ -190,7 +210,7 @@ export default function ProductDetailPage() {
                 <button
                   type="button"
                   className="k-btn k-btn-outline set-detail-cart"
-                  disabled={!line}
+                  disabled={!line || color.busy}
                   title={!line ? tr('الشراء غير متاح لهذه القطعة حاليًا', 'Purchase is currently unavailable for this item') : undefined}
                   onClick={() => cart.toggle(Math.min(qty, product.stock_left ?? 20))}
                 >
@@ -292,7 +312,7 @@ export default function ProductDetailPage() {
         </div>
       </div>
 
-      {product.related.length > 0 && (
+      {(originalProduct?.related ?? product.related).length > 0 && (
         <section
           className="section container-k border-t border-line"
           aria-labelledby="related-title"
@@ -300,7 +320,7 @@ export default function ProductDetailPage() {
           <h2 id="related-title" className="t-h2 mb-12">
             {t('product.related')}
           </h2>
-          <ProductGrid products={product.related.slice(0, 3)} />
+          <ProductGrid products={(originalProduct?.related ?? product.related).slice(0, 3)} />
         </section>
       )}
     </>

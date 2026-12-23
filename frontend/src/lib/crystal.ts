@@ -26,8 +26,8 @@ export function useCrystalProducts() {
   return useQuery({
     queryKey: ['crystal', lang],
     queryFn: () => apiGet<CrystalProduct[]>('crystal/', lang, { cache: 'no-store' }),
-    staleTime: 0,
+    staleTime: 30_000,
     refetchOnWindowFocus: 'always',
-    refetchInterval: 10000,
+    refetchInterval: 60_000,
   })
 }

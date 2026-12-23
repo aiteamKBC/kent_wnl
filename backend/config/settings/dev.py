@@ -3,7 +3,19 @@
 import sys
 
 from .base import *  # noqa: F403
-from .base import INSTALLED_APPS, MIDDLEWARE, Q_CLUSTER, REST_FRAMEWORK, TEMPLATES, env
+from .base import DATABASES, INSTALLED_APPS, MIDDLEWARE, Q_CLUSTER, REST_FRAMEWORK, TEMPLATES, env
+
+# runserver uses short-lived request threads. Share a bounded connection pool so
+# navigating the storefront does not repeat a remote PostgreSQL TLS handshake.
+# Only connections are reused; query results, prices and inventory are not cached.
+if DATABASES['default']['ENGINE'] == 'django.db.backends.postgresql' and env.bool('DB_POOL_ENABLED', default=True):
+    DATABASES['default']['CONN_MAX_AGE'] = 0
+    DATABASES['default'].setdefault('OPTIONS', {})['pool'] = {
+        'min_size': 2,
+        'max_size': 4,
+        'timeout': 30,
+        'max_idle': 300,
+    }
 
 DEBUG = env.bool("DEBUG", default=True)
 if DEBUG:

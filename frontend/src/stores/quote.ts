@@ -2,6 +2,7 @@ import { create } from 'zustand'
 
 /** What the visitor is asking about; sent as hidden context with the quote (spec §9.4). */
 export type QuoteContext = {
+  subject?: string
   product?: { slug: string; name: string }
   collection?: { slug: string; name: string }
   finish?: { slug: string; name: string }

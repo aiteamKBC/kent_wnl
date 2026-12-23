@@ -33,8 +33,7 @@ export function useCatalogue() {
     queryFn: () => apiGet<CataloguePayload>('catalogue/', lang, { cache: 'no-cache' }),
     staleTime: 30_000,
     refetchOnWindowFocus: 'always',
-    refetchOnMount: 'always',
-    refetchInterval: 3_000,
+    refetchInterval: 60_000,
   })
 }
 
@@ -75,6 +74,7 @@ export function useFinishes() {
 
 export type ProductFilters = {
   piecesOnly?: boolean
+  groupColors?: boolean
   q?: string
   finish?: string
   personalizable?: boolean
@@ -90,6 +90,7 @@ export type ProductFilters = {
 
 export function productsPath(f: ProductFilters): string {
   const params = new URLSearchParams()
+  if (f.groupColors) params.set('group_colors', '1')
   if (f.piecesOnly) params.set('pieces_only', '1')
   if (f.type) params.set('type', f.type)
   if (f.collection) params.set('collection', f.collection)

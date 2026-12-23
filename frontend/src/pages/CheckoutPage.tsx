@@ -1,3 +1,4 @@
+import { CatalogImage } from '@/components/product/CatalogImage'
 import { backdropAttributes } from '@/lib/productPresentation'
 import { studioImageUrl } from '@/lib/studioImages'
 import { BackButton } from '@/components/layout/BackButton'
@@ -382,7 +383,7 @@ export default function CheckoutPage() {
               {lines.map((l) => (
                 <li key={l.key}>
                   <span className="tile" {...backdropAttributes(l.image)}>
-                    {l.image && <img className="tile-img" src={studioImageUrl(l.image)} alt="" />}
+                    {l.image && <CatalogImage className="tile-img" src={studioImageUrl(l.image)} alt="" />}
                   </span>
                   <span className="checkout-item-details">
                     <strong>{l.name}</strong>
