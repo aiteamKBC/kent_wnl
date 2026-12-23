@@ -30,7 +30,7 @@ export const normalizedSetImages: Record<string, string> = {
   'products/leyenda-set/reviewed-309505': frame7,
   'products/lilac-brown-set/reviewed-257781': frame8,
   'products/lilac-set/reviewed-120655': frame9,
-  'products/linora-set/reviewed-391906': frame10,
+  'products/linora-set/approved-20261223-r2': frame10,
   'products/quadrad-set/reviewed-285465': frame11,
   'products/refinado-set/reviewed-175247': frame12,
   'products/silver-set/reviewed-241405': frame13,

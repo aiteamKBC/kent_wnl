@@ -1,0 +1,36 @@
+[
+  {
+    "key": "products/linora-set/approved-20261223-r2",
+    "asset": "linora-set-20261223.webp",
+    "width": 1075,
+    "height": 552,
+    "originalSha256": "74fc844e2299b3c8614f2aeac99f0a46442c327975de06921b4a51ca91ea2713",
+    "originalRgbPreserved": true,
+    "reusedTransparent": false,
+    "bytes": 464072,
+    "source": "brand/source/linora-20261223/set-original.jpeg",
+    "crop": [
+      22,
+      401,
+      1097,
+      953
+    ]
+  },
+  {
+    "key": "products/linora-desk-pad/approved-20261223-r2",
+    "asset": "linora-desk-pad-20261223.webp",
+    "width": 678,
+    "height": 325,
+    "originalSha256": "8c6d3889d4161ca27c6bff6b2ff7107841b2fe03b3b4e26f74cf647bdf5d397e",
+    "originalRgbPreserved": true,
+    "reusedTransparent": false,
+    "bytes": 83066,
+    "source": "brand/source/linora-20261223/desk-pad-original.jfif",
+    "crop": [
+      61,
+      242,
+      739,
+      567
+    ]
+  }
+]

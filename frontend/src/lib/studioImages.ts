@@ -1,6 +1,6 @@
 import cutout0 from '../assets/product-cutouts/trust-set-studio-v1.webp'
 import cutout1 from '../assets/product-cutouts/brown-walnut-set-studio-v1.webp'
-import cutout2 from '../assets/product-cutouts/linora-set-studio-v1.webp'
+import cutout2 from '../assets/product-cutouts/linora-set-20261223.webp'
 import cutout3 from '../assets/product-cutouts/kardian-dimentio-set-studio-v1.webp'
 import cutout4 from '../assets/product-cutouts/leyenda-desk-pad-studio-v1.webp'
 import cutout5 from '../assets/product-cutouts/leyenda-black-nameplate-studio-v1.webp'
@@ -8,7 +8,7 @@ import cutout6 from '../assets/product-cutouts/leyenda-pen-stand-studio-v1.webp'
 import cutout7 from '../assets/product-cutouts/leyenda-document-tray-studio-v1.webp'
 import cutout8 from '../assets/product-cutouts/leyenda-tissue-box-studio-v1.webp'
 import cutout9 from '../assets/product-cutouts/leyenda-phone-stand-studio-v1.webp'
-import cutout10 from '../assets/product-cutouts/linora-desk-pad-studio-v1.webp'
+import cutout10 from '../assets/product-cutouts/linora-desk-pad-20261223.webp'
 import cutout11 from '../assets/product-cutouts/linora-nameplate-studio-v1.webp'
 import cutout12 from '../assets/product-cutouts/brown-walnut-pen-holder-studio-v1.webp'
 import cutout13 from '../assets/product-cutouts/gold-crystal-watch-1-studio-v1.webp'
@@ -29,7 +29,7 @@ const cutouts: Record<string, string> = {
   ...setCutouts,
   'products/trust-set/reviewed-460852': cutout0,
   'products/brown-walnut-set/reviewed-271453': cutout1,
-  'products/linora-set/reviewed-391906': cutout2,
+  'products/linora-set/approved-20261223-r2': cutout2,
   'products/kardian-dimentio-set/reviewed-1416829': cutout3,
   'products/leyenda-desk-pad/Kent-Leyenda-01-desk-pad': cutout4,
   'products/leyenda-black-nameplate/reviewed-166571': cutout5,
@@ -37,7 +37,7 @@ const cutouts: Record<string, string> = {
   'products/leyenda-document-tray/Kent-Leyenda-03-document-tray': cutout7,
   'products/leyenda-tissue-box/Kent-Leyenda-02-tissue-box': cutout8,
   'products/leyenda-phone-stand/Kent-Leyenda-06-phone-stand': cutout9,
-  'products/linora-desk-pad/Kent-Linora-01-desk-pad-bg': cutout10,
+  'products/linora-desk-pad/approved-20261223-r2': cutout10,
   'products/linora-nameplate/Kent-Linora-02-nameplate-bg': cutout11,
   'products/brown-walnut-pen-holder/Kent-BrownWalnut-02-pen-holder-bg': cutout12,
   'crystal/covers/gold-crystal-watch-1': cutout13,

@@ -280,25 +280,25 @@
     "shadow": "frontend/src/assets/set-shadows/lilac-set.webp"
   },
   {
-    "key": "products/linora-set/reviewed-391906",
+    "key": "products/linora-set/approved-20261223-r2",
     "asset": "linora-set.svg",
-    "source": "frontend/src/assets/product-cutouts/linora-set-studio-v1.webp",
-    "source_sha256": "45bbe7c78591a5f907f44c23f99693ab711d879fe620e3f9e51f7ae7fcb50692",
+    "source": "frontend/src/assets/product-cutouts/linora-set-20261223.webp",
+    "source_sha256": "75db74b33f0992d4af9c3bf7f68ab59913787de50284969f6890927d3381c52b",
     "bounds": [
-      67,
-      231,
-      725,
-      556
+      16,
+      16,
+      1059,
+      536
     ],
     "visible_bounds": [
-      48,
-      229,
-      743,
-      574
+      16,
+      16,
+      1059,
+      536
     ],
-    "scale": 1.2609121548465967,
-    "x": 0.6787866807476917,
-    "y": -91.06715809470779,
+    "scale": 0.7917637833564093,
+    "x": 74.42696644593002,
+    "y": 185.61461212096464,
     "canvas": [
       1000,
       700

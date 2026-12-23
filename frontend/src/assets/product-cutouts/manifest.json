@@ -20,14 +20,21 @@
     "bytes": 158166
   },
   {
-    "key": "products/linora-set/reviewed-391906",
-    "asset": "linora-set-studio-v1.webp",
-    "width": 800,
-    "height": 800,
-    "originalSha256": "900ebd3bdf329effcb8d5b2d0d670728c79681937d70535e11f04ef2895a48aa",
+    "key": "products/linora-set/approved-20261223-r2",
+    "asset": "linora-set-20261223.webp",
+    "width": 1075,
+    "height": 552,
+    "originalSha256": "74fc844e2299b3c8614f2aeac99f0a46442c327975de06921b4a51ca91ea2713",
     "originalRgbPreserved": true,
-    "reusedTransparent": true,
-    "bytes": 227500
+    "reusedTransparent": false,
+    "bytes": 464072,
+    "source": "brand/source/linora-20261223/set-original.jpeg",
+    "crop": [
+      22,
+      401,
+      1097,
+      953
+    ]
   },
   {
     "key": "products/kardian-dimentio-set/reviewed-1416829",
@@ -100,14 +107,21 @@
     "bytes": 143026
   },
   {
-    "key": "products/linora-desk-pad/Kent-Linora-01-desk-pad-bg",
-    "asset": "linora-desk-pad-studio-v1.webp",
-    "width": 684,
-    "height": 308,
-    "originalSha256": "00355229a625a99931f1a53dfd4701f4d087a5b13b6a7299047a0032f2fdabc5",
+    "key": "products/linora-desk-pad/approved-20261223-r2",
+    "asset": "linora-desk-pad-20261223.webp",
+    "width": 678,
+    "height": 325,
+    "originalSha256": "8c6d3889d4161ca27c6bff6b2ff7107841b2fe03b3b4e26f74cf647bdf5d397e",
     "originalRgbPreserved": true,
     "reusedTransparent": false,
-    "bytes": 122726
+    "bytes": 83066,
+    "source": "brand/source/linora-20261223/desk-pad-original.jfif",
+    "crop": [
+      61,
+      242,
+      739,
+      567
+    ]
   },
   {
     "key": "products/linora-nameplate/Kent-Linora-02-nameplate-bg",

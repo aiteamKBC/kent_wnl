@@ -79,7 +79,7 @@ export const setImageKeys = new Set([
   'products/cardian-bino-set/reviewed-350253',
   'products/green-set/reviewed-299631',
   'products/velora-set/reviewed-246633',
-  'products/linora-set/reviewed-391906',
+  'products/linora-set/approved-20261223-r2',
   'products/quadrad-set/reviewed-285465',
   'products/doba-set/reviewed-251801',
   'products/brown-walnut-set/reviewed-271453',
