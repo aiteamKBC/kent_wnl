@@ -29,11 +29,12 @@ function page(product) {
     'react-router-dom': { Link: 'Link', useNavigate: () => () => {}, useSearchParams: () => [new URLSearchParams()] },
     '@/lib/useLang': { useLang: () => 'en', lp: (_lang, path) => path },
     '@/lib/homeContent': { useHomeContent: () => ({ block: () => null }) },
-    '@/lib/setColors': { useSetColors: () => [] },
+    '@/lib/setColors': { useSetColors: () => [], viewerColors: (colors) => colors ?? [] },
     '@/lib/shop': { cartLineFor: () => null, setTitle: p => p.name },
     '@/lib/useCartToggle': { useCartToggle: () => ({ inCart: false }) },
     '@/stores/cart': { useCart: () => () => {} },
     '@/lib/format': { cx: (...args) => args.filter(Boolean).join(' '), formatNumber: String },
+    '@/lib/useInlineColor': { useInlineColor: () => ({ selected: null, busy: false, error: false, select: () => {}, reset: () => {} }) },
   }
   const context = { exports: {}, URLSearchParams, require: name => mocks[name] ?? new Proxy({}, { get: (_target, key) => key }) }
   runInNewContext(source, context)
