@@ -30,7 +30,7 @@ function page(product) {
     '@/lib/useLang': { useLang: () => 'en', lp: (_lang, path) => path },
     '@/lib/homeContent': { useHomeContent: () => ({ block: () => null }) },
     '@/lib/setColors': { useSetColors: () => [], viewerColors: (colors) => colors ?? [] },
-    '@/lib/shop': { cartLineFor: () => null, setTitle: p => p.name },
+    '@/lib/shop': { cartLineFor: () => null, selectionCartLineFor: () => null, setTitle: p => p.name },
     '@/lib/useCartToggle': { useCartToggle: () => ({ inCart: false }) },
     '@/stores/cart': { useCart: () => () => {} },
     '@/lib/format': { cx: (...args) => args.filter(Boolean).join(' '), formatNumber: String },

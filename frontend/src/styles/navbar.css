@@ -6,7 +6,7 @@ html:root:root:root .site-header-inner {
   margin-inline: auto; padding-inline: 28px; gap: 18px;
 }
 html:root:root:root .site-header-logo { flex: 0 0 auto; }
-html:root:root:root .site-header-logo img { width: 88px; height: 56px; object-fit: contain; }
+html:root:root:root .site-header-logo :is(img, .kent-wordmark) { width: 88px; height: 56px; object-fit: contain; }
 html:root:root:root .site-header .site-desktop-nav > ul { gap: 20px; justify-content: center; flex-wrap: nowrap; }
 html:root:root:root .site-header .site-nav-link { font-size: 15px; line-height: 1.6; font-weight: 500; }
 html:root:root:root .site-header-actions { flex-shrink: 0; gap: 4px; }
@@ -23,7 +23,7 @@ html:root:root:root .site-mobile-menu { height: calc(100dvh - var(--site-header-
 @media (max-width: 639px) {
  html:root:root:root { --site-header-height: 64px; }
  html:root:root:root .site-header-inner { padding-inline: 10px; gap: 6px; }
- html:root:root:root .site-header-logo img { width: 74px; height: 48px; }
+ html:root:root:root .site-header-logo :is(img, .kent-wordmark) { width: 74px; height: 48px; }
  html:root:root:root .site-header-actions { gap: 0; }
  html:root:root:root .site-header .site-language-switch { font-size: 13px; }
 }

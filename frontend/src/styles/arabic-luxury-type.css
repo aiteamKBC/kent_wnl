@@ -27,6 +27,16 @@ html:root:root:lang(ar) {
   --kent-type-champagne: #d4c7b3;
   --kent-type-rule: #b59a6a;
 }
+/* Editorial text follows the active theme, including Arabic-only headings. */
+html:root:root:lang(ar)[data-theme='light'] {
+  --kent-type-ivory: #2b211b;
+  --kent-type-champagne: #57483c;
+}
+/* This photo-backed band remains dark in both themes. */
+html:root:root:lang(ar) .kh-materials {
+  --kent-type-ivory: #f3ebdd;
+  --kent-type-champagne: #d4c7b3;
+}
 html:root:root:lang(ar) main h1.kent-marketing-heading {
   font-family: var(--font-marketing-ar);
   font-size: var(--fs-marketing);
@@ -87,7 +97,7 @@ html:root:root:lang(ar) main :is(small, .signature-hint, .signature-product, .pr
   font-size: var(--fs-small);
   line-height: 1.75;
 }
-/* Only dark editorial surfaces: never recolor light cards or input states. */
+/* Editorial text uses theme-aware colors; the materials band keeps local dark-surface colors. */
 html:root:root:lang(ar) .kent-home :is(.kh-heading, .kh-story-inner, .kh-materials) h2 { color: var(--kent-type-ivory); }
 html:root:root:lang(ar) .kent-home :is(.kh-heading, .kh-story-inner, .kh-materials) p { color: var(--kent-type-champagne); }
 html:root:root:lang(ar) .kent-home .kh-heading-center { gap: 8px; margin-bottom: clamp(20px, 2.4vw, 32px); }

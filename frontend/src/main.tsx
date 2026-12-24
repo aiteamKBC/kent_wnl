@@ -26,6 +26,7 @@ import '@/styles/glass-motion.css'
 import '@/styles/mobile.css'
 import '@/styles/approved-type-refinement.css'
 import '@/styles/arabic-luxury-type.css'
+import '@/styles/light-readability.css'
 
 captureUtm()
 configureAssetBackgrounds()

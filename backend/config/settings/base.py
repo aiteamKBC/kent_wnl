@@ -537,12 +537,12 @@ UNFOLD = {
     "SITE_HEADER": "Kent Fine Touch",
     "SITE_SUBHEADER": _("Admin panel"),
     "SITE_LOGO": {
-        "light": lambda request: static("brand/kent-logo-on-dark.png"),
-        "dark": lambda request: static("brand/kent-logo-on-light.png"),
+        "light": lambda request: static("brand/kent-approved-on-dark-v1.svg"),
+        "dark": lambda request: static("brand/kent-approved-on-light-v1.svg"),
     },
-    "SITE_ICON": lambda request: static("brand/kent-icon.png"),
+    "SITE_ICON": lambda request: static("brand/kent-approved-icon-v1.svg"),
     "SITE_FAVICONS": [
-        {"rel": "icon", "type": "image/png", "href": lambda request: static("brand/kent-icon.png")},
+        {"rel": "icon", "type": "image/svg+xml", "href": lambda request: static("brand/kent-approved-icon-v1.svg")},
     ],
     "SHOW_LANGUAGES": True,
     "DASHBOARD_CALLBACK": "apps.core.dashboard.dashboard_callback",

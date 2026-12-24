@@ -173,6 +173,7 @@ class OrderStatusView(APIView):
                 .select_related("governorate")
                 .prefetch_related(
                     "items__product__collection",
+                    "items__crystal",
                     "items__finish",
                     Prefetch(
                         "items__product__images",

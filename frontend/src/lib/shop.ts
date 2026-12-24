@@ -33,7 +33,7 @@ export function setTitle(product: ProductTile, lang: Lang): string {
 export function cartLineFor(
   product: ProductTile,
   finishSlug?: string | null,
-): Omit<CartLine, 'key' | 'qty'> | null {
+): (Omit<CartLine, 'key' | 'qty'> & { unitPrice: number }) | null {
   if (!product.is_purchasable || product.price === null) return null
   const slug = finishSlug ?? product.default_finish ?? product.finishes[0]?.slug
   const finish = product.finishes.find((f) => f.slug === slug)
@@ -45,5 +45,19 @@ export function cartLineFor(
     finish: finish ? { slug: finish.slug, name: finish.name, hex: finish.swatch_hex } : null,
     image: image?.renditions.thumb ?? image?.src ?? null,
     unitPrice: product.price,
+  }
+}
+
+/** Saving an item to the cart does not require a published price or direct checkout. */
+export function selectionCartLineFor(product: ProductTile, finishSlug?: string | null): Omit<CartLine, 'key' | 'qty'> {
+  const slug = finishSlug ?? product.default_finish ?? product.finishes[0]?.slug
+  const finish = product.finishes.find((f) => f.slug === slug)
+  const image = setImage(product)
+  return {
+    slug: product.slug, name: product.name, collection: product.collection.name,
+    finish: finish ? { slug: finish.slug, name: finish.name, hex: finish.swatch_hex } : null,
+    image: image?.renditions.thumb ?? image?.src ?? null,
+    unitPrice: product.price,
+    purchasable: product.is_purchasable && product.price !== null && product.in_stock !== false,
   }
 }

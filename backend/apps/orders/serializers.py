@@ -7,7 +7,7 @@ from django.conf import settings
 from django.utils import translation
 from rest_framework import serializers
 
-from apps.catalog.models import Product
+from apps.catalog.models import CrystalProduct, Product
 from apps.catalog.serializers import pick_tile_images, product_image_payload
 from apps.core.forms_api import msg as form_msg
 from apps.leads.serializers import clean_phone, clean_utm
@@ -90,6 +90,7 @@ def clean_personalization(value) -> dict:
 
 
 class OrderItemInputSerializer(serializers.Serializer):
+    kind = serializers.ChoiceField(choices=["product", "crystal"], default="product")
     product = serializers.CharField(max_length=120)
     finish = serializers.CharField(
         max_length=120, required=False, allow_null=True, allow_blank=True
@@ -101,7 +102,7 @@ class OrderItemInputSerializer(serializers.Serializer):
         return clean_personalization(value)
 
     def validate(self, attrs):
-        product = (
+        product = CrystalProduct.objects.filter(slug=attrs["product"], is_active=True).first() if attrs["kind"] == "crystal" else (
             Product.objects.active()
             .filter(collection__is_active=True, slug=attrs["product"])
             .select_related("default_finish", "product_type")
@@ -116,6 +117,12 @@ class OrderItemInputSerializer(serializers.Serializer):
             raise serializers.ValidationError(
                 {"qty": msg(code).format(name=product.name, count=product.stock_quantity)}
             )
+        if isinstance(product, CrystalProduct):
+            if attrs.get("finish"):
+                raise serializers.ValidationError({"finish": form_msg("invalid_finish")})
+            if attrs.get("personalization"):
+                raise serializers.ValidationError({"personalization": msg("invalid_personalization")})
+            return {**attrs, "product": product, "finish": None, "personalization": {}}
         finish_slug = (attrs.get("finish") or "").strip()
         if finish_slug:
             finish = product.finishes.filter(slug=finish_slug).first()
@@ -177,6 +184,8 @@ class ShippingZoneSerializer(serializers.ModelSerializer):
 
 def item_image_url(item) -> str | None:
     """The product's primary image (in the chosen finish when there is one)."""
+    if item.crystal_id:
+        return item.crystal.cover.url if item.crystal.cover else None
     product = item.product
     images = list(product.images.all())
     chosen = None
@@ -192,15 +201,24 @@ def item_image_url(item) -> str | None:
 
 
 class OrderItemStatusSerializer(serializers.Serializer):
-    product_slug = serializers.CharField(source="product.slug")
-    name = serializers.CharField(source="product.name")
-    collection_name = serializers.CharField(source="product.collection.name")
+    product_slug = serializers.CharField(source="catalog_item.slug")
+    name = serializers.CharField(source="catalog_item.name")
+    kind = serializers.SerializerMethodField()
+    collection_name = serializers.SerializerMethodField()
     finish_name = serializers.SerializerMethodField()
     qty = serializers.IntegerField()
     unit_price = serializers.DecimalField(max_digits=10, decimal_places=2)
     line_total = serializers.DecimalField(max_digits=12, decimal_places=2)
     personalization = serializers.SerializerMethodField()
     image = serializers.SerializerMethodField()
+
+    def get_kind(self, obj):
+        return "crystal" if obj.crystal_id else "product"
+
+    def get_collection_name(self, obj):
+        if obj.crystal_id:
+            return "Crystal" if (translation.get_language() or "ar").startswith("en") else "الكريستال"
+        return obj.product.collection.name
 
     def get_personalization(self, obj):
         # Only the engraved text: the rest (style, finish) is for the workshop.

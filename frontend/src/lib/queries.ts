@@ -1,4 +1,4 @@
-import { keepPreviousData, useQueries, useQuery } from '@tanstack/react-query'
+import { useQueries, useQuery } from '@tanstack/react-query'
 import { apiGet } from './api'
 import type { Lang } from './i18n-config'
 import type {
@@ -113,7 +113,9 @@ export function useProducts(filters: ProductFilters) {
     queryFn: () =>
       apiGet<Paginated<ProductTile>>(productsPath(filters), lang, { cache: 'no-cache' }),
     refetchOnWindowFocus: 'always',
-    placeholderData: keepPreviousData,
+    // Keep results while changing filters, but never carry Arabic cards into English (or vice versa).
+    placeholderData: (previousData, previousQuery) =>
+      previousQuery?.queryKey[2] === lang ? previousData : undefined,
   })
 }
 

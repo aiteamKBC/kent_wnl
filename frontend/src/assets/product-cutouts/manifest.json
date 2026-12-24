@@ -21,20 +21,16 @@
   },
   {
     "key": "products/linora-set/approved-20261223-r2",
-    "asset": "linora-set-20261223.webp",
-    "width": 1075,
-    "height": 552,
-    "originalSha256": "74fc844e2299b3c8614f2aeac99f0a46442c327975de06921b4a51ca91ea2713",
-    "originalRgbPreserved": true,
+    "asset": "linora-set-20261224-final.png",
+    "width": 1448,
+    "height": 1086,
+    "originalSha256": "a21ebb96d2132b08207960baeae91437901bb0f79d5ae612018d47163915d742",
+    "originalRgbPreserved": false,
     "reusedTransparent": false,
-    "bytes": 464072,
-    "source": "brand/source/linora-20261223/set-original.jpeg",
-    "crop": [
-      22,
-      401,
-      1097,
-      953
-    ]
+    "bytes": 1573040,
+    "source": "brand/source/linora-20261224/set-final-original.jpeg",
+    "crop": null,
+    "processing": "imagegen background extraction; original upload retained"
   },
   {
     "key": "products/kardian-dimentio-set/reviewed-1416829",

@@ -281,24 +281,24 @@
   },
   {
     "key": "products/linora-set/approved-20261223-r2",
-    "asset": "linora-set.svg",
-    "source": "frontend/src/assets/product-cutouts/linora-set-20261223.webp",
-    "source_sha256": "75db74b33f0992d4af9c3bf7f68ab59913787de50284969f6890927d3381c52b",
+    "asset": "linora-set-20261224-final.svg",
+    "source": "frontend/src/assets/product-cutouts/linora-set-20261224-final.png",
+    "source_sha256": "67f9763b669a4ad24067c70ba7541f08e333b1e887942a1a597f364c14385cc7",
     "bounds": [
-      16,
-      16,
-      1059,
-      536
+      35,
+      176,
+      1402,
+      904
     ],
     "visible_bounds": [
-      16,
-      16,
-      1059,
-      536
+      35,
+      176,
+      1402,
+      904
     ],
-    "scale": 0.7917637833564093,
-    "x": 74.42696644593002,
-    "y": 185.61461212096464,
+    "scale": 0.5845067240716565,
+    "x": 80.03191875451483,
+    "y": 81.60592143922258,
     "canvas": [
       1000,
       700

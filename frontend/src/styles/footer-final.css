@@ -25,7 +25,7 @@ html:root .kent-foot {
 .kent-foot-logo {
   display: inline-block;
 }
-.kent-foot-logo img {
+.kent-foot-logo :is(img, .kent-wordmark) {
   display: block;
   height: 60px;
   width: auto;

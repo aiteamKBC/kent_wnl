@@ -273,10 +273,9 @@ html:root:root img[data-product-backdrop] {
     transition: none;
   }
 }
-/* Category labels sit over the photograph in both themes. */
+/* Category captions now sit on their own panel, below the photograph. */
 html:root:root .kent-home .kh-categories span {
-  color: #fff4e6;
-  text-shadow: 0 1px 3px rgb(0 0 0 / 75%);
+  text-shadow: none;
 }
 
 /* The engraved photograph itself is the preview, with no separate sample strip. */

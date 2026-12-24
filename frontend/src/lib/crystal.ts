@@ -10,6 +10,7 @@ export interface CrystalProduct {
   images: string[]
   cover: string
   price: number | null
+  model_3d?: string | null
   featured?: boolean
   show_price?: boolean
   is_purchasable?: boolean

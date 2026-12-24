@@ -1,4 +1,5 @@
 import { CatalogImage } from '@/components/product/CatalogImage'
+import { CommerceCrystalMedia } from '@/components/product/CommerceCrystalMedia'
 import { backdropAttributes } from '@/lib/productPresentation'
 import { studioImageUrl } from '@/lib/studioImages'
 import { BackButton } from '@/components/layout/BackButton'
@@ -25,7 +26,8 @@ import { lp, useLang } from '@/lib/useLang'
 import { designSummary } from '@/lib/nameplate'
 import { getUtm } from '@/lib/utm'
 import { useSettings } from '@/lib/queries'
-import { cartSubtotal, useCart } from '@/stores/cart'
+import { cartSubtotal, cartCanCheckout, useCart } from '@/stores/cart'
+import { useLocalizedCartLines } from '@/lib/useLocalizedCartLines'
 import { useMyOrders } from '@/stores/orders'
 
 type Zone = { id: number; governorate: string; fee_egp: string }
@@ -52,6 +54,7 @@ export default function CheckoutPage() {
   const tr = (ar: string, en: string) => (lang === 'ar' ? ar : en)
   const navigate = useNavigate()
   const lines = useCart((s) => s.lines)
+  const displayLines = useLocalizedCartLines(lines)
   const { data: settings } = useSettings()
   const [zoneId, setZoneId] = useState('')
   // «اشترِ الآن» on a set page links here with ?pay=card to start on card payment.
@@ -86,7 +89,9 @@ export default function CheckoutPage() {
     },
   })
 
-  if (lines.length === 0 && !mutation.isSuccess) return <Navigate to={lp(lang, '/cart')} replace />
+  // onSuccess clears the cart while a lazily loaded result route may still be opening.
+  // Keep this page mounted during that handoff instead of redirecting it back to the cart.
+  if (!cartCanCheckout(lines) && !mutation.isPending && !mutation.isSuccess) return <Navigate to={lp(lang, '/cart')} replace />
 
   const errors = fieldErrors(mutation.error)
   const body =
@@ -101,7 +106,7 @@ export default function CheckoutPage() {
         tr('تعذّر إتمام الطلب. يرجى المحاولة مرة أخرى.', 'We could not place your order. Please try again.'),
       )
     : undefined
-  const subtotal = cartSubtotal(lines)
+  const subtotal = cartSubtotal(lines) ?? 0
   const zone = zones.data?.find((z) => String(z.id) === zoneId)
   const threshold = settings?.site.free_shipping_threshold ?? 0
   const fee = zone ? (threshold > 0 && subtotal >= threshold ? 0 : Number(zone.fee_egp)) : null
@@ -109,6 +114,7 @@ export default function CheckoutPage() {
 
   function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
+    if (!cartCanCheckout(lines)) return
     const form = new FormData(event.currentTarget)
     const value = (key: string) => String(form.get(key) ?? '').trim()
     mutation.mutate({
@@ -123,6 +129,7 @@ export default function CheckoutPage() {
       payment_method: method,
       items: lines.map((l) => ({
         product: l.slug,
+        kind: l.kind ?? 'product',
         finish: l.finish?.slug ?? null,
         qty: l.qty,
         personalization: l.personalization,
@@ -380,11 +387,11 @@ export default function CheckoutPage() {
           <aside className="cart-summary" aria-labelledby="checkout-summary-title">
             <h2 id="checkout-summary-title">{tr('ملخص الطلب', 'Order summary')}</h2>
             <ul className="checkout-items">
-              {lines.map((l) => (
+              {displayLines.map((l) => (
                 <li key={l.key}>
-                  <span className="tile" {...backdropAttributes(l.image)}>
-                    {l.image && <CatalogImage className="tile-img" src={studioImageUrl(l.image)} alt="" />}
-                  </span>
+                  <div className="tile" {...backdropAttributes(l.image)}>
+                    {l.image && (l.kind === 'crystal' ? <CommerceCrystalMedia source={l.image} /> : <CatalogImage className="tile-img" src={studioImageUrl(l.image)} alt="" />)}
+                  </div>
                   <span className="checkout-item-details">
                     <strong>{l.name}</strong>
                     <small>
@@ -396,7 +403,7 @@ export default function CheckoutPage() {
                       <small>{designSummary(l.personalization, lang)}</small>
                     )}
                   </span>
-                  <span className="checkout-item-price">{price(l.unitPrice * l.qty)}</span>
+                  <span className="checkout-item-price">{price((l.unitPrice ?? 0) * l.qty)}</span>
                 </li>
               ))}
             </ul>

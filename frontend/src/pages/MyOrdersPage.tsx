@@ -128,7 +128,7 @@ export default function MyOrdersPage() {
   const tr = (ar: string, en: string) => (lang === 'ar' ? ar : en)
   const orders = useMyOrders((s) => s.orders)
   return (
-    <main className="my-orders container-k">
+    <section className="my-orders container-k">
       <BackButton fallback="/sets" />
       <Helmet>
         <title>{tr('طلباتي | كنت', 'My orders | Kent')}</title>
@@ -172,6 +172,6 @@ export default function MyOrdersPage() {
           </Link>
         </section>
       )}
-    </main>
+    </section>
   )
 }

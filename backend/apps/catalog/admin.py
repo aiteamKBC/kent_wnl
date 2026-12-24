@@ -1173,7 +1173,7 @@ class CrystalProductAdmin(ModelAdmin):
     fieldsets = (
         ("بيانات القطعة", {"fields": (("name_ar", "name_en"), ("slug", "color"))}),
         ("الوصف", {"fields": (("description_ar", "description_en"),)}),
-        ("السعر والتوفر", {"fields": (("price", "stock_quantity"), "show_price", "track_stock", "commerce_note")}),
+        ("السعر والتوفر", {"fields": (("price", "stock_quantity"), "show_price", "is_purchasable", "track_stock", "model_3d", "commerce_note")}),
         ("الأبعاد والخامات", {"fields": (("dimensions_ar", "dimensions_en"), ("materials_ar", "materials_en"), ("care_ar", "care_en"))}),
         ("الظهور", {"fields": (("is_active", "is_featured"), "order")}),
         ("صورة الكارت", {"fields": ("cover",), "description": "اختاري صورة المنتج كاملًا؛ باقي الصور تضاف في معرض الصور أدناه."}),
@@ -1182,7 +1182,7 @@ class CrystalProductAdmin(ModelAdmin):
 
     @admin.display(description="طريقة الطلب")
     def commerce_note(self, obj):
-        return "الكريستال متاح للاستفسار من صفحة القطعة. السعر والمخزون يظهران للعميل، والشراء عبر السلة غير مفعّل للكريستال حاليًا."
+        return "الشراء يتطلب سعرًا ظاهرًا وتفعيل قابل للشراء المباشر وتوفر المخزون. عرض 3D يتطلب رفع ملف GLB."
 
     def get_queryset(self, request):
         qs = super().get_queryset(request).annotate(image_total=Count("images"))

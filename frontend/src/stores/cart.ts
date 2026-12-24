@@ -12,7 +12,9 @@ export type CartLine = {
   collection: string
   finish: { slug: string; name: string; hex: string } | null
   image: string | null
-  unitPrice: number
+  unitPrice: number | null
+  purchasable?: boolean
+  kind?: 'crystal'
   qty: number
   personalization?: {
     line1: string
@@ -45,7 +47,7 @@ type CartState = {
 }
 
 export const lineKey = (line: Omit<CartLine, 'key' | 'qty'>) =>
-  `${line.slug}::${line.finish?.slug ?? ''}${line.personalization ? `::${JSON.stringify(line.personalization)}` : ''}`
+  `${line.kind === 'crystal' ? 'crystal:' : ''}${line.slug}::${line.finish?.slug ?? ''}${line.personalization ? `::${JSON.stringify(line.personalization)}` : ''}`
 const clamp = (qty: number) => Math.max(1, Math.min(MAX_QTY, Math.round(qty) || 1))
 
 export const useCart = create<CartState>()(
@@ -103,4 +105,10 @@ export const useCart = create<CartState>()(
 
 export const cartCount = (lines: CartLine[]) => lines.reduce((n, l) => n + l.qty, 0)
 export const cartSubtotal = (lines: CartLine[]) =>
-  lines.reduce((sum, l) => sum + l.unitPrice * l.qty, 0)
+  lines.some((line) => line.unitPrice == null) ? null : lines.reduce((sum, l) => sum + l.unitPrice! * l.qty, 0)
+
+export const cartCanCheckout = (lines: CartLine[]) =>
+  lines.length > 0 && lines.every((line) => line.unitPrice != null && line.purchasable !== false)
+
+export const cartProductPath = (line: CartLine) =>
+  `/${line.kind === 'crystal' ? 'crystal' : 'products'}/${line.slug}`

@@ -133,7 +133,7 @@ def _sales(user, period="month", query=""):
         Q(payment_method=PaymentMethod.COD) | Q(payment_status=PaymentStatus.PAID)
     ).exclude(fulfillment_status=FulfillmentStatus.CANCELLED)
     totals = sold.aggregate(revenue=Sum("total"), count=Count("id"), average=Avg("total"))
-    latest = Order.objects.prefetch_related("items__product").order_by("-created_at")
+    latest = Order.objects.prefetch_related("items__product", "items__crystal").order_by("-created_at")
     if query:
         latest = latest.filter(Q(reference__icontains=query) | Q(name__icontains=query))
     return {
@@ -148,7 +148,7 @@ def _sales(user, period="month", query=""):
             {
                 "reference": o.reference,
                 "customer": o.name,
-                "product": ", ".join(item.product.name for item in o.items.all()[:2]),
+                "product": ", ".join(item.catalog_item.name for item in o.items.all()[:2]),
                 "total": _egp(o.total),
                 "method": o.get_payment_method_display(),
                 "status": o.get_payment_status_display(),

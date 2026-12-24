@@ -29,6 +29,7 @@ class CrystalListView(PublicReadMixin, APIView):
                 "dimensions": {"ar": p.dimensions_ar, "en": p.dimensions_en or p.dimensions_ar},
                 "materials": {"ar": p.materials_ar, "en": p.materials_en or p.materials_ar},
                 "care": {"ar": p.care_ar, "en": p.care_en or p.care_ar},
+                "model_3d": p.model_3d.url if p.model_3d else None,
                 "cover": p.cover.url if p.cover else "",
                 "images": [i.image.url for i in p.images.all() if i.image],
                 "featured": p.is_featured,

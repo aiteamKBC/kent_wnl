@@ -24,6 +24,10 @@ def product_model_path(instance, filename):
     return f"products/{instance.slug}/3d/{filename}"
 
 
+def crystal_model_path(instance, filename):
+    return f"crystal/{instance.slug}/3d/{filename}"
+
+
 def product_model_storage():
     return storages["models" if settings.SUPABASE_STORAGE_ENABLED else "default"]
 
@@ -573,6 +577,21 @@ class CrystalProduct(TimeStampedModel):
         ordering = ["order", "id"]
         verbose_name = "قطعة كريستال وحوامل وأقلام"
         verbose_name_plural = "الكريستال والحوامل والأقلام"
+
+    model_3d = models.FileField(
+        _("3D model (.glb)"), upload_to=crystal_model_path,
+        storage=product_model_storage, blank=True, max_length=255,
+        validators=[validate_glb],
+    )
+
+    @property
+    def name(self):
+        from django.utils.translation import get_language
+        return (self.name_en or self.name_ar) if (get_language() or "ar").startswith("en") else self.name_ar
+
+    @property
+    def price_egp(self):
+        return self.price
 
     def __str__(self):
         return self.name_ar

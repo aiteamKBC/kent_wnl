@@ -1,6 +1,6 @@
 import cutout0 from '../assets/product-cutouts/trust-set-studio-v1.webp'
 import cutout1 from '../assets/product-cutouts/brown-walnut-set-studio-v1.webp'
-import cutout2 from '../assets/product-cutouts/linora-set-20261223.webp'
+import cutout2 from '../assets/product-cutouts/linora-set-20261224-final.png'
 import cutout3 from '../assets/product-cutouts/kardian-dimentio-set-studio-v1.webp'
 import cutout4 from '../assets/product-cutouts/leyenda-desk-pad-studio-v1.webp'
 import cutout5 from '../assets/product-cutouts/leyenda-black-nameplate-studio-v1.webp'

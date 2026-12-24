@@ -10,7 +10,7 @@ from django.db import transaction
 from django.db.models import F
 from django.utils import timezone
 
-from apps.catalog.models import Product
+from apps.catalog.models import CrystalProduct, Product
 from apps.core.models import SiteSettings
 
 from .models import FulfillmentStatus, Order, OrderItem, PaymentMethod, PaymentStatus
@@ -75,25 +75,27 @@ def price_lines(items: list[dict]) -> tuple[list[dict], Decimal]:
 class OutOfStock(Exception):
     """A tracked product no longer has enough stock (checked under a row lock)."""
 
-    def __init__(self, product: Product):
+    def __init__(self, product: Product | CrystalProduct):
         super().__init__(product.slug)
         self.product = product
 
 
-def _quantities(order: Order) -> dict[int, int]:
+def _quantities(order: Order, crystal=False) -> dict[int, int]:
     wanted: dict[int, int] = {}
     for item in order.items.all():
-        wanted[item.product_id] = wanted.get(item.product_id, 0) + item.qty
+        pk = item.crystal_id if crystal else item.product_id
+        if pk is not None:
+            wanted[pk] = wanted.get(pk, 0) + item.qty
     return wanted
 
 
-def take_stock(wanted: dict[int, int], strict: bool = True) -> bool:
+def take_stock(wanted: dict[int, int], strict: bool = True, model=Product) -> bool:
     """Subtract quantities from tracked products. Call inside a transaction.
 
     strict: refuse (OutOfStock) when there is not enough; otherwise stop at 0 (used when staff
     reopen a cancelled order). Returns True when at least one tracked product was touched.
     """
-    tracked = Product.objects.select_for_update().filter(pk__in=wanted, track_stock=True)
+    tracked = model.objects.select_for_update().filter(pk__in=wanted, track_stock=True)
     touched = False
     for product in tracked.order_by("pk"):
         qty = wanted[product.pk]
@@ -111,10 +113,11 @@ def release_stock(order: Order) -> None:
         order = Order.objects.select_for_update().get(pk=order.pk)
         if not order.stock_reserved:
             return
-        for product_id, qty in _quantities(order).items():
-            Product.objects.filter(pk=product_id, track_stock=True).update(
-                stock_quantity=F("stock_quantity") + qty
-            )
+        for model in (Product, CrystalProduct):
+            for product_id, qty in _quantities(order, crystal=model is CrystalProduct).items():
+                model.objects.filter(pk=product_id, track_stock=True).update(
+                    stock_quantity=F("stock_quantity") + qty
+                )
         order.stock_reserved = False
         order.save(update_fields=["stock_reserved", "updated_at"])
 
@@ -125,7 +128,9 @@ def reserve_stock(order: Order) -> None:
         order = Order.objects.select_for_update().get(pk=order.pk)
         if order.stock_reserved:
             return
-        order.stock_reserved = take_stock(_quantities(order), strict=False)
+        regular = take_stock(_quantities(order), strict=False)
+        crystal = take_stock(_quantities(order, crystal=True), strict=False, model=CrystalProduct)
+        order.stock_reserved = regular or crystal
         order.save(update_fields=["stock_reserved", "updated_at"])
 
 
@@ -138,10 +143,15 @@ def create_order(data: dict, language: str) -> Order:
     zone = data["governorate"]
     shipping = shipping_fee_for(zone, subtotal)
     wanted: dict[int, int] = {}
+    crystal_wanted: dict[int, int] = {}
     for line in lines:
-        wanted[line["product"].pk] = wanted.get(line["product"].pk, 0) + line["qty"]
+        target = crystal_wanted if isinstance(line["product"], CrystalProduct) else wanted
+        pk = line["product"].pk
+        target[pk] = target.get(pk, 0) + line["qty"]
     with transaction.atomic():
-        reserved = take_stock(wanted)
+        regular_reserved = take_stock(wanted)
+        crystal_reserved = take_stock(crystal_wanted, model=CrystalProduct)
+        reserved = regular_reserved or crystal_reserved
         order = Order.objects.create(
             stock_reserved=reserved,
             name=data["name"],
@@ -162,7 +172,8 @@ def create_order(data: dict, language: str) -> Order:
         OrderItem.objects.bulk_create(
             OrderItem(
                 order=order,
-                product=line["product"],
+                product=line["product"] if isinstance(line["product"], Product) else None,
+                crystal=line["product"] if isinstance(line["product"], CrystalProduct) else None,
                 finish=line.get("finish"),
                 qty=line["qty"],
                 unit_price=line["unit_price"],

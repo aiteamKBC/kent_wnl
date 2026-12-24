@@ -217,6 +217,11 @@ class OrderItem(TimeStampedModel):
         on_delete=models.PROTECT,
         related_name="order_items",
         verbose_name=_("product"),
+        null=True, blank=True,
+    )
+    crystal = models.ForeignKey(
+        "catalog.CrystalProduct", on_delete=models.PROTECT,
+        related_name="order_items", null=True, blank=True,
     )
     finish = models.ForeignKey(
         "catalog.Finish",
@@ -234,9 +239,18 @@ class OrderItem(TimeStampedModel):
         ordering = ["id"]
         verbose_name = _("Order item")
         verbose_name_plural = _("Order items")
+        constraints = [models.CheckConstraint(
+            condition=(models.Q(product__isnull=False, crystal__isnull=True)
+                       | models.Q(product__isnull=True, crystal__isnull=False)),
+            name="order_item_exactly_one_product",
+        )]
+
+    @property
+    def catalog_item(self):
+        return self.crystal if self.crystal_id else self.product
 
     def __str__(self):
-        return f"{self.product} × {self.qty}"
+        return f"{self.catalog_item} × {self.qty}"
 
     @property
     def line_total(self) -> Decimal:

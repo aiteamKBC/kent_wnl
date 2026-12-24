@@ -768,7 +768,7 @@
     border-inline-start: 0;
   }
 
-  html:root .kent-foot-logo img {
+  html:root .kent-foot-logo :is(img, .kent-wordmark) {
     height: 38px;
   }
 

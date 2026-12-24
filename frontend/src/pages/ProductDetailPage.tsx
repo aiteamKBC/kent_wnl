@@ -70,7 +70,7 @@ export default function ProductDetailPage() {
   // The line “add to cart” puts in the cart; once it is there the button removes it.
   const selected = product?.finishes.find((f) => f.slug === finish)
   const cart = useCartToggle(
-    product && product.price !== null
+    product
       ? {
           slug: product.slug,
           name: product.name,
@@ -80,6 +80,7 @@ export default function ProductDetailPage() {
             : null,
           image: images[0]?.renditions.thumb ?? images[0]?.src ?? null,
           unitPrice: product.price,
+          purchasable: product.is_purchasable && product.price !== null && product.in_stock !== false,
         }
       : null,
   )
@@ -210,8 +211,7 @@ export default function ProductDetailPage() {
                 <button
                   type="button"
                   className="k-btn k-btn-outline set-detail-cart"
-                  disabled={!line || color.busy}
-                  title={!line ? tr('الشراء غير متاح لهذه القطعة حاليًا', 'Purchase is currently unavailable for this item') : undefined}
+                  disabled={color.busy}
                   onClick={() => cart.toggle(Math.min(qty, product.stock_left ?? 20))}
                 >
                   {cart.inCart ? (
@@ -238,12 +238,7 @@ export default function ProductDetailPage() {
                     >
                       {tr('خصص قطعتك', 'Personalize')}
                     </Link>
-                  ) : (
-                    <button type="button" className="k-btn k-btn-outline set-detail-personalize" disabled
-                      title={tr('التخصيص غير متاح لهذه القطعة حاليًا', 'Personalization is currently unavailable for this item')}>
-                      {tr('خصص قطعتك', 'Personalize')}
-                    </button>
-                  )}
+                  ) : null}
                   <button
                     type="button"
                     className="k-btn k-btn-outline set-detail-3d"

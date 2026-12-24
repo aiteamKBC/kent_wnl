@@ -16,7 +16,7 @@ export default function NotFoundPage() {
       </Helmet>
       <section className="container-k flex min-h-[80vh] flex-col justify-center pb-20 pt-40">
         <BackButton />
-        <p className="num t-display text-gold" aria-hidden="true">
+        <p className="not-found-code num t-display text-gold" aria-hidden="true">
           404
         </p>
         <h1 className="t-h1 mt-4">{t('notFound.title')}</h1>

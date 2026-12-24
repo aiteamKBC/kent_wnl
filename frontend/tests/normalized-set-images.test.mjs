@@ -41,7 +41,7 @@ test('all 19 set photos share visible area, horizontal center and ground line wi
 test('display frames embed the original product and shadow bytes with one uniform scale', () => {
   for (const frame of manifest) {
     const svg = readFileSync(new URL(`frontend/src/assets/set-frames/${frame.asset}`, root), 'utf8')
-    const layers = [...svg.matchAll(/href="data:image\/webp;base64,([^"]+)"/g)]
+    const layers = [...svg.matchAll(/href="data:image\/(?:webp|png);base64,([^"]+)"/g)]
       .map((match) => Buffer.from(match[1], 'base64'))
     const original = readFileSync(new URL(frame.source, root))
     assert.equal(hash(original), frame.source_sha256)

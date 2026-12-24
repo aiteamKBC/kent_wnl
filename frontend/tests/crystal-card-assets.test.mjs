@@ -25,6 +25,20 @@ runInNewContext(ts.transpileModule(
 ).outputText, presentationContext)
 const { crystalPresentationImages } = presentationContext.exports
 
+const jsx = (type, props) => ({ type, props })
+function component(file, mocks) {
+  const ctx = { exports: {}, require: name => mocks[name] ?? { jsx, jsxs: jsx } }
+  runInNewContext(ts.transpileModule(readFileSync(new URL(file, import.meta.url), 'utf8'),
+    { compilerOptions: { module: ts.ModuleKind.CommonJS, jsx: ts.JsxEmit.ReactJSX } }).outputText, ctx)
+  return ctx.exports
+}
+const { CrystalCardMedia } = component('../src/components/product/CrystalCardMedia.tsx', {
+  '@/lib/crystalCardAssets': { crystalCardAsset },
+})
+const { CommerceCrystalMedia } = component('../src/components/product/CommerceCrystalMedia.tsx', {
+  './CrystalCardMedia': { CrystalCardMedia },
+})
+
 test('reviewed products show the same studio photo on details and cards without modifying originals', () => {
   const cover = '/crystal/covers/gold-crystal-watch-1.jpg'
   const originals = ['/crystal/gallery/gold-crystal-watch-2.jpg']
@@ -58,6 +72,15 @@ test('approved covers use complete bronze scenes without an extra shadow', () =>
     assert.match(asset.src, /crystal-card-scenes\/.*-noir-v1.png$/)
     assert.equal(asset.composite, true)
     assert.equal(asset.shadow, undefined)
+    // Resolve the actual components, including the cover URL saved by an older cart.
+    const savedSource = `https://cdn.test/storage/v1/object/public/kent-public/crystal/covers/${key}.jpg?v=2`
+    const commerce = CommerceCrystalMedia({ source: savedSource })
+    const cartImage = commerce.type(commerce.props)
+    const detailImage = CrystalCardMedia({ source: savedSource, alt: '', className: 'kc-detail-image' })
+    assert.equal(cartImage.props.children.props.src, asset.src)
+    assert.equal(cartImage.props.children.props.src, detailImage.props.children.props.src)
+    assert.equal(cartImage.props['data-stage-composite'], 'true')
+    assert.equal(cartImage.props['data-product-stage'], 'crystal')
   }
 })
 

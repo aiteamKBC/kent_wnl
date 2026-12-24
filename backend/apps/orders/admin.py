@@ -61,7 +61,7 @@ def new_orders_badge(request):
 
 class OrderItemInline(TabularInline):
     model = OrderItem
-    fields = ["product", "finish", "qty", "unit_price", "line_total_display", "personalization"]
+    fields = ["product", "crystal", "finish", "qty", "unit_price", "line_total_display", "personalization"]
     readonly_fields = fields
     extra = 0
     can_delete = False
@@ -221,7 +221,7 @@ class OrderAdmin(ModelAdmin):
     actions_detail = ["confirm_refund_action"]
 
     def get_queryset(self, request):
-        return super().get_queryset(request).prefetch_related("items__product")
+        return super().get_queryset(request).prefetch_related("items__product", "items__crystal")
 
     class Media:
         css = {"all": ("admin/kent/kent-order-workflow.css",)}
@@ -294,7 +294,7 @@ class OrderAdmin(ModelAdmin):
     @display(description=_("items"))
     def items_summary(self, obj):
         separator = "، " if (get_language() or "").startswith("ar") else ", "
-        return separator.join(f"{item.product.name} × {item.qty}" for item in obj.items.all())
+        return separator.join(f"{item.catalog_item.name} × {item.qty}" for item in obj.items.all())
 
     @display(description=_("payment status"), ordering="payment_status", label=PAYMENT_TONES)
     def payment_badge(self, obj):

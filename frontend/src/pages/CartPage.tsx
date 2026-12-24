@@ -1,4 +1,5 @@
 import { CatalogImage } from '@/components/product/CatalogImage'
+import { CommerceCrystalMedia } from '@/components/product/CommerceCrystalMedia'
 import { backdropAttributes } from '@/lib/productPresentation'
 import { studioImageUrl } from '@/lib/studioImages'
 import { BackButton } from '@/components/layout/BackButton'
@@ -10,17 +11,19 @@ import { formatPrice } from '@/lib/format'
 import { useSettings } from '@/lib/queries'
 import { lp, useLang } from '@/lib/useLang'
 import { designSummary } from '@/lib/nameplate'
-import { cartSubtotal, useCart } from '@/stores/cart'
+import { cartSubtotal, cartCanCheckout, cartProductPath, useCart } from '@/stores/cart'
+import { useLocalizedCartLines } from '@/lib/useLocalizedCartLines'
 
 /** Cart page from the approved design (spec §9.9). Egypt only; totals are confirmed at checkout. */
 export default function CartPage() {
   const lang = useLang()
   const tr = (ar: string, en: string) => (lang === 'ar' ? ar : en)
   const { lines, setQty, remove } = useCart()
+  const displayLines = useLocalizedCartLines(lines)
   const { data: settings } = useSettings()
   const subtotal = cartSubtotal(lines)
   const threshold = settings?.site.free_shipping_threshold ?? 0
-  const price = (v: number) => <span className="num">{formatPrice(v, lang)}</span>
+  const price = (v: number | null) => <span className="num">{v == null ? tr('السعر عند الطلب', 'Price on request') : formatPrice(v, lang)}</span>
 
   return (
     <div className="cart-page container-k">
@@ -46,10 +49,11 @@ export default function CartPage() {
       ) : (
         <div className="cart-layout">
           <ul className="cart-lines" aria-label={tr('القطع في السلة', 'Items in your cart')}>
-            {lines.map((line) => (
+            {displayLines.map((line) => (
               <li key={line.key} className="cart-line">
-                <Link to={lp(lang, `/products/${line.slug}`)} className="cart-line-image tile" {...backdropAttributes(line.image)}>
+                <Link to={lp(lang, cartProductPath(line))} className="cart-line-image tile" {...backdropAttributes(line.image)}>
                   {line.image && (
+                    line.kind === 'crystal' ? <CommerceCrystalMedia source={line.image} /> :
                     <CatalogImage className="tile-img" src={studioImageUrl(line.image)} alt="" loading="lazy" />
                   )}
                 </Link>
@@ -57,7 +61,7 @@ export default function CartPage() {
                   {line.personalization && (
                     <p className="text-gold-text">{designSummary(line.personalization, lang)}</p>
                   )}
-                  <Link to={lp(lang, `/products/${line.slug}`)} className="cart-line-name">
+                  <Link to={lp(lang, cartProductPath(line))} className="cart-line-name">
                     {line.name}
                   </Link>
                   {line.finish && (
@@ -92,7 +96,7 @@ export default function CartPage() {
                 </div>
                 <div className="cart-line-money">
                   <span className="cart-col-label">{tr('الإجمالي', 'Total')}</span>
-                  {price(line.unitPrice * line.qty)}
+                  {price(line.unitPrice == null ? null : line.unitPrice * line.qty)}
                 </div>
               </li>
             ))}
@@ -119,7 +123,7 @@ export default function CartPage() {
                 <dd>{price(subtotal)}</dd>
               </div>
             </dl>
-            {threshold > 0 && (
+            {subtotal !== null && cartCanCheckout(lines) && threshold > 0 && (
               <div className="free-shipping">
                 <p>
                   {subtotal >= threshold
@@ -134,9 +138,10 @@ export default function CartPage() {
                 </span>
               </div>
             )}
-            <ButtonLink to={lp(lang, '/checkout')} className="w-full">
+            {!cartCanCheckout(lines) && <p className="cart-note" role="status">{tr('تم حفظ اختياراتك في السلة. يلزم تأكيد أسعار وإتاحة شراء كل القطع قبل إتمام الطلب.', 'Your selections are saved. Prices and purchase availability must be confirmed for every item before checkout.')}</p>}
+            {cartCanCheckout(lines) ? <ButtonLink to={lp(lang, '/checkout')} className="w-full">
               {tr('إتمام الشراء', 'Checkout')}
-            </ButtonLink>
+            </ButtonLink> : <button type="button" className="k-btn k-btn-primary w-full" disabled>{tr('إتمام الشراء — في انتظار التأكيد', 'Checkout — awaiting confirmation')}</button>}
             <ButtonLink variant="secondary" to={lp(lang, '/products')} className="w-full">
               {tr('متابعة التصفح', 'Continue browsing')}
             </ButtonLink>

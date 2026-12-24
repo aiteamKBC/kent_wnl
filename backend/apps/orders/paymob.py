@@ -153,15 +153,15 @@ def _items(order) -> list[dict]:
     amounts always add up to the intention amount whatever Paymob's per-unit rules are."""
     with translation.override(order.language):
         items = []
-        for item in order.items.select_related("product", "finish"):
-            name = item.product.name
+        for item in order.items.select_related("product", "crystal", "finish"):
+            name = item.catalog_item.name
             if item.qty > 1:
                 name = f"{name} × {item.qty}"
             items.append(
                 {
                     "name": name[:50],
                     "amount": to_piasters(item.line_total),
-                    "description": (item.finish.name if item.finish else item.product.name)[:255],
+                    "description": (item.finish.name if item.finish else item.catalog_item.name)[:255],
                     "quantity": 1,
                 }
             )

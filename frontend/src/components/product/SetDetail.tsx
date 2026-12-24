@@ -25,7 +25,7 @@ import { cx, formatNumber } from "@/lib/format";
 import type { Lang } from "@/lib/i18n-config";
 import { useSetColors, viewerColors } from "@/lib/setColors";
 import { useInlineColor } from "@/lib/useInlineColor";
-import { cartLineFor, setTitle } from "@/lib/shop";
+import { cartLineFor, selectionCartLineFor, setTitle } from "@/lib/shop";
 import { useCartToggle } from "@/lib/useCartToggle";
 import type {
   Finish,
@@ -159,7 +159,7 @@ function PieceCard({
     piece.price !== null &&
     piece.in_stock;
   const cart = useCartToggle(
-    canBuy
+    piece.is_available
       ? {
           slug: piece.slug,
           name: piece.name,
@@ -172,7 +172,8 @@ function PieceCard({
               }
             : null,
           image: image?.renditions.thumb ?? image?.src ?? null,
-          unitPrice: piece.price!,
+          unitPrice: piece.price,
+          purchasable: Boolean(canBuy),
         }
       : null,
   );
@@ -217,7 +218,7 @@ function PieceCard({
         <div className="piece-card-actions">
           <CartToggleButton
             inCart={cart.inCart}
-            disabled={!canBuy || busy}
+            disabled={!piece.is_available || busy}
             onClick={() => cart.toggle()}
             label={piece.name}
           />
@@ -301,7 +302,7 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
   );
   const inStock = product.in_stock !== false;
   const line = inStock ? cartLineFor(product, finish) : null;
-  const heroCart = useCartToggle(line);
+  const heroCart = useCartToggle(selectionCartLineFor(product, finish));
 
   const images = useMemo<ProductImage[]>(() => {
     const byFinish = finish ? product.images_by_finish[finish] : undefined;
@@ -335,7 +336,7 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
   const displayedProduct = selectedPiece ?? shown ?? product;
   const displayedColors = viewerColors(colors, shown);
   const displayedColorState = shown ? pieceColor : setColor;
-  const pieceLine = selectedPiece?.in_stock !== false && selectedPiece ? cartLineFor(selectedPiece, pieceFinish?.slug) : null;
+  const pieceLine = selectedPiece ? selectionCartLineFor(selectedPiece, pieceFinish?.slug) : null;
   const selectedPieceCart = useCartToggle(pieceLine);
   const galleryImages: ProductImage[] = selectedPiece ? pieceImages : shown?.image
     ? [{ ...shown.image, id: -2, alt: shown.image.alt || shown.name }]
@@ -530,7 +531,7 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
             </button>
             <CartToggleButton
               inCart={heroCart.inCart}
-              disabled={!line || setColor.busy}
+              disabled={setColor.busy}
               onClick={() =>
                 heroCart.toggle(Math.min(qty, product.stock_left ?? 20))
               }
