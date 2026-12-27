@@ -42,6 +42,31 @@ class ColorFamilyTests(TestCase):
         page = self.listing(type="full-sets", group_colors="1", collection="trust-brown")
         self.assertEqual([item["slug"] for item in page["results"]], ["trust-brown-set"])
 
+    def test_admin_family_overrides_legacy_collection_group(self):
+        Collection.objects.filter(slug='trust-black').update(color_family='trust-special-edition')
+        page = self.listing(type='full-sets', group_colors='1')
+        self.assertEqual(page['count'], 3)
+        self.assertIn('trust-black-set', [item['slug'] for item in page['results']])
+
+    def test_configuration_choices_survive_inline_color_loading(self):
+        base = Product.objects.get(slug='trust-set')
+        variant = Product.objects.get(slug='trust-black-set')
+        base.related_products.add(variant)
+        response = self.client.get('/api/products/trust-set/', {'inline_color': '1'})
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual([item['slug'] for item in response.json()['related']], [variant.slug])
+
+    def test_new_database_color_is_available_on_piece_cards(self):
+        Collection.objects.filter(slug__in=['doba','green']).update(color_family='doba')
+        collection=Collection.objects.create(slug='silver-v2',name_en='Silver',color_family='doba')
+        base=Product.objects.get(slug='doba-desk-pad')
+        extra=Product.objects.create(slug='silver-v2-desk-pad',name_en='Silver pad',
+                                     collection=collection,product_type=base.product_type)
+        extra.finishes.add(Finish.objects.get(slug='silver'))
+        data=self.client.get('/api/products/doba-desk-pad/').json()
+        self.assertEqual({v['slug'] for v in data['color_variants']},
+                         {'doba-desk-pad','green-desk-pad','silver-v2-desk-pad'})
+
     def test_piece_cards_offer_the_same_colors_as_piece_details(self):
         cards = self.listing(pieces_only='1')['results']
         card = next(item for item in cards if item['slug'] == 'trust-desk-pad')

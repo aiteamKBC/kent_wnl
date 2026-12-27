@@ -1,0 +1,12 @@
+/* Reversible preview: keep the hero CTA and hide its duplicate service link. */
+html:root:root .kh-services:has(a[href$="/personalization"]) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.kh-services > li:has(a[href$="/personalization"]) {
+  display: none;
+}
+
+.kh-services > li:has(a[href$="/personalization"]) + li {
+  border-inline-start: 0;
+}

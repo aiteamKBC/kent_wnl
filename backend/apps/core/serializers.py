@@ -56,6 +56,11 @@ def site_settings_payload(site: SiteSettings) -> dict:
         "currency": "EGP",
         "default_og_image": site.default_og_image.url if site.default_og_image else None,
         "analytics": {"ga4_id": settings.GA4_ID, "meta_pixel_id": settings.META_PIXEL_ID},
+        "product_actions": {
+            "sets": {"model_3d": site.sets_show_model_3d, "buy": site.sets_show_buy, "cart": site.sets_show_cart, "personalize": site.sets_show_personalize},
+            "pieces": {"model_3d": site.pieces_show_model_3d, "buy": site.pieces_show_buy, "cart": site.pieces_show_cart, "personalize": site.pieces_show_personalize},
+            "crystals": {"model_3d": site.crystals_show_model_3d, "buy": site.crystals_show_buy, "cart": site.crystals_show_cart},
+        },
         "features": {"try_on": _try_on_enabled()},
         "announcement": {
             "active": site.announcement_active,

@@ -4,6 +4,7 @@ active language (``?lang=``). Prices appear only when ``show_price`` is on.
 """
 
 from django.db.models import Prefetch
+from django.utils.translation import get_language
 from rest_framework import serializers
 
 from apps.core.imaging import image_payload
@@ -54,9 +55,16 @@ class CollectionRefSerializer(serializers.ModelSerializer):
 def product_image_payload(img: ProductImage, product: Product) -> dict | None:
     if not img.is_visible:
         return None
-    payload = image_payload(img, "image", img.alt or product.name)
+    # Imported alt text has no language field. Use the localized product name
+    # when its script belongs to the other storefront language.
+    import re
+
+    alt = img.alt or product.name
+    if (get_language() or "ar").startswith("en") and re.search(r"[\u0600-\u06ff]", alt):
+        alt = product.name_en or "Product image"
+    payload = image_payload(img, "image", alt)
     if payload is None and img.image_url:
-        payload = {"src": img.image_url, "alt": img.alt or product.name}
+        payload = {"src": img.image_url, "alt": alt}
     if payload is None:
         return None
     return {
@@ -182,7 +190,7 @@ def piece_color_variants(piece, context):
     if piece.is_full_set or not piece.is_active or not piece.collection.is_active:
         return []
     family = family_of(piece.collection)
-    members = COLOR_FAMILIES.get(family)
+    members = None if piece.collection.color_family else COLOR_FAMILIES.get(family)
     key = piece_key(piece)
     if not key or (not members and not piece.collection.color_family):
         return [{"slug": piece.slug, "finish": FinishSerializer(f).data} for f in piece.finishes.all()]

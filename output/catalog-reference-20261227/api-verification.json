@@ -1,0 +1,179 @@
+{
+  "detail_checks": [
+    {
+      "slug": "velora-set",
+      "status": 200,
+      "components": 11
+    },
+    {
+      "slug": "lilac-brown-set",
+      "status": 200,
+      "components": 12
+    },
+    {
+      "slug": "lilac-set",
+      "status": 200,
+      "components": 12
+    },
+    {
+      "slug": "trust-black-set",
+      "status": 200,
+      "components": 11
+    },
+    {
+      "slug": "silver-set",
+      "status": 200,
+      "components": 11
+    },
+    {
+      "slug": "trust-set",
+      "status": 200,
+      "components": 11
+    },
+    {
+      "slug": "trust-brown-set",
+      "status": 200,
+      "components": 12
+    },
+    {
+      "slug": "doba-set",
+      "status": 200,
+      "components": 12
+    },
+    {
+      "slug": "lilac-brown-clock-set",
+      "status": 200,
+      "components": 12
+    },
+    {
+      "slug": "lilac-brown-letter-holder-clock",
+      "status": 200,
+      "components": 0
+    },
+    {
+      "slug": "marron-serving-box",
+      "status": 200,
+      "components": 0
+    },
+    {
+      "slug": "handmade-gold-nameplate",
+      "status": 200,
+      "components": 0
+    },
+    {
+      "slug": "handmade-brown-nameplate",
+      "status": 200,
+      "components": 0
+    },
+    {
+      "slug": "leyenda-oval-nameplate",
+      "status": 200,
+      "components": 0
+    },
+    {
+      "slug": "green-set",
+      "status": 200,
+      "components": 12
+    },
+    {
+      "slug": "silver-v2-set",
+      "status": 200,
+      "components": 12
+    },
+    {
+      "slug": "lilac-clock-set",
+      "status": 200,
+      "components": 12
+    },
+    {
+      "slug": "lilac-letter-holder-clock",
+      "status": 200,
+      "components": 0
+    },
+    {
+      "slug": "leyenda-brown-oval-set",
+      "status": 200,
+      "components": 13
+    },
+    {
+      "slug": "leyenda-brown-oval-nameplate",
+      "status": 200,
+      "components": 0
+    },
+    {
+      "slug": "leyenda-brown-pens",
+      "status": 200,
+      "components": 0
+    },
+    {
+      "slug": "leyenda-brown-nameplate-set",
+      "status": 200,
+      "components": 13
+    },
+    {
+      "slug": "leyenda-set",
+      "status": 200,
+      "components": 13
+    },
+    {
+      "slug": "leyenda-pens",
+      "status": 200,
+      "components": 0
+    },
+    {
+      "slug": "leyenda-letter-opener",
+      "status": 200,
+      "components": 0
+    },
+    {
+      "slug": "leyenda-black-set",
+      "status": 200,
+      "components": 13
+    },
+    {
+      "slug": "leyenda-black-pens",
+      "status": 200,
+      "components": 0
+    },
+    {
+      "slug": "leyenda-black-crystal-set",
+      "status": 200,
+      "components": 12
+    },
+    {
+      "slug": "leyenda-brown-crystal-set",
+      "status": 200,
+      "components": 13
+    },
+    {
+      "slug": "cardian-bino-set",
+      "status": 200,
+      "components": 12
+    },
+    {
+      "slug": "cardian-bino-letter-opener",
+      "status": 200,
+      "components": 0
+    },
+    {
+      "slug": "quadrad-set",
+      "status": 200,
+      "components": 12
+    },
+    {
+      "slug": "refinado-set",
+      "status": 200,
+      "components": 12
+    },
+    {
+      "slug": "leyenda-brown-set",
+      "status": 200,
+      "components": 11
+    }
+  ],
+  "active_sets": 22,
+  "grouped_sets": 12,
+  "crystals_unchanged": true,
+  "trust_black_3d_preserved": true,
+  "archived_products": 35
+}

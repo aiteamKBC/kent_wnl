@@ -3,6 +3,7 @@ import { isAccessoryStudioImage, isSetStudioImage, studioImageUrl } from './stud
 import type { ImagePayload } from './types'
 import type { CSSProperties } from 'react'
 import { contactShadow } from './productContactShadows'
+import { cardFraming } from './cardFraming'
 
 type Classification = { is_full_set: boolean; product_type: string }
 export type ProductStage = 'set' | 'accessory' | 'crystal'
@@ -41,13 +42,14 @@ export function stageAttributes(
   // Unknown/opaque uploads retain their existing presentation until reviewed.
   const ready = Boolean(source && studioImageUrl(source) !== source)
   const shadow = contactShadow(studioImageUrl(source))
+  const framing = stage === 'set' || stage === 'accessory' ? cardFraming(source) : undefined
   return {
     'data-product-stage': stage,
     'data-stage-ready': stage && ready ? 'true' : undefined,
     'data-background-review':
       source && (stage === 'set' || stage === 'accessory') && !ready ? 'required' : undefined,
-    style: shadow
-      ? ({ '--product-contact-shadow': `url("${shadow}")` } as CSSProperties)
+    style: shadow || framing
+      ? ({ ...framing, ...(shadow ? { '--product-contact-shadow': `url("${shadow}")` } : {}) } as CSSProperties)
       : undefined,
   }
 }

@@ -1,3 +1,4 @@
+import { ActionGate } from '@/components/product/ActionGate'
 import { BackButton } from '@/components/layout/BackButton'
 import { Box, CreditCard, Gift, Lock, ShieldCheck, ShoppingCart, Trash2 } from 'lucide-react'
 import { useMemo, useRef, useState } from 'react'
@@ -136,7 +137,7 @@ export default function ProductDetailPage() {
 
         <div className="mt-8 grid gap-12 pb-20 lg:grid-cols-12 lg:gap-16 lg:pb-28">
           <div className="lg:col-span-7" ref={mediaRef}>
-            <ProductMedia
+            <ProductMedia actionGroup="pieces"
               key={`${product.slug}-${mediaAttempt}`}
               product={product}
               finish={selectedFinish ?? null}
@@ -195,7 +196,7 @@ export default function ProductDetailPage() {
                 </div>
               )}
               <div className="set-detail-actions mt-6">
-                <button
+                <ActionGate group="pieces" action="buy"><button
                   type="button"
                   className="k-btn k-btn-primary set-detail-buy"
                   disabled={!line || color.busy}
@@ -207,8 +208,8 @@ export default function ProductDetailPage() {
                 >
                   <CreditCard size={18} strokeWidth={1.5} aria-hidden="true" />
                   {tr('اشترِ الآن', 'Buy now')}
-                </button>
-                <button
+                </button></ActionGate>
+                <ActionGate group="pieces" action="cart"><button
                   type="button"
                   className="k-btn k-btn-outline set-detail-cart"
                   disabled={color.busy}
@@ -222,10 +223,10 @@ export default function ProductDetailPage() {
                   {cart.inCart
                     ? tr('إزالة من السلة', 'Remove from cart')
                     : tr('أضف إلى السلة', 'Add to cart')}
-                </button>
+                </button></ActionGate>
                 <div className="set-detail-extras">
                   {product.is_personalizable && product.product_type === 'nameplates' ? (
-                    <Link
+                    <ActionGate group="pieces" action="personalize"><Link
                       className="k-btn k-btn-outline set-detail-personalize"
                       to={lp(
                         lang,
@@ -237,9 +238,9 @@ export default function ProductDetailPage() {
                       )}
                     >
                       {tr('خصص قطعتك', 'Personalize')}
-                    </Link>
+                    </Link></ActionGate>
                   ) : null}
-                  <button
+                  <ActionGate group="pieces" action="model_3d"><button
                     type="button"
                     className="k-btn k-btn-outline set-detail-3d"
                     onClick={show3d}
@@ -255,12 +256,12 @@ export default function ProductDetailPage() {
                   >
                     <Box size={18} strokeWidth={1.5} aria-hidden="true" />
                     {tr('شاهد القطعة ثلاثية الأبعاد', 'View in 3D')}
-                  </button>
-                  <TryOnDeskButton
+                  </button></ActionGate>
+                  <ActionGate group="pieces" action="model_3d"><TryOnDeskButton
                     product={product}
                     finish={selectedFinish ?? null}
                     className="k-btn k-btn-outline set-detail-3d"
-                  />
+                  /></ActionGate>
                 </div>
               </div>
 

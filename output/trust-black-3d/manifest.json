@@ -1,0 +1,130 @@
+[
+  {
+    "slug": "trust-black-desk-pad",
+    "source": "g:\\Desktop\\3d\\تراست اسود\\طقم مكتب تراست - اسود- 3d\\Desk_Pad_طقم مكتب تراست - اسود.glb",
+    "sha256": "005d73df1e384d60d0f70dad5957f71effe4254b61b4dabc2da39965428dfa68",
+    "bytes": 217752
+  },
+  {
+    "slug": "trust-black-nameplate",
+    "source": "g:\\Desktop\\3d\\تراست اسود\\طقم مكتب تراست - اسود- 3d\\Desk_Nameplate_طقم مكتب تراست - اسود.glb",
+    "sha256": "c2fae4434e02b74db750a6716aa70f8c1298c2a8caed389ad3fb6133298efecd",
+    "bytes": 293620
+  },
+  {
+    "slug": "trust-black-document-tray",
+    "source": "g:\\Desktop\\3d\\تراست اسود\\طقم مكتب تراست - اسود- 3d\\Document_Tray_Black_طقم مكتب تراست - اسود.glb",
+    "sha256": "86931e133cb3a5e0967eea6bd6daccbd059a8bd43286c8f335e10229d3ca73b1",
+    "bytes": 172336
+  },
+  {
+    "slug": "trust-black-pen-holder",
+    "source": "g:\\Desktop\\3d\\تراست اسود\\طقم مكتب تراست - اسود- 3d\\Pen_Holder_Black_طقم مكتب تراست - اسود.glb",
+    "sha256": "10f327bbbe2de93ec6605ee8502948c5a6b0e0fa079e4fd161d297d7313562ca",
+    "bytes": 636520
+  },
+  {
+    "slug": "trust-black-tissue-box",
+    "source": "g:\\Desktop\\3d\\تراست اسود\\طقم مكتب تراست - اسود- 3d\\Tissue_Box_Black_طقم مكتب تراست - اسود.glb",
+    "sha256": "3d713126355e98191390a8995cfee96e8341a79c1250432dc0fd958845d1ff53",
+    "bytes": 539604
+  },
+  {
+    "slug": "trust-black-phone-stand",
+    "source": "g:\\Desktop\\3d\\تراست اسود\\طقم مكتب تراست - اسود- 3d\\Phone_Stand_Black_طقم مكتب تراست - اسود.glb",
+    "sha256": "48e5d47a7cbd4fa473507348b2588e4ff95e97f7c21401ca5b30d61a00c1fa68",
+    "bytes": 135092
+  },
+  {
+    "slug": "trust-black-letter-holder",
+    "source": "g:\\Desktop\\3d\\تراست اسود\\طقم مكتب تراست - اسود- 3d\\Card_Holder_طقم مكتب تراست - اسود.glb",
+    "sha256": "16868b78eded22b282eb369748c846d20c2d0ac7361886d8e9402f38c20b7c2a",
+    "bytes": 149908
+  },
+  {
+    "slug": "trust-black-memo-holder",
+    "source": "g:\\Desktop\\3d\\تراست اسود\\طقم مكتب تراست - اسود- 3d\\Memo_Holder_طقم مكتب تراست - اسود.glb",
+    "sha256": "b5fc4cc575083400673657d03a6150db0481c94c2100151c4812bf256c62006d",
+    "bytes": 202880
+  },
+  {
+    "slug": "trust-black-note-holder",
+    "source": "g:\\Desktop\\3d\\تراست اسود\\طقم مكتب تراست - اسود- 3d\\Calendar_Holder_طقم مكتب تراست - اسود.glb",
+    "sha256": "2613b009fb3415bf79de0bed0497fdebd3346e2c74c75062169afc1629aaa115",
+    "bytes": 1204464
+  },
+  {
+    "slug": "trust-black-coaster-set",
+    "source": "g:\\Desktop\\3d\\تراست اسود\\طقم مكتب تراست - اسود- 3d\\Coaster_Holder_Black_طقم مكتب تراست - اسود.glb",
+    "sha256": "941d84f2ae0d496bff0f0f1a8355be6a7a3c1cc309f6e36cb774f12e4400e014",
+    "bytes": 270372
+  },
+  {
+    "slug": "trust-black-stamp-box",
+    "source": "g:\\Desktop\\3d\\تراست اسود\\طقم مكتب تراست - اسود- 3d\\Covered_Box_طقم مكتب تراست - اسود.glb",
+    "sha256": "764125b600dac35c8c61ae7e6c99f4a2e75c2bfb9691297bee7bc941a3287f72",
+    "bytes": 161216
+  },
+  {
+    "slug": "trust-black-set",
+    "sha256": "13e340a221751546f64e93702fd01a12bb5075a6a0c758e127d6be5a9b5acf46",
+    "bytes": 3982220,
+    "layout": {
+      "trust-black-desk-pad": [
+        0,
+        0,
+        0.14
+      ],
+      "trust-black-nameplate": [
+        0,
+        0,
+        -0.17
+      ],
+      "trust-black-document-tray": [
+        -0.5,
+        0,
+        0.17
+      ],
+      "trust-black-pen-holder": [
+        0.3,
+        0,
+        -0.22
+      ],
+      "trust-black-tissue-box": [
+        0.5,
+        0,
+        0.24
+      ],
+      "trust-black-phone-stand": [
+        0.62,
+        0,
+        -0.025
+      ],
+      "trust-black-letter-holder": [
+        -0.1,
+        0,
+        -0.37
+      ],
+      "trust-black-memo-holder": [
+        0.44,
+        0,
+        0.02
+      ],
+      "trust-black-note-holder": [
+        -0.49,
+        0,
+        -0.18
+      ],
+      "trust-black-coaster-set": [
+        0.16,
+        0,
+        -0.37
+      ],
+      "trust-black-stamp-box": [
+        0.44,
+        0,
+        -0.22
+      ]
+    }
+  }
+]

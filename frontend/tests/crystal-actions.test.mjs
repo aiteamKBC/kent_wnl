@@ -14,6 +14,7 @@ function page(overrides = {}) {
   let cursor = 0
   const jsx = (type, props) => ({ type, props })
   const mocks = {
+    "@/components/product/ActionGate": { ActionGate: "ActionGate", useProductAction: () => true },
     'react/jsx-runtime': { jsx, jsxs: jsx },
     react: { useState: initial => {
       const i = cursor++

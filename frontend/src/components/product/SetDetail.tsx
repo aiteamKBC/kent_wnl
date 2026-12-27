@@ -1,3 +1,4 @@
+import { ActionGate } from '@/components/product/ActionGate'
 import { CatalogImage } from '@/components/product/CatalogImage'
 import { studioImage, studioImageUrl } from '@/lib/studioImages'
 import { backdropAttributes, stageAttributes } from '@/lib/productPresentation'
@@ -216,12 +217,12 @@ function PieceCard({
           </div>
         </dl>
         <div className="piece-card-actions">
-          <CartToggleButton
+          <ActionGate group="pieces" action="cart"><CartToggleButton
             inCart={cart.inCart}
             disabled={!piece.is_available || busy}
             onClick={() => cart.toggle()}
             label={piece.name}
-          />
+          /></ActionGate>
           {piece.is_available ? (
             <Link to={to} className="k-btn k-btn-outline">
               {tr("تفاصيل القطعة", "Piece details")}
@@ -499,6 +500,20 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
             </div>
           )}
 
+          {product.related?.some((item) => item.is_full_set) && (
+            <div className="set-detail-field">
+              <span className="set-detail-label">{tr('اختيارات الطقم', 'Set options')}</span>
+              <div className="flex flex-wrap gap-2">
+                <span className="k-btn k-btn-outline" aria-current="true">{product.name}</span>
+                {product.related.filter((item) => item.is_full_set).map((item) => (
+                  <Link key={item.slug} className="k-btn k-btn-outline" to={lp(lang, `/products/${item.slug}`)}>
+                    {item.name}
+                  </Link>
+                ))}
+              </div>
+            </div>
+          )}
+
           {line && (
             <div className="set-detail-field is-row">
               <span className="set-detail-label">
@@ -515,7 +530,7 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
           <div className="set-detail-actions">
             {/* Shown on every set for now. It works once the admin gives the set a price and marks
                 it purchasable; until then it stays disabled with a short note. */}
-            <button
+            <ActionGate group="sets" action="buy"><button
               type="button"
               className="k-btn k-btn-primary set-detail-buy"
               disabled={!line || setColor.busy}
@@ -528,33 +543,33 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
             >
               <CreditCard size={18} strokeWidth={1.5} aria-hidden="true" />
               {tr("اشترِ الآن", "Buy now")}
-            </button>
-            <CartToggleButton
+            </button></ActionGate>
+            <ActionGate group="sets" action="cart"><CartToggleButton
               inCart={heroCart.inCart}
               disabled={setColor.busy}
               onClick={() =>
                 heroCart.toggle(Math.min(qty, product.stock_left ?? 20))
               }
               label={product.name}
-            />
+            /></ActionGate>
             <div className="set-detail-extras">
               {/* Opens the design page for this set, with the chosen finish and quantity. */}
               {product.is_personalizable ? (
-                <Link className="k-btn k-btn-outline set-detail-personalize" to={personalizationUrl}>
+                <ActionGate group="sets" action="personalize"><Link className="k-btn k-btn-outline set-detail-personalize" to={personalizationUrl}>
                   {tr("خصص طقمك", "Personalize your set")}
-                </Link>
+                </Link></ActionGate>
               ) : (
-                <button
+                <ActionGate group="sets" action="personalize"><button
                   type="button"
                   className="k-btn k-btn-outline set-detail-personalize"
                   disabled
                   title={tr("التخصيص غير متاح لهذا الطقم حاليًا", "Personalization is currently unavailable for this set")}
                 >
                   {tr("خصص طقمك", "Personalize your set")}
-                </button>
+                </button></ActionGate>
               )}
               {/* Use the selected piece's model, or the full set when no piece is selected. */}
-              <button
+              <ActionGate group="sets" action="model_3d"><button
                 type="button"
                 className="k-btn k-btn-outline set-detail-3d"
                 onClick={show3d}
@@ -570,12 +585,12 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
               >
                 <Box size={18} strokeWidth={1.5} aria-hidden="true" />
                 {tr("شاهد الطقم ثلاثي الأبعاد", "View the set in 3D")}
-              </button>
-              <TryOnDeskButton
+              </button></ActionGate>
+              <ActionGate group="sets" action="model_3d"><TryOnDeskButton
                 product={product}
                 finish={product.finishes.find((f) => f.slug === finish) ?? null}
                 className="k-btn k-btn-outline set-detail-3d"
-              />
+              /></ActionGate>
             </div>
             {!line && (
               <p id="set-buy-note" className="set-detail-buy-note">
@@ -654,7 +669,7 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
               name=""
             />
           ) : (
-            <ProductMedia
+            <ProductMedia actionGroup="sets"
               key={mediaAttempt}
               product={displayedProduct}
               finish={shown ? shown.finish : product.finishes.find((f) => f.slug === finish) ?? null}

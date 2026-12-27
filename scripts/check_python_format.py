@@ -21,7 +21,7 @@ for directory in ("apps", "config"):
     )
 failed = False
 for path in sorted(files):
-    original = path.read_text(encoding="utf-8")
+    original = path.read_text(encoding="utf-8-sig")
     if original != black.format_str(original, mode=mode):
         print(f"Would reformat {path.relative_to(BACKEND)}")
         failed = True

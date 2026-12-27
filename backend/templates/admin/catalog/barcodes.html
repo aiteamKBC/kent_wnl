@@ -1,0 +1,30 @@
+{% extends "admin/base_site.html" %}
+{% block content %}
+<div dir="rtl" style="display:grid;gap:20px">
+  <p>تجهيز أكواد {{ total }} منتجًا من البيانات الحالية. الأكواد هنا مقترحة للمراجعة؛ لا يتم حفظها على المنتجات أو اعتمادها للطباعة.</p>
+  <nav style="display:flex;gap:16px;flex-wrap:wrap">
+    <a class="button" href="?">الكل</a>
+    <a class="button" href="?kind=sets">الأطقم ({{ counts.sets }})</a>
+    <a class="button" href="?kind=pieces">القطع ({{ counts.pieces }})</a>
+    <a class="button" href="?kind=crystals">الكريستالات ({{ counts.crystals }})</a>
+  </nav>
+  <form method="get" style="display:flex;gap:12px;flex-wrap:wrap">
+    <input type="hidden" name="kind" value="{{ kind }}">
+    <input name="q" value="{{ q }}" aria-label="بحث" placeholder="اسم الصنف أو الكود أو التشطيب" style="min-width:240px;padding:10px;border:1px solid #bfa88a;border-radius:6px">
+    <select name="state" aria-label="حالة التجهيز"><option value="">كل الحالات</option><option value="missing" {% if state == 'missing' %}selected{% endif %}>بيانات تحتاج استكمال</option></select>
+    <button type="submit" class="button">بحث</button>
+  </form>
+  <p>١. راجعي الصنف والتشطيب. ٢. استكملي المقاسات والخامة من رابط الصنف. ٣. أكّدي وحدة البيع ونوع الباركود قبل الطباعة. الكود المقترح ليس رقم GTIN مسجلًا.</p>
+  <div style="overflow:auto;border:1px solid #d7c9b5;border-radius:8px">
+    <table style="width:100%;min-width:950px;text-align:right">
+      <thead><tr><th>الصنف</th><th>الكود الحالي</th><th>الكود المقترح</th><th>التشطيب</th><th>المقاسات</th><th>الخامة</th><th>الظهور</th><th>المراجعة</th></tr></thead>
+      <tbody>{% for row in page %}<tr>
+        <td><a href="{{ row.url }}" style="text-decoration:underline">{{ row.name }}</a></td><td>{{ row.code|default:"—" }}</td><td dir="ltr">{{ row.sku }}</td><td>{{ row.finish }}</td><td>{{ row.dimensions|default:"—" }}</td><td>{{ row.materials|default:"—" }}</td>
+        <td>{% if row.active %}نشط{% else %}مخفي{% endif %}</td>
+        <td>{% if row.missing %}استكملي: {{ row.missing|join:"، " }}{% else %}جاهز للمراجعة اليدوية{% endif %}</td>
+      </tr>{% empty %}<tr><td colspan="8">لا توجد أصناف مطابقة.</td></tr>{% endfor %}</tbody>
+    </table>
+  </div>
+  <nav style="display:flex;gap:15px">{% if page.has_previous %}<a href="?{{ params }}&page={{ page.previous_page_number }}">السابق</a>{% endif %}<span>{{ page.number }} / {{ page.paginator.num_pages }}</span>{% if page.has_next %}<a href="?{{ params }}&page={{ page.next_page_number }}">التالي</a>{% endif %}</nav>
+</div>
+{% endblock %}

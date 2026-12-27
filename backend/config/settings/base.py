@@ -344,6 +344,7 @@ UNFOLD_NAVIGATION = [
                 "catalog.view_pricestock",
             ),
             _nav("المخزن", "admin-warehouse", "warehouse", "catalog.view_pricestock"),
+            _nav("الباركود", "admin-barcodes", "qr_code_2", "catalog.view_pricestock"),
         ],
     },
     {

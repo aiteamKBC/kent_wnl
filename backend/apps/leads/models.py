@@ -76,6 +76,18 @@ class LeadBase(TimeStampedModel):
 class QuoteRequest(LeadBase):
     """A "Request a Quote" submission from any page (spec §9.4 QuoteModal)."""
 
+    status = models.CharField(
+        _("status"), max_length=20, default=LeadStatus.NEW, db_index=True,
+        choices=LeadStatus.choices + [
+            ("INQUIRY", _("Customer inquiry")),
+            ("NEEDS_AGREEMENT", _("Needs agreement")),
+            ("NEEDS_ORDER", _("Needs order creation")),
+            ("PROCESSING", _("In progress")),
+            ("AWAITING_DELIVERY", _("Awaiting delivery")),
+            ("DELIVERED", _("Delivered")),
+            ("CANCELLED", _("Cancelled")),
+        ],
+    )
     reference = models.CharField(_("reference"), max_length=20, unique=True, editable=False)
     name = models.CharField(_("name"), max_length=120)
     phone = models.CharField(_("phone"), max_length=30)

@@ -25,6 +25,17 @@ test('cached pre-migration Trust responses still include brown',()=>{
  for(const product of old)assert.equal(exports.setColors(product,old).length,4)
 })
 
+test('admin families include newly added colors and keep separate configurations distinct',()=>{
+ const base={slug:'doba-set',is_full_set:true,collection:{slug:'doba',color_family:'doba'},finishes:[{slug:'black'}]}
+ const silver={...base,slug:'silver-v2-set',collection:{slug:'silver-v2',color_family:'doba'},finishes:[{slug:'silver'}]}
+ const special={...base,slug:'doba-clock-set',collection:{slug:'doba-clock',color_family:'doba-clock'}}
+ const all=[base,silver,special]
+ assert.deepEqual([...exports.setColors(base,all).map(x=>x.slug)].sort(),['doba-set','silver-v2-set'])
+ assert.equal(exports.uniqueSetFamilies(all).length,2)
+ const overridden={...sets[0],is_full_set:true,collection:{slug:'trust',color_family:'separate-edition'}}
+ assert.equal(exports.setColors(overridden,sets).length,1)
+})
+
 test('main viewer colours target the selected piece, never the full set', () => {
  const setOptions=exports.setColors(sets[0],sets)
  const variants=sets.map(s=>({slug:s.slug.replace('-set','-desk-pad'),finish:s.finishes[0]}))

@@ -1,3 +1,5 @@
+import { useProductAction } from './ActionGate'
+import type { ProductActionGroup } from '@/lib/types'
 import { Box, Images } from 'lucide-react'
 import { useState, type ReactNode } from 'react'
 import type { Finish, ProductImage } from '@/lib/types'
@@ -12,6 +14,7 @@ import { ModelViewer3D, type Viewer3DProduct } from './ModelViewer3D'
 export type MediaView = '3d' | 'photos'
 
 export function ProductMedia({
+  actionGroup = "pieces",
   product,
   finish,
   images,
@@ -19,6 +22,7 @@ export function ProductMedia({
   view: controlled,
   onViewChange,
 }: {
+  actionGroup?: ProductActionGroup
   product: Viewer3DProduct
   finish: Finish | null
   images: ProductImage[]
@@ -36,13 +40,14 @@ export function ProductMedia({
     onViewChange?.(v)
   }
   const [failed, setFailed] = useState<string | null>(null)
-  const has3d = !!product.model_3d && failed !== product.model_3d
+  const allow3d = useProductAction(actionGroup, "model_3d")
+  const has3d = allow3d && !!product.model_3d && failed !== product.model_3d
 
   if (!has3d)
     return (
       <div>
         {gallery}
-        {failed && failed === product.model_3d && (
+        {allow3d && failed && failed === product.model_3d && (
           <div>
           <p className="mt-3 text-sm text-fg-muted" role="status">
             {tr(

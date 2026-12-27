@@ -156,7 +156,9 @@ class ProductDetailView(PublicReadMixin, generics.RetrieveAPIView):
 
     def get_serializer_context(self):
         context = super().get_serializer_context()
-        if "slug" in self.kwargs and self.request.query_params.get('inline_color') != '1':
+        if "slug" in self.kwargs and (
+            self.request.query_params.get('inline_color') != '1' or self.get_object().is_full_set
+        ):
             context["related"] = self.related_products()
         return context
 

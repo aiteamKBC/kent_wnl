@@ -1,3 +1,4 @@
+import { materialPhotos } from '@/lib/materialPhotos'
 import { EngravingPicker } from '@/components/product/EngravingPicker'
 import { CatalogImage } from '@/components/product/CatalogImage'
 import { stageAttributes } from '@/lib/productPresentation'
@@ -29,7 +30,7 @@ import { HomeFaq } from '@/components/home/HomeFaq'
 import { HomePromoCard } from '@/components/home/HomePromoCard'
 import { HeroSlides } from '@/components/home/HeroSlides'
 import { NameplatePhoto } from '@/components/product/NameplatePhoto'
-import { useProduct, useProducts, useProductTypes, useSettings } from '@/lib/queries'
+import { useProducts, useProductTypes, useSettings } from '@/lib/queries'
 import { uniqueSetFamilies, isCrystalPiece } from '@/lib/setColors'
 import { useCrystalProducts } from '@/lib/crystal'
 import { SETS_TYPE } from '@/lib/sets'
@@ -58,11 +59,12 @@ export default function KentHomePage() {
   const { data: crystalProducts = [] } = crystalQuery
   const typeQuery = useProductTypes()
   const { data: types } = typeQuery
-  const promoProduct = useProduct('kardian-dimentio-set')
   const sets = useProducts({ type: SETS_TYPE, groupColors: true, sort: 'position', pageSize: 12 })
   const featured = useProducts({ featured: true, sort: 'position', pageSize: 30 })
   const catalog = useProducts({ sort: 'position', pageSize: 60 })
-  const lead = promoProduct.data
+  const lead = block('sets')?.products_selected
+    ? block('sets')!.products.find((product) => product.is_full_set)
+    : featured.data?.results.find((product) => product.is_full_set) ?? sets.data?.results[0]
   const autoGrid = uniqueSetFamilies([
     ...(featured.data?.results ?? []).filter((p) => p.is_full_set),
     ...(sets.data?.results ?? []),
@@ -91,7 +93,7 @@ export default function KentHomePage() {
       return order.indexOf(a.product_type) - order.indexOf(b.product_type)
     })
     .slice(0, 3)
-  const setsPending = !block('sets')?.products_selected && (sets.isPending || featured.isPending || promoProduct.isPending)
+  const setsPending = !block('sets')?.products_selected && (sets.isPending || featured.isPending)
   const piecesPending = !block('pieces')?.products_selected && (featured.isPending || catalog.isPending)
   const grid = uniqueSetFamilies(block('sets')?.products_selected
     ? block('sets')!.products.filter((p) => p.is_full_set)
@@ -545,7 +547,7 @@ export default function KentHomePage() {
       <HomeBlock blockKey="story" className="kh-story kh-section" aria-labelledby="kh-story-title">
         <div className="kh-wrap kh-story-inner">
           <CatalogImage
-            src={block('story')?.image || slot('CRAFT_LEATHER', assetUrl('/images/ref/craft-leather.webp'))}
+            src={block('story')?.image || materialPhotos.leather}
             alt={tr('تفاصيل الجلد والخياطة', 'Leather and stitching detail')}
             loading="lazy"
           />
@@ -580,7 +582,7 @@ export default function KentHomePage() {
             <HomeItems blockKey="materials">
               {materials.map((m) => (
                 <article key={m.key}>
-                  <CatalogImage src={slot(m.key, assetUrl(`/images/ref/craft-${m.src}.webp`))} alt="" loading="lazy" />
+                  <CatalogImage src={slot(m.key, materialPhotos[m.src as keyof typeof materialPhotos])} alt="" loading="lazy" />
                   <h3>{m.title}</h3>
                   <p>{m.copy}</p>
                 </article>

@@ -26,6 +26,18 @@ whatsapp_validator = RegexValidator(
 class SiteSettings(TimeStampedModel, SingletonModel):
     """All non-secret §1 placeholders, edited in one place. Secrets stay in .env."""
 
+    sets_show_model_3d = models.BooleanField("الأطقم — عرض 3D", default=True)
+    sets_show_buy = models.BooleanField("الأطقم — اشتر الآن", default=True)
+    sets_show_cart = models.BooleanField("الأطقم — إضافة إلى السلة", default=True)
+    sets_show_personalize = models.BooleanField("الأطقم — التخصيص", default=True)
+    pieces_show_model_3d = models.BooleanField("القطع — عرض 3D", default=True)
+    pieces_show_buy = models.BooleanField("القطع — اشتر الآن", default=True)
+    pieces_show_cart = models.BooleanField("القطع — إضافة إلى السلة", default=True)
+    pieces_show_personalize = models.BooleanField("القطع — التخصيص", default=True)
+    crystals_show_model_3d = models.BooleanField("الكريستالات — عرض 3D", default=True)
+    crystals_show_buy = models.BooleanField("الكريستالات — اشتر الآن", default=True)
+    crystals_show_cart = models.BooleanField("الكريستالات — إضافة إلى السلة", default=True)
+
     company_name = models.CharField(_("company legal name"), max_length=200)
     founded_year = models.CharField(
         _("founded year"), max_length=10, blank=True, help_text=_("e.g. 1998")

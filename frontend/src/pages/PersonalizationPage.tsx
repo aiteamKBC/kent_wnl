@@ -267,9 +267,14 @@ export default function PersonalizationPage() {
               label={tr('شوف طقمك على مكتبك', 'See your set on your desk')}
               showUnavailable
               className="k-btn k-btn-outline"
-            /> : <Link className="k-btn k-btn-outline" to={lp(lang, '/office-setup')}>
-              {tr('اختار طقمك وشوفه على مكتبك', 'Choose a set to see on your desk')}
-            </Link>}
+            /> : <>
+              <Link className="k-btn k-btn-primary" to={lp(lang, '/sets')}>
+                {tr('اختَر طقمك أولًا لبدء التخصيص', 'Choose your set first to start personalizing')}
+              </Link>
+              <small className="signature-hint">
+                {tr('اختَر الطقم لتخصيص لوحة الاسم الخاصة به.', 'Choose a set to personalize its nameplate.')}
+              </small>
+            </>}
           </div>
           {mode === 'name' ? (
             <>

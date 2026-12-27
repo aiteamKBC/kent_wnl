@@ -4,6 +4,7 @@ import { cx } from '@/lib/format'
 import { highPriority } from '@/lib/priority'
 import { isAccessoryStudioImage, isSetStudioImage, studioImage } from '@/lib/studioImages'
 import { stageAttributes } from '@/lib/productPresentation'
+import { cardFraming } from '@/lib/cardFraming'
 
 /**
  * A product render on a soft tile (spec §6.5): the white background multiplies
@@ -35,6 +36,7 @@ export function TileImage({
     <span
       data-stage-static={stage ? 'true' : undefined}
       {...(stage ? stageAttributes(stage, original) : {})}
+      style={stage ? stageAttributes(stage, original).style : cardFraming(source)}
       className={cx('tile', className)}
     >
       {image && (

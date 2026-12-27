@@ -63,6 +63,8 @@ def run_checks(areas):
         DJANGO_SETTINGS_MODULE="config.settings.dev",
         DJANGO_SECRET_KEY="qa-only-key-not-for-production-012345678901234567890",
         DATABASE_URL="sqlite://:memory:",
+        SUPABASE_STORAGE_ENABLED="False",
+        DB_TRANSACTION_POOLER="False",
         PYTHONIOENCODING="utf-8",
         BLACK_NUM_WORKERS="1",
     )

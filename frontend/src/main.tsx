@@ -27,6 +27,8 @@ import '@/styles/mobile.css'
 import '@/styles/approved-type-refinement.css'
 import '@/styles/arabic-luxury-type.css'
 import '@/styles/light-readability.css'
+import '@/styles/personalization-preview.css'
+import '@/styles/product-card-fill.css'
 
 captureUtm()
 configureAssetBackgrounds()

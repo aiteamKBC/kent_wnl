@@ -12,6 +12,7 @@ from unfold.decorators import action
 from apps.core.roles import is_admin_user
 
 from .models import ContactMessage, LeadStatus, QuoteAttachment, QuoteRequest
+from .admin_workflow import LABELS, QuoteStageFilter, bilingual, stage_context
 
 # Fields the Sales group may change (spec §10.2). Everything else is read-only for them.
 SALES_EDITABLE = ("status", "internal_notes", "assigned_to")
@@ -101,6 +102,19 @@ class QuoteAttachmentInline(admin.TabularInline):
 @admin.register(QuoteRequest)
 class QuoteRequestAdmin(LeadAdminMixin, ModelAdmin):
     inlines = [QuoteAttachmentInline]
+    list_before_template = "admin/leads/workflow.html"
+
+    class Media:
+        css = {"all": ("admin/kent/kent-order-workflow.css",)}
+
+    def changelist_view(self, request, extra_context=None):
+        context = {**(extra_context or {}), **stage_context(request, self.get_queryset(request))}
+        return super().changelist_view(request, extra_context=context)
+
+    def formfield_for_choice_field(self, db_field, request, **kwargs):
+        if db_field.name == "status":
+            kwargs["choices"] = [(key, bilingual(*label)) for key, label in LABELS.items()]
+        return super().formfield_for_choice_field(db_field, request, **kwargs)
 
     def get_inlines(self, request, obj=None):
         return self.inlines if obj and obj.attachments.exists() else []
@@ -121,7 +135,7 @@ class QuoteRequestAdmin(LeadAdminMixin, ModelAdmin):
     ]
     list_display_links = ["reference", "name"]
     list_editable = ["status"]  # changeable inline (spec §10.1)
-    list_filter = ["request_kind", "status", "country", "created_at", "language", "assigned_to"]
+    list_filter = [QuoteStageFilter, "request_kind", "country", "created_at", "language", "assigned_to"]
     search_fields = ["reference", "name", "phone", "email", "organization"]
     date_hierarchy = "created_at"
     list_select_related = ["product", "assigned_to"]

@@ -219,7 +219,51 @@ class HomePageAdmin(SingletonModelAdmin, ModelAdmin):
 
 @admin.register(SiteSettings)
 class SiteSettingsAdmin(SingletonModelAdmin, ModelAdmin):
+    def get_fieldsets(self, request, obj=None):
+        fieldsets = super().get_fieldsets(request, obj)
+        if getattr(request, "LANGUAGE_CODE", "ar").startswith("en"):
+            return [("Product buttons", {**fieldsets[0][1], "description": "Switches save automatically. Sets, pieces and crystals are independent. Personalization is available only for supported products."}), *fieldsets[1:]]
+        return fieldsets
+
+    def get_form(self, request, obj=None, **kwargs):
+        form = super().get_form(request, obj, **kwargs)
+        if getattr(request, "LANGUAGE_CODE", "ar").startswith("en"):
+            groups = {"sets": "Sets", "pieces": "Pieces", "crystals": "Crystals"}
+            actions = {"model_3d": "Show 3D", "buy": "Buy now", "cart": "Add to cart", "personalize": "Personalize"}
+            for group, label in groups.items():
+                for action, title in actions.items():
+                    field = form.base_fields.get(f"{group}_show_{action}")
+                    if field is not None:
+                        field.label = f"{label} — {title}"
+        return form
+
+    class Media:
+        js = ["admin/kent/product-action-switches.js"]
+
+    def get_urls(self):
+        return [path("product-actions/", self.admin_site.admin_view(self.save_product_action), name="core_sitesettings_product_actions")] + super().get_urls()
+
+    def save_product_action(self, request):
+        if request.method != "POST":
+            return JsonResponse({"error": "POST required"}, status=405)
+        site = SiteSettings.get_solo()
+        if not self.has_change_permission(request, site):
+            return JsonResponse({"error": "Permission denied"}, status=403)
+        field = request.POST.get("field", "")
+        allowed = {f.name for f in SiteSettings._meta.fields if f.name.startswith(("sets_show_", "pieces_show_", "crystals_show_"))}
+        value = request.POST.get("value")
+        if field not in allowed or value not in ("true", "false"):
+            return JsonResponse({"error": "Invalid switch"}, status=400)
+        setattr(site, field, value == "true")
+        site.save(update_fields=[field])
+        return JsonResponse({"field": field, "value": getattr(site, field)})
+
     fieldsets = [
+        ("أزرار المنتجات", {"classes": ["tab"], "description": "تحكم في إظهار الأزرار حسب القسم. الإخفاء لا يحذف المنتجات أو يغيّر المخزون أو صلاحية الشراء. التخصيص يظهر فقط للأصناف التي تدعمه. تُحفظ المفاتيح تلقائيًا. انتظري رسالة تم الحفظ.", "fields": [
+            ('sets_show_model_3d', 'sets_show_buy', 'sets_show_cart', 'sets_show_personalize'),
+            ('pieces_show_model_3d', 'pieces_show_buy', 'pieces_show_cart', 'pieces_show_personalize'),
+            ('crystals_show_model_3d', 'crystals_show_buy', 'crystals_show_cart'),
+        ]}),
         (
             _("Company"),
             {

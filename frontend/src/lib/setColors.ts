@@ -43,7 +43,7 @@ export function uniqueSetFamilies(products: ProductTile[]): ProductTile[] {
   return products.filter((product) => {
     if (!product.is_full_set) return true
     const key = colorFamilyOf(product.collection.slug)
-    const family = COLOR_FAMILIES[key] ? key : product.collection.color_family || key
+    const family = product.collection.color_family || key
     if (!COLOR_FAMILIES[key] && !product.collection.color_family) return true
     if (seen.has(family)) return false
     seen.add(family)
@@ -74,7 +74,6 @@ export function setColors(product: ProductTile, sets: ProductTile[]): SetColor[]
   }))
   const family = product.collection.color_family
   const members =
-    COLOR_FAMILIES[colorFamilyOf(product.collection.slug)] ??
     (family
       ? [
           ...new Set([
@@ -84,7 +83,7 @@ export function setColors(product: ProductTile, sets: ProductTile[]): SetColor[]
               .map((s) => s.collection.slug),
           ]),
         ]
-      : undefined)
+      : COLOR_FAMILIES[colorFamilyOf(product.collection.slug)])
   if (!members) return stableColorOrder(own)
   const colors: SetColor[] = []
   for (const collection of members) {

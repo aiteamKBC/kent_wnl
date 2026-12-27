@@ -174,6 +174,22 @@ class FinishAdmin(ModelAdmin):
 
 
 class ProductImageInline(TabularInline):
+    def formfield_for_dbfield(self, db_field, request, **kwargs):
+        field = super().formfield_for_dbfield(db_field, request, **kwargs)
+        if field is not None and db_field.name in ("image", "image_url"):
+            english = getattr(request, "LANGUAGE_CODE", "ar").startswith("en")
+            if db_field.name == "image":
+                field.label = "Upload image" if english else "رفع صورة من الجهاز"
+                field.help_text = "Upload a file OR enter a direct image URL." if english else "ارفعي صورة من الجهاز أو اكتبي رابط صورة مباشر في الخانة المجاورة."
+            else:
+                field.label = "Direct image URL" if english else "رابط صورة مباشر"
+                field.help_text = "Use a public image URL, not a page link. Clear the uploaded file to use this URL instead." if english else "رابط مباشر للصورة، مش رابط صفحة. لو فيه صورة مرفوعة، امسحي الملف من الصف لاستخدام الرابط بدلًا منه."
+                field.widget.attrs["placeholder"] = "https://example.com/photo.jpg"
+        return field
+
+    class Media:
+        js = ["admin/kent/inline-image-remove.js"]
+
     model = ProductImage
     tab = True
     verbose_name_plural = _("Images")
@@ -186,7 +202,7 @@ class ProductImageInline(TabularInline):
     @display(description=_("preview"))
     def preview(self, obj):
         url = obj.get_url() if obj else None
-        return thumb(url, 72) if url else "—"
+        return format_html('<div>{}<button type="button" data-remove-inline-image aria-label="{}" title="{}" style="display:block;width:28px;height:28px;border:1px solid #bfa88a;border-radius:4px;cursor:pointer;font-size:22px;line-height:22px">−</button></div>', thumb(url, 72) if url else "", _("Remove image"), _("Remove image"))
 
     def formfield_for_foreignkey(self, db_field, request, **kwargs):
         if db_field.name == "finish":
@@ -309,8 +325,27 @@ class SetComponentInline(TabularInline):
     ordering_field = "order"
     hide_ordering_field = True
     autocomplete_fields = ["piece"]
-    fields = ["piece_preview", "piece", "finish", "quantity", "unit_price", "measurements", "order"]
-    readonly_fields = ["piece_preview", "unit_price", "measurements"]
+    fields = ["piece_preview", "piece", "finish", "quantity", "piece_price", "piece_dimensions_ar", "piece_dimensions_en", "order"]
+    readonly_fields = ["piece_preview"]
+
+    def get_formset(self, request, obj=None, **kwargs):
+        from .component_forms import SetComponentForm
+
+        can_edit = request.user.has_perm("catalog.change_piece")
+        english = getattr(request, "LANGUAGE_CODE", "ar").startswith("en")
+
+        class RequestComponentForm(SetComponentForm):
+            def __init__(self, *args, **form_kwargs):
+                super().__init__(*args, **form_kwargs)
+                labels = {"piece_price": "Piece price (EGP)", "piece_dimensions_ar": "Dimensions (Arabic)", "piece_dimensions_en": "Dimensions (English)"}
+                for name in self.shared_fields:
+                    self.fields[name].disabled = not can_edit
+                    if english:
+                        self.fields[name].label = labels[name]
+                        self.fields[name].help_text = "Edits apply to this piece in every set. Save after choosing a new piece to load its current values."
+
+        kwargs["form"] = RequestComponentForm
+        return super().get_formset(request, obj, **kwargs)
 
     @display(description=_("Photo"))
     def piece_preview(self, obj):
@@ -1148,6 +1183,9 @@ def _product_change_url(obj):
 
 
 class CrystalImageInline(TabularInline):
+    class Media:
+        js = ["admin/kent/inline-image-remove.js"]
+
     model = CrystalImage
     fields = ("preview", "image", "caption", "is_visible", "order")
     readonly_fields = ("preview",)
@@ -1155,7 +1193,7 @@ class CrystalImageInline(TabularInline):
 
     @admin.display(description="الصورة")
     def preview(self, obj):
-        return thumb(obj.image.url, 80) if obj.image else "—"
+        return format_html('<div>{}<button type="button" data-remove-inline-image aria-label="{}" title="{}" style="display:block;width:28px;height:28px;border:1px solid #bfa88a;border-radius:4px;cursor:pointer;font-size:22px;line-height:22px">−</button></div>', thumb(obj.image.url, 80) if obj.image else "", _("Remove image"), _("Remove image"))
 
 
 @admin.register(CrystalProduct)

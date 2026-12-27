@@ -142,7 +142,11 @@ export type CollectionDetail = CollectionSummary & {
   seo: Seo
 }
 
+export type ProductAction = "model_3d" | "buy" | "cart" | "personalize"
+export type ProductActionGroup = "sets" | "pieces" | "crystals"
+
 export type SiteInfo = {
+  product_actions?: Partial<Record<ProductActionGroup, Partial<Record<ProductAction, boolean>>>>
   company_name: string
   founded_year: string
   phone: string

@@ -7,6 +7,8 @@ COLOR_FAMILIES = {
 
 
 def family_of(collection):
+    if collection.color_family:
+        return collection.color_family
     for key, members in COLOR_FAMILIES.items():
         if collection.slug in members:
             return key
@@ -20,7 +22,7 @@ def grouped_sets(queryset):
     # image/finish before pagination and then fetched the selected page again.
     rows = queryset.values_list('pk', 'collection__slug', 'collection__color_family', 'is_full_set')
     for pk, slug, custom_family, is_full_set in rows:
-        key = next((name for name, members in COLOR_FAMILIES.items() if slug in members), custom_family or slug)
+        key = custom_family or next((name for name, members in COLOR_FAMILIES.items() if slug in members), slug)
         if key not in COLOR_FAMILIES and not custom_family:
             ids.append(pk)
             continue

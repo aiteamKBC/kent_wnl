@@ -23,6 +23,8 @@ export function useSettings() {
     queryFn: () => apiGet<SettingsPayload>('settings/', lang, { cache: 'no-cache' }),
     staleTime: 30_000,
     refetchOnWindowFocus: 'always',
+    // Apply saved admin visibility changes to storefront tabs that stay open.
+    refetchInterval: 5_000,
   })
 }
 
