@@ -158,8 +158,8 @@ def metadata(path):
                 photo = next((p for p in product.images.all() if p.is_primary), None) or next(
                     iter(product.images.all()), None
                 )
-                if photo:
-                    image = absolute(photo.image.url)
+                if photo and photo.get_url():
+                    image = absolute(photo.get_url())
                 elif product.card_image:
                     image = absolute(product.card_image.url)
                 item = {

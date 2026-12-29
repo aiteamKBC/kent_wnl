@@ -138,10 +138,10 @@ export default function CartPage() {
                 </span>
               </div>
             )}
-            {!cartCanCheckout(lines) && <p className="cart-note" role="status">{tr('تم حفظ اختياراتك في السلة. يلزم تأكيد أسعار وإتاحة شراء كل القطع قبل إتمام الطلب.', 'Your selections are saved. Prices and purchase availability must be confirmed for every item before checkout.')}</p>}
-            {cartCanCheckout(lines) ? <ButtonLink to={lp(lang, '/checkout')} className="w-full">
+            {!cartCanCheckout(lines) && <p className="cart-note" role="status">{tr('أرسلي اختياراتك كطلب شراء؛ سنؤكد الأسعار والتوصيل معك قبل التنفيذ. لا يتم تحصيل مبلغ الآن.', 'Submit your selections as a purchase request. We will confirm prices and delivery before production; no payment is collected now.')}</p>}
+            <ButtonLink to={lp(lang, '/checkout')} className="w-full">
               {tr('إتمام الشراء', 'Checkout')}
-            </ButtonLink> : <button type="button" className="k-btn k-btn-primary w-full" disabled>{tr('إتمام الشراء — في انتظار التأكيد', 'Checkout — awaiting confirmation')}</button>}
+            </ButtonLink>
             <ButtonLink variant="secondary" to={lp(lang, '/products')} className="w-full">
               {tr('متابعة التصفح', 'Continue browsing')}
             </ButtonLink>

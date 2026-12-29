@@ -1,0 +1,12 @@
+[
+  {
+    "product": "velora-set",
+    "buy_modal": true,
+    "model_missing": true
+  },
+  {
+    "product": "trust-black-set",
+    "buy_modal": true,
+    "model_loaded": true
+  }
+]

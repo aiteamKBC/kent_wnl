@@ -20,6 +20,7 @@ export default function CatalogPage() {
   const page = Math.max(1, Math.floor(Number(params.get('page')) || 1))
   const products = useProducts({
     piecesOnly: true,
+    groupColors: true,
     q: params.get('q') || undefined,
     type: params.get('type') || undefined,
     collection: params.get('collection') || undefined,

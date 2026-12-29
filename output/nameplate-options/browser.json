@@ -1,0 +1,36 @@
+{
+  "views": [
+    {
+      "theme": "light",
+      "width": 390,
+      "overflow": false,
+      "plate_changed": true,
+      "choices": 58
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "overflow": false,
+      "plate_changed": true,
+      "choices": 58
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "overflow": false,
+      "plate_changed": true,
+      "choices": 58
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "overflow": false,
+      "plate_changed": true,
+      "choices": 58
+    }
+  ],
+  "errors": [],
+  "notes": [
+    "Read-only API requests. Unavailable remote images served from their identical local files in QA only."
+  ]
+}

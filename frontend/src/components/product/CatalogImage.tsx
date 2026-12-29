@@ -1,6 +1,8 @@
 import { useEffect, useState, type ImgHTMLAttributes } from 'react'
-import { nameplateImageSource } from '@/lib/studioImages'
+import { nameplateImageSource, studioImageUrl } from '@/lib/studioImages'
 import { useLang } from '@/lib/useLang'
+import { homeStudioImage } from '@/lib/homeStudioImages'
+import { isDimensionPhoto } from '@/lib/catalogCutoutImages'
 
 const previews = new Map<string, Promise<string | null>>()
 const readyPreviews = new Map<string, string | null>()
@@ -24,12 +26,24 @@ function blankPreview(source: string): Promise<string | null> {
 export function CatalogImage({
   src,
   source,
+  fallbackSrc,
   srcSet,
   style,
   alt,
+  studio = true,
+  onError,
   ...props
-}: ImgHTMLAttributes<HTMLImageElement> & { source?: string }) {
+}: ImgHTMLAttributes<HTMLImageElement> & { source?: string; fallbackSrc?: string; studio?: boolean }) {
   const original = nameplateImageSource(source ?? src)
+  // Reuse only exact, reviewed photo identities. Engraving keeps its own renderer.
+  const reviewedSource = studioImageUrl(source ?? src)
+  const derivative = studio && !original
+    ? homeStudioImage(source ?? src) ?? (reviewedSource !== (source ?? src) ? reviewedSource : undefined)
+    : undefined
+  const [failedDerivative, setFailedDerivative] = useState<string>()
+  const [failedSource, setFailedSource] = useState<string>()
+  const fallback = failedSource === src ? fallbackSrc : undefined
+  const studioSource = derivative && derivative !== failedDerivative ? derivative : undefined
   const lang = useLang()
   const [result, setResult] = useState<{ source: string; image: string | null } | null>(null)
   useEffect(() => {
@@ -49,8 +63,15 @@ export function CatalogImage({
   return (
     <img
       {...props}
-      src={visibleImage ?? src}
-      srcSet={original ? undefined : srcSet}
+      src={fallback ?? visibleImage ?? studioSource ?? src}
+      srcSet={fallback || original || studioSource ? undefined : srcSet}
+      data-studio-cutout={studioSource ? 'true' : undefined}
+      data-studio-dimensions={studioSource && isDimensionPhoto(source ?? src) ? 'true' : undefined}
+      onError={(event) => {
+        if (studioSource) setFailedDerivative(studioSource)
+        else if (fallbackSrc && !fallback && fallbackSrc !== src) setFailedSource(src)
+        else onError?.(event)
+      }}
       alt={original && alt ? `${alt} — ${lang === 'ar' ? 'لوحة فارغة قابلة للتخصيص بنقش ذهبي أو فضي أو أسود' : 'Blank nameplate with gold, silver or black engraving options'}` : alt}
       aria-busy={pending || undefined}
       data-nameplate-surface={visibleImage ? 'original' : undefined}

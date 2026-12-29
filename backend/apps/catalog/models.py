@@ -12,6 +12,11 @@ from apps.core.models import TimeStampedModel
 hex_color = RegexValidator(r"^#[0-9A-Fa-f]{6}$", _("Use a 6-digit hex colour, e.g. #8A5A36."))
 
 
+def engraving_template_choices():
+    from apps.orders.nameplate_templates import TEMPLATE_CHOICES
+    return TEMPLATE_CHOICES
+
+
 def product_image_path(instance, filename):
     return f"products/{instance.product.slug}/{filename}"
 
@@ -244,6 +249,11 @@ class Product(TimeStampedModel):
         help_text=_("Direct purchase in Egypt. Requires “show price” and a price."),
     )
     is_personalizable = models.BooleanField(_("personalizable"), default=False)
+    engraving_template = models.CharField(
+        'قالب النيم تاج للحفر', max_length=40, blank=True, default='',
+        choices=engraving_template_choices,
+        help_text='اختاري القالب المطابق للطقم من ملف DXF. تُستخدم مقاساته الأصلية بالملليمتر في التصميم الكامل.',
+    )
     # Stock: off = made to order, always available. On = sales take from the quantity and the
     # site stops selling at 0 (cancelled orders give it back).
     track_stock = models.BooleanField(

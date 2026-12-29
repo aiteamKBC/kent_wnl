@@ -1,0 +1,45 @@
+/* Product photography: no spotlight, glow, synthetic contact shadow or tint. */
+html:root:root {
+  --kent-product-studio-image: none;
+}
+html:root:root :is(#root, .kent-modal-layer) :is(
+  .tile, .kset-media, .set-media, .shop-card-media, .piece-card-media,
+  .piece-types-img, .set-album-stage, .set-album-strip button,
+  .collection-cover-image, .collection-detail-photo, .collection-column-image,
+  .collection-feature-image, .cart-line-image, .order-v2-thumb,
+  .kh-set-media, .kh-piece-media, .kcat-hero, .kcat-piece-media,
+  .kc-detail-image, .kc-thumbnails button, .kc-card-media,
+  [data-product-stage], [data-product-backdrop], [data-product-studio='true'],
+  .nameplate-photo[data-catalog-cutout='true']
+) {
+  background-image: none !important;
+  background-color: var(--kent-product-studio-color);
+  box-shadow: none !important;
+}
+html:root:root :is(#root, .kent-modal-layer) :is(
+  .tile, .kset-media, .set-media, .shop-card-media, .piece-card-media,
+  .piece-types-img, .set-album-stage, .set-album-strip button,
+  .kh-set-media, .kh-piece-media, .kcat-hero, .kcat-piece-media,
+  .kc-detail-image, .kc-thumbnails button, .kc-card-media,
+  [data-product-stage], [data-product-backdrop], [data-product-studio='true']
+)::before,
+html:root:root :is(#root, .kent-modal-layer) :is(
+  .tile, .kset-media, .set-media, .shop-card-media, .piece-card-media,
+  .piece-types-img, .set-album-stage, .set-album-strip button,
+  .kh-set-media, .kh-piece-media, .kcat-hero, .kcat-piece-media,
+  .kc-detail-image, .kc-thumbnails button, .kc-card-media,
+  [data-product-stage], [data-product-backdrop], [data-product-studio='true']
+)::after { content: none !important; }
+html:root:root :is(#root, .kent-modal-layer) :is(
+  .tile, .kset-media, .set-media, .shop-card-media, .piece-card-media,
+  .piece-types-img, .set-album-stage, .set-album-strip button,
+  .collection-cover-image, .collection-detail-photo, .collection-column-image,
+  .collection-feature-image, .cart-line-image, .order-v2-thumb,
+  .kh-set-media, .kh-piece-media, .kcat-hero, .kcat-piece-media,
+  .kc-detail-image, .kc-thumbnails, .kc-card-media,
+  [data-product-stage], [data-product-backdrop], [data-product-studio='true']
+) img {
+  filter: none !important;
+  box-shadow: none !important;
+  mix-blend-mode: normal !important;
+}

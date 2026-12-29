@@ -1,0 +1,1987 @@
+{
+  "phase": "after",
+  "views": [
+    {
+      "lang": "ar",
+      "theme": "light",
+      "width": 320,
+      "captions": [
+        {
+          "text": "\u062f\u0633\u0643 \u0628\u0627\u062f",
+          "height": 50,
+          "font": "10.564px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 82
+        },
+        {
+          "text": "\u0644\u0648\u062d\u0627\u062a \u0627\u0644\u0623\u0633\u0645\u0627\u0621",
+          "height": 50,
+          "font": "10.564px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 82
+        },
+        {
+          "text": "\u062d\u0648\u0627\u0645\u0644 \u0627\u0644\u0623\u0642\u0644\u0627\u0645",
+          "height": 50,
+          "font": "10.564px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 82
+        },
+        {
+          "text": "\u0635\u0648\u0627\u0646\u064a \u0648\u062d\u0648\u0627\u0645\u0644 \u0645\u0644\u0641\u0627\u062a",
+          "height": 50,
+          "font": "10.564px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 82
+        },
+        {
+          "text": "\u0639\u0644\u0628 \u0648\u0635\u0646\u0627\u062f\u064a\u0642",
+          "height": 50,
+          "font": "10.564px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 82
+        },
+        {
+          "text": "\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062a",
+          "height": 50,
+          "font": "10.564px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 82
+        }
+      ]
+    },
+    {
+      "lang": "ar",
+      "theme": "light",
+      "width": 375,
+      "captions": [
+        {
+          "text": "\u062f\u0633\u0643 \u0628\u0627\u062f",
+          "height": 50,
+          "font": "12.654px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 99
+        },
+        {
+          "text": "\u0644\u0648\u062d\u0627\u062a \u0627\u0644\u0623\u0633\u0645\u0627\u0621",
+          "height": 50,
+          "font": "12.654px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 99
+        },
+        {
+          "text": "\u062d\u0648\u0627\u0645\u0644 \u0627\u0644\u0623\u0642\u0644\u0627\u0645",
+          "height": 50,
+          "font": "12.654px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 99
+        },
+        {
+          "text": "\u0635\u0648\u0627\u0646\u064a \u0648\u062d\u0648\u0627\u0645\u0644 \u0645\u0644\u0641\u0627\u062a",
+          "height": 50,
+          "font": "12.654px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 99
+        },
+        {
+          "text": "\u0639\u0644\u0628 \u0648\u0635\u0646\u0627\u062f\u064a\u0642",
+          "height": 50,
+          "font": "12.654px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 99
+        },
+        {
+          "text": "\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062a",
+          "height": 50,
+          "font": "12.654px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 99
+        }
+      ]
+    },
+    {
+      "lang": "ar",
+      "theme": "light",
+      "width": 390,
+      "captions": [
+        {
+          "text": "\u062f\u0633\u0643 \u0628\u0627\u062f",
+          "height": 50,
+          "font": "13.224px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 103
+        },
+        {
+          "text": "\u0644\u0648\u062d\u0627\u062a \u0627\u0644\u0623\u0633\u0645\u0627\u0621",
+          "height": 50,
+          "font": "13.224px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 103
+        },
+        {
+          "text": "\u062d\u0648\u0627\u0645\u0644 \u0627\u0644\u0623\u0642\u0644\u0627\u0645",
+          "height": 50,
+          "font": "13.224px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 103
+        },
+        {
+          "text": "\u0635\u0648\u0627\u0646\u064a \u0648\u062d\u0648\u0627\u0645\u0644 \u0645\u0644\u0641\u0627\u062a",
+          "height": 50,
+          "font": "13.224px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 103
+        },
+        {
+          "text": "\u0639\u0644\u0628 \u0648\u0635\u0646\u0627\u062f\u064a\u0642",
+          "height": 50,
+          "font": "13.224px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 103
+        },
+        {
+          "text": "\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062a",
+          "height": 50,
+          "font": "13.224px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 103
+        }
+      ]
+    },
+    {
+      "lang": "ar",
+      "theme": "light",
+      "width": 430,
+      "captions": [
+        {
+          "text": "\u062f\u0633\u0643 \u0628\u0627\u062f",
+          "height": 50,
+          "font": "15.52px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 115
+        },
+        {
+          "text": "\u0644\u0648\u062d\u0627\u062a \u0627\u0644\u0623\u0633\u0645\u0627\u0621",
+          "height": 50,
+          "font": "15.52px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 115
+        },
+        {
+          "text": "\u062d\u0648\u0627\u0645\u0644 \u0627\u0644\u0623\u0642\u0644\u0627\u0645",
+          "height": 50,
+          "font": "15.52px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 115
+        },
+        {
+          "text": "\u0635\u0648\u0627\u0646\u064a \u0648\u062d\u0648\u0627\u0645\u0644 \u0645\u0644\u0641\u0627\u062a",
+          "height": 50,
+          "font": "15.52px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 115
+        },
+        {
+          "text": "\u0639\u0644\u0628 \u0648\u0635\u0646\u0627\u062f\u064a\u0642",
+          "height": 50,
+          "font": "15.52px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 115
+        },
+        {
+          "text": "\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062a",
+          "height": 50,
+          "font": "15.52px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 115
+        }
+      ]
+    },
+    {
+      "lang": "ar",
+      "theme": "light",
+      "width": 768,
+      "captions": [
+        {
+          "text": "\u062f\u0633\u0643 \u0628\u0627\u062f",
+          "height": 50,
+          "font": "16px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 212
+        },
+        {
+          "text": "\u0644\u0648\u062d\u0627\u062a \u0627\u0644\u0623\u0633\u0645\u0627\u0621",
+          "height": 50,
+          "font": "16px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 212
+        },
+        {
+          "text": "\u062d\u0648\u0627\u0645\u0644 \u0627\u0644\u0623\u0642\u0644\u0627\u0645",
+          "height": 50,
+          "font": "16px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 212
+        },
+        {
+          "text": "\u0635\u0648\u0627\u0646\u064a \u0648\u062d\u0648\u0627\u0645\u0644 \u0645\u0644\u0641\u0627\u062a",
+          "height": 50,
+          "font": "16px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 212
+        },
+        {
+          "text": "\u0639\u0644\u0628 \u0648\u0635\u0646\u0627\u062f\u064a\u0642",
+          "height": 50,
+          "font": "16px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 212
+        },
+        {
+          "text": "\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062a",
+          "height": 50,
+          "font": "16px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 212
+        }
+      ]
+    },
+    {
+      "lang": "ar",
+      "theme": "light",
+      "width": 1024,
+      "captions": [
+        {
+          "text": "\u062f\u0633\u0643 \u0628\u0627\u062f",
+          "height": 50,
+          "font": "11.476px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 138
+        },
+        {
+          "text": "\u0644\u0648\u062d\u0627\u062a \u0627\u0644\u0623\u0633\u0645\u0627\u0621",
+          "height": 50,
+          "font": "11.476px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 138
+        },
+        {
+          "text": "\u062d\u0648\u0627\u0645\u0644 \u0627\u0644\u0623\u0642\u0644\u0627\u0645",
+          "height": 50,
+          "font": "11.476px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 138
+        },
+        {
+          "text": "\u0635\u0648\u0627\u0646\u064a \u0648\u062d\u0648\u0627\u0645\u0644 \u0645\u0644\u0641\u0627\u062a",
+          "height": 50,
+          "font": "11.476px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 138
+        },
+        {
+          "text": "\u0639\u0644\u0628 \u0648\u0635\u0646\u0627\u062f\u064a\u0642",
+          "height": 50,
+          "font": "11.476px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 138
+        },
+        {
+          "text": "\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062a",
+          "height": 50,
+          "font": "11.476px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 138
+        }
+      ]
+    },
+    {
+      "lang": "ar",
+      "theme": "light",
+      "width": 1280,
+      "captions": [
+        {
+          "text": "\u062f\u0633\u0643 \u0628\u0627\u062f",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u0644\u0648\u062d\u0627\u062a \u0627\u0644\u0623\u0633\u0645\u0627\u0621",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u062d\u0648\u0627\u0645\u0644 \u0627\u0644\u0623\u0642\u0644\u0627\u0645",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u0635\u0648\u0627\u0646\u064a \u0648\u062d\u0648\u0627\u0645\u0644 \u0645\u0644\u0641\u0627\u062a",
+          "height": 50,
+          "font": "15.0675px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u0639\u0644\u0628 \u0648\u0635\u0646\u0627\u062f\u064a\u0642",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062a",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        }
+      ]
+    },
+    {
+      "lang": "ar",
+      "theme": "light",
+      "width": 1440,
+      "captions": [
+        {
+          "text": "\u062f\u0633\u0643 \u0628\u0627\u062f",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u0644\u0648\u062d\u0627\u062a \u0627\u0644\u0623\u0633\u0645\u0627\u0621",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u062d\u0648\u0627\u0645\u0644 \u0627\u0644\u0623\u0642\u0644\u0627\u0645",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u0635\u0648\u0627\u0646\u064a \u0648\u062d\u0648\u0627\u0645\u0644 \u0645\u0644\u0641\u0627\u062a",
+          "height": 50,
+          "font": "15.0675px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u0639\u0644\u0628 \u0648\u0635\u0646\u0627\u062f\u064a\u0642",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062a",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        }
+      ]
+    },
+    {
+      "lang": "ar",
+      "theme": "light",
+      "width": 1920,
+      "captions": [
+        {
+          "text": "\u062f\u0633\u0643 \u0628\u0627\u062f",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u0644\u0648\u062d\u0627\u062a \u0627\u0644\u0623\u0633\u0645\u0627\u0621",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u062d\u0648\u0627\u0645\u0644 \u0627\u0644\u0623\u0642\u0644\u0627\u0645",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u0635\u0648\u0627\u0646\u064a \u0648\u062d\u0648\u0627\u0645\u0644 \u0645\u0644\u0641\u0627\u062a",
+          "height": 50,
+          "font": "15.0675px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u0639\u0644\u0628 \u0648\u0635\u0646\u0627\u062f\u064a\u0642",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062a",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "theme": "light",
+      "width": 320,
+      "captions": [
+        {
+          "text": "Desk Pads",
+          "height": 50,
+          "font": "10.564px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 82
+        },
+        {
+          "text": "Nameplates",
+          "height": 50,
+          "font": "10.564px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 82
+        },
+        {
+          "text": "Pen Holders",
+          "height": 50,
+          "font": "10.564px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 82
+        },
+        {
+          "text": "Trays & File Holders",
+          "height": 50,
+          "font": "10.564px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 82
+        },
+        {
+          "text": "Boxes",
+          "height": 50,
+          "font": "10.564px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 82
+        },
+        {
+          "text": "Accessories",
+          "height": 50,
+          "font": "10.564px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 82
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "theme": "light",
+      "width": 375,
+      "captions": [
+        {
+          "text": "Desk Pads",
+          "height": 50,
+          "font": "12.654px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 99
+        },
+        {
+          "text": "Nameplates",
+          "height": 50,
+          "font": "12.654px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 99
+        },
+        {
+          "text": "Pen Holders",
+          "height": 50,
+          "font": "12.654px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 99
+        },
+        {
+          "text": "Trays & File Holders",
+          "height": 50,
+          "font": "12.654px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 99
+        },
+        {
+          "text": "Boxes",
+          "height": 50,
+          "font": "12.654px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 99
+        },
+        {
+          "text": "Accessories",
+          "height": 50,
+          "font": "12.654px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 99
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "theme": "light",
+      "width": 390,
+      "captions": [
+        {
+          "text": "Desk Pads",
+          "height": 50,
+          "font": "13.224px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 103
+        },
+        {
+          "text": "Nameplates",
+          "height": 50,
+          "font": "13.224px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 103
+        },
+        {
+          "text": "Pen Holders",
+          "height": 50,
+          "font": "13.224px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 103
+        },
+        {
+          "text": "Trays & File Holders",
+          "height": 50,
+          "font": "13.224px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 103
+        },
+        {
+          "text": "Boxes",
+          "height": 50,
+          "font": "13.224px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 103
+        },
+        {
+          "text": "Accessories",
+          "height": 50,
+          "font": "13.224px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 103
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "theme": "light",
+      "width": 430,
+      "captions": [
+        {
+          "text": "Desk Pads",
+          "height": 50,
+          "font": "15.52px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 115
+        },
+        {
+          "text": "Nameplates",
+          "height": 50,
+          "font": "15.52px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 115
+        },
+        {
+          "text": "Pen Holders",
+          "height": 50,
+          "font": "15.52px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 115
+        },
+        {
+          "text": "Trays & File Holders",
+          "height": 50,
+          "font": "15.52px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 115
+        },
+        {
+          "text": "Boxes",
+          "height": 50,
+          "font": "15.52px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 115
+        },
+        {
+          "text": "Accessories",
+          "height": 50,
+          "font": "15.52px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 115
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "theme": "light",
+      "width": 768,
+      "captions": [
+        {
+          "text": "Desk Pads",
+          "height": 50,
+          "font": "16px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 212
+        },
+        {
+          "text": "Nameplates",
+          "height": 50,
+          "font": "16px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 212
+        },
+        {
+          "text": "Pen Holders",
+          "height": 50,
+          "font": "16px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 212
+        },
+        {
+          "text": "Trays & File Holders",
+          "height": 50,
+          "font": "16px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 212
+        },
+        {
+          "text": "Boxes",
+          "height": 50,
+          "font": "16px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 212
+        },
+        {
+          "text": "Accessories",
+          "height": 50,
+          "font": "16px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 212
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "theme": "light",
+      "width": 1024,
+      "captions": [
+        {
+          "text": "Desk Pads",
+          "height": 50,
+          "font": "11.476px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 138
+        },
+        {
+          "text": "Nameplates",
+          "height": 50,
+          "font": "11.476px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 138
+        },
+        {
+          "text": "Pen Holders",
+          "height": 50,
+          "font": "11.476px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 138
+        },
+        {
+          "text": "Trays & File Holders",
+          "height": 50,
+          "font": "11.476px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 138
+        },
+        {
+          "text": "Boxes",
+          "height": 50,
+          "font": "11.476px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 138
+        },
+        {
+          "text": "Accessories",
+          "height": 50,
+          "font": "11.476px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 138
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "theme": "light",
+      "width": 1280,
+      "captions": [
+        {
+          "text": "Desk Pads",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Nameplates",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Pen Holders",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Trays & File Holders",
+          "height": 50,
+          "font": "15.0675px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Boxes",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Accessories",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "theme": "light",
+      "width": 1440,
+      "captions": [
+        {
+          "text": "Desk Pads",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Nameplates",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Pen Holders",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Trays & File Holders",
+          "height": 50,
+          "font": "15.0675px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Boxes",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Accessories",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "theme": "light",
+      "width": 1920,
+      "captions": [
+        {
+          "text": "Desk Pads",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Nameplates",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Pen Holders",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Trays & File Holders",
+          "height": 50,
+          "font": "15.0675px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Boxes",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Accessories",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        }
+      ]
+    },
+    {
+      "lang": "ar",
+      "theme": "dark",
+      "width": 320,
+      "captions": [
+        {
+          "text": "\u062f\u0633\u0643 \u0628\u0627\u062f",
+          "height": 50,
+          "font": "10.564px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 82
+        },
+        {
+          "text": "\u0644\u0648\u062d\u0627\u062a \u0627\u0644\u0623\u0633\u0645\u0627\u0621",
+          "height": 50,
+          "font": "10.564px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 82
+        },
+        {
+          "text": "\u062d\u0648\u0627\u0645\u0644 \u0627\u0644\u0623\u0642\u0644\u0627\u0645",
+          "height": 50,
+          "font": "10.564px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 82
+        },
+        {
+          "text": "\u0635\u0648\u0627\u0646\u064a \u0648\u062d\u0648\u0627\u0645\u0644 \u0645\u0644\u0641\u0627\u062a",
+          "height": 50,
+          "font": "10.564px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 82
+        },
+        {
+          "text": "\u0639\u0644\u0628 \u0648\u0635\u0646\u0627\u062f\u064a\u0642",
+          "height": 50,
+          "font": "10.564px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 82
+        },
+        {
+          "text": "\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062a",
+          "height": 50,
+          "font": "10.564px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 82
+        }
+      ]
+    },
+    {
+      "lang": "ar",
+      "theme": "dark",
+      "width": 375,
+      "captions": [
+        {
+          "text": "\u062f\u0633\u0643 \u0628\u0627\u062f",
+          "height": 50,
+          "font": "12.654px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 99
+        },
+        {
+          "text": "\u0644\u0648\u062d\u0627\u062a \u0627\u0644\u0623\u0633\u0645\u0627\u0621",
+          "height": 50,
+          "font": "12.654px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 99
+        },
+        {
+          "text": "\u062d\u0648\u0627\u0645\u0644 \u0627\u0644\u0623\u0642\u0644\u0627\u0645",
+          "height": 50,
+          "font": "12.654px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 99
+        },
+        {
+          "text": "\u0635\u0648\u0627\u0646\u064a \u0648\u062d\u0648\u0627\u0645\u0644 \u0645\u0644\u0641\u0627\u062a",
+          "height": 50,
+          "font": "12.654px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 99
+        },
+        {
+          "text": "\u0639\u0644\u0628 \u0648\u0635\u0646\u0627\u062f\u064a\u0642",
+          "height": 50,
+          "font": "12.654px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 99
+        },
+        {
+          "text": "\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062a",
+          "height": 50,
+          "font": "12.654px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 99
+        }
+      ]
+    },
+    {
+      "lang": "ar",
+      "theme": "dark",
+      "width": 390,
+      "captions": [
+        {
+          "text": "\u062f\u0633\u0643 \u0628\u0627\u062f",
+          "height": 50,
+          "font": "13.224px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 103
+        },
+        {
+          "text": "\u0644\u0648\u062d\u0627\u062a \u0627\u0644\u0623\u0633\u0645\u0627\u0621",
+          "height": 50,
+          "font": "13.224px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 103
+        },
+        {
+          "text": "\u062d\u0648\u0627\u0645\u0644 \u0627\u0644\u0623\u0642\u0644\u0627\u0645",
+          "height": 50,
+          "font": "13.224px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 103
+        },
+        {
+          "text": "\u0635\u0648\u0627\u0646\u064a \u0648\u062d\u0648\u0627\u0645\u0644 \u0645\u0644\u0641\u0627\u062a",
+          "height": 50,
+          "font": "13.224px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 103
+        },
+        {
+          "text": "\u0639\u0644\u0628 \u0648\u0635\u0646\u0627\u062f\u064a\u0642",
+          "height": 50,
+          "font": "13.224px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 103
+        },
+        {
+          "text": "\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062a",
+          "height": 50,
+          "font": "13.224px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 103
+        }
+      ]
+    },
+    {
+      "lang": "ar",
+      "theme": "dark",
+      "width": 430,
+      "captions": [
+        {
+          "text": "\u062f\u0633\u0643 \u0628\u0627\u062f",
+          "height": 50,
+          "font": "15.52px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 115
+        },
+        {
+          "text": "\u0644\u0648\u062d\u0627\u062a \u0627\u0644\u0623\u0633\u0645\u0627\u0621",
+          "height": 50,
+          "font": "15.52px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 115
+        },
+        {
+          "text": "\u062d\u0648\u0627\u0645\u0644 \u0627\u0644\u0623\u0642\u0644\u0627\u0645",
+          "height": 50,
+          "font": "15.52px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 115
+        },
+        {
+          "text": "\u0635\u0648\u0627\u0646\u064a \u0648\u062d\u0648\u0627\u0645\u0644 \u0645\u0644\u0641\u0627\u062a",
+          "height": 50,
+          "font": "15.52px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 115
+        },
+        {
+          "text": "\u0639\u0644\u0628 \u0648\u0635\u0646\u0627\u062f\u064a\u0642",
+          "height": 50,
+          "font": "15.52px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 115
+        },
+        {
+          "text": "\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062a",
+          "height": 50,
+          "font": "15.52px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 115
+        }
+      ]
+    },
+    {
+      "lang": "ar",
+      "theme": "dark",
+      "width": 768,
+      "captions": [
+        {
+          "text": "\u062f\u0633\u0643 \u0628\u0627\u062f",
+          "height": 50,
+          "font": "16px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 212
+        },
+        {
+          "text": "\u0644\u0648\u062d\u0627\u062a \u0627\u0644\u0623\u0633\u0645\u0627\u0621",
+          "height": 50,
+          "font": "16px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 212
+        },
+        {
+          "text": "\u062d\u0648\u0627\u0645\u0644 \u0627\u0644\u0623\u0642\u0644\u0627\u0645",
+          "height": 50,
+          "font": "16px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 212
+        },
+        {
+          "text": "\u0635\u0648\u0627\u0646\u064a \u0648\u062d\u0648\u0627\u0645\u0644 \u0645\u0644\u0641\u0627\u062a",
+          "height": 50,
+          "font": "16px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 212
+        },
+        {
+          "text": "\u0639\u0644\u0628 \u0648\u0635\u0646\u0627\u062f\u064a\u0642",
+          "height": 50,
+          "font": "16px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 212
+        },
+        {
+          "text": "\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062a",
+          "height": 50,
+          "font": "16px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 212
+        }
+      ]
+    },
+    {
+      "lang": "ar",
+      "theme": "dark",
+      "width": 1024,
+      "captions": [
+        {
+          "text": "\u062f\u0633\u0643 \u0628\u0627\u062f",
+          "height": 50,
+          "font": "11.476px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 138
+        },
+        {
+          "text": "\u0644\u0648\u062d\u0627\u062a \u0627\u0644\u0623\u0633\u0645\u0627\u0621",
+          "height": 50,
+          "font": "11.476px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 138
+        },
+        {
+          "text": "\u062d\u0648\u0627\u0645\u0644 \u0627\u0644\u0623\u0642\u0644\u0627\u0645",
+          "height": 50,
+          "font": "11.476px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 138
+        },
+        {
+          "text": "\u0635\u0648\u0627\u0646\u064a \u0648\u062d\u0648\u0627\u0645\u0644 \u0645\u0644\u0641\u0627\u062a",
+          "height": 50,
+          "font": "11.476px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 138
+        },
+        {
+          "text": "\u0639\u0644\u0628 \u0648\u0635\u0646\u0627\u062f\u064a\u0642",
+          "height": 50,
+          "font": "11.476px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 138
+        },
+        {
+          "text": "\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062a",
+          "height": 50,
+          "font": "11.476px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 138
+        }
+      ]
+    },
+    {
+      "lang": "ar",
+      "theme": "dark",
+      "width": 1280,
+      "captions": [
+        {
+          "text": "\u062f\u0633\u0643 \u0628\u0627\u062f",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u0644\u0648\u062d\u0627\u062a \u0627\u0644\u0623\u0633\u0645\u0627\u0621",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u062d\u0648\u0627\u0645\u0644 \u0627\u0644\u0623\u0642\u0644\u0627\u0645",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u0635\u0648\u0627\u0646\u064a \u0648\u062d\u0648\u0627\u0645\u0644 \u0645\u0644\u0641\u0627\u062a",
+          "height": 50,
+          "font": "15.0675px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u0639\u0644\u0628 \u0648\u0635\u0646\u0627\u062f\u064a\u0642",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062a",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        }
+      ]
+    },
+    {
+      "lang": "ar",
+      "theme": "dark",
+      "width": 1440,
+      "captions": [
+        {
+          "text": "\u062f\u0633\u0643 \u0628\u0627\u062f",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u0644\u0648\u062d\u0627\u062a \u0627\u0644\u0623\u0633\u0645\u0627\u0621",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u062d\u0648\u0627\u0645\u0644 \u0627\u0644\u0623\u0642\u0644\u0627\u0645",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u0635\u0648\u0627\u0646\u064a \u0648\u062d\u0648\u0627\u0645\u0644 \u0645\u0644\u0641\u0627\u062a",
+          "height": 50,
+          "font": "15.0675px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u0639\u0644\u0628 \u0648\u0635\u0646\u0627\u062f\u064a\u0642",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062a",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        }
+      ]
+    },
+    {
+      "lang": "ar",
+      "theme": "dark",
+      "width": 1920,
+      "captions": [
+        {
+          "text": "\u062f\u0633\u0643 \u0628\u0627\u062f",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u0644\u0648\u062d\u0627\u062a \u0627\u0644\u0623\u0633\u0645\u0627\u0621",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u062d\u0648\u0627\u0645\u0644 \u0627\u0644\u0623\u0642\u0644\u0627\u0645",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u0635\u0648\u0627\u0646\u064a \u0648\u062d\u0648\u0627\u0645\u0644 \u0645\u0644\u0641\u0627\u062a",
+          "height": 50,
+          "font": "15.0675px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u0639\u0644\u0628 \u0648\u0635\u0646\u0627\u062f\u064a\u0642",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "\u0625\u0643\u0633\u0633\u0648\u0627\u0631\u0627\u062a",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "theme": "dark",
+      "width": 320,
+      "captions": [
+        {
+          "text": "Desk Pads",
+          "height": 50,
+          "font": "10.564px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 82
+        },
+        {
+          "text": "Nameplates",
+          "height": 50,
+          "font": "10.564px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 82
+        },
+        {
+          "text": "Pen Holders",
+          "height": 50,
+          "font": "10.564px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 82
+        },
+        {
+          "text": "Trays & File Holders",
+          "height": 50,
+          "font": "10.564px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 82
+        },
+        {
+          "text": "Boxes",
+          "height": 50,
+          "font": "10.564px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 82
+        },
+        {
+          "text": "Accessories",
+          "height": 50,
+          "font": "10.564px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 82
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "theme": "dark",
+      "width": 375,
+      "captions": [
+        {
+          "text": "Desk Pads",
+          "height": 50,
+          "font": "12.654px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 99
+        },
+        {
+          "text": "Nameplates",
+          "height": 50,
+          "font": "12.654px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 99
+        },
+        {
+          "text": "Pen Holders",
+          "height": 50,
+          "font": "12.654px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 99
+        },
+        {
+          "text": "Trays & File Holders",
+          "height": 50,
+          "font": "12.654px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 99
+        },
+        {
+          "text": "Boxes",
+          "height": 50,
+          "font": "12.654px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 99
+        },
+        {
+          "text": "Accessories",
+          "height": 50,
+          "font": "12.654px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 99
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "theme": "dark",
+      "width": 390,
+      "captions": [
+        {
+          "text": "Desk Pads",
+          "height": 50,
+          "font": "13.224px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 103
+        },
+        {
+          "text": "Nameplates",
+          "height": 50,
+          "font": "13.224px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 103
+        },
+        {
+          "text": "Pen Holders",
+          "height": 50,
+          "font": "13.224px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 103
+        },
+        {
+          "text": "Trays & File Holders",
+          "height": 50,
+          "font": "13.224px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 103
+        },
+        {
+          "text": "Boxes",
+          "height": 50,
+          "font": "13.224px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 103
+        },
+        {
+          "text": "Accessories",
+          "height": 50,
+          "font": "13.224px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 103
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "theme": "dark",
+      "width": 430,
+      "captions": [
+        {
+          "text": "Desk Pads",
+          "height": 50,
+          "font": "15.52px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 115
+        },
+        {
+          "text": "Nameplates",
+          "height": 50,
+          "font": "15.52px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 115
+        },
+        {
+          "text": "Pen Holders",
+          "height": 50,
+          "font": "15.52px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 115
+        },
+        {
+          "text": "Trays & File Holders",
+          "height": 50,
+          "font": "15.52px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 115
+        },
+        {
+          "text": "Boxes",
+          "height": 50,
+          "font": "15.52px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 115
+        },
+        {
+          "text": "Accessories",
+          "height": 50,
+          "font": "15.52px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 115
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "theme": "dark",
+      "width": 768,
+      "captions": [
+        {
+          "text": "Desk Pads",
+          "height": 50,
+          "font": "16px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 212
+        },
+        {
+          "text": "Nameplates",
+          "height": 50,
+          "font": "16px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 212
+        },
+        {
+          "text": "Pen Holders",
+          "height": 50,
+          "font": "16px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 212
+        },
+        {
+          "text": "Trays & File Holders",
+          "height": 50,
+          "font": "16px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 212
+        },
+        {
+          "text": "Boxes",
+          "height": 50,
+          "font": "16px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 212
+        },
+        {
+          "text": "Accessories",
+          "height": 50,
+          "font": "16px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 212
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "theme": "dark",
+      "width": 1024,
+      "captions": [
+        {
+          "text": "Desk Pads",
+          "height": 50,
+          "font": "11.476px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 138
+        },
+        {
+          "text": "Nameplates",
+          "height": 50,
+          "font": "11.476px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 138
+        },
+        {
+          "text": "Pen Holders",
+          "height": 50,
+          "font": "11.476px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 138
+        },
+        {
+          "text": "Trays & File Holders",
+          "height": 50,
+          "font": "11.476px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 138
+        },
+        {
+          "text": "Boxes",
+          "height": 50,
+          "font": "11.476px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 138
+        },
+        {
+          "text": "Accessories",
+          "height": 50,
+          "font": "11.476px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 138
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "theme": "dark",
+      "width": 1280,
+      "captions": [
+        {
+          "text": "Desk Pads",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Nameplates",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Pen Holders",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Trays & File Holders",
+          "height": 50,
+          "font": "15.0675px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Boxes",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Accessories",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "theme": "dark",
+      "width": 1440,
+      "captions": [
+        {
+          "text": "Desk Pads",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Nameplates",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Pen Holders",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Trays & File Holders",
+          "height": 50,
+          "font": "15.0675px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Boxes",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Accessories",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "theme": "dark",
+      "width": 1920,
+      "captions": [
+        {
+          "text": "Desk Pads",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Nameplates",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Pen Holders",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Trays & File Holders",
+          "height": 50,
+          "font": "15.0675px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Boxes",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        },
+        {
+          "text": "Accessories",
+          "height": 50,
+          "font": "15.0662px",
+          "overflow": false,
+          "lineCount": 1,
+          "imageHeight": 173
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "asset_note": "Exact existing local product files served for unavailable remote photo URLs in QA only."
+}

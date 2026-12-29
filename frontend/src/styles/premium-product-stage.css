@@ -245,7 +245,7 @@ html:root {
 html:root:root :is([data-product-stage='set'], [data-product-stage='accessory'])[data-stage-ready='true'],
 html:root:root :is([data-product-backdrop='set'], [data-product-backdrop='accessory']),
 html:root:root .kent-home .kh-categories a {
-  background: #fff var(--product-studio-backdrop) center / cover no-repeat;
+  background: #E5D6C8 var(--product-studio-backdrop) center / cover no-repeat;
   /* Multiplication affects the background image only, never child products,
      contact shadows, text or controls. White preserves the exact source colors. */
   background-blend-mode: multiply;
@@ -263,7 +263,7 @@ html:root:root img[data-product-backdrop] {
   html:root:root :is([data-product-stage='set'], [data-product-stage='accessory'])[data-stage-ready='true']:hover,
   html:root:root :is([data-product-backdrop='set'], [data-product-backdrop='accessory']):hover,
   html:root:root .kent-home .kh-categories a:hover {
-    background-color: #e6e6e6;
+    background-color: #d4c4b6;
   }
 }
 @media (prefers-reduced-motion: reduce) {

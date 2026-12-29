@@ -11,7 +11,7 @@ const source = ts.transpileModule(
   },
 ).outputText
 
-function page(query = '', products = {}, candidates = [], fee = null) {
+function page(query = '', products = {}, candidates = [], fee = null, snapshotFails = false) {
   const jsx = (type, props) => ({ type, props })
   const state = []
   let index = 0
@@ -57,17 +57,18 @@ function page(query = '', products = {}, candidates = [], fee = null) {
         },
       }),
     },
+    '@/lib/nameplateDecoration': { NAMEPLATE_ORNAMENTS: [{ id: 'cad-01', width: 10, height: 2, paths: [] }], ornamentPath: () => '' },
     '@/lib/nameplate': {
       DEFAULT_ENGRAVING: 'naskh',
       NAMEPLATE_PHOTO: { src: '/sample.webp' },
       engravingFont: () => ({ ar: 'Naskh' }),
       nameplateSnapshot: async (...args) => {
         snapshots.push(args)
-        return null
+        return snapshotFails ? null : { name: 'nameplate-preview.png' }
       },
     },
     '@/lib/format': { formatPrice: String },
-    '@/lib/shop': { cartLineFor: (product) => ({ slug: product.slug, unitPrice: 100 }) },
+    '@/lib/shop': { cartLineFor: (product) => product.price == null ? null : ({ slug: product.slug, unitPrice: product.price }) },
     '@/stores/quote': { useQuote: (fn) => fn({ openQuote: (data) => quotes.push(data) }) },
     '@/stores/cart': { useCart, MAX_QTY: 99, lineKey: () => 'designed' },
     '@/components/product/NameplatePhoto': { NameplatePhoto: 'NameplatePhoto' },
@@ -117,17 +118,17 @@ function product(slug, plate = false) {
   }
 }
 
-test('home customization stays on the home photo despite catalog results and records that image', async () => {
+test('generic customization asks for a set and never previews or attaches a lifestyle sample', async () => {
   const random = product('random', true)
   const app = page('name=Ahmed', { random }, [random])
-  assert.equal(app.preview().props.src, '/home-plate.webp')
-  assert.equal(app.preview().props.productPhoto, false)
+  assert.equal(app.preview(), undefined)
+  assert.ok(app.nodes().some(node => node.props?.children === 'Choose your set'))
   app.find('form').props.onSubmit({ preventDefault() {} })
   await new Promise(setImmediate)
   assert.equal(app.quotes[0].product, undefined)
   assert.equal(app.quotes[0].requestDetails.nameplate_product, '')
-  assert.equal(app.quotes[0].requestDetails.nameplate_image, '/home-plate.webp')
-  assert.equal(app.snapshots[0][4], '/home-plate.webp')
+  assert.equal(app.quotes[0].requestDetails.nameplate_image, '')
+  assert.equal(app.snapshots.length, 0)
 })
 
 test('selected set preserves its plate, finish, quantity, name, title and lettering in quote', async () => {
@@ -191,24 +192,25 @@ test('virtual-keyboard input updates the preview and survives another field chan
   assert.equal(app.preview().props.name, '')
 })
 
-test('logo and signature modes do not retain name lettering in their preview', () => {
-  const app = page('name=Mona')
+test('logo and signature keep the name fields and lettering in their preview', () => {
+  const app = page('product=set&name=Mona', { set: product('set'), 'set-plate': product('set-plate', true) })
   app
     .nodes()
     .find((node) => node.type === 'button' && node.props.children === 'Signature')
     .props.onClick()
   app.render()
-  assert.equal(app.preview().props.name, '')
+  assert.equal(app.preview().props.name, 'Mona')
   assert.equal(app.preview().props.title, '')
+  assert.ok(app.nodes().find((node) => node.props?.name === 'engravingName'))
 })
 
-test('bespoke files without a name open a valid logo request; signature tab is preserved', async () => {
-  const app = page()
+test('name and logo are submitted together; signature tab is preserved', async () => {
+  const app = page('name=Mona')
   app.find('RequestFiles').props.onChange([{ name: 'logo.svg' }])
   app.render()
-  await app.custom().props.onClick()
+  app.find('form').props.onSubmit({ preventDefault() {} })
   await new Promise(setImmediate)
-  assert.equal(app.quotes[0].requestDetails.mode, 'logo')
+  assert.equal(app.quotes[0].requestDetails.mode, 'name')
   assert.equal(app.quotes[0].files[0].name, 'logo.svg')
   app
     .nodes()
@@ -220,14 +222,16 @@ test('bespoke files without a name open a valid logo request; signature tab is p
   assert.equal(app.quotes[1].requestDetails.mode, 'signature')
 })
 
-test('purchase keeps engraving; custom notes instead go to quotation without being discarded', async () => {
+test('set engraving is free despite configured fees; custom notes go with the purchase request', async () => {
   const products = { set: product('set'), 'set-plate': product('set-plate', true) }
+  products.set.price = 100
   const app = page('product=set&name=Ahmed&qty=2', products, [], 25)
   app.find('form').props.onSubmit({ preventDefault() {} })
-  assert.equal(app.added[0][0].personalization.nameplate_product, 'set-plate')
-  assert.equal(app.added[0][0].unitPrice, 125)
-  assert.equal(app.added[0][1], 2)
-  assert.equal(app.navigations[0], '/en/checkout')
+  await new Promise(setImmediate)
+  assert.equal(app.quotes[0].requestDetails.nameplate_product, 'set-plate')
+  assert.equal(app.quotes[0].quantity, 2)
+  assert.equal(app.quotes[0].purchaseIntent, true)
+  assert.equal(app.navigations.length, 0)
   const custom = page('product=set&name=Ahmed', products, [], 25)
   custom.find('textarea').props.onChange({ target: { value: 'Logo in corner' } })
   custom.render()
@@ -235,6 +239,67 @@ test('purchase keeps engraving; custom notes instead go to quotation without bei
   await new Promise(setImmediate)
   assert.equal(custom.added.length, 0)
   assert.equal(custom.quotes[0].requestDetails.notes, 'Logo in corner')
+  assert.equal(custom.quotes[0].requestDetails.intent, 'purchase')
+  assert.equal(custom.quotes[0].purchaseIntent, true)
+})
+
+test('buy submits the correct set with its plate, title, font and color without waiting for prices', async () => {
+  const products = { set: product('set'), 'set-plate': product('set-plate', true) }
+  products.set.price = 100
+  const app = page('product=set&name=Ahmed&qty=2&engraving=silver', products, [], 0)
+  app.nodes().find((node) => node.props?.name === 'engravingTitle').props.onChange({ target: { value: 'Director' } })
+  app.find('FontPicker').props.onChange('ruqaa')
+  app.render()
+  const buy = app.nodes().find((node) => node.props?.className?.includes('signature-buy'))
+  assert.equal(buy.props.type, 'submit')
+  app.find('form').props.onSubmit({ preventDefault() {} })
+  await new Promise(setImmediate)
+  const request = app.quotes[0]
+  assert.equal(request.product.slug, 'set')
+  assert.equal(request.quantity, 2)
+  assert.equal(request.requestDetails.nameplate_product, 'set-plate')
+  assert.equal(request.requestDetails.nameplate_image, '/set-plate.webp')
+  assert.equal(request.requestDetails.line1, 'Ahmed')
+  assert.equal(request.requestDetails.line2, 'Director')
+  assert.equal(request.requestDetails.style, 'ruqaa')
+  assert.equal(request.requestDetails.engraving, 'silver')
+  assert.equal(request.requestDetails.intent, 'purchase')
+  assert.equal(app.navigations.length, 0)
+  assert.equal(app.added.length, 0)
+})
+
+test('free engraving cannot purchase an ambiguous set nameplate or an empty name', () => {
+  const set = product('set')
+  set.components.push({ slug: 'other-plate', product_type: 'nameplates' })
+  const app = page('product=set&name=Ahmed', { set, 'set-plate': product('set-plate', true) }, [], 0)
+  assert.equal(app.preview(), undefined)
+  const empty = page('product=set', { set: product('set'), 'set-plate': product('set-plate', true) }, [], 0)
+  empty.find('form').props.onSubmit({ preventDefault() {} })
+  assert.equal(empty.added.length, 0)
+})
+
+test('full proof is saved separately from all three logos and receives the same files as the preview', async () => {
+  const products = { set: product('set'), 'set-plate': product('set-plate', true) }
+  const app = page('product=set&name=Ahmed', products)
+  const files = [{ name: 'one.png' }, { name: 'two.svg' }, { name: 'three.jpg' }]
+  app.find('RequestFiles').props.onChange(files)
+  app.render()
+  assert.equal(app.preview().props.logos, files)
+  app.find('form').props.onSubmit({ preventDefault() {} })
+  await new Promise(setImmediate)
+  assert.equal(app.snapshots[0][6], files)
+  assert.equal(app.quotes[0].files, files)
+  assert.equal(app.quotes[0].personalizationPreview.name, 'nameplate-preview.png')
+})
+
+test('failed full proof cannot silently create a request missing its plate or logo', async () => {
+  const products = { set: product('set'), 'set-plate': product('set-plate', true) }
+  const app = page('product=set&name=Ahmed', products, [], null, true)
+  app.find('form').props.onSubmit({ preventDefault() {} })
+  await new Promise(setImmediate)
+  app.render()
+  assert.equal(app.quotes.length, 0)
+  assert.ok(app.nodes().some((node) => node.props?.role === 'alert'))
 })
 
 if (process.env.PERSONALIZATION_CATALOG_FIXTURE) {
@@ -256,3 +321,23 @@ if (process.env.PERSONALIZATION_CATALOG_FIXTURE) {
     }
   })
 }
+
+
+test('plate color, ornament and font size reach both preview and submitted design', async () => {
+  const app = page('product=set&name=Ahmed', { set: product('set'), 'set-plate': product('set-plate', true) })
+  const buttons = () => app.nodes().filter(n => n.type === 'button')
+  buttons().find(n => n.props.children === 'Silver').props.onClick()
+  app.render()
+  app.nodes().find(n => n.props?.name === 'fontScale').props.onChange({ target: { value: '120' } })
+  app.render()
+  buttons().find(n => n.props.children?.some?.(child => child?.type === 'svg')).props.onClick()
+  app.render()
+  assert.equal(app.preview().props.options.plate_color, 'silver')
+  assert.equal(app.preview().props.options.font_scale, 1.2)
+  assert.equal(app.preview().props.options.ornament, 'cad-01')
+  app.find('form').props.onSubmit({ preventDefault() {} })
+  await new Promise(setImmediate)
+  assert.equal(app.snapshots[0][7].ornament, 'cad-01')
+  assert.equal(app.quotes[0].requestDetails.font_scale, '1.2')
+  assert.equal(app.quotes[0].requestDetails.plate_color, 'silver')
+})

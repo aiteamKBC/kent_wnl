@@ -1,0 +1,362 @@
+/* Warm linen, stone and walnut from the supplied references. These surfaces
+   start below the hero; existing product photography and media stages are intact. */
+html:not([data-theme='dark']) #main .kent-home > section:not(.kh-hero):not(.kh-service-band) {
+  --surface: #eee2d3;
+  --surface-2: #e0cdb7;
+  --fg: #34251d;
+  --fg-muted: #6c5343;
+  --line: #cdb9a1;
+  --gold-text: #795330;
+}
+html:not([data-theme='dark']) #main .kent-home #home-sets {
+  background: linear-gradient(115deg, #d8c2aa 0%, #e9ddcd 48%, #e3d2bd 100%);
+}
+html:not([data-theme='dark']) #main .kent-home .kh-category-editorial {
+  background: #d8c3ab;
+}
+html:not([data-theme='dark']) #main .kent-home #home-pieces {
+  background: #e9ddcd;
+}
+html:not([data-theme='dark']) #main .kent-home #home-crystal {
+  background: linear-gradient(105deg, #d2baa1, #e8dac8 60%, #dac4ac);
+}
+html:not([data-theme='dark']) #main .kent-home .kh-promos {
+  background: #e3d2bd;
+}
+html:not([data-theme='dark']) #main .kent-home .kh-signature {
+  background: #514233;
+  color: #f5ede2;
+  --fg: #f5ede2;
+  --fg-muted: #d9c8b4;
+}
+html:not([data-theme='dark']) #main .kent-home .kh-story {
+  background: linear-gradient(110deg, #34261d, #594431);
+  color: #f5ede2;
+  --fg: #f5ede2;
+  --fg-muted: #d7c5b0;
+  --line: #9a8065;
+}
+html:not([data-theme='dark']) #main .kent-home .kh-story :is(h2, p, a) { color: inherit; }
+html:not([data-theme='dark']) #main .kent-home .kh-contact-band {
+  background: #ddcbb5;
+}
+html:not([data-theme='dark']) #main .kent-home .kh-help .faq-v2 li {
+  background: rgb(246 237 224 / 48%);
+  border-color: #bca48a;
+}
+/* Full-width colour bands with a shared, bounded content column. */
+html #main .kent-home :is(#home-sets, .kh-category-editorial, #home-pieces, #home-crystal) {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: clamp(38px, 5vw, 76px) max(var(--home-gutter), calc((100% - 1280px) / 2));
+  box-sizing: border-box;
+}
+html #main .kent-home .kh-story { margin-block: 0; padding-block: clamp(40px, 5vw, 76px); }
+html:not([data-theme='dark']) #main .kent-home .kh-promos {
+  margin-block: 0;
+  padding-block: 36px;
+}
+html:not([data-theme='dark']) #main .kent-home .kh-contact-band { padding-block: 56px; }
+/* Keep the existing dark feature imagery as the visual anchors between linens. */
+html:not([data-theme='dark']) #main .kent-home .kh-catalogue {
+  --fg: #f5ede2;
+  --fg-muted: #d7c5b0;
+}
+html:not([data-theme='dark']) #main .kent-home :is(.kh-set-body, .kh-piece, .kc-card-body) {
+  background: #eee2d3;
+}
+html:not([data-theme='dark']) #main .kent-home .kh-category-caption {
+  background: #e9dac7;
+}
+/* The reference's collection heading sits beside the original category images. */
+@media (min-width: 1024px) {
+  html #main .kent-home .kh-category-editorial {
+    display: grid;
+    grid-template-columns: minmax(180px, .7fr) minmax(0, 3fr);
+    gap: clamp(24px, 3vw, 48px);
+    align-items: center;
+  }
+  html #main .kh-category-editorial .kh-heading {
+    margin: 0;
+    text-align: start;
+    align-items: flex-start;
+  }
+  html #main .kh-category-editorial h2 {
+    max-width: 9ch;
+    font-size: clamp(28px, 3vw, 42px);
+    line-height: 1.45;
+  }
+  html #main .kh-category-editorial h2::before,
+  html #main .kh-category-editorial h2::after { display: none; }
+  html #main .kent-home .kh-category-editorial .kh-categories {
+    width: 100%;
+    min-width: 0;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin: 0;
+    gap: 16px;
+  }
+  html #main .kh-story-inner { grid-template-columns: 1.3fr 1fr; gap: 64px; align-items: center; }
+}
+/* One clear action per set, with the same CTA colours already approved. */
+html #main #home-sets .kh-set-actions { grid-template-columns: minmax(0, 1fr); }
+html #main .kh-set-actions > a { width: 100%; }
+html #main .kset-color[aria-pressed='true'] {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+html #main button.kset-color { padding: 0; cursor: pointer; }
+/* Consistent near-square action corners throughout the storefront. Colour
+   swatches, radio dots and product/photo shapes keep their existing geometry. */
+html #root :is(.k-btn, .kh-button, .btn, .kset-btn, .kh-help-button,
+  .kh-text-link, .kc-details-link, .site-quote, .choice, .signature-buy,
+  .font-picker-trigger, .kh-hero-personalize, .kh-hero-hint,
+  .kh-promo-card-actions > a, .kh-promo-card-actions > button,
+  .kh-promo-card-request, .site-quote-btn, .ka-launcher:not(.whatsapp-fab),
+  .modal-actions button),
+html .kent-modal-layer :is(.k-btn, .btn, .choice) {
+  border-radius: 2px !important;
+}
+html #root .kh-signature button:not([role='radio']) { border-radius: 2px; }
+html:not([data-theme='dark']) #main .kent-home :is(.kh-promos, .kh-signature, .kh-catalogue, .kh-materials) {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  border-radius: 0;
+  box-sizing: border-box;
+  padding: 48px max(var(--home-gutter), calc((100% - 1280px) / 2));
+}
+html:not([data-theme='dark']) #main .kent-home :is(.kh-signature-inner, .kh-materials > .kh-wrap) {
+  padding-inline: 0;
+}
+html:not([data-theme='dark']) #main .kent-home .kh-story .kh-button {
+  border-color: #b69a7a;
+}
+@media (max-width: 767px) {
+  html #main .kent-home .kh-category-editorial .kh-heading { margin-bottom: 24px; }
+  html #main .kent-home .kh-contact-band { padding-block: 36px; }
+  html #main .kh-set-actions { margin-top: 8px; }
+}
+
+/* NEXORA editorial rhythm, in KENT's latte, caramel and walnut palette. */
+html #main .kent-home {
+  --home-card-radius: 8px;
+  --home-section-space: clamp(40px, 5.5vw, 80px);
+}
+html:not([data-theme='dark']) #main .kent-home #home-sets { background: #e8d9c6; }
+html:not([data-theme='dark']) #main .kent-home .kh-category-editorial { background: #c9aa88; }
+html:not([data-theme='dark']) #main .kent-home #home-pieces { background: #f0e5d6; }
+html:not([data-theme='dark']) #main .kent-home #home-crystal { background: #decaaf; }
+html:not([data-theme='dark']) #main .kent-home .kh-promos { background: #e8d9c6; }
+html:not([data-theme='dark']) #main .kent-home .kh-contact-band { background: #e8d9c6; }
+html[data-theme='dark'] #main .kent-home #home-sets { background: transparent; }
+html[data-theme='dark'] #main .kent-home .kh-category-editorial {
+  background: transparent;
+  --surface: #36281f;
+  --surface-2: #4d3828;
+  --fg: #f3e6d5;
+  --gold-text: #d3af80;
+}
+html[data-theme='dark'] #main .kent-home #home-pieces { background: transparent; }
+html[data-theme='dark'] #main .kent-home #home-crystal { background: transparent; }
+html[data-theme='dark'] #main .kent-home .kh-promos { background: #211a16; }
+html[data-theme='dark'] #main .kent-home .kh-signature { background: #443c2d; }
+html[data-theme='dark'] #main .kent-home .kh-story { background: transparent; }
+html[data-theme='dark'] #main .kent-home .kh-contact-band { background: transparent; }
+/* One content alignment and one spacing scale in both themes. */
+html #main .kent-home :is(#home-sets, #home-pieces, #home-crystal,
+  .kh-category-editorial, .kh-promos, .kh-signature, .kh-catalogue, .kh-materials,
+  .kh-contact-band) {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: var(--home-section-space) max(var(--home-gutter), calc((100% - 1280px) / 2));
+  box-sizing: border-box;
+  border-radius: 0;
+  border: 0;
+}
+html #main .kent-home :is(.kh-signature-inner, .kh-materials > .kh-wrap, .kh-help) {
+  width: 100%;
+  max-width: 1280px;
+  padding-inline: 0;
+  margin-inline: auto;
+}
+html #main .kent-home .kh-promos { padding-top: 0; }
+html #main .kent-home .kh-heading { gap: 10px; }
+html #main .kent-home .kh-heading h2 { font-size: clamp(26px, 2.8vw, 38px); line-height: 1.4; }
+html #main .kent-home .kh-heading h2::before,
+html #main .kent-home .kh-heading h2::after { display: none; }
+html #main .kent-home .kh-heading p { line-height: 1.8; max-width: 58ch; }
+/* No decorative stroke, no lifted box shadow: colour and spacing define cards. */
+html #main :is(.kh-set, .shop-card, .set-card, .kset-card:not(.kset-slot),
+  .catalog-product-card, .piece-card, .kh-piece, a.kc-card,
+  .kh-categories > li > a, .piece-types a, .office-set-card) {
+  border: 0;
+  box-shadow: none;
+  border-radius: 8px;
+}
+html #main .kent-home :is(.kh-set-body, .kc-card-body, .kh-category-caption) { border: 0; }
+html #main .kent-home :is(.kh-set, .kh-piece, a.kc-card, .kh-categories > li > a):hover { box-shadow: none; }
+html #main .kent-home :is(.kh-set, .kc-card) { overflow: hidden; }
+html #main .kent-home .kh-set-body { padding: 18px; }
+html #main .kent-home .kc-card-body { padding: 20px 16px; }
+html #main .kent-home .kc-card-media { border-radius: 6px; }
+html #main .kent-home .kh-promo-card { border: 0; border-radius: 8px; box-shadow: none; }
+html #main .kent-home .kh-categories > li > a { border-radius: 8px; }
+html #main .kent-home .kh-categories img { aspect-ratio: 1.55; object-fit: contain; }
+html #main .kent-home .kh-category-caption { min-height: 44px; padding: 10px 12px; }
+html #main .kent-home .kh-help .faq-v2 li {
+  border: 0;
+  border-radius: 6px;
+  box-shadow: none;
+}
+html[data-theme='dark'] #main .kent-home .kh-help .faq-v2 li { background: #3b2d23; }
+html #main .kent-home .kh-piece > .kh-text-link { box-shadow: none; border-color: transparent; }
+@media (min-width: 1024px) {
+  /* Keep all original copy and cards, put the section action beside its heading. */
+  html #main .kent-home :is(#home-sets, #home-pieces, #home-crystal) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 30px 40px;
+    align-items: end;
+  }
+  html #main .kent-home :is(#home-sets, #home-pieces, #home-crystal) > .kh-heading {
+    grid-column: 1;
+    grid-row: 1;
+    align-items: flex-start;
+    text-align: start;
+    margin: 0;
+  }
+  html #main .kent-home :is(#home-sets, #home-pieces, #home-crystal) > .kh-section-cta {
+    grid-column: 2;
+    grid-row: 1;
+    margin: 0 0 4px;
+  }
+  html #main .kent-home :is(#home-sets, #home-pieces, #home-crystal) > :is(.kh-grid, .kh-crystal-grid) {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    gap: 24px;
+  }
+  html #main .kent-home .kh-category-editorial { grid-template-columns: minmax(180px, 1fr) minmax(0, 2.8fr); gap: 48px; }
+  html #main .kent-home .kh-category-editorial h2 { max-width: 10ch; }
+  html #main .kent-home .kh-category-editorial .kh-categories { gap: 24px; }
+}
+@media (max-width: 767px) {
+  html #main .kent-home .kh-heading { align-items: flex-start; text-align: start; }
+  html #main .kent-home .kh-heading h2 { max-width: none; }
+  html #main .kent-home .kh-set-body { padding: 14px; }
+  html #main .kent-home .kh-categories img { aspect-ratio: 1.5; }
+  html #main .kent-home .kh-category-caption { padding-inline: 8px; }
+}
+/* Flat logo champagne for storefront primary actions in both themes. */
+html #main, html .site-header, html .kent-modal-layer {
+  --btn-primary-bg: #d5be98;
+  --btn-primary-fg: #2d241d;
+  --k-btn-bg: #d5be98;
+  --k-btn-fg: #2d241d;
+}
+html #main :is(.kh-champagne, .k-btn-primary, .btn-primary, .signature-buy),
+html .site-header :is(.site-quote, .site-quote-btn) {
+  background: #d5be98;
+  color: #2d241d;
+  border-color: #d5be98;
+  box-shadow: none;
+}
+html #main :is(.kh-champagne, .k-btn-primary, .btn-primary, .signature-buy):hover,
+html .site-header :is(.site-quote, .site-quote-btn):hover {
+  background: #e3d0ad;
+  border-color: #e3d0ad;
+}
+html #main .kh-promo-card { --showcase-accent: #d5be98; }
+
+/* Compact, bounded homepage sections; keep the approved palette and actions. */
+html:root #main .kent-home :is(#home-sets, #home-pieces, #home-crystal,
+  .kh-category-editorial, .kh-promos, .kh-signature, .kh-catalogue,
+  .kh-materials, .kh-story, .kh-contact-band) {
+  width: calc(100% - 2 * var(--home-gutter));
+  max-width: 1200px;
+  margin: 28px auto;
+  padding: clamp(20px, 2.5vw, 32px);
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+html:root #main .kent-home .kh-promos { padding: 0; }
+html:root #main .kent-home .kh-story-inner { width: 100%; padding: 0; }
+html:root #main .kent-home .kh-heading { margin-bottom: 22px; }
+@media (min-width: 1024px) {
+  html:root #main .kent-home :is(#home-sets, #home-pieces, #home-crystal) { gap: 22px 28px; }
+  html:root #main .kent-home :is(#home-sets, #home-pieces, #home-crystal) > .kh-heading { margin: 0; }
+  html:root #main .kent-home .kh-category-editorial { gap: 28px; }
+  html:root #main .kent-home .kh-category-editorial .kh-categories { gap: 16px; }
+}
+@media (max-width: 767px) {
+  html:root #main .kent-home :is(#home-sets, #home-pieces, #home-crystal,
+    .kh-category-editorial, .kh-signature, .kh-catalogue, .kh-materials,
+    .kh-story, .kh-contact-band) { padding: 20px 12px; margin-block: 20px; }
+}
+
+/* Reveal the restored walnut behind the pieces and story, including detail hover. */
+html[data-theme='dark'] #main .kent-home #home-pieces .kh-piece {
+  background: #2d251e;
+  border-radius: 8px;
+  box-shadow: none;
+}
+html[data-theme='dark'] #main .kent-home #home-pieces .kh-piece > .kh-text-link,
+html[data-theme='dark'] #main .kent-home #home-pieces .kh-piece > .kh-text-link:hover {
+  background: transparent;
+  box-shadow: none;
+}
+
+/* Pair the promo and film without stretching or cropping the video itself. */
+html:root #main .kent-home .kh-promos { background: transparent; }
+html:root #main .kent-home .kh-promos:has(.kh-promo-video-wrap) {
+  align-items: stretch;
+}
+html:root #main .kent-home .kh-promo-video-wrap {
+  min-width: 0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+@media (min-width: 1101px) {
+  html:root #main .kent-home .kh-promos:has(.kh-promo-video-wrap) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  html:root #main .kent-home .kh-promo-video-wrap { min-height: 0; }
+  html:root #main .kent-home .kh-promo-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 8px;
+  }
+  html:root #main .kent-home .kh-promo-video-controls {
+    /* Keep controls within the centred 16:9 film rather than the empty frame. */
+    bottom: max(14px, calc((100% - (100cqw * 9 / 16)) / 2 + 14px));
+  }
+  html:root #main .kent-home .kh-promo-video-wrap { container-type: inline-size; }
+}
+@media (min-width: 1101px) {
+  html:root #main .kent-home .kh-promos:has(.kh-promo-video-wrap) > .kh-promo-card {
+    aspect-ratio: 16 / 9;
+    grid-template-rows: minmax(0, 1fr) auto;
+    padding-inline: 24px;
+  }
+  html:root #main .kent-home .kh-promos:has(.kh-promo-video-wrap) .kh-promo-card-photo { min-height: 0; }
+  html:root #main .kent-home .kh-promos:has(.kh-promo-video-wrap) .kh-promo-card-feature { padding-block: 12px; gap: 6px; }
+  html:root #main .kent-home .kh-promos:has(.kh-promo-video-wrap) .kh-promo-card-feature h2 { font-size: 28px; line-height: 1.3; }
+  html:root #main .kent-home .kh-promos:has(.kh-promo-video-wrap) .kh-promo-card-corporate { gap: 16px; padding-block: 12px; }
+  html:root #main .kent-home .kh-promos:has(.kh-promo-video-wrap) .kh-promo-card-corporate h2 { font-size: 22px; line-height: 1.3; }
+  html:root #main .kent-home .kh-promos:has(.kh-promo-video-wrap) .kh-promo-card-request { margin-left: 0; padding-inline: 12px; white-space: nowrap; }
+  html:root #main .kent-home .kh-promos:has(.kh-promo-video-wrap) .kh-promo-card-request::before { display: none; }
+}
+
+/* Compact help section; preserve expandable answers and comfortable tap targets. */
+html:root #main .kent-home .kh-contact-band .kh-help { padding-block: 12px; gap: 32px; }
+html:root #main .kent-home .kh-help .faq-v2 { gap: 10px; }
+html:root #main .kent-home .kh-help .faq-v2 button { min-height: 56px; padding: 10px 20px; }
+html:root #main .kent-home .kh-help h2 { font-size: clamp(26px, 2.5vw, 36px); margin-bottom: 12px; }
+html:root #main .kent-home .kh-help-lead { margin-bottom: 20px; }

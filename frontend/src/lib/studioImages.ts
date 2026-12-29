@@ -46,6 +46,8 @@ const cutouts: Record<string, string> = {
   'crystal/covers/silver-watch-black-base-2pens-2': cutout16,
   // Every reviewed set uses the same visible area and ground line, not file bounds.
   ...normalizedSetImages,
+  // The catalogue renamed this same walnut photograph; retain its transparent copy.
+  'products/joooz-set/joooz-set': cutout1,
 }
 
 /** Exact image identity from existing catalogue metadata, for shared image views. */

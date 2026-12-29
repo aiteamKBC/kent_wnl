@@ -78,6 +78,92 @@ class DesignRequestTests(TestCase):
         self.assertEqual(quote.personalization["line1"], "Test Name")
         self.assertEqual(quote.request_details, quote.personalization)
 
+    def test_full_nameplate_preview_is_saved_alongside_three_logo_files(self):
+        data = self.payload()
+        data['request_details'] = json.dumps(data['request_details'])
+        data['files'] = [self.image(), self.image(), self.image()]
+        data['personalization_preview'] = self.image()
+        expected = data['personalization_preview'].read()
+        data['personalization_preview'].seek(0)
+        response = self.client.post(reverse('leads:quote-create'), data)
+        self.assertEqual(response.status_code, 201, response.content)
+        quote = QuoteRequest.objects.get(reference=response.json()['reference'])
+        self.assertEqual(quote.attachments.count(), 3)
+        self.assertTrue(quote.personalization_preview)
+        self.client.force_login(User.objects.create_superuser('full-proof-admin', 'admin@example.com', 'test-password'))
+        response = self.client.get(reverse('leads:preview-download', args=[quote.pk]))
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(b''.join(response.streaming_content), expected)
+        self.assertIn('full-nameplate.png', response['Content-Disposition'])
+
+    def test_full_preview_rejects_non_png_and_corrupt_images(self):
+        for file in [SimpleUploadedFile('bad.png', b'not an image', content_type='image/png'),
+                     SimpleUploadedFile('document.pdf', b'%PDF-1.7', content_type='application/pdf')]:
+            data = self.payload()
+            data['request_details'] = json.dumps(data['request_details'])
+            data['personalization_preview'] = file
+            response = self.client.post(reverse('leads:quote-create'), data)
+            self.assertEqual(response.status_code, 400)
+
+    def test_purchase_with_logo_reaches_admin_and_both_engraving_exports(self):
+        from apps.catalog.models import Collection, Finish, Product, ProductType, SetComponent
+        collection = Collection.objects.create(slug='purchase-test', name_ar='طقم اختبار')
+        finish = Finish.objects.create(slug='brown', name_ar='بني', swatch_hex='#442211')
+        set_type = ProductType.objects.create(slug='sets', name_ar='أطقم')
+        plate_type = ProductType.objects.create(slug='nameplates', name_ar='لوحات')
+        product = Product.objects.create(slug='purchase-set', name_ar='طقم اختبار الشراء', collection=collection,
+            product_type=set_type, is_full_set=True, is_personalizable=True)
+        plate = Product.objects.create(slug='purchase-plate', name_ar='لوحة الطقم', collection=collection,
+            product_type=plate_type, is_personalizable=True)
+        SetComponent.objects.create(set=product, piece=plate)
+        product.finishes.add(finish)
+        data = self.payload()
+        data.update(product=product.slug, finish=finish.slug, quantity=2)
+        data['request_details'].update(intent='purchase', mode='logo', line1='أحمد محمد',
+            line2='المدير التنفيذي', engraving='silver', nameplate_product=plate.slug,
+            notes='الشعار أعلى الاسم', style_name='نسخ كلاسيكي')
+        data['request_details'] = json.dumps(data['request_details'])
+        data['files'] = [self.image()]
+        response = self.client.post(reverse('leads:quote-create'), data)
+        self.assertEqual(response.status_code, 201, response.content)
+        request = QuoteRequest.objects.get(reference=response.json()['reference'])
+        self.assertEqual(request.product, product)
+        self.assertEqual(request.quantity, 2)
+        self.assertEqual(request.personalization['intent'], 'purchase')
+        self.assertEqual(request.personalization['nameplate_product'], plate.slug)
+        self.assertEqual(request.personalization['engraving'], 'silver')
+        self.assertEqual(request.attachments.get().original_name, 'logo.png')
+        request.engraving_width_mm, request.engraving_height_mm = 180, 50
+        request.save()
+        self.client.force_login(User.objects.create_superuser('purchase-admin', 'admin@example.com', 'test-password'))
+        page = self.client.get(reverse('admin:leads_quoterequest_change', args=[request.pk]))
+        self.assertContains(page, 'طلب شراء بالتخصيص')
+        self.assertContains(page, 'أحمد محمد')
+        self.assertContains(page, 'logo.png')
+        for kind, mime in [('png', 'image/png'), ('dxf', 'application/dxf')]:
+            url = reverse('admin:leads_engraving_file', args=[request.pk, kind])
+            self.assertContains(page, url)
+            export = self.client.get(url)
+            self.assertEqual(export.status_code, 200)
+            self.assertEqual(export['Content-Type'], mime)
+            self.assertGreater(len(export.content), 100)
+
+    def test_full_set_personalization_never_adds_a_fee(self):
+        from decimal import Decimal
+        from types import SimpleNamespace
+        from apps.orders.services import price_lines
+        product = SimpleNamespace(price_egp=Decimal('1500'), is_full_set=True)
+        with patch('apps.orders.services.personalization_fee', return_value=Decimal('300')):
+            lines, total = price_lines([{'product': product, 'qty': 2, 'personalization': {'line1': 'Ahmed'}}])
+        self.assertEqual(lines[0]['unit_price'], Decimal('1500'))
+        self.assertEqual(total, Decimal('3000'))
+
+    def test_purchase_requires_selected_product(self):
+        data = self.payload()
+        data['request_details']['intent'] = 'purchase'
+        self.assertEqual(self.post(data).status_code, 400)
+        self.assertFalse(QuoteRequest.objects.exists())
+
     def test_original_plate_engraving_preserves_surface_and_color(self):
         for color in ('gold', 'silver', 'black'):
             with self.subTest(color=color):

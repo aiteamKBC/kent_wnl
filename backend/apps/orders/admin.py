@@ -1,8 +1,12 @@
+from django import forms
 from django.contrib import admin, messages
+from django.core.exceptions import PermissionDenied
+from django.http import HttpResponse, Http404
 from django.db import transaction
 from django.db.models import Q
 from django.shortcuts import redirect
-from django.urls import reverse
+from django.urls import reverse, path
+from django.utils.html import format_html, format_html_join
 from django.utils.translation import get_language
 from django.utils.translation import gettext_lazy as _
 from unfold.admin import ModelAdmin, TabularInline
@@ -33,6 +37,44 @@ PAYMENT_TONES = {
 SALES_EDITABLE = ("fulfillment_status", "internal_notes", "assigned_to")
 
 
+def engraving_downloads(item):
+    if not item.pk or not item.personalization.get('line1'):
+        return 'لا يوجد تخصيص مسجّل'
+    ready = bool(item.engraving_width_mm and item.engraving_height_mm)
+    png = reverse('admin:orders_engraving_file', args=[item.order_id, item.pk, 'png']) + '?download=1'
+    dxf = reverse('admin:orders_engraving_file', args=[item.order_id, item.pk, 'dxf'])
+    if not ready:
+        dxf += '?preview=1'
+    dimensions = reverse('admin:orders_order_change', args=[item.order_id]) + '#items-group'
+    from .nameplate_templates import selected_template, TEMPLATES
+    key = selected_template(item.product, item.personalization) if item.product_id else None
+    if key:
+        template = TEMPLATES[key]
+        full = format_html(
+            '<div class="kent-engraving-actions"><a href="{}">PNG — النيم تاج كاملة</a>'
+            '<a href="{}">DXF — النيم تاج كاملة</a></div><small>قالب {} · {} × {} مم. راجعي البروفة قبل التنفيذ.</small>',
+            reverse('admin:orders_engraving_file', args=[item.order_id, item.pk, 'full-png']),
+            reverse('admin:orders_engraving_file', args=[item.order_id, item.pk, 'full-dxf']),
+            template['label'], template['width_mm'], template['height_mm'],
+        )
+    elif item.product_id:
+        full = format_html('<small>اختاري قالب النيم تاج من إعدادات المنتج للتصميم الكامل.</small><a href="{}">اختيار القالب</a>', reverse('admin:catalog_product_change', args=[item.product_id]))
+    else:
+        full = ''
+    return format_html(
+        '<div class="kent-engraving-files"><div>{} · {}</div>'
+        '{}<details><summary>ملفات النقش المنفصلة</summary>'
+        '<div class="kent-engraving-actions"><a href="{}">تنزيل PNG</a>'
+        '<a href="{}">{}</a></div><small>{}</small>'
+        '<a href="{}">تحديد مقاس الحفر الفعلي</a></details></div>',
+        item.personalization.get('line1', ''), item.personalization.get('line2', ''),
+        full, png, dxf, 'تنزيل DXF' if ready else 'تنزيل DXF تجريبي',
+        'ملفات نقش الاسم والوظيفة؛ راجعي البروفة قبل الحفر.' if ready else
+        'للتجربة فقط: DXF بمقاس افتراضي ٢٠٠ × ٦٠ مم، وليس للتنفيذ. حددي مقاس الحفر الحقيقي واحفظي الطلب لتنزيل ملف التنفيذ.',
+        dimensions,
+    )
+
+
 class RefundFilter(admin.SimpleListFilter):
     """Cancelled online orders whose money still has to go back, and those already refunded."""
 
@@ -59,10 +101,23 @@ def new_orders_badge(request):
     return count or None
 
 
+class EngravingDimensionsForm(forms.ModelForm):
+    class Meta:
+        model = OrderItem
+        fields = ['engraving_width_mm', 'engraving_height_mm']
+
+    def clean(self):
+        data = super().clean()
+        if bool(data.get('engraving_width_mm')) != bool(data.get('engraving_height_mm')):
+            raise forms.ValidationError('اكتبي عرض وارتفاع مساحة الحفر معًا، ثم احفظي الطلب.')
+        return data
+
+
 class OrderItemInline(TabularInline):
     model = OrderItem
-    fields = ["product", "crystal", "finish", "qty", "unit_price", "line_total_display", "personalization"]
-    readonly_fields = fields
+    form = EngravingDimensionsForm
+    fields = ["product", "crystal", "finish", "qty", "unit_price", "line_total_display", "personalization", "engraving_width_mm", "engraving_height_mm", "engraving_files"]
+    readonly_fields = [field for field in fields if field not in ['engraving_width_mm', 'engraving_height_mm']]
     extra = 0
     can_delete = False
 
@@ -70,7 +125,20 @@ class OrderItemInline(TabularInline):
         return False
 
     def has_change_permission(self, request, obj=None):
-        return False
+        return is_admin_user(request.user) and request.user.has_perm('orders.change_order')
+
+    def get_readonly_fields(self, request, obj=None):
+        return self.readonly_fields if self.has_change_permission(request, obj) else self.fields
+
+    @display(description='معاينة وملفات الحفر')
+    def engraving_files(self, obj):
+        if not obj.pk or not obj.personalization.get('line1'):
+            return 'لا يوجد تخصيص مسجّل'
+        png = reverse('admin:orders_engraving_file', args=[obj.order_id, obj.pk, 'png'])
+        return format_html(
+            '<div style="min-width:240px"><img src="{}" alt="معاينة النقش" style="width:240px;background:#eee;padding:8px"><br>'
+            '{}</div>', png, engraving_downloads(obj),
+        )
 
     @display(description=_("line total"))
     def line_total_display(self, obj):
@@ -103,6 +171,45 @@ class PaymentAttemptInline(TabularInline):
 
 @admin.register(Order)
 class OrderAdmin(ModelAdmin):
+    def get_urls(self):
+        return [path('<int:order_id>/engraving/<int:item_id>/<str:kind>/', self.admin_site.admin_view(self.engraving_file), name='orders_engraving_file'), *super().get_urls()]
+
+    def engraving_file(self, request, order_id, item_id, kind):
+        from .engraving import png_proof, dxf_artwork
+        from .nameplate_templates import selected_template, full_png, full_dxf
+        order = self.get_object(request, str(order_id))
+        if order is None: raise Http404
+        if not self.has_view_permission(request, order): raise PermissionDenied
+        item = order.items.filter(pk=item_id).first()
+        if item is None or not item.personalization.get('line1') or kind not in ['png', 'dxf', 'full-png', 'full-dxf']:
+            raise Http404
+        if kind.startswith('full-'):
+            key = selected_template(item.product, item.personalization) if item.product_id else None
+            extension = kind.removeprefix('full-')
+            try:
+                data = (full_dxf if extension == 'dxf' else full_png)(key, item.personalization)
+            except ValueError as error:
+                return HttpResponse(str(error), status=400, content_type='text/plain; charset=utf-8')
+            response = HttpResponse(data, content_type='application/dxf' if extension == 'dxf' else 'image/png')
+            response['Content-Disposition'] = f'attachment; filename="{order.reference}-item-{item.pk}-{key}-full-nameplate.{extension}"'
+            response['Cache-Control'] = 'private, no-store'
+            return response
+        width = float(item.engraving_width_mm or 0)
+        height = float(item.engraving_height_mm or 0)
+        preview = kind == 'dxf' and request.GET.get('preview') == '1' and not (width and height)
+        if preview:
+            width, height = 200, 60
+        try:
+            data = dxf_artwork(item.personalization, width, height) if kind == 'dxf' else png_proof(item.personalization, width or 200, height or 60)
+        except ValueError as error:
+            return HttpResponse(str(error), status=400, content_type='text/plain; charset=utf-8')
+        response = HttpResponse(data, content_type='application/dxf' if kind == 'dxf' else 'image/png')
+        disposition = 'attachment' if kind == 'dxf' or request.GET.get('download') else 'inline'
+        suffix = '-PREVIEW-200x60mm-NOT-FOR-PRODUCTION' if preview else ''
+        response['Content-Disposition'] = f'{disposition}; filename="{order.reference}-item-{item.pk}{suffix}.{kind}"'
+        response['Cache-Control'] = 'private, no-store'
+        return response
+
     list_before_template = "admin/orders/workflow.html"
     actions = ["start_preparation", "hand_to_delivery", "out_for_delivery", "confirm_delivery"]
     kent_head_title = _("Purchase orders")
@@ -118,6 +225,7 @@ class OrderAdmin(ModelAdmin):
         "name",
         "phone",
         "items_summary",
+        "engraving_files",
         "governorate",
         "total",
         "payment_method",
@@ -140,6 +248,16 @@ class OrderAdmin(ModelAdmin):
     search_fields = ["reference", "name", "phone", "email", "paymob_transaction_id"]
     date_hierarchy = "created_at"
     list_select_related = ["governorate", "assigned_to"]
+
+    @display(description='ملفات النيم تاج والحفر')
+    def engraving_files(self, obj):
+        items = [item for item in obj.items.all() if item.personalization.get('line1')]
+        if not items:
+            return 'لا يوجد تخصيص مسجّل'
+        return format_html_join('', '<div><strong>{}</strong>{}</div>', (
+            (item.catalog_item.name, engraving_downloads(item)) for item in items
+        ))
+
     fieldsets = [
         (
             _("Workflow"),

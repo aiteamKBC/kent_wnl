@@ -1,0 +1,162 @@
+[
+  {
+    "theme": "dark",
+    "route": "sets",
+    "opaque": 0
+  },
+  {
+    "theme": "dark",
+    "route": "products/trust-black-set",
+    "opaque": 0
+  },
+  {
+    "theme": "dark",
+    "album_index": 0,
+    "src": "/src/assets/catalog-cutouts/a93995071e27588c1f387c0c394e9ce2.webp?t=1798454530491"
+  },
+  {
+    "theme": "dark",
+    "album_index": 1,
+    "src": "/src/assets/catalog-cutouts/e092d4d60fab52424ee9237527d88ced.webp"
+  },
+  {
+    "theme": "dark",
+    "album_index": 2,
+    "src": "/src/assets/catalog-cutouts/79f1c4a5215649a7d4ea9c97057fc092.webp"
+  },
+  {
+    "theme": "dark",
+    "album_index": 3,
+    "src": "/src/assets/catalog-cutouts/927bc8a7ab917b80119677f3a87b8e25.webp"
+  },
+  {
+    "theme": "dark",
+    "album_index": 4,
+    "src": "/src/assets/catalog-cutouts/650445c4af47d79b74a1ca10a9fb439f.webp"
+  },
+  {
+    "theme": "dark",
+    "album_index": 5,
+    "src": "/src/assets/catalog-cutouts/dd220eaa8a7953412f4ba01edb276d05.webp"
+  },
+  {
+    "theme": "dark",
+    "album_index": 6,
+    "src": "/src/assets/catalog-cutouts/dbbebb927de9c7e4424538c1680fe915.webp"
+  },
+  {
+    "theme": "dark",
+    "album_index": 7,
+    "src": "/src/assets/catalog-cutouts/2122a21a280e8d9d9f5f13ff0a0ec2a9.webp"
+  },
+  {
+    "theme": "dark",
+    "album_index": 8,
+    "src": "/src/assets/catalog-cutouts/8fed28710e2047774db8d5a5e30ce51e.webp"
+  },
+  {
+    "theme": "dark",
+    "album_index": 9,
+    "src": "/src/assets/catalog-cutouts/ecc94994b29e0a9f3944fb5aa558a802.webp"
+  },
+  {
+    "theme": "dark",
+    "album_index": 10,
+    "src": "/src/assets/catalog-cutouts/03f09a282c1431c3afe88dd43a4be4e4.webp"
+  },
+  {
+    "theme": "dark",
+    "album_index": 11,
+    "src": "/src/assets/catalog-cutouts/9e3b1e2f69ff9b625b4d692bd631dd04.webp"
+  },
+  {
+    "theme": "dark",
+    "route": "products/lilac-brown-clock-set",
+    "opaque": 0
+  },
+  {
+    "theme": "dark",
+    "route": "products/leyenda-brown-oval-set",
+    "opaque": 0
+  },
+  {
+    "theme": "light",
+    "route": "sets",
+    "opaque": 0
+  },
+  {
+    "theme": "light",
+    "route": "products/trust-black-set",
+    "opaque": 0
+  },
+  {
+    "theme": "light",
+    "album_index": 0,
+    "src": "/src/assets/catalog-cutouts/a93995071e27588c1f387c0c394e9ce2.webp?t=1798454530491"
+  },
+  {
+    "theme": "light",
+    "album_index": 1,
+    "src": "/src/assets/catalog-cutouts/e092d4d60fab52424ee9237527d88ced.webp"
+  },
+  {
+    "theme": "light",
+    "album_index": 2,
+    "src": "/src/assets/catalog-cutouts/79f1c4a5215649a7d4ea9c97057fc092.webp"
+  },
+  {
+    "theme": "light",
+    "album_index": 3,
+    "src": "/src/assets/catalog-cutouts/927bc8a7ab917b80119677f3a87b8e25.webp"
+  },
+  {
+    "theme": "light",
+    "album_index": 4,
+    "src": "/src/assets/catalog-cutouts/650445c4af47d79b74a1ca10a9fb439f.webp"
+  },
+  {
+    "theme": "light",
+    "album_index": 5,
+    "src": "/src/assets/catalog-cutouts/dd220eaa8a7953412f4ba01edb276d05.webp"
+  },
+  {
+    "theme": "light",
+    "album_index": 6,
+    "src": "/src/assets/catalog-cutouts/dbbebb927de9c7e4424538c1680fe915.webp"
+  },
+  {
+    "theme": "light",
+    "album_index": 7,
+    "src": "/src/assets/catalog-cutouts/2122a21a280e8d9d9f5f13ff0a0ec2a9.webp"
+  },
+  {
+    "theme": "light",
+    "album_index": 8,
+    "src": "/src/assets/catalog-cutouts/8fed28710e2047774db8d5a5e30ce51e.webp"
+  },
+  {
+    "theme": "light",
+    "album_index": 9,
+    "src": "/src/assets/catalog-cutouts/ecc94994b29e0a9f3944fb5aa558a802.webp"
+  },
+  {
+    "theme": "light",
+    "album_index": 10,
+    "src": "/src/assets/catalog-cutouts/03f09a282c1431c3afe88dd43a4be4e4.webp"
+  },
+  {
+    "theme": "light",
+    "album_index": 11,
+    "src": "/src/assets/catalog-cutouts/9e3b1e2f69ff9b625b4d692bd631dd04.webp"
+  },
+  {
+    "theme": "light",
+    "route": "products/lilac-brown-clock-set",
+    "opaque": 0
+  },
+  {
+    "theme": "light",
+    "route": "products/leyenda-brown-oval-set",
+    "opaque": 0
+  }
+]

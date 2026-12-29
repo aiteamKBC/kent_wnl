@@ -47,19 +47,27 @@ function page(overrides = {}) {
   return { render, calls }
 }
 
-test('crystal saves without price, while buying and 3D remain unavailable', () => {
+test('unpriced crystal opens checkout with its actual selection and no invented price', () => {
   const { render, calls } = page()
   const nodes = render()
   const buy = nodes.find(n => n.props?.className?.includes('set-detail-buy') && n.type === 'button')
-  assert.equal(buy.props.disabled, true)
+  assert.equal(buy.props.disabled, false)
   buy.props.onClick()
-  assert.equal(calls.length, 0)
+  assert.equal(calls[1], '/en/checkout')
   nodes.find(n => n.props?.className?.includes('set-detail-cart')).props.onClick()
   assert.equal(calls[0].kind, 'crystal')
   assert.equal(calls[0].unitPrice, null)
   assert.equal(calls[0].purchasable, false)
   assert.equal(nodes.find(n => n.props?.children?.includes?.('View piece in 3D')).props.disabled, true)
   assert.equal(nodes.some(n => n.props?.className?.includes('set-detail-personalize')), false)
+})
+
+test('out-of-stock crystal cannot start checkout', () => {
+  const { render, calls } = page({ in_stock: false })
+  const buy = render().find(n => n.props?.className?.includes('set-detail-buy') && n.type === 'button')
+  assert.equal(buy.props.disabled, true)
+  buy.props.onClick()
+  assert.equal(calls.length, 0)
 })
 
 test('priced crystal buys and uploaded model opens with photo fallback', () => {
@@ -69,7 +77,7 @@ test('priced crystal buys and uploaded model opens with photo fallback', () => {
   assert.equal(buy.props.disabled, false)
   buy.props.onClick()
   assert.equal(calls[0].purchasable, true)
-  assert.equal(calls[1], '/en/checkout?pay=card')
+  assert.equal(calls[1], '/en/checkout')
   nodes.find(n => n.props?.children?.includes?.('View piece in 3D')).props.onClick()
   nodes = render()
   const viewer = nodes.find(n => n.type === 'ModelViewer3D')

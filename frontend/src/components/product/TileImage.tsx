@@ -42,6 +42,7 @@ export function TileImage({
       {image && (
         <CatalogImage
           src={image.renditions.card ?? image.src}
+          fallbackSrc={image.original}
           srcSet={image.srcset || undefined}
           sizes={sizes}
           alt={alt ?? image.alt}

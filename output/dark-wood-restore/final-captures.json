@@ -1,0 +1,56 @@
+{
+  "views": [
+    {
+      "theme": "light",
+      "lang": "ar",
+      "width": 390,
+      "overflow": false,
+      "category_width": 334,
+      "actions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "theme": "light",
+      "lang": "ar",
+      "width": 1440,
+      "overflow": false,
+      "category_width": 816.421875,
+      "actions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "theme": "dark",
+      "lang": "ar",
+      "width": 390,
+      "overflow": false,
+      "category_width": 334,
+      "actions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "theme": "dark",
+      "lang": "ar",
+      "width": 1440,
+      "overflow": false,
+      "category_width": 816.421875,
+      "actions": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "errors": [],
+  "notes": [
+    "Read-only API requests. Unavailable remote images served from their identical local files in QA only."
+  ]
+}

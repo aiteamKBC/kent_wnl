@@ -2,7 +2,7 @@
 :root.kent-home-route {
   --home-gutter: clamp(16px, 2.8vw, 48px);
   --home-header-height: 80px;
-  --bg: #f5efe5;
+  --bg: #E8D9C6;
   --surface: #fffcf7;
   --surface-2: #e9e0d3;
   --fg: #30251e;
@@ -32,9 +32,9 @@
   --kh-new-bg: #4b3527;
   --kh-new-muted: #e0d3c2;
   --kh-new-accent: #d5be98;
-  --kh-band-bg: #e9e0d3;
+  --kh-band-bg: transparent;
   --kh-band-icon: #4b3527;
-  --kh-qa-bg: #e9e0d3;
+  --kh-qa-bg: transparent;
   --kh-qa-surface: #f5efe5;
   --kh-qa-input: #fffcf7;
 }
@@ -240,7 +240,9 @@ html.kent-home-route:root .kh-hero {
 .kh-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
+  gap: 20px;
+  max-width: 1200px;
+  margin-inline: auto;
 }
 .kh-button {
   display: inline-flex;
@@ -533,7 +535,7 @@ html.kent-home-route:root .kh-hero {
   mix-blend-mode: multiply;
 }
 .kh-corporate {
-  background: #eee6da;
+  background: transparent;
   color: #2b241f;
 }
 .kh-corporate p {
@@ -571,8 +573,7 @@ html.kent-home-route:root .kh-hero {
 .kh-set-media {
   position: relative;
   display: block;
-  /* Matches the set-cover art (2.1:1), so the whole set shows without cropping. */
-  aspect-ratio: 2.1;
+  aspect-ratio: 2.8;
   overflow: hidden;
   background-color: var(--kent-product-media-bg);
   isolation: isolate;
@@ -644,8 +645,8 @@ html.kent-home-route:root .kh-hero {
   display: flex;
   flex: 1;
   flex-direction: column;
-  gap: 10px;
-  padding: 14px 16px 16px;
+  gap: 6px;
+  padding: 10px 12px 12px;
 }
 .kh-set-row {
   display: flex;
@@ -656,7 +657,7 @@ html.kent-home-route:root .kh-hero {
 }
 .kent-home .kh-set-title {
   min-width: 0;
-  font-size: 1.625rem;
+  font-size: 1.25rem;
   line-height: 1.3;
 }
 .kh-set-title a:hover {

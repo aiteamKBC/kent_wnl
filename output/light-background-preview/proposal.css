@@ -1,0 +1,10 @@
+﻿/* Preview only. This file is not imported by the application. */
+html[data-theme='light'] .kent-store-canvas {
+ background-color:#e8d9c6;
+ background-image:linear-gradient(90deg,rgba(232,217,198,.30),rgba(239,225,207,.66) 48%,rgba(232,217,198,.30)),url('/src/assets/textures/wood-light.jpg');
+ background-size:100% 100%,100% auto;
+ background-repeat:no-repeat,repeat-y;
+}
+html:root:root[data-theme='light'] #root #main .kent-home :is(#home-sets,.kh-category-editorial,#home-pieces,#home-crystal,.kh-promos,.kh-contact-band) {
+ background:transparent;
+}

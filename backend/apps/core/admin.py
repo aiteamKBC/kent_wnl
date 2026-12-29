@@ -53,7 +53,7 @@ class HomeSectionAdmin(ModelAdmin):
     kent_head_count_label = _("sections")
     kent_head_add_url = "admin:core_homesection_add"
     kent_head_add_label = _("Add a section")
-    list_display = ["key", "title", "is_visible", "order"]
+    list_display = ["section_label", "title", "is_visible", "order"]
     list_editable = ["title", "is_visible"]
     ordering_field = "order"
     inlines = [HomeSectionItemInline]
@@ -97,6 +97,17 @@ class HomeSectionAdmin(ModelAdmin):
 
     def get_fieldsets(self, request, obj=None):
         fieldsets = super().get_fieldsets(request, obj)
+        if obj and obj.key in ("navigation", "footer"):
+            rest = [
+                (name, {**opts, "fields": [f for f in opts["fields"] if f != "image"]})
+                for name, opts in fieldsets[1:]
+            ]
+            logo = (
+                "شعار الموقع — Kent Fine Touch",
+                {"fields": ["client_logo_status", "image"],
+                 "description": "هذا الشعار يخص الصفحة الرئيسية وكل صفحات العميل، وليس شعار لوحة الإدارة."},
+            )
+            return [fieldsets[0], logo, *rest]
         if not obj or obj.key != "hero":
             return fieldsets
         # Hero: the background media gets its own box, right under the section switches.
@@ -118,7 +129,41 @@ class HomeSectionAdmin(ModelAdmin):
         return [fieldsets[0], media, *rest]
 
     def get_readonly_fields(self, request, obj=None):
-        return ["key", "media_preview"] if obj else []
+        return ["key", "media_preview", "client_logo_status"] if obj else []
+
+    @display(description=_("Section"), ordering="key")
+    def section_label(self, obj):
+        return {
+            "navigation": "الهيدر — القائمة وشعار الموقع",
+            "footer": "الفوتر — الروابط وشعار الموقع",
+        }.get(obj.key, obj.get_key_display())
+
+    @display(description="الشعار المستخدم حاليًا")
+    def client_logo_status(self, obj):
+        if obj.image:
+            return format_html(
+                '<strong>Kent Fine Touch — شعار مخصص</strong><br>'
+                '<img src="{}" alt="Kent Fine Touch" style="max-width:240px;max-height:100px;object-fit:contain">',
+                obj.image.url,
+            )
+        return (
+            "Kent Fine Touch — الشعار الافتراضي المعتمد. "
+            + ("نسختان حسب الوضع الفاتح والداكن." if obj.key == "navigation"
+               else "النسخة الفاتحة على خلفية الفوتر الداكنة في الوضعين.")
+        )
+
+    def get_form(self, request, obj=None, **kwargs):
+        form = super().get_form(request, obj, **kwargs)
+        if obj and obj.key in ("navigation", "footer") and "image" in form.base_fields:
+            image = form.base_fields["image"]
+            image.label = ("شعار الموقع في أعلى الصفحات (الهيدر)" if obj.key == "navigation"
+                           else "شعار الموقع في أسفل الصفحات (الفوتر)")
+            image.help_text = (
+                "استبدال شعار Kent Fine Touch في كل صفحات العميل. "
+                "اتركي الحقل فارغًا للاحتفاظ بالشعار الافتراضي المعتمد. "
+                "الصورة المرفوعة تُستخدم في الوضعين الفاتح والداكن."
+            )
+        return form
 
     @display(description=_("Now on the site"))
     def media_preview(self, obj):

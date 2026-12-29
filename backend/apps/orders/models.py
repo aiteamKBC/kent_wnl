@@ -6,7 +6,7 @@ recalculated on the server from the catalog (never trusted from the client).
 from decimal import Decimal
 
 from django.conf import settings
-from django.core.validators import MinValueValidator
+from django.core.validators import MinValueValidator, MaxValueValidator
 from django.db import models
 from django.utils.translation import gettext_lazy as _
 from django.utils.translation import pgettext_lazy
@@ -234,6 +234,8 @@ class OrderItem(TimeStampedModel):
     qty = models.PositiveSmallIntegerField(_("quantity"))
     unit_price = models.DecimalField(_("unit price"), max_digits=10, decimal_places=2)
     personalization = models.JSONField(_("personalization"), default=dict, blank=True)
+    engraving_width_mm = models.DecimalField("عرض مساحة الحفر بالملليمتر", max_digits=7, decimal_places=2, null=True, blank=True, validators=[MinValueValidator(1), MaxValueValidator(1000)])
+    engraving_height_mm = models.DecimalField("ارتفاع مساحة الحفر بالملليمتر", max_digits=7, decimal_places=2, null=True, blank=True, validators=[MinValueValidator(1), MaxValueValidator(1000)])
 
     class Meta:
         ordering = ["id"]

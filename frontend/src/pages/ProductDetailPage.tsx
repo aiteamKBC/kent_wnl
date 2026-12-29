@@ -5,7 +5,7 @@ import { useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link, useParams, useNavigate, useSearchParams } from 'react-router-dom'
 import { Availability } from '@/components/home/ShopBits'
-import { cartLineFor } from '@/lib/shop'
+import { cartLineFor, selectionCartLineFor } from '@/lib/shop'
 import { useCartToggle } from '@/lib/useCartToggle'
 import { FinishPicker } from '@/components/product/FinishPicker'
 import { ProductGallery } from '@/components/product/ProductGallery'
@@ -187,7 +187,7 @@ export default function ProductDetailPage() {
               </div>
 
               {/* ── Action buttons (matches the set-detail layout) ── */}
-              {line && (
+              {product.in_stock !== false && (
                 <div className="mt-8 flex items-center gap-3">
                   <span className="text-sm text-fg-muted">
                     {tr('الكمية', 'Quantity')}
@@ -199,10 +199,10 @@ export default function ProductDetailPage() {
                 <ActionGate group="pieces" action="buy"><button
                   type="button"
                   className="k-btn k-btn-primary set-detail-buy"
-                  disabled={!line || color.busy}
+                  disabled={product.in_stock === false || color.busy}
                   onClick={() => {
-                    if (!line) return
-                    buyNow(line, Math.min(qty, product.stock_left ?? 20))
+                    if (product.in_stock === false) return
+                    buyNow(selectionCartLineFor(product, finish), Math.min(qty, product.stock_left ?? 20))
                     navigate(lp(lang, '/checkout'))
                   }}
                 >
@@ -267,9 +267,7 @@ export default function ProductDetailPage() {
 
               {!line && product.in_stock !== false && (
                 <p className="mt-3 text-sm text-fg-muted">
-                  {product.price === null
-                    ? tr('السعر عند الطلب. الشراء أونلاين متاح بعد تحديد سعر القطعة.', 'Price on request. Online purchase is available once this piece is priced.')
-                    : tr('الشراء أونلاين غير متاح لهذه القطعة حاليًا.', 'Online purchase is currently unavailable for this piece.')}
+                  {tr('أرسلي طلب الشراء الآن؛ نؤكد السعر والتوصيل قبل التنفيذ، بدون تحصيل مبلغ الآن.', 'Submit a purchase request now; we will confirm price and delivery before production. No payment is collected now.')}
                 </p>
               )}
               {product.description && <p className="mt-10 text-fg-muted">{product.description}</p>}

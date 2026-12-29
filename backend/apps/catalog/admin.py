@@ -740,7 +740,7 @@ class ProductAdmin(BaseProductAdmin):
             _("Pricing & Toggles"),
             {
                 "classes": ["tab"],
-                "fields": ["price_egp", "compare_at_price", "show_price", "is_purchasable", "is_personalizable"],
+                "fields": ["price_egp", "compare_at_price", "show_price", "is_purchasable", "is_personalizable", "engraving_template"],
             },
         ),
         (
@@ -825,6 +825,7 @@ class DeskSetAdmin(Model3DAdminMixin, BaseProductAdmin):
                     ("show_price", "is_purchasable"),
                     ("track_stock", "stock_quantity"),
                     ("is_active", "is_featured", "is_personalizable"),
+                    "engraving_template",
                     "piece_count",
                 ]
             },
@@ -1019,6 +1020,7 @@ class PieceAdmin(Model3DAdminMixin, BaseProductAdmin):
                 "fields": [
                     ("price_egp", "compare_at_price"),
                     ("show_price", "is_purchasable", "is_personalizable"),
+                    "engraving_template",
                     ("track_stock", "stock_quantity"),
                 ]
             },

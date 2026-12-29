@@ -4,8 +4,37 @@ import { runInNewContext } from 'node:vm'
 import test from 'node:test'
 import ts from 'typescript'
 const exports = {}
-runInNewContext(ts.transpileModule(readFileSync(new URL('../src/lib/setColors.ts',import.meta.url),'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS}}).outputText,{exports,require:()=>({})})
+const configurations = {}
+runInNewContext(ts.transpileModule(readFileSync(new URL('../src/lib/setConfigurations.ts',import.meta.url),'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS}}).outputText,{exports:configurations})
+runInNewContext(ts.transpileModule(readFileSync(new URL('../src/lib/setColors.ts',import.meta.url),'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS}}).outputText,{exports,require:(name)=>name === './setConfigurations' ? configurations : {}})
+
+test('configuration changes preserve colour when stocked and flag colour changes otherwise',()=>{
+ const sets=Object.keys(configurations.SET_CONFIGURATIONS).map(slug=>({slug,finishes:[{slug:configurations.SET_CONFIGURATIONS[slug].color}]}))
+ const brown=sets.find(s=>s.slug==='leyenda-brown-set')
+ const options=configurations.configurationOptions(brown,sets)
+ assert.deepEqual([...options.map(o=>o.kind)],['pens','nameplate','crystal'])
+ assert.ok(options.every(o=>!o.changesColor))
+ const black=sets.find(s=>s.slug==='leyenda-black-crystal-set')
+ assert.equal(configurations.configurationOptions(black,sets).find(o=>o.kind==='pens').changesColor,true)
+ for(const product of sets){
+  const colors=configurations.configurationColors(product,sets)
+  assert.ok(colors.every(c=>configurations.SET_CONFIGURATIONS[c.slug].kind===configurations.SET_CONFIGURATIONS[product.slug].kind))
+  assert.equal(colors.filter(c=>c.current).length,1)
+ }
+ assert.equal(configurations.configurationOptions({slug:'unrelated'},sets).length,0)
+})
 const sets=['trust','silver','trust-black','trust-brown'].map((slug,i)=>({slug:slug+'-set',collection:{slug,color_family:'trust'},finishes:[{slug:['forest-green','silver','onyx-black','trust-brown'][i]}]}))
+
+test('catalogue lists one design while preserving every configuration and Cardian colour',()=>{
+ const slugs=['leyenda-brown-oval','leyenda-brown-nameplate','leyenda-brown-crystal','leyenda-brown',
+  'lilac','lilac-clock','lilac-brown','doba','green','cardian-bino','quadrad','silver-v2']
+ const products=slugs.map(slug=>({slug:slug+'-set',is_full_set:true,collection:{slug},finishes:[{slug}]}))
+ assert.equal(exports.uniqueSetFamilies(products).length,3)
+ assert.equal(products.length,12)
+ const cardian=products.find(p=>p.slug==='doba-set')
+ assert.equal(exports.setColors(cardian,products).length,5)
+ assert.equal(configurations.configurationOptions(products[0],products).length,3)
+})
 test('each Trust colour links to all four actual sets, with only itself current',()=>{
  for(const product of sets){
   const result=exports.setColors(product,sets)

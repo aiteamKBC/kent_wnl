@@ -1,0 +1,207 @@
+{
+  "phase": "before",
+  "asset_mode": "Existing local original photographs served in browser only for unavailable external assets",
+  "views": [
+    {
+      "viewport": 320,
+      "theme": "light",
+      "width": 288,
+      "height": 529,
+      "background": "url(\"http://localhost:5173/src/assets/promo-gold-arch-v1.webp\")",
+      "photoWidth": 242,
+      "photoHeight": 190,
+      "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/4834ae7ac36238db589954530c056ccd/5fb5f2af858d499765767998220dc1f1.webp",
+      "fit": "contain",
+      "position": "50% 100%",
+      "blend": "normal",
+      "transform": "none",
+      "padding": "8px 0px 0px",
+      "links": [
+        "/ar/products/trust-set",
+        "/ar/corporate"
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 390,
+      "theme": "light",
+      "width": 358,
+      "height": 477,
+      "background": "url(\"http://localhost:5173/src/assets/promo-gold-arch-v1.webp\")",
+      "photoWidth": 312,
+      "photoHeight": 190,
+      "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/4834ae7ac36238db589954530c056ccd/5fb5f2af858d499765767998220dc1f1.webp",
+      "fit": "contain",
+      "position": "50% 100%",
+      "blend": "normal",
+      "transform": "none",
+      "padding": "8px 0px 0px",
+      "links": [
+        "/ar/products/trust-set",
+        "/ar/corporate"
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 768,
+      "theme": "light",
+      "width": 720,
+      "height": 345,
+      "background": "url(\"http://localhost:5173/src/assets/promo-gold-arch-v1.webp\")",
+      "photoWidth": 368,
+      "photoHeight": 282,
+      "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/4834ae7ac36238db589954530c056ccd/5fb5f2af858d499765767998220dc1f1.webp",
+      "fit": "contain",
+      "position": "50% 100%",
+      "blend": "normal",
+      "transform": "none",
+      "padding": "8px 0px 0px",
+      "links": [
+        "/ar/products/trust-set",
+        "/ar/corporate"
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 1440,
+      "theme": "light",
+      "width": 1376,
+      "height": 399,
+      "background": "url(\"http://localhost:5173/src/assets/promo-gold-arch-v1.webp\")",
+      "photoWidth": 705,
+      "photoHeight": 331,
+      "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/4834ae7ac36238db589954530c056ccd/5fb5f2af858d499765767998220dc1f1.webp",
+      "fit": "contain",
+      "position": "50% 100%",
+      "blend": "normal",
+      "transform": "none",
+      "padding": "8px 0px 0px",
+      "links": [
+        "/ar/products/trust-set",
+        "/ar/corporate"
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 1920,
+      "theme": "light",
+      "width": 1480,
+      "height": 411,
+      "background": "url(\"http://localhost:5173/src/assets/promo-gold-arch-v1.webp\")",
+      "photoWidth": 756,
+      "photoHeight": 340,
+      "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/4834ae7ac36238db589954530c056ccd/5fb5f2af858d499765767998220dc1f1.webp",
+      "fit": "contain",
+      "position": "50% 100%",
+      "blend": "normal",
+      "transform": "none",
+      "padding": "8px 0px 0px",
+      "links": [
+        "/ar/products/trust-set",
+        "/ar/corporate"
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 320,
+      "theme": "dark",
+      "width": 288,
+      "height": 529,
+      "background": "url(\"http://localhost:5173/src/assets/promo-gold-arch-v1.webp\")",
+      "photoWidth": 242,
+      "photoHeight": 190,
+      "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/4834ae7ac36238db589954530c056ccd/5fb5f2af858d499765767998220dc1f1.webp",
+      "fit": "contain",
+      "position": "50% 100%",
+      "blend": "normal",
+      "transform": "none",
+      "padding": "8px 0px 0px",
+      "links": [
+        "/ar/products/trust-set",
+        "/ar/corporate"
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 390,
+      "theme": "dark",
+      "width": 358,
+      "height": 477,
+      "background": "url(\"http://localhost:5173/src/assets/promo-gold-arch-v1.webp\")",
+      "photoWidth": 312,
+      "photoHeight": 190,
+      "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/4834ae7ac36238db589954530c056ccd/5fb5f2af858d499765767998220dc1f1.webp",
+      "fit": "contain",
+      "position": "50% 100%",
+      "blend": "normal",
+      "transform": "none",
+      "padding": "8px 0px 0px",
+      "links": [
+        "/ar/products/trust-set",
+        "/ar/corporate"
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 768,
+      "theme": "dark",
+      "width": 720,
+      "height": 345,
+      "background": "url(\"http://localhost:5173/src/assets/promo-gold-arch-v1.webp\")",
+      "photoWidth": 368,
+      "photoHeight": 282,
+      "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/4834ae7ac36238db589954530c056ccd/5fb5f2af858d499765767998220dc1f1.webp",
+      "fit": "contain",
+      "position": "50% 100%",
+      "blend": "normal",
+      "transform": "none",
+      "padding": "8px 0px 0px",
+      "links": [
+        "/ar/products/trust-set",
+        "/ar/corporate"
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 1440,
+      "theme": "dark",
+      "width": 1376,
+      "height": 399,
+      "background": "url(\"http://localhost:5173/src/assets/promo-gold-arch-v1.webp\")",
+      "photoWidth": 705,
+      "photoHeight": 331,
+      "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/4834ae7ac36238db589954530c056ccd/5fb5f2af858d499765767998220dc1f1.webp",
+      "fit": "contain",
+      "position": "50% 100%",
+      "blend": "normal",
+      "transform": "none",
+      "padding": "8px 0px 0px",
+      "links": [
+        "/ar/products/trust-set",
+        "/ar/corporate"
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 1920,
+      "theme": "dark",
+      "width": 1480,
+      "height": 411,
+      "background": "url(\"http://localhost:5173/src/assets/promo-gold-arch-v1.webp\")",
+      "photoWidth": 756,
+      "photoHeight": 340,
+      "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/4834ae7ac36238db589954530c056ccd/5fb5f2af858d499765767998220dc1f1.webp",
+      "fit": "contain",
+      "position": "50% 100%",
+      "blend": "normal",
+      "transform": "none",
+      "padding": "8px 0px 0px",
+      "links": [
+        "/ar/products/trust-set",
+        "/ar/corporate"
+      ],
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,1758 @@
+{
+  "verified_sets": [
+    {
+      "slug": "joooz-set",
+      "name": "طقم مكتب الجوز",
+      "price": 26000,
+      "piece_count": 13,
+      "components": [
+        {
+          "slug": "joooz-nameplate",
+          "name": "حامل لوحة الاسم",
+          "quantity": 1
+        },
+        {
+          "slug": "joooz-desk-pad",
+          "name": "سومانة المكتب",
+          "quantity": 1
+        },
+        {
+          "slug": "joooz-pen-holder",
+          "name": "حامل الأظرف مع قلمين",
+          "quantity": 1
+        },
+        {
+          "slug": "joooz-tissue-box",
+          "name": "حافظة المناديل",
+          "quantity": 1
+        },
+        {
+          "slug": "joooz-document-tray",
+          "name": "منظّم المستندات",
+          "quantity": 1
+        },
+        {
+          "slug": "joooz-memo-holder",
+          "name": "حامل أوراق الملاحظات",
+          "quantity": 1
+        },
+        {
+          "slug": "joooz-coaster-set",
+          "name": "قواعد أكواب مع حامل",
+          "quantity": 1
+        },
+        {
+          "slug": "joooz-phone-stand",
+          "name": "حامل الهاتف",
+          "quantity": 1
+        },
+        {
+          "slug": "joooz-card-holder",
+          "name": "مقلمة مكتبية",
+          "quantity": 1
+        },
+        {
+          "slug": "joooz-clock",
+          "name": "ساعة مكتبية خشبية",
+          "quantity": 1
+        },
+        {
+          "slug": "joooz-letter-opener",
+          "name": "سكين فتح الأظرف",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "slug": "linora-set",
+      "name": "طقم مكتب لينورا - خشب زان",
+      "price": 14000,
+      "piece_count": 10,
+      "components": [
+        {
+          "slug": "linora-desk-pad",
+          "name": "سومانة المكتب",
+          "quantity": 1
+        },
+        {
+          "slug": "linora-nameplate",
+          "name": "حامل لوحة الاسم",
+          "quantity": 1
+        },
+        {
+          "slug": "linora-document-tray",
+          "name": "منظّم المستندات",
+          "quantity": 1
+        },
+        {
+          "slug": "linora-pen-holder",
+          "name": "مقلمة مكتبية",
+          "quantity": 1
+        },
+        {
+          "slug": "linora-tissue-box",
+          "name": "حافظة المناديل",
+          "quantity": 1
+        },
+        {
+          "slug": "linora-phone-stand",
+          "name": "حامل الهاتف",
+          "quantity": 1
+        },
+        {
+          "slug": "linora-letter-holder",
+          "name": "حامل الأظرف مع قلم",
+          "quantity": 1
+        },
+        {
+          "slug": "linora-memo-holder",
+          "name": "حامل أوراق الملاحظات",
+          "quantity": 1
+        },
+        {
+          "slug": "linora-coaster-set",
+          "name": "قواعد أكواب مع حامل",
+          "quantity": 1
+        },
+        {
+          "slug": "linora-letter-opener",
+          "name": "سكين فتح الأظرف",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "slug": "velora-set",
+      "name": "طقم فلورا",
+      "price": 13500,
+      "piece_count": 11,
+      "components": [
+        {
+          "slug": "velora-desk-pad",
+          "name": "سومانة المكتب",
+          "quantity": 1
+        },
+        {
+          "slug": "velora-nameplate",
+          "name": "حامل لوحة الاسم",
+          "quantity": 1
+        },
+        {
+          "slug": "velora-letter-holder",
+          "name": "حامل الأظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "velora-phone-stand",
+          "name": "حامل الهاتف",
+          "quantity": 1
+        },
+        {
+          "slug": "velora-document-tray",
+          "name": "منظّم المستندات",
+          "quantity": 1
+        },
+        {
+          "slug": "velora-tissue-box",
+          "name": "حافظة المناديل",
+          "quantity": 1
+        },
+        {
+          "slug": "velora-coaster-set",
+          "name": "قواعد أكواب مع حامل",
+          "quantity": 1
+        },
+        {
+          "slug": "velora-pen-holder",
+          "name": "مقلمة مكتبية",
+          "quantity": 1
+        },
+        {
+          "slug": "velora-memo-holder",
+          "name": "حامل أوراق الملاحظات",
+          "quantity": 1
+        },
+        {
+          "slug": "velora-letter-opener",
+          "name": "سكين فتح الأظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "velora-card-box",
+          "name": "حامل التقويم المكتبي",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "slug": "refinado-set",
+      "name": "طقم مكتب ريفينادو أسود",
+      "price": 11500,
+      "piece_count": 12,
+      "components": [
+        {
+          "slug": "refinado-nameplate",
+          "name": "حامل لوحة الاسم مع قلمين",
+          "quantity": 1
+        },
+        {
+          "slug": "refinado-coaster-set",
+          "name": "قواعد أكواب مع حامل",
+          "quantity": 1
+        },
+        {
+          "slug": "refinado-card-holder",
+          "name": "حامل الأظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "refinado-letter-opener",
+          "name": "سكين فتح الأظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "refinado-phone-stand",
+          "name": "حامل الهاتف",
+          "quantity": 1
+        },
+        {
+          "slug": "refinado-pen-stand",
+          "name": "منظم الكروت مع قلم",
+          "quantity": 1
+        },
+        {
+          "slug": "refinado-pen-holder",
+          "name": "مقلمة مكتبية",
+          "quantity": 1
+        },
+        {
+          "slug": "refinado-desk-pad",
+          "name": "سومانة المكتب",
+          "quantity": 1
+        },
+        {
+          "slug": "refinado-memo-holder",
+          "name": "منظم الأوراق الصغيره",
+          "quantity": 1
+        },
+        {
+          "slug": "refinado-tissue-box",
+          "name": "حافظة المناديل",
+          "quantity": 1
+        },
+        {
+          "slug": "refinado-document-tray",
+          "name": "منظّم المستندات",
+          "quantity": 1
+        },
+        {
+          "slug": "refinado-desk-organizer",
+          "name": "حامل التقويم المكتبي",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "slug": "trust-set",
+      "name": "طقم مكتب تراست زيتي",
+      "price": 9000,
+      "piece_count": 11,
+      "components": [
+        {
+          "slug": "trust-desk-pad",
+          "name": "سومانة المكتب",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-nameplate",
+          "name": "حامل لوحة الاسم",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-document-tray",
+          "name": "منظّم المستندات",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-note-holder",
+          "name": "حامل التقويم المكتبي",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-pen-holder",
+          "name": "مقلمة مكتبية",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-tissue-box",
+          "name": "حافظة المناديل",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-phone-stand",
+          "name": "حامل الهاتف",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-letter-holder",
+          "name": "حامل الأظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-memo-holder",
+          "name": "حامل أوراق الملاحظات",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-stamp-box",
+          "name": "سكين فتح الأظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-coaster-set",
+          "name": "قواعد أكواب مع حامل",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "slug": "trust-black-set",
+      "name": "طقم مكتب تراست أسود",
+      "price": 9000,
+      "piece_count": 11,
+      "components": [
+        {
+          "slug": "trust-black-desk-pad",
+          "name": "سومانة المكتب",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-black-nameplate",
+          "name": "حامل لوحة الاسم",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-black-document-tray",
+          "name": "منظّم المستندات",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-black-note-holder",
+          "name": "حامل التقويم المكتبي",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-black-pen-holder",
+          "name": "مقلمة مكتبية",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-black-tissue-box",
+          "name": "حافظة المناديل",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-black-phone-stand",
+          "name": "حامل الهاتف",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-black-letter-holder",
+          "name": "حامل الأظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-black-memo-holder",
+          "name": "حامل أوراق الملاحظات",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-black-coaster-set",
+          "name": "قواعد أكواب مع حامل",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-black-stamp-box",
+          "name": "سكين فتح الأظرف",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "slug": "silver-set",
+      "name": "طقم مكتب تراست سيلفر",
+      "price": 9000,
+      "piece_count": 11,
+      "components": [
+        {
+          "slug": "silver-desk-pad",
+          "name": "سومانة المكتب",
+          "quantity": 1
+        },
+        {
+          "slug": "silver-nameplate",
+          "name": "حامل لوحة الاسم",
+          "quantity": 1
+        },
+        {
+          "slug": "silver-document-tray",
+          "name": "منظّم المستندات",
+          "quantity": 1
+        },
+        {
+          "slug": "silver-note-holder",
+          "name": "حامل التقويم المكتبي",
+          "quantity": 1
+        },
+        {
+          "slug": "silver-pen-holder",
+          "name": "مقلمة مكتبية",
+          "quantity": 1
+        },
+        {
+          "slug": "silver-tissue-box",
+          "name": "حافظة المناديل",
+          "quantity": 1
+        },
+        {
+          "slug": "silver-phone-stand",
+          "name": "حامل الهاتف",
+          "quantity": 1
+        },
+        {
+          "slug": "silver-letter-holder",
+          "name": "حامل الأظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "silver-memo-holder",
+          "name": "حامل أوراق الملاحظات",
+          "quantity": 1
+        },
+        {
+          "slug": "silver-coaster-set",
+          "name": "قواعد أكواب مع حامل",
+          "quantity": 1
+        },
+        {
+          "slug": "silver-stamp-box",
+          "name": "سكين فتح الأظرف",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "slug": "trust-brown-set",
+      "name": "طقم مكتب تراست بني",
+      "price": 10000,
+      "piece_count": 11,
+      "components": [
+        {
+          "slug": "trust-brown-document-tray",
+          "name": "منظّم المستندات",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-brown-tissue-box",
+          "name": "حافظة المناديل",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-brown-letter-holder",
+          "name": "حامل الأظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-brown-nameplate",
+          "name": "حامل لوحة الاسم",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-brown-desk-pad",
+          "name": "سومانة المكتب",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-brown-memo-holder",
+          "name": "حامل أوراق الملاحظات",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-brown-phone-stand",
+          "name": "حامل الهاتف",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-brown-coaster-set",
+          "name": "قواعد أكواب مع حامل",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-brown-pen-holder",
+          "name": "مقلمة مكتبية",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-brown-stamp-box",
+          "name": "سكين فتح الأظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-brown-letter-opener",
+          "name": "سكين فتح الأظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "trust-brown-card-tray",
+          "name": "حامل التقويم المكتبي",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "slug": "doba-set",
+      "name": "طقم مكتب دوبا أسود",
+      "price": 8000,
+      "piece_count": 12,
+      "components": [
+        {
+          "slug": "doba-note-holder",
+          "name": "حامل النتيجة/التقويم",
+          "quantity": 1
+        },
+        {
+          "slug": "doba-stamp-box",
+          "name": "منظم كروت",
+          "quantity": 1
+        },
+        {
+          "slug": "doba-coaster-set",
+          "name": "قواعد أكواب مع حامل",
+          "quantity": 1
+        },
+        {
+          "slug": "doba-letter-holder",
+          "name": "حامل اظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "doba-phone-stand",
+          "name": "حامل الهاتف",
+          "quantity": 1
+        },
+        {
+          "slug": "doba-nameplate",
+          "name": "حامل لوحة الاسم",
+          "quantity": 1
+        },
+        {
+          "slug": "doba-document-tray",
+          "name": "منظّم المستندات",
+          "quantity": 1
+        },
+        {
+          "slug": "doba-pen-holder",
+          "name": "مقلمة مكتبية",
+          "quantity": 1
+        },
+        {
+          "slug": "doba-desk-pad",
+          "name": "سومانة المكتب",
+          "quantity": 1
+        },
+        {
+          "slug": "doba-memo-holder",
+          "name": "منظم للاوراق الصغيرة",
+          "quantity": 1
+        },
+        {
+          "slug": "doba-tissue-box",
+          "name": "حافظة المناديل",
+          "quantity": 1
+        },
+        {
+          "slug": "doba-letter-opener",
+          "name": "سكين فتح الأظرف",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "slug": "green-set",
+      "name": "طقم مكتب جرين",
+      "price": 8000,
+      "piece_count": 12,
+      "components": [
+        {
+          "slug": "green-nameplate",
+          "name": "حامل لوحة الاسم",
+          "quantity": 1
+        },
+        {
+          "slug": "green-note-holder",
+          "name": "حامل النتيجة/التقويم",
+          "quantity": 1
+        },
+        {
+          "slug": "green-card-box",
+          "name": "منظم كروت",
+          "quantity": 1
+        },
+        {
+          "slug": "green-coaster-set",
+          "name": "قواعد أكواب مع حامل",
+          "quantity": 1
+        },
+        {
+          "slug": "green-letter-holder",
+          "name": "حامل اظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "green-letter-opener",
+          "name": "سكين فتح الأظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "green-phone-stand",
+          "name": "حامل الهاتف",
+          "quantity": 1
+        },
+        {
+          "slug": "green-pen-holder",
+          "name": "مقلمة مكتبية",
+          "quantity": 1
+        },
+        {
+          "slug": "green-desk-pad",
+          "name": "سومانة المكتب",
+          "quantity": 1
+        },
+        {
+          "slug": "green-memo-holder",
+          "name": "منظم للاوراق الصغيرة",
+          "quantity": 1
+        },
+        {
+          "slug": "green-tissue-box",
+          "name": "حافظة المناديل",
+          "quantity": 1
+        },
+        {
+          "slug": "green-document-tray",
+          "name": "منظّم المستندات",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "slug": "silver-v2-set",
+      "name": "طقم مكتب سيلفر",
+      "price": 8000,
+      "piece_count": 12,
+      "components": [
+        {
+          "slug": "silver-v2-nameplate",
+          "name": "حامل لوحة الاسم",
+          "quantity": 1
+        },
+        {
+          "slug": "silver-v2-note-holder",
+          "name": "حامل النتيجة/التقويم",
+          "quantity": 1
+        },
+        {
+          "slug": "silver-v2-card-box",
+          "name": "منظم كروت",
+          "quantity": 1
+        },
+        {
+          "slug": "silver-v2-coaster-set",
+          "name": "قواعد أكواب مع حامل",
+          "quantity": 1
+        },
+        {
+          "slug": "silver-v2-letter-holder",
+          "name": "حامل اظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "silver-v2-letter-opener",
+          "name": "سكين فتح الأظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "silver-v2-phone-stand",
+          "name": "حامل الهاتف",
+          "quantity": 1
+        },
+        {
+          "slug": "silver-v2-desk-pad",
+          "name": "سومانة المكتب",
+          "quantity": 1
+        },
+        {
+          "slug": "silver-v2-pen-holder",
+          "name": "مقلمة مكتبية",
+          "quantity": 1
+        },
+        {
+          "slug": "silver-v2-memo-holder",
+          "name": "منظم للاوراق الصغيرة",
+          "quantity": 1
+        },
+        {
+          "slug": "silver-v2-tissue-box",
+          "name": "حافظة المناديل",
+          "quantity": 1
+        },
+        {
+          "slug": "silver-v2-document-tray",
+          "name": "منظّم المستندات",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "slug": "cardian-bino-set",
+      "name": "طقم مكتب كارديان بينو بني",
+      "price": 8000,
+      "piece_count": 12,
+      "components": [
+        {
+          "slug": "cardian-bino-document-tray",
+          "name": "منظّم المستندات",
+          "quantity": 1
+        },
+        {
+          "slug": "cardian-bino-coaster-set",
+          "name": "قواعد أكواب مع حامل",
+          "quantity": 1
+        },
+        {
+          "slug": "cardian-bino-note-holder",
+          "name": "حامل النتيجة/التقويم",
+          "quantity": 1
+        },
+        {
+          "slug": "cardian-bino-letter-holder",
+          "name": "حامل اظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "cardian-bino-tissue-box",
+          "name": "حافظة المناديل",
+          "quantity": 1
+        },
+        {
+          "slug": "cardian-bino-stamp-box",
+          "name": "منظم كروت",
+          "quantity": 1
+        },
+        {
+          "slug": "cardian-bino-memo-holder",
+          "name": "منظم للاوراق الصغيرة",
+          "quantity": 1
+        },
+        {
+          "slug": "cardian-bino-phone-stand",
+          "name": "حامل الهاتف",
+          "quantity": 1
+        },
+        {
+          "slug": "cardian-bino-pen-holder",
+          "name": "مقلمة مكتبية",
+          "quantity": 1
+        },
+        {
+          "slug": "cardian-bino-nameplate",
+          "name": "حامل لوحة الاسم",
+          "quantity": 1
+        },
+        {
+          "slug": "cardian-bino-letter-opener",
+          "name": "سكين فتح الأظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "cardian-bino-desk-pad",
+          "name": "سومانة المكتب",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "slug": "quadrad-set",
+      "name": "طقم مكتب كوادرادا خشبي",
+      "price": 8000,
+      "piece_count": 12,
+      "components": [
+        {
+          "slug": "quadrad-memo-holder",
+          "name": "منظم للاوراق الصغيرة",
+          "quantity": 1
+        },
+        {
+          "slug": "quadrad-tissue-box",
+          "name": "حافظة المناديل",
+          "quantity": 1
+        },
+        {
+          "slug": "quadrad-card-box",
+          "name": "منظم كروت",
+          "quantity": 1
+        },
+        {
+          "slug": "quadrad-coaster-set",
+          "name": "قواعد أكواب مع حامل",
+          "quantity": 1
+        },
+        {
+          "slug": "quadrad-letter-holder",
+          "name": "حامل اظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "quadrad-phone-stand",
+          "name": "حامل الهاتف",
+          "quantity": 1
+        },
+        {
+          "slug": "quadrad-nameplate",
+          "name": "حامل لوحة الاسم",
+          "quantity": 1
+        },
+        {
+          "slug": "quadrad-double-tray",
+          "name": "منظّم المستندات",
+          "quantity": 1
+        },
+        {
+          "slug": "quadrad-pen-holder",
+          "name": "مقلمة مكتبية",
+          "quantity": 1
+        },
+        {
+          "slug": "quadrad-desk-pad",
+          "name": "سومانة المكتب",
+          "quantity": 1
+        },
+        {
+          "slug": "quadrad-document-tray",
+          "name": "حامل النتيجة/التقويم",
+          "quantity": 1
+        },
+        {
+          "slug": "quadrad-letter-opener",
+          "name": "سكين فتح الأظرف",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "slug": "lilac-set",
+      "name": "طقم مكتب ليلك أسود",
+      "price": 11500,
+      "piece_count": 12,
+      "components": [
+        {
+          "slug": "lilac-desk-pad",
+          "name": "سومانة المكتب",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-nameplate",
+          "name": "حامل لوحة الاسم",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-document-tray",
+          "name": "منظّم المستندات",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-note-holder",
+          "name": "حامل التقويم المكتبي",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-pen-holder",
+          "name": "مقلمة مكتبية",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-tissue-box",
+          "name": "حافظة المناديل",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-phone-stand",
+          "name": "حامل الهاتف",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-pen-stand",
+          "name": "حامل الأظرف مع قلم",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-card-box",
+          "name": "منظم للاوراق الصغيرة",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-coaster-set",
+          "name": "قواعد أكواب مع حامل",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-stamp-box",
+          "name": "منظم كروت",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-letter-opener",
+          "name": "سكين فتح الأظرف",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "slug": "lilac-clock-set",
+      "name": "طقم مكتب ليلك أسود بساعة",
+      "price": 12000,
+      "piece_count": 12,
+      "components": [
+        {
+          "slug": "lilac-nameplate",
+          "name": "حامل لوحة الاسم",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-desk-pad",
+          "name": "سومانة المكتب",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-letter-holder-clock",
+          "name": "حامل خطابات بساعة ليلك أسود",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-stamp-box",
+          "name": "منظم كروت",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-note-holder",
+          "name": "حامل التقويم المكتبي",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-phone-stand",
+          "name": "حامل الهاتف",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-letter-opener",
+          "name": "سكين فتح الأظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-coaster-set",
+          "name": "قواعد أكواب مع حامل",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-tissue-box",
+          "name": "حافظة المناديل",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-pen-holder",
+          "name": "مقلمة مكتبية",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-document-tray",
+          "name": "منظّم المستندات",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-card-box",
+          "name": "منظم للاوراق الصغيرة",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "slug": "lilac-brown-set",
+      "name": "طقم مكتب ليلك بني",
+      "price": 11500,
+      "piece_count": 12,
+      "components": [
+        {
+          "slug": "lilac-brown-desk-pad",
+          "name": "سومانة المكتب",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-brown-card-box",
+          "name": "منظم للاوراق الصغيرة",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-brown-pen-holder",
+          "name": "مقلمة مكتبية",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-brown-coaster-set",
+          "name": "قواعد أكواب مع حامل",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-brown-document-tray",
+          "name": "منظّم المستندات",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-brown-phone-stand",
+          "name": "حامل الهاتف",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-brown-pen-stand",
+          "name": "حامل الأظرف مع قلم",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-brown-stamp-box",
+          "name": "منظم كروت",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-brown-tissue-box",
+          "name": "حافظة المناديل",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-brown-note-holder",
+          "name": "حامل التقويم المكتبي",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-brown-letter-opener",
+          "name": "سكين فتح الأظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-brown-nameplate",
+          "name": "حامل لوحة الاسم",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "slug": "lilac-brown-clock-set",
+      "name": "طقم مكتب ليلك بني بساعة",
+      "price": 12000,
+      "piece_count": 12,
+      "components": [
+        {
+          "slug": "lilac-brown-card-box",
+          "name": "منظم للاوراق الصغيرة",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-brown-note-holder",
+          "name": "حامل التقويم المكتبي",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-brown-pen-holder",
+          "name": "مقلمة مكتبية",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-brown-stamp-box",
+          "name": "منظم كروت",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-brown-coaster-set",
+          "name": "قواعد أكواب مع حامل",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-brown-nameplate",
+          "name": "حامل لوحة الاسم",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-brown-tissue-box",
+          "name": "حافظة المناديل",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-brown-letter-holder-clock",
+          "name": "حامل خطابات بساعة ليلك بني",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-brown-letter-opener",
+          "name": "سكين فتح الأظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-brown-document-tray",
+          "name": "منظّم المستندات",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-brown-phone-stand",
+          "name": "حامل الهاتف",
+          "quantity": 1
+        },
+        {
+          "slug": "lilac-brown-desk-pad",
+          "name": "سومانة المكتب",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "slug": "leyenda-brown-set",
+      "name": "طقم مكتب لييندا بني بالقلمين",
+      "price": 14500,
+      "piece_count": 13,
+      "components": [
+        {
+          "slug": "leyenda-brown-note-holder",
+          "name": "حامل أوراق الملاحظات",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-desk-pad",
+          "name": "سومانة المكتب",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-tissue-box",
+          "name": "حافظة المناديل",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-document-tray",
+          "name": "منظّم المستندات",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-stamp-box",
+          "name": "منظم الكروت",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-memo-holder",
+          "name": "قواعد أكواب مع حامل",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-phone-stand",
+          "name": "حامل الهاتف",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-pen-stand",
+          "name": "حامل أقلام ثنائي مع قلمين",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-pen-holder",
+          "name": "مقلمة مكتبية",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-letter-opener",
+          "name": "سكين فتح الأظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-pens",
+          "name": "قلم مكتب لييندا بني بالقلمين",
+          "quantity": 2
+        },
+        {
+          "slug": "leyenda-brown-letter-holder",
+          "name": "حامل الأظرف",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "slug": "leyenda-set",
+      "name": "طقم مكتب لييندا خشبي بنيم تاج بيضاوي",
+      "price": 16000,
+      "piece_count": 14,
+      "components": [
+        {
+          "slug": "leyenda-pens",
+          "name": "قلم مكتب لييندا خشبي بنيم تاج بيضاوي",
+          "quantity": 2
+        },
+        {
+          "slug": "leyenda-letter-opener",
+          "name": "سكين فتح الأظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-pen-stand",
+          "name": "حامل أقلام ثنائي مع قلمين",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-pen-holder",
+          "name": "مقلمة مكتبية",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-note-holder",
+          "name": "حامل أوراق الملاحظات",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-desk-pad",
+          "name": "سومانة المكتب",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-tissue-box",
+          "name": "حافظة المناديل",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-stamp-box",
+          "name": "منظم الكروت",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-memo-holder",
+          "name": "قواعد أكواب مع حامل",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-letter-holder",
+          "name": "حامل الأظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-phone-stand",
+          "name": "حامل الهاتف",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-document-tray",
+          "name": "منظّم المستندات",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-oval-nameplate",
+          "name": "حامل لوحة الاسم",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "slug": "leyenda-black-set",
+      "name": "طقم مكتب لييندا أسود بنيم تاج",
+      "price": 16000,
+      "piece_count": 14,
+      "components": [
+        {
+          "slug": "leyenda-black-nameplate",
+          "name": "حامل لوحة الاسم",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-black-letter-holder",
+          "name": "حامل الأظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-black-phone-stand",
+          "name": "حامل الهاتف",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-black-pen-holder",
+          "name": "مقلمة مكتبية",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-black-note-holder",
+          "name": "حامل أوراق الملاحظات",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-black-desk-pad",
+          "name": "سومانة المكتب",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-black-pen-stand",
+          "name": "حامل أقلام ثنائي مع قلمين",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-black-tissue-box",
+          "name": "حافظة المناديل",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-black-document-tray",
+          "name": "منظّم المستندات",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-black-stamp-box",
+          "name": "منظم الكروت",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-black-memo-holder",
+          "name": "قواعد أكواب مع حامل",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-black-letter-opener",
+          "name": "سكين فتح الأظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-black-pens",
+          "name": "قلم مكتب لييندا أسود بنيم تاج",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "slug": "leyenda-brown-oval-set",
+      "name": "طقم مكتب لييندا بني بنيم تاج بيضاوي",
+      "price": 16000,
+      "piece_count": 14,
+      "components": [
+        {
+          "slug": "leyenda-brown-oval-nameplate",
+          "name": "حامل لوحة الاسم",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-note-holder",
+          "name": "حامل أوراق الملاحظات",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-desk-pad",
+          "name": "سومانة المكتب",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-tissue-box",
+          "name": "حافظة المناديل",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-document-tray",
+          "name": "منظّم المستندات",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-stamp-box",
+          "name": "منظم الكروت",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-memo-holder",
+          "name": "قواعد أكواب مع حامل",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-letter-holder",
+          "name": "حامل الأظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-phone-stand",
+          "name": "حامل الهاتف",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-pen-stand",
+          "name": "حامل أقلام ثنائي مع قلمين",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-pen-holder",
+          "name": "مقلمة مكتبية",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-letter-opener",
+          "name": "سكين فتح الأظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-pens",
+          "name": "قلم مكتب لييندا بني بالقلمين",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "slug": "leyenda-brown-nameplate-set",
+      "name": "طقم مكتب لييندا بني بحامل اسم",
+      "price": 16000,
+      "piece_count": 14,
+      "components": [
+        {
+          "slug": "leyenda-brown-nameplate",
+          "name": "حامل لوحة الاسم",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-note-holder",
+          "name": "حامل أوراق الملاحظات",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-desk-pad",
+          "name": "سومانة المكتب",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-tissue-box",
+          "name": "حافظة المناديل",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-document-tray",
+          "name": "منظّم المستندات",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-stamp-box",
+          "name": "منظم الكروت",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-memo-holder",
+          "name": "قواعد أكواب مع حامل",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-phone-stand",
+          "name": "حامل الهاتف",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-pen-stand",
+          "name": "حامل أقلام ثنائي مع قلمين",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-pen-holder",
+          "name": "مقلمة مكتبية",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-letter-opener",
+          "name": "سكين فتح الأظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-pens",
+          "name": "قلم مكتب لييندا بني بالقلمين",
+          "quantity": 2
+        },
+        {
+          "slug": "leyenda-brown-letter-holder",
+          "name": "حامل الأظرف",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "slug": "leyenda-black-crystal-set",
+      "name": "طقم مكتب لييندا أسود بستاند كريستال",
+      "price": 16500,
+      "piece_count": 14,
+      "components": [
+        {
+          "slug": "leyenda-black-crystal-stand",
+          "name": "ستاند كريستال لييندا أسود",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-black-phone-stand",
+          "name": "حامل الهاتف",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-black-pen-holder",
+          "name": "مقلمة مكتبية",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-black-note-holder",
+          "name": "حامل أوراق الملاحظات",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-black-desk-pad",
+          "name": "سومانة المكتب",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-black-pen-stand",
+          "name": "حامل أقلام ثنائي مع قلمين",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-black-tissue-box",
+          "name": "حافظة المناديل",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-black-document-tray",
+          "name": "منظّم المستندات",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-black-stamp-box",
+          "name": "منظم الكروت",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-black-memo-holder",
+          "name": "قواعد أكواب مع حامل",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-black-letter-opener",
+          "name": "سكين فتح الأظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-black-pens",
+          "name": "قلم مكتب لييندا أسود بنيم تاج",
+          "quantity": 2
+        },
+        {
+          "slug": "leyenda-black-letter-holder",
+          "name": "حامل الأظرف",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "slug": "leyenda-brown-crystal-set",
+      "name": "طقم مكتب لييندا بني بستاند كريستال",
+      "price": 16500,
+      "piece_count": 14,
+      "components": [
+        {
+          "slug": "leyenda-black-crystal-stand",
+          "name": "ستاند كريستال لييندا أسود",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-pens",
+          "name": "قلم مكتب لييندا بني بالقلمين",
+          "quantity": 2
+        },
+        {
+          "slug": "leyenda-brown-note-holder",
+          "name": "حامل أوراق الملاحظات",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-desk-pad",
+          "name": "سومانة المكتب",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-tissue-box",
+          "name": "حافظة المناديل",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-document-tray",
+          "name": "منظّم المستندات",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-stamp-box",
+          "name": "منظم الكروت",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-memo-holder",
+          "name": "قواعد أكواب مع حامل",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-phone-stand",
+          "name": "حامل الهاتف",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-pen-stand",
+          "name": "حامل أقلام ثنائي مع قلمين",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-pen-holder",
+          "name": "مقلمة مكتبية",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-letter-opener",
+          "name": "سكين فتح الأظرف",
+          "quantity": 1
+        },
+        {
+          "slug": "leyenda-brown-letter-holder",
+          "name": "حامل الأظرف",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "verified_crystal_prices": {
+    "gold-watch-cards-pen": 1800,
+    "gold-watch-black-pen": 2000,
+    "silver-watch-black-base-2pens": 2400,
+    "gold-watch-cards-thin-pen": 2400,
+    "gold-crystal-watch": 1500
+  },
+  "dimensions_unchanged": true,
+  "no_extra_products_archived_or_deleted": true,
+  "active_product_count": 245,
+  "active_crystals": 12,
+  "extras_for_decision": [
+    {
+      "slug": "marron-serving-box",
+      "category": "منتج غير وارد في الكتالوج",
+      "note": "علبة تقديم حلوى مارون — لا مقابل لها في صفحات القطع أو الأطقم.",
+      "name": "علبة تقديم حلوى (بونبون) مارون - بني",
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/754df4c45601d8d26141aa43f380cbdf.jpg",
+      "link": "http://localhost:5173/ar/products/marron-serving-box"
+    },
+    {
+      "slug": "joooz-letter-holder",
+      "category": "سجل زائد أو صورة مكررة",
+      "note": "مسجل باسم حامل خطابات، وصورته مقلمة مكررة من الجوز. احتفظت بالمنتج للمراجعة، وصححت قائمة الطقم بإضافة سكين الأظرف من صورة PDF الأصلية.",
+      "name": "حامل خطابات الجوز",
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/joooz-letter-holder.png",
+      "link": "http://localhost:5173/ar/products/joooz-letter-holder"
+    },
+    {
+      "slug": "leyenda-brown-nameplate-set",
+      "category": "تجهيز إضافي يحتاج قرارك",
+      "note": "حامل الاسم المستطيل غير المعروض في صورة تجهيز حامل الاسم بصفحة ٢٢؛ الكتالوج يعرض البيضاوي. السعر العام لحامل الاسم موجود، لكن هذا الشكل غير موثق بصورة في الملف.",
+      "name": "طقم مكتب لييندا بني بحامل اسم",
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/fc6566a844612555d17fc0f573814cd8.jpg",
+      "link": "http://localhost:5173/ar/products/leyenda-brown-nameplate-set"
+    },
+    {
+      "slug": "leyenda-brown-nameplate",
+      "category": "قطعة التجهيز الإضافي",
+      "note": "حامل الاسم المستطيل التابع للتجهيز السابق؛ احتفظت به دون حذف.",
+      "name": "حامل لوحة الاسم",
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/60ddc0b30ccd8a0d49b71066426481de.jpg",
+      "link": "http://localhost:5173/ar/products/leyenda-brown-nameplate"
+    },
+    {
+      "slug": "gold-watch-cards-thick-pen",
+      "category": "نسخة كريستال إضافية",
+      "note": "نسخة إضافية غير معروضة كمنتج مستقل ضمن موديلات الكريستال الخمسة المسعرة. قد تكون اختلاف قلم أو لون؛ الكتالوج يسمح بتفاوت الأقلام والألوان حسب التوافر، لذلك القرار لك.",
+      "name": "ساعة ذهبية مع حامل بطاقات وقلم سميك",
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-watch-cards-thick-pen-1.jpg",
+      "link": "http://localhost:5173/ar/crystal/gold-watch-cards-thick-pen"
+    },
+    {
+      "slug": "gold-watch-black-base-2pens",
+      "category": "نسخة كريستال إضافية",
+      "note": "نسخة إضافية غير معروضة كمنتج مستقل ضمن موديلات الكريستال الخمسة المسعرة. قد تكون اختلاف قلم أو لون؛ الكتالوج يسمح بتفاوت الأقلام والألوان حسب التوافر، لذلك القرار لك.",
+      "name": "ساعة ذهبية بقاعدة سوداء وحاملين أقلام",
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-watch-black-base-2pens-1.jpg",
+      "link": "http://localhost:5173/ar/crystal/gold-watch-black-base-2pens"
+    },
+    {
+      "slug": "gold-crystal-watch-black-base-pens",
+      "category": "نسخة كريستال إضافية",
+      "note": "نسخة إضافية غير معروضة كمنتج مستقل ضمن موديلات الكريستال الخمسة المسعرة. قد تكون اختلاف قلم أو لون؛ الكتالوج يسمح بتفاوت الأقلام والألوان حسب التوافر، لذلك القرار لك.",
+      "name": "ساعة كريستال ذهبية بقاعدة سوداء وحامل أقلام",
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-crystal-watch-black-base-pens-1.jpg",
+      "link": "http://localhost:5173/ar/crystal/gold-crystal-watch-black-base-pens"
+    },
+    {
+      "slug": "silver-watch-black-base-2black-pens",
+      "category": "نسخة كريستال إضافية",
+      "note": "نسخة إضافية غير معروضة كمنتج مستقل ضمن موديلات الكريستال الخمسة المسعرة. قد تكون اختلاف قلم أو لون؛ الكتالوج يسمح بتفاوت الأقلام والألوان حسب التوافر، لذلك القرار لك.",
+      "name": "ساعة فضية بقاعدة سوداء وحاملين أسود للأقلام",
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-black-base-2black-pens-1.jpg",
+      "link": "http://localhost:5173/ar/crystal/silver-watch-black-base-2black-pens"
+    },
+    {
+      "slug": "silver-watch-cards-thin",
+      "category": "نسخة كريستال إضافية",
+      "note": "نسخة إضافية غير معروضة كمنتج مستقل ضمن موديلات الكريستال الخمسة المسعرة. قد تكون اختلاف قلم أو لون؛ الكتالوج يسمح بتفاوت الأقلام والألوان حسب التوافر، لذلك القرار لك. تنبيه: الصورة الرئيسية الحالية تعرض الأقلام وحدها رغم أن اسم المنتج ساعة مع حامل كروت.",
+      "name": "ساعة فضية مع حامل بطاقات رفيع",
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-cards-thin-1.jpg",
+      "link": "http://localhost:5173/ar/crystal/silver-watch-cards-thin"
+    },
+    {
+      "slug": "silver-watch-cards-thick-pen",
+      "category": "نسخة كريستال إضافية",
+      "note": "نسخة إضافية غير معروضة كمنتج مستقل ضمن موديلات الكريستال الخمسة المسعرة. قد تكون اختلاف قلم أو لون؛ الكتالوج يسمح بتفاوت الأقلام والألوان حسب التوافر، لذلك القرار لك. تنبيه: الصورة الرئيسية الحالية تعرض الأقلام وحدها رغم أن اسم المنتج ساعة مع حامل كروت.",
+      "name": "ساعة فضية مع حامل بطاقات وقلم سميك",
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-cards-thick-pen-1.jpg",
+      "link": "http://localhost:5173/ar/crystal/silver-watch-cards-thick-pen"
+    },
+    {
+      "slug": "silver-watch-black-pen-card",
+      "category": "نسخة كريستال إضافية",
+      "note": "نسخة إضافية غير معروضة كمنتج مستقل ضمن موديلات الكريستال الخمسة المسعرة. قد تكون اختلاف قلم أو لون؛ الكتالوج يسمح بتفاوت الأقلام والألوان حسب التوافر، لذلك القرار لك.",
+      "name": "ساعة فضية مع حامل قلم أسود وكارد",
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-black-pen-card-1.jpg",
+      "link": "http://localhost:5173/ar/crystal/silver-watch-black-pen-card"
+    },
+    {
+      "slug": "trust-brown-letter-opener",
+      "category": "اختلاف بين قائمة القطع وصورة التجهيز",
+      "note": "سكين مستقل ضمن بطاقات تراست البني، بالإضافة إلى العلبة المسماة سكين فتح الأظرف حرفيًا في صفحة ١٠. العدد المعتمد ١١ من صفحة التفاصيل؛ احتفظت بالسجل الموجود ليكون القرار لك، ولم أحوّل الصورة إلى عدد جديد.",
+      "name": "سكين فتح الأظرف",
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/52a0fd5f6b0a65126bd04135ebc0b042.jpg",
+      "link": "http://localhost:5173/ar/products/trust-brown-letter-opener"
+    }
+  ],
+  "source_count_notes": [
+    "الأعداد مأخوذة من صفحات التفاصيل والتجهيزات، لا من الفهرس.",
+    "الجوز ١٣ قطعة في صفحة ٦؛ قائمة الصفحة ٧ تضم ١١ نوعًا ومن بينها حامل الأظرف مع قلمين.",
+    "تراست ١١ بحسب صفحة ٩؛ البني ١٠٠٠٠ والساعة اختيارية بحسب صفحة ١٢. قائمة بطاقات البني بها سكين إضافي مستقل لم يُحذف انتظارًا لقرار المستخدم.",
+    "لييندا ١٣ و١٤ حسب صفحة تقسيمة الأسعار ٢٢."
+  ],
+  "limitations": [
+    "اللون البني لريڤينادو مذكور في وصف المنتج كما في PDF، ولا توجد له صورة مستقلة موثقة لإنشاء اختيار مصوّر.",
+    "الألوان المسموح بها مذكورة في الوصف، وبعض تركيبات اللون والتجهيز بالموقع غير مصورة كلٌ على حدة في الكتالوج."
+  ],
+  "extra_ui_claims": [
+    "ضمان الجودة",
+    "تغليف فاخر",
+    "سرية تامة",
+    "نوصّل داخل مصر خلال أيام عمل قليلة من تأكيد الطلب، ونشحن إلى دول الخليج بعرض سعر يشمل التوصيل. تُغلَّف كل قطعة في علبة هدايا فاخرة.",
+    "نعتز بثقة جهات حكومية ومؤسسات كبرى في مصر والخليج — ونحترم خصوصيتها."
+  ],
+  "extra_ui_claims_note": "نصوص خدمة وتسويق عامة موجودة بالموقع وليست من وصف الأطقم في الكتالوج؛ محفوظة لقرار المستخدم، ولا تُعامل كمواصفات منتج موثقة بالـPDF."
+}

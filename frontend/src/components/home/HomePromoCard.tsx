@@ -1,5 +1,6 @@
 import { studioImageUrl } from '@/lib/studioImages'
 import kardianPhoto from '@/assets/product-cutouts/kardian-dimentio-set-studio-v1.webp'
+import trustOlivePhoto from '@/assets/product-cutouts/trust-olive-promo-4834ae7a.webp'
 import { ArrowLeft, ArrowRight, Play } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { useHomeContent } from '@/lib/homeContent'
@@ -34,8 +35,10 @@ export function HomePromoCard({
   const image = preferProductDetails ? productImage : featured?.image || section?.image || productImage
   const studioImage = studioImageUrl(image)
   const isKardian = lead?.slug === 'kardian-dimentio-set'
+  // Match the reviewed photograph, not the product slug: admin replacements stay intact.
+  const isReviewedOlive = /\/(?:renditions\/)?products\/reference-20261227\/4834ae7ac36238db589954530c056ccd(?=[./])/.test(image ?? '')
   // Use the reviewed raster directly here; the shared SVG frame embeds its own images.
-  const promoImage = isKardian && (!image || studioImage !== image) ? kardianPhoto : studioImage
+  const promoImage = isReviewedOlive ? trustOlivePhoto : isKardian && (!image || studioImage !== image) ? kardianPhoto : studioImage
   const showCorporate = corporate?.show !== false
   const Arrow = lang === 'ar' ? ArrowLeft : ArrowRight
   return (
@@ -48,9 +51,11 @@ export function HomePromoCard({
           <img
             key={promoImage}
             src={promoImage}
+            data-promo-cutout={isReviewedOlive ? 'true' : undefined}
             onError={(event) => {
               const fallback = isKardian ? kardianPhoto : productImage
               if (fallback && event.currentTarget.getAttribute('src') !== fallback) {
+                event.currentTarget.removeAttribute('data-promo-cutout')
                 event.currentTarget.src = fallback
               }
             }}

@@ -4,7 +4,7 @@ html:root .kent-home .kh-categories {
   gap: 14px;
   align-items: stretch;
 }
-html:root .kent-home .kh-categories li { min-width: 0; }
+html:root .kent-home .kh-categories li { min-width: 0; container-type: inline-size; }
 html:root .kent-home .kh-categories a {
   display: flex;
   flex-direction: column;
@@ -24,16 +24,16 @@ html:root .kent-home .kh-categories img {
   object-fit: cover;
   padding: 0;
   mix-blend-mode: normal;
-  background: #fff var(--product-studio-backdrop) center / cover no-repeat;
+  background: #E5D6C8 var(--product-studio-backdrop) center / cover no-repeat;
 }
 html:root:root .kent-home .kh-categories .kh-category-caption {
   display: flex;
   flex: 1;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
-  min-height: 58px;
-  padding: 10px 12px;
+  gap: 6px;
+  min-height: 50px;
+  padding: 8px;
   text-align: start;
   color: var(--fg);
   background: var(--surface);
@@ -41,10 +41,11 @@ html:root:root .kent-home .kh-categories .kh-category-caption {
 html:root:root .kh-category-caption strong {
   flex: 1;
   min-width: 0;
-  font-size: clamp(0.875rem, 1.1vw, 1.25rem);
+  font-size: clamp(0.625rem, 8cqi, 1rem);
   font-weight: 700;
   line-height: 1.5;
   overflow-wrap: normal;
+  white-space: nowrap;
 }
 html:root .kh-category-caption svg { flex-shrink: 0; color: var(--gold-text); }
 html:root .kent-home .kh-categories a:hover .kh-category-caption { text-decoration: none; background: var(--surface-2); }
@@ -55,8 +56,20 @@ html:root .kent-home .kh-categories a:hover .kh-category-caption { text-decorati
   html:root .kent-home .kh-categories { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 10px; }
   html:root .kent-home .kh-categories a { border-radius: 14px; }
   html:root .kent-home .kh-categories img { aspect-ratio: 5 / 3; object-fit: contain; }
-  html:root:root .kent-home .kh-categories .kh-category-caption { min-height: 64px; padding: 8px; gap: 6px; }
-  html:root:root .kh-category-caption strong { font-size: clamp(0.875rem, 4vw, 1.125rem); }
   html:root .kh-category-caption svg { width: 18px; height: 18px; }
   html:root:root #kh-categories-title { font-size: clamp(1.375rem, 6vw, 1.75rem); }
+}
+/* Keep the complete label beside its arrow even in the narrowest grid cells. */
+@container (max-width: 180px) {
+  html:root:root .kent-home .kh-categories .kh-category-caption {
+    padding-inline: 6px;
+    gap: 4px;
+  }
+  html:root:root .kh-category-caption strong {
+    font-size: clamp(0.625rem, 7.6cqi, 1rem);
+  }
+  html:root .kent-home .kh-category-caption svg {
+    width: 14px;
+    height: 14px;
+  }
 }

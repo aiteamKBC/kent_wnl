@@ -1,0 +1,650 @@
+{
+  "phase": "before",
+  "asset_mode": "Existing local original photographs served in browser only for unavailable external assets",
+  "views": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "overflow": false,
+      "canvas": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "images": [
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/8b28eaa0fdb65686fd918aebd88522e6/8ed6ab9152ddbc2ceb8e05dcddbd07a6.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/640aee4bdb40f0e59a52f6d4ceb2f7b1/ce4ccb5ca2aac5e371102d8353dff9db.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3072dd51fb6c86f088e223ec7738f8a1/04b9f99a99abe4aa5f5fb9c7e2f61819.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/5d87488c2ace193e066b57b0c0e196fb/51893b2115d052a3ddf2b5c7fbc02c82.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/0d7ba3cd28da1e4d402d7c1e67a35517/4766aed8afaf081bfd151c7d058b3df6.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/c61678f63b3de5f49e66c9c8e0022482/5036fcfedcd1eaa3f8aa05f655a02e4a.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3d110f43dc2d2a9cf88d84b6a304b59e/27e89792b4adcbd8cfe8c991b33e0f9b.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/da78609842e3408d064ee967aa136399/e8b646557777f6e7e1054cfc279030f9.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/b8afd86e1509a8b39b17a27c3d76f13c/ecf8bfd71a40c8126f446128ee854a08.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/5d87488c2ace193e066b57b0c0e196fb/51893b2115d052a3ddf2b5c7fbc02c82.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/0d7ba3cd28da1e4d402d7c1e67a35517/4766aed8afaf081bfd151c7d058b3df6.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3d110f43dc2d2a9cf88d84b6a304b59e/27e89792b4adcbd8cfe8c991b33e0f9b.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        }
+      ],
+      "sections": [
+        {
+          "key": "hero",
+          "width": 1440,
+          "height": 780,
+          "background": "rgb(245, 239, 229) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "services",
+          "width": 1440,
+          "height": 67,
+          "background": "rgb(233, 224, 211) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "sets",
+          "width": 1376,
+          "height": 798,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "promos",
+          "width": 1376,
+          "height": 399,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "signature",
+          "width": 1376,
+          "height": 450,
+          "background": "rgb(64, 61, 48) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "categories",
+          "width": 1376,
+          "height": 341,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "pieces",
+          "width": 1376,
+          "height": 439,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "catalogue",
+          "width": 1376,
+          "height": 615,
+          "background": "rgba(0, 0, 0, 0) radial-gradient(120% 140% at 22% 58%, rgb(53, 38, 30) 0%, rgb(43, 32, 25) 46%, rgb(39, 29, 23) 100%) repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "crystal",
+          "width": 1376,
+          "height": 582,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "story",
+          "width": 1440,
+          "height": 190,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "materials",
+          "width": 1376,
+          "height": 278,
+          "background": "linear-gradient(110deg, rgba(28, 25, 22, 0.85), rgba(28, 25, 22, 0.93)) repeat scroll 0% 0% / auto padding-box border-box, rgba(0, 0, 0, 0) url(\"https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-assets/images/ref/craft-wood.webp\") repeat scroll 50% 50% / cover padding-box border-box"
+        },
+        {
+          "key": "contact",
+          "width": 1440,
+          "height": 578,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "overflow": false,
+      "canvas": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "images": [
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/8b28eaa0fdb65686fd918aebd88522e6/8ed6ab9152ddbc2ceb8e05dcddbd07a6.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/640aee4bdb40f0e59a52f6d4ceb2f7b1/ce4ccb5ca2aac5e371102d8353dff9db.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3072dd51fb6c86f088e223ec7738f8a1/04b9f99a99abe4aa5f5fb9c7e2f61819.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/5d87488c2ace193e066b57b0c0e196fb/51893b2115d052a3ddf2b5c7fbc02c82.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/0d7ba3cd28da1e4d402d7c1e67a35517/4766aed8afaf081bfd151c7d058b3df6.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/c61678f63b3de5f49e66c9c8e0022482/5036fcfedcd1eaa3f8aa05f655a02e4a.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3d110f43dc2d2a9cf88d84b6a304b59e/27e89792b4adcbd8cfe8c991b33e0f9b.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/da78609842e3408d064ee967aa136399/e8b646557777f6e7e1054cfc279030f9.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/b8afd86e1509a8b39b17a27c3d76f13c/ecf8bfd71a40c8126f446128ee854a08.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/5d87488c2ace193e066b57b0c0e196fb/51893b2115d052a3ddf2b5c7fbc02c82.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/0d7ba3cd28da1e4d402d7c1e67a35517/4766aed8afaf081bfd151c7d058b3df6.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3d110f43dc2d2a9cf88d84b6a304b59e/27e89792b4adcbd8cfe8c991b33e0f9b.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        }
+      ],
+      "sections": [
+        {
+          "key": "hero",
+          "width": 390,
+          "height": 564,
+          "background": "rgb(245, 239, 229) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "services",
+          "width": 390,
+          "height": 57,
+          "background": "rgb(233, 224, 211) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "sets",
+          "width": 326,
+          "height": 699,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "promos",
+          "width": 358,
+          "height": 702,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "signature",
+          "width": 326,
+          "height": 735,
+          "background": "rgb(64, 61, 48) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "categories",
+          "width": 358,
+          "height": 586,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "pieces",
+          "width": 358,
+          "height": 604,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "catalogue",
+          "width": 358,
+          "height": 510,
+          "background": "rgba(0, 0, 0, 0) radial-gradient(120% 140% at 22% 58%, rgb(53, 38, 30) 0%, rgb(43, 32, 25) 46%, rgb(39, 29, 23) 100%) repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "crystal",
+          "width": 358,
+          "height": 683,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "story",
+          "width": 390,
+          "height": 449,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "materials",
+          "width": 326,
+          "height": 773,
+          "background": "linear-gradient(110deg, rgba(28, 25, 22, 0.85), rgba(28, 25, 22, 0.93)) repeat scroll 0% 0% / auto padding-box border-box, rgba(0, 0, 0, 0) url(\"https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-assets/images/ref/craft-wood.webp\") repeat scroll 50% 50% / cover padding-box border-box"
+        },
+        {
+          "key": "contact",
+          "width": 390,
+          "height": 568,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false,
+      "canvas": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "images": [
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/8b28eaa0fdb65686fd918aebd88522e6/8ed6ab9152ddbc2ceb8e05dcddbd07a6.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/640aee4bdb40f0e59a52f6d4ceb2f7b1/ce4ccb5ca2aac5e371102d8353dff9db.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3072dd51fb6c86f088e223ec7738f8a1/04b9f99a99abe4aa5f5fb9c7e2f61819.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/5d87488c2ace193e066b57b0c0e196fb/51893b2115d052a3ddf2b5c7fbc02c82.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/0d7ba3cd28da1e4d402d7c1e67a35517/4766aed8afaf081bfd151c7d058b3df6.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/c61678f63b3de5f49e66c9c8e0022482/5036fcfedcd1eaa3f8aa05f655a02e4a.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3d110f43dc2d2a9cf88d84b6a304b59e/27e89792b4adcbd8cfe8c991b33e0f9b.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/da78609842e3408d064ee967aa136399/e8b646557777f6e7e1054cfc279030f9.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/b8afd86e1509a8b39b17a27c3d76f13c/ecf8bfd71a40c8126f446128ee854a08.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/5d87488c2ace193e066b57b0c0e196fb/51893b2115d052a3ddf2b5c7fbc02c82.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/0d7ba3cd28da1e4d402d7c1e67a35517/4766aed8afaf081bfd151c7d058b3df6.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3d110f43dc2d2a9cf88d84b6a304b59e/27e89792b4adcbd8cfe8c991b33e0f9b.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        }
+      ],
+      "sections": [
+        {
+          "key": "hero",
+          "width": 1440,
+          "height": 780,
+          "background": "rgb(41, 28, 21) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "services",
+          "width": 1440,
+          "height": 67,
+          "background": "rgb(45, 37, 31) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "sets",
+          "width": 1376,
+          "height": 798,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "promos",
+          "width": 1376,
+          "height": 399,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "signature",
+          "width": 1376,
+          "height": 450,
+          "background": "rgb(64, 61, 48) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "categories",
+          "width": 1376,
+          "height": 341,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "pieces",
+          "width": 1376,
+          "height": 439,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "catalogue",
+          "width": 1376,
+          "height": 615,
+          "background": "rgba(0, 0, 0, 0) radial-gradient(120% 140% at 22% 58%, rgb(53, 38, 30) 0%, rgb(43, 32, 25) 46%, rgb(39, 29, 23) 100%) repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "crystal",
+          "width": 1376,
+          "height": 582,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "story",
+          "width": 1440,
+          "height": 190,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "materials",
+          "width": 1376,
+          "height": 278,
+          "background": "linear-gradient(110deg, rgba(28, 25, 22, 0.85), rgba(28, 25, 22, 0.93)) repeat scroll 0% 0% / auto padding-box border-box, rgba(0, 0, 0, 0) url(\"https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-assets/images/ref/craft-wood.webp\") repeat scroll 50% 50% / cover padding-box border-box"
+        },
+        {
+          "key": "contact",
+          "width": 1440,
+          "height": 578,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "overflow": false,
+      "canvas": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "images": [
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/8b28eaa0fdb65686fd918aebd88522e6/8ed6ab9152ddbc2ceb8e05dcddbd07a6.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/640aee4bdb40f0e59a52f6d4ceb2f7b1/ce4ccb5ca2aac5e371102d8353dff9db.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3072dd51fb6c86f088e223ec7738f8a1/04b9f99a99abe4aa5f5fb9c7e2f61819.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/5d87488c2ace193e066b57b0c0e196fb/51893b2115d052a3ddf2b5c7fbc02c82.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/0d7ba3cd28da1e4d402d7c1e67a35517/4766aed8afaf081bfd151c7d058b3df6.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/c61678f63b3de5f49e66c9c8e0022482/5036fcfedcd1eaa3f8aa05f655a02e4a.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3d110f43dc2d2a9cf88d84b6a304b59e/27e89792b4adcbd8cfe8c991b33e0f9b.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/da78609842e3408d064ee967aa136399/e8b646557777f6e7e1054cfc279030f9.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/b8afd86e1509a8b39b17a27c3d76f13c/ecf8bfd71a40c8126f446128ee854a08.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        }
+      ],
+      "sections": [
+        {
+          "key": "hero",
+          "width": 390,
+          "height": 564,
+          "background": "rgb(41, 28, 21) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "services",
+          "width": 390,
+          "height": 57,
+          "background": "rgb(45, 37, 31) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "sets",
+          "width": 326,
+          "height": 699,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "promos",
+          "width": 358,
+          "height": 702,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "signature",
+          "width": 326,
+          "height": 735,
+          "background": "rgb(64, 61, 48) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "categories",
+          "width": 358,
+          "height": 586,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "pieces",
+          "width": 358,
+          "height": 1060,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "catalogue",
+          "width": 358,
+          "height": 510,
+          "background": "rgba(0, 0, 0, 0) radial-gradient(120% 140% at 22% 58%, rgb(53, 38, 30) 0%, rgb(43, 32, 25) 46%, rgb(39, 29, 23) 100%) repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "crystal",
+          "width": 358,
+          "height": 683,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "story",
+          "width": 390,
+          "height": 449,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "materials",
+          "width": 326,
+          "height": 773,
+          "background": "linear-gradient(110deg, rgba(28, 25, 22, 0.85), rgba(28, 25, 22, 0.93)) repeat scroll 0% 0% / auto padding-box border-box, rgba(0, 0, 0, 0) url(\"https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-assets/images/ref/craft-wood.webp\") repeat scroll 50% 50% / cover padding-box border-box"
+        },
+        {
+          "key": "contact",
+          "width": 390,
+          "height": 568,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

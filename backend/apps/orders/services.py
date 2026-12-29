@@ -62,7 +62,7 @@ def price_lines(items: list[dict]) -> tuple[list[dict], Decimal]:
     fee = personalization_fee()
     for item in items:
         unit = Decimal(item["product"].price_egp).quantize(CENT)
-        if item.get("personalization") and fee:
+        if item.get("personalization") and fee and not getattr(item['product'], 'is_full_set', False):
             unit += fee
         lines.append({**item, "unit_price": unit})
         subtotal += unit * item["qty"]

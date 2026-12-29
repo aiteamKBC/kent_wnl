@@ -1,0 +1,31 @@
+{
+  "phase": "extra",
+  "views": [
+    {
+      "theme": "light",
+      "root_redirect": "http://localhost:5173/ar",
+      "faq_expanded": true,
+      "canvas_after_expansion": {
+        "height": 6181,
+        "base": "rgb(248, 242, 235)",
+        "overflow": false
+      },
+      "back_forward": true,
+      "invalid_language_fallback": "rgb(248, 242, 235)"
+    },
+    {
+      "theme": "dark",
+      "root_redirect": "http://localhost:5173/ar",
+      "faq_expanded": true,
+      "canvas_after_expansion": {
+        "height": 6243,
+        "base": "rgb(30, 24, 22)",
+        "overflow": false
+      },
+      "back_forward": true,
+      "invalid_language_fallback": "rgb(30, 24, 22)"
+    }
+  ],
+  "errors": [],
+  "asset_note": "Exact existing local product files served for unavailable remote photo URLs in QA only."
+}

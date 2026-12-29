@@ -1,0 +1,13 @@
+{
+  "environment": "Chromium + actual Django handlers, isolated SQLite and files; no real payments or notifications",
+  "checks": [
+    "1440px: buy now saved unpriced product and contact in admin",
+    "1440px: add to cart and submit purchase request saved to admin",
+    "1440px: personalization with Arabic name/title/logo saved; full PNG + audited DXF downloaded from admin",
+    "390px: buy now saved unpriced product and contact in admin",
+    "390px: add to cart and submit purchase request saved to admin",
+    "390px: personalization with Arabic name/title/logo saved; full PNG + audited DXF downloaded from admin",
+    "Trust black: actual provided GLB loaded in WebGL viewer"
+  ],
+  "errors": []
+}

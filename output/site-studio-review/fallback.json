@@ -1,0 +1,8 @@
+{
+  "phase": "before",
+  "asset_mode": "Existing local original photographs served in browser only for unavailable external assets",
+  "views": [],
+  "errors": [],
+  "fallback_passed": true,
+  "blocked_derivative_requests": 3
+}

@@ -1,0 +1,136 @@
+{
+  "sets": 22,
+  "sets_with_nameplates": 19,
+  "personalization_fee_configured": false,
+  "products": [
+    {
+      "set": "velora-set",
+      "nameplate": "velora-nameplate",
+      "personalizable": true,
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/0d7ba3cd28da1e4d402d7c1e67a35517.jpg"
+    },
+    {
+      "set": "lilac-brown-set",
+      "nameplate": "lilac-brown-nameplate",
+      "personalizable": true,
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/4fafaf5be742cc8d77a126971b9b2a2d.jpg"
+    },
+    {
+      "set": "lilac-set",
+      "nameplate": "lilac-nameplate",
+      "personalizable": true,
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/d43df68e3892c7eac1fc563db900f177.jpg"
+    },
+    {
+      "set": "trust-black-set",
+      "nameplate": "trust-black-nameplate",
+      "personalizable": true,
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/79f1c4a5215649a7d4ea9c97057fc092.jpg"
+    },
+    {
+      "set": "silver-set",
+      "nameplate": "silver-nameplate",
+      "personalizable": true,
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/39adc61b04fd79f37518ccf4a00f1c4a.jpg"
+    },
+    {
+      "set": "trust-set",
+      "nameplate": "trust-nameplate",
+      "personalizable": true,
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/256cc63ba1f44808d8542b5a7520171d.jpg"
+    },
+    {
+      "set": "trust-brown-set",
+      "nameplate": "trust-brown-nameplate",
+      "personalizable": true,
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/a6ba6a3d5914515588709fefc955a3a7.jpg"
+    },
+    {
+      "set": "doba-set",
+      "nameplate": "doba-nameplate",
+      "personalizable": true,
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/3827b5060a7d15930a1914689b2be245.jpg"
+    },
+    {
+      "set": "lilac-brown-clock-set",
+      "nameplate": "lilac-brown-nameplate",
+      "personalizable": true,
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/4fafaf5be742cc8d77a126971b9b2a2d.jpg"
+    },
+    {
+      "set": "green-set",
+      "nameplate": "green-nameplate",
+      "personalizable": true,
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/a261ba533da0c88b810a51cfa4e3e174.jpg"
+    },
+    {
+      "set": "silver-v2-set",
+      "nameplate": "silver-v2-nameplate",
+      "personalizable": true,
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/837f1108122a75d574d2bfa93b46d569.jpg"
+    },
+    {
+      "set": "lilac-clock-set",
+      "nameplate": "lilac-nameplate",
+      "personalizable": true,
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/d43df68e3892c7eac1fc563db900f177.jpg"
+    },
+    {
+      "set": "leyenda-brown-oval-set",
+      "nameplate": "leyenda-brown-oval-nameplate",
+      "personalizable": true,
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/9b6fa2e34bcaa9cb8880eea42a8ec658.jpg"
+    },
+    {
+      "set": "leyenda-brown-nameplate-set",
+      "nameplate": "leyenda-brown-nameplate",
+      "personalizable": true,
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/60ddc0b30ccd8a0d49b71066426481de.jpg"
+    },
+    {
+      "set": "leyenda-set",
+      "nameplate": "leyenda-oval-nameplate",
+      "personalizable": true,
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/d4c9fe62e0ca4ceb8f0a1d53a85895c9.jpg"
+    },
+    {
+      "set": "leyenda-black-set",
+      "nameplate": "leyenda-black-nameplate",
+      "personalizable": true,
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/5656b012f1ade92526d63e538d54000d.jpg"
+    },
+    {
+      "set": "leyenda-black-crystal-set",
+      "nameplate": null,
+      "personalizable": false
+    },
+    {
+      "set": "leyenda-brown-crystal-set",
+      "nameplate": null,
+      "personalizable": false
+    },
+    {
+      "set": "cardian-bino-set",
+      "nameplate": "cardian-bino-nameplate",
+      "personalizable": true,
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/2acafc8ac6aca5458919fce7d2c04deb.jpg"
+    },
+    {
+      "set": "quadrad-set",
+      "nameplate": "quadrad-nameplate",
+      "personalizable": true,
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/f40670339c62ccd1574e89faad85acfb.jpg"
+    },
+    {
+      "set": "refinado-set",
+      "nameplate": "refinado-nameplate",
+      "personalizable": true,
+      "image": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/c118fed5cf3f870fc60731d0d1e63175.jpg"
+    },
+    {
+      "set": "leyenda-brown-set",
+      "nameplate": null,
+      "personalizable": false
+    }
+  ]
+}

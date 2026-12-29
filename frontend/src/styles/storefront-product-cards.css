@@ -1,0 +1,128 @@
+/* Product merchandising only. Media, page canvases and commerce panels stay owned
+   by their existing styles. Transparent borders preserve measured card boxes. */
+#main :is(.kh-set, .shop-card, .set-card, .kset-card:not(.kset-slot),
+  .catalog-product-card, .piece-card, .kh-piece, a.kc-card,
+  .kh-categories > li > a, .piece-types a, .office-set-card) {
+  --pc-border: rgb(151 98 44 / 28%);
+  --pc-border-soft: rgb(151 98 44 / 22%);
+  --pc-text: #302117;
+  --pc-primary: #d5be98;
+  --pc-primary-hover: #e3d0ad;
+  --pc-primary-text: #2d241d;
+  --pc-primary-border: #d5be98;
+  --pc-highlight: none;
+  --pc-secondary-border: #906337;
+  --pc-secondary-hover: #f6e6cd;
+  --pc-focus: #754414;
+  --pc-stroke: var(--pc-border);
+  border-color: transparent;
+  box-shadow: none;
+  transition: outline-color 180ms ease-out, box-shadow 180ms ease-out;
+}
+
+html[data-theme='dark'] #main :is(.kh-set, .shop-card, .set-card,
+  .kset-card:not(.kset-slot), .catalog-product-card, .piece-card, .kh-piece,
+  a.kc-card, .kh-categories > li > a, .piece-types a, .office-set-card) {
+  --pc-border: rgb(223 181 114 / 25%);
+  --pc-border-soft: rgb(223 181 114 / 20%);
+  --pc-text: #fff6e8;
+  --pc-primary: #d5be98;
+  --pc-primary-hover: #e3d0ad;
+  --pc-primary-text: #2d241d;
+  --pc-primary-border: #d5be98;
+  --pc-highlight: none;
+  --pc-secondary-border: #d4ae73;
+  --pc-secondary-hover: #4a3424;
+  --pc-focus: #ffe1a5;
+}
+
+#main :is(.kh-categories > li > a, .piece-types a, .kh-piece, .piece-card,
+  .set-card-compact) {
+  --pc-stroke: var(--pc-border-soft);
+}
+
+/* Card surfaces, typography and photo backgrounds use their original styles. */
+
+/* Roles follow component variants, never translated labels. The piece cart
+   action is primary only when adding; its existing remove/selected state stays. */
+#main :is(.kh-set .kh-champagne, .shop-card .k-btn-primary,
+  .set-card .btn-primary, .kset-card .kset-btn,
+  .piece-card .set-detail-cart:not(.is-in-cart), .office-set-card .k-btn):not(:disabled):not([aria-disabled='true']) {
+  background: var(--pc-primary);
+  color: var(--pc-primary-text);
+  border-color: var(--pc-primary-border);
+  border-radius: 7px;
+  box-shadow: var(--pc-highlight);
+  font-weight: 600;
+  transition: background-color 180ms ease-out, color 180ms ease-out, box-shadow 180ms ease-out;
+}
+
+#main :is(.kh-set .kh-outline, .shop-card .k-btn-outline,
+  .piece-card .k-btn-outline:not(.set-detail-cart), .piece-card .set-detail-cart.is-in-cart,
+  .kh-piece > .kh-text-link, .set-card .set-link, .kc-card .kc-details-link) {
+  background: transparent;
+  color: var(--pc-text);
+  border-color: var(--pc-secondary-border);
+  border-radius: 7px;
+  transition: background-color 180ms ease-out, color 180ms ease-out, box-shadow 180ms ease-out;
+}
+
+/* Text-sized details actions retain their exact padding, dimensions and hit area. */
+#main :is(.kh-piece > .kh-text-link, .set-card .set-link) {
+  box-shadow: inset 0 0 0 1px var(--pc-secondary-border);
+  text-decoration: none;
+}
+
+#main .piece-card.is-shown {
+  outline-color: var(--pc-focus);
+  outline-width: 2px;
+  outline-offset: -2px;
+}
+
+/* Retain the crystal card's existing movement, including its transition. */
+#main a.kc-card {
+  transition: box-shadow 180ms ease-out, transform 180ms ease-out;
+}
+
+#main :is(.kh-set, .shop-card, .set-card, .kset-card, .catalog-product-card,
+  .piece-card, .kh-piece, .office-set-card) :is(a, button):focus-visible,
+#main :is(a.kc-card, .kh-categories > li > a, .piece-types a, .office-set-card):focus-visible {
+  outline: 2px solid var(--pc-focus);
+  outline-offset: 2px;
+}
+
+/* A media link is flush to the clipped card edge; keep its focus ring inside. */
+#main :is(.kh-set-media, .shop-card-media, .set-media):focus-visible {
+  outline-offset: -3px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  #main :is(.kh-set, .shop-card, .set-card, .kset-card:not(.kset-slot),
+    .catalog-product-card, .piece-card, .kh-piece, a.kc-card,
+    .kh-categories > li > a, .piece-types a, .office-set-card):hover {
+    box-shadow: none;
+  }
+
+  #main :is(.kh-set .kh-champagne, .shop-card .k-btn-primary,
+    .set-card .btn-primary, .kset-card .kset-btn,
+    .piece-card .set-detail-cart:not(.is-in-cart), .office-set-card .k-btn):hover:not(:disabled):not([aria-disabled='true']) {
+    background: var(--pc-primary-hover);
+  }
+
+  #main :is(.kh-set .kh-outline, .shop-card .k-btn-outline,
+    .piece-card .k-btn-outline:not(.set-detail-cart), .piece-card .set-detail-cart.is-in-cart,
+    .kh-piece > .kh-text-link, .set-card .set-link, .kc-card .kc-details-link):hover:not(:disabled):not([aria-disabled='true']) {
+    background: var(--pc-secondary-hover);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #main :is(.kh-set, .shop-card, .set-card, .kset-card:not(.kset-slot),
+    .catalog-product-card, .piece-card, .kh-piece, a.kc-card,
+    .kh-categories > li > a, .piece-types a, .office-set-card),
+  #main :is(.kh-set .kh-button, .shop-card .k-btn, .set-card .btn,
+    .kset-card .kset-btn, .piece-card .k-btn, .kh-piece > .kh-text-link,
+    .set-card .set-link, .kc-card .kc-details-link, .office-set-card .k-btn) {
+    transition: none;
+  }
+}

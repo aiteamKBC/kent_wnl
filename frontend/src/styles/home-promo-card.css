@@ -47,6 +47,20 @@
   object-position: center bottom;
   filter: drop-shadow(0 12px 10px rgb(0 0 0 / 28%));
 }
+/* Seat the reviewed cutout on the illuminated floor, including narrow columns.
+   A short contact shadow grounds the pieces without a floating halo. */
+.kent-home .kh-promo-card-photo img[data-promo-cutout='true'] {
+  padding: clamp(16px, 2vw, 28px) clamp(16px, 2.4vw, 36px);
+  object-fit: contain;
+  object-position: center bottom;
+  mix-blend-mode: normal;
+  filter: drop-shadow(0 3px 2px rgb(25 13 5 / 48%));
+}
+@media (max-width: 1100px) {
+  .kent-home .kh-promo-card-photo img[data-promo-cutout='true'] {
+    padding: 12px 4px 24px;
+  }
+}
 .kh-promo-card-feature {
   grid-area: feature;
   display: flex;

@@ -1,0 +1,12 @@
+{
+  "products_checked": 219,
+  "gallery_previews_checked": 542,
+  "admin_forms_rendered": [
+    "trust-black-set",
+    "lilac-brown-set",
+    "velora-desk-pad"
+  ],
+  "public_images_checked": 540,
+  "failures": [],
+  "database_writes": false
+}

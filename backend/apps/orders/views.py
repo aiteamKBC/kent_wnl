@@ -57,6 +57,19 @@ class ShippingZoneListView(PublicReadMixin, generics.ListAPIView):
     pagination_class = None
 
 
+class CheckoutOptionsView(APIView):
+    permission_classes = [AllowAny]
+    authentication_classes = []
+
+    def get(self, request):
+        online = paymob.is_checkout_ready() or demo_payments()
+        mode = ('demo' if demo_payments() else
+                'test' if str(paymob.config().get('SECRET_KEY', '')).startswith('sk_test_') else 'live')
+        response = Response({'online': online, 'mode': mode if online else 'unavailable'})
+        add_never_cache_headers(response)
+        return response
+
+
 def demo_payments() -> bool:
     """Development only: a fake card page stands in for Paymob while it has no keys."""
     cfg = paymob.config()
@@ -120,7 +133,7 @@ class OrderCreateView(APIView):
         serializer.is_valid(raise_exception=True)
         data = serializer.validated_data
         online = data["payment_method"] == PaymentMethod.PAYMOB
-        if online and not (paymob.is_configured() or demo_payments()):
+        if online and not (paymob.is_checkout_ready() or demo_payments()):
             return Response(
                 {"detail": msg("payment_unavailable")}, status=status.HTTP_503_SERVICE_UNAVAILABLE
             )
@@ -216,7 +229,7 @@ class OrderRetryPaymentView(APIView):
             return Response({"detail": msg("retry_not_allowed")}, status=409)
         if demo_payments():
             url = demo_checkout_url(order, token)
-        elif not paymob.is_configured():
+        elif not paymob.is_checkout_ready():
             return Response({"detail": msg("payment_unavailable")}, status=503)
         else:
             try:

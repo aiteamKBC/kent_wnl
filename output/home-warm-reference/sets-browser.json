@@ -1,0 +1,68 @@
+{
+  "views": [
+    {
+      "theme": "light",
+      "changed": true,
+      "same_page": true,
+      "href": "/ar/products/lilac-set?finish=lilac-black"
+    },
+    {
+      "theme": "light",
+      "changed": true,
+      "same_page": true,
+      "href": "/ar/products/trust-set?finish=forest-green"
+    },
+    {
+      "theme": "light",
+      "changed": true,
+      "same_page": true,
+      "href": "/ar/products/green-set?finish=green"
+    },
+    {
+      "theme": "light",
+      "changed": true,
+      "same_page": true,
+      "href": "/ar/products/lilac-clock-set?finish=lilac-black"
+    },
+    {
+      "theme": "light",
+      "changed": true,
+      "same_page": true,
+      "href": "/ar/products/leyenda-black-set?finish=leyenda-black"
+    },
+    {
+      "theme": "dark",
+      "changed": true,
+      "same_page": true,
+      "href": "/ar/products/lilac-set?finish=lilac-black"
+    },
+    {
+      "theme": "dark",
+      "changed": true,
+      "same_page": true,
+      "href": "/ar/products/trust-set?finish=forest-green"
+    },
+    {
+      "theme": "dark",
+      "changed": true,
+      "same_page": true,
+      "href": "/ar/products/green-set?finish=green"
+    },
+    {
+      "theme": "dark",
+      "changed": true,
+      "same_page": true,
+      "href": "/ar/products/lilac-clock-set?finish=lilac-black"
+    },
+    {
+      "theme": "dark",
+      "changed": true,
+      "same_page": true,
+      "href": "/ar/products/leyenda-black-set?finish=leyenda-black"
+    }
+  ],
+  "errors": [],
+  "notes": [
+    "Read-only API requests. Unavailable remote images served from their identical local files in QA only."
+  ]
+}

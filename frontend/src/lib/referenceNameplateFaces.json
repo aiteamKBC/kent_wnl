@@ -1,0 +1,268 @@
+{
+  "0d7ba3cd28da1e4d402d7c1e67a35517": {
+    "slug": "velora-nameplate",
+    "panel": [
+      14,
+      37,
+      86,
+      51
+    ],
+    "path": "",
+    "tone": "wood",
+    "tilt": 0,
+    "blank": true,
+    "reference": true
+  },
+  "4fafaf5be742cc8d77a126971b9b2a2d": {
+    "slug": "lilac-brown-nameplate",
+    "panel": [
+      25,
+      16,
+      77,
+      41
+    ],
+    "path": "M20.5 17 Q45 -3 81.5 29 L80.5 53 L21.5 42 Z",
+    "tone": "gold",
+    "tilt": 4,
+    "blank": false,
+    "reference": true
+  },
+  "d43df68e3892c7eac1fc563db900f177": {
+    "slug": "lilac-nameplate",
+    "panel": [
+      19,
+      20,
+      80,
+      43
+    ],
+    "path": "M16 26 Q48 -1 82.5 30 L82 52 L17 46 Z",
+    "tone": "silver",
+    "tilt": 1,
+    "blank": false,
+    "reference": true
+  },
+  "79f1c4a5215649a7d4ea9c97057fc092": {
+    "slug": "trust-black-nameplate",
+    "panel": [
+      28,
+      42,
+      76,
+      53
+    ],
+    "path": "M25.5 44 Q52 33 78 44 L78 55 L25.5 55 Z",
+    "tone": "silver",
+    "tilt": 0,
+    "blank": false,
+    "reference": true
+  },
+  "39adc61b04fd79f37518ccf4a00f1c4a": {
+    "slug": "silver-nameplate",
+    "panel": [
+      25,
+      42,
+      75,
+      52
+    ],
+    "path": "M22 44 Q51 32 78 44 L78 54 L22 54 Z",
+    "tone": "silver",
+    "tilt": 0,
+    "blank": false,
+    "reference": true
+  },
+  "256cc63ba1f44808d8542b5a7520171d": {
+    "slug": "trust-nameplate",
+    "panel": [
+      31,
+      43,
+      69,
+      53
+    ],
+    "path": "M29 45 Q49 34 70.5 45 L70.5 54 L29 54 Z",
+    "tone": "silver",
+    "tilt": 0,
+    "blank": false,
+    "reference": true
+  },
+  "a6ba6a3d5914515588709fefc955a3a7": {
+    "slug": "trust-brown-nameplate",
+    "panel": [
+      30,
+      30,
+      79,
+      40
+    ],
+    "path": "M27 30 Q53 22 84 30 L81 42 L29 42 Z",
+    "tone": "gold",
+    "tilt": 0,
+    "blank": false,
+    "reference": true
+  },
+  "3827b5060a7d15930a1914689b2be245": {
+    "slug": "doba-nameplate",
+    "panel": [
+      21,
+      43,
+      77,
+      50
+    ],
+    "path": "M14.5 37 Q45 42 80.5 58 L80 62 L16 42 Z",
+    "tone": "silver",
+    "tilt": 17,
+    "blank": false,
+    "reference": true
+  },
+  "e62c150e06a78b11cf221382190ea0f8": {
+    "slug": "handmade-gold-nameplate",
+    "panel": [
+      20,
+      19,
+      79,
+      43
+    ],
+    "path": "M8 14 L89 9 Q89 49 69 53 L26 51 Q11 48 8 14 Z",
+    "tone": "gold",
+    "tilt": 0,
+    "blank": false,
+    "reference": true
+  },
+  "2acafc8ac6aca5458919fce7d2c04deb": {
+    "slug": "cardian-bino-nameplate",
+    "panel": [
+      21,
+      43,
+      78,
+      49
+    ],
+    "path": "M17.5 44 Q50 36 82 44 L81.5 49.5 L18 50 Z",
+    "tone": "gold",
+    "tilt": 0,
+    "blank": false,
+    "reference": true
+  },
+  "24e62856229c72c51d76da61f2c089ad": {
+    "slug": "handmade-brown-nameplate",
+    "panel": [
+      24,
+      30,
+      76,
+      48
+    ],
+    "path": "M16 25 L84 25 Q85 51 71 56 L30 55 Q17 53 16 25 Z",
+    "tone": "gold",
+    "tilt": 0,
+    "blank": false,
+    "reference": true
+  },
+  "5656b012f1ade92526d63e538d54000d": {
+    "slug": "leyenda-black-nameplate",
+    "panel": [
+      22,
+      36,
+      75,
+      49
+    ],
+    "path": "M17 33 Q48 26 80 43 L79 56 L18.5 45 Z",
+    "tone": "gold",
+    "tilt": 11,
+    "blank": false,
+    "reference": true
+  },
+  "d4c9fe62e0ca4ceb8f0a1d53a85895c9": {
+    "slug": "leyenda-oval-nameplate",
+    "panel": [
+      24,
+      34,
+      74,
+      48
+    ],
+    "path": "M18 30 Q48 27 79 44 L78 56 L20 41 Z",
+    "tone": "gold",
+    "tilt": 15,
+    "blank": false,
+    "reference": true
+  },
+  "a261ba533da0c88b810a51cfa4e3e174": {
+    "slug": "green-nameplate",
+    "panel": [
+      13,
+      21,
+      87,
+      33
+    ],
+    "path": "M7 21 Q50 9 93 24 L92 36 L8 32 Z",
+    "tone": "silver",
+    "tilt": 1,
+    "blank": false,
+    "reference": true
+  },
+  "837f1108122a75d574d2bfa93b46d569": {
+    "slug": "silver-v2-nameplate",
+    "panel": [
+      14,
+      20,
+      86,
+      33
+    ],
+    "path": "M8 21 Q52 8 92 26 L91 37 L9 33 Z",
+    "tone": "silver",
+    "tilt": 2,
+    "blank": false,
+    "reference": true
+  },
+  "9b6fa2e34bcaa9cb8880eea42a8ec658": {
+    "slug": "leyenda-brown-oval-nameplate",
+    "panel": [
+      23,
+      20,
+      84,
+      39
+    ],
+    "path": "M17 16 Q50 -1 88 23 L87 47 L18 43 Z",
+    "tone": "gold",
+    "tilt": 2,
+    "blank": false,
+    "reference": true
+  },
+  "60ddc0b30ccd8a0d49b71066426481de": {
+    "slug": "leyenda-brown-nameplate",
+    "panel": [
+      23,
+      23,
+      81,
+      45
+    ],
+    "path": "M17 17 Q48 6 85 30 L84 54 L17 46 Z",
+    "tone": "gold",
+    "tilt": 6,
+    "blank": false,
+    "reference": true
+  },
+  "f40670339c62ccd1574e89faad85acfb": {
+    "slug": "quadrad-nameplate",
+    "panel": [
+      22,
+      39,
+      79,
+      46
+    ],
+    "path": "M17 54 Q48 37 86 30 L85 37 L18 59 Z",
+    "tone": "silver",
+    "tilt": -19,
+    "blank": false,
+    "reference": true
+  },
+  "c118fed5cf3f870fc60731d0d1e63175": {
+    "slug": "refinado-nameplate",
+    "panel": [
+      28,
+      29,
+      72,
+      38
+    ],
+    "path": "M23 26 L76 28 L76 41 L23 39 Z",
+    "tone": "silver",
+    "tilt": 2,
+    "blank": false,
+    "reference": true
+  }
+}

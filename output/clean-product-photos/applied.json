@@ -1,0 +1,2931 @@
+{
+  "changes": [
+    {
+      "product_id": 112,
+      "slug": "trust-brown-desk-clock",
+      "collection": "trust-brown",
+      "chosen_id": 909,
+      "chosen_image": "products/trust-brown-desk-clock/clean-no-dimensions-v1.png",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/trust-brown-desk-clock/reviewed-280348.png",
+      "hidden_dimension_ids": [
+        909,
+        136
+      ],
+      "changed": true,
+      "finish_id": 10,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-112.jpg"
+    },
+    {
+      "product_id": 178,
+      "slug": "velora-desk-pad",
+      "collection": "velora",
+      "chosen_id": 1458,
+      "chosen_image": "products/reference-20261227/5d87488c2ace193e066b57b0c0e196fb.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/5d87488c2ace193e066b57b0c0e196fb.jpg",
+      "hidden_dimension_ids": [
+        1459
+      ],
+      "changed": true,
+      "finish_id": 16,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-178.jpg"
+    },
+    {
+      "product_id": 179,
+      "slug": "velora-nameplate",
+      "collection": "velora",
+      "chosen_id": 1460,
+      "chosen_image": "products/reference-20261227/0d7ba3cd28da1e4d402d7c1e67a35517.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/0d7ba3cd28da1e4d402d7c1e67a35517.jpg",
+      "hidden_dimension_ids": [
+        1461
+      ],
+      "changed": true,
+      "finish_id": 16,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-179.jpg"
+    },
+    {
+      "product_id": 180,
+      "slug": "velora-document-tray",
+      "collection": "velora",
+      "chosen_id": 1466,
+      "chosen_image": "products/reference-20261227/3d110f43dc2d2a9cf88d84b6a304b59e.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/3d110f43dc2d2a9cf88d84b6a304b59e.jpg",
+      "hidden_dimension_ids": [
+        1467
+      ],
+      "changed": true,
+      "finish_id": 16,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-180.jpg"
+    },
+    {
+      "product_id": 181,
+      "slug": "velora-pen-holder",
+      "collection": "velora",
+      "chosen_id": 1472,
+      "chosen_image": "products/reference-20261227/c61678f63b3de5f49e66c9c8e0022482.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/c61678f63b3de5f49e66c9c8e0022482.jpg",
+      "hidden_dimension_ids": [
+        1473
+      ],
+      "changed": true,
+      "finish_id": 16,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-181.jpg"
+    },
+    {
+      "product_id": 182,
+      "slug": "velora-tissue-box",
+      "collection": "velora",
+      "chosen_id": 1468,
+      "chosen_image": "products/reference-20261227/da78609842e3408d064ee967aa136399.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/da78609842e3408d064ee967aa136399.jpg",
+      "hidden_dimension_ids": [
+        1469
+      ],
+      "changed": true,
+      "finish_id": 16,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-182.jpg"
+    },
+    {
+      "product_id": 183,
+      "slug": "velora-phone-stand",
+      "collection": "velora",
+      "chosen_id": 1464,
+      "chosen_image": "products/reference-20261227/b8afd86e1509a8b39b17a27c3d76f13c.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/b8afd86e1509a8b39b17a27c3d76f13c.jpg",
+      "hidden_dimension_ids": [
+        1465
+      ],
+      "changed": true,
+      "finish_id": 16,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-183.jpg"
+    },
+    {
+      "product_id": 184,
+      "slug": "velora-letter-holder",
+      "collection": "velora",
+      "chosen_id": 1462,
+      "chosen_image": "products/reference-20261227/cc8cb3e3e5bd505e221c8b4d2e11ced2.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/cc8cb3e3e5bd505e221c8b4d2e11ced2.jpg",
+      "hidden_dimension_ids": [
+        1463
+      ],
+      "changed": true,
+      "finish_id": 16,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-184.jpg"
+    },
+    {
+      "product_id": 185,
+      "slug": "velora-memo-holder",
+      "collection": "velora",
+      "chosen_id": 1474,
+      "chosen_image": "products/reference-20261227/b84c45f11f0ce4d152687722b81f9288.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/b84c45f11f0ce4d152687722b81f9288.jpg",
+      "hidden_dimension_ids": [
+        1475
+      ],
+      "changed": true,
+      "finish_id": 16,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-185.jpg"
+    },
+    {
+      "product_id": 186,
+      "slug": "velora-card-box",
+      "collection": "velora",
+      "chosen_id": 1478,
+      "chosen_image": "products/reference-20261227/16a0e3b7182540e97841c13861129b37.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/16a0e3b7182540e97841c13861129b37.jpg",
+      "hidden_dimension_ids": [
+        1479
+      ],
+      "changed": true,
+      "finish_id": 16,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-186.jpg"
+    },
+    {
+      "product_id": 187,
+      "slug": "velora-coaster-set",
+      "collection": "velora",
+      "chosen_id": 1470,
+      "chosen_image": "products/reference-20261227/fdb44e6caf6e14beb423b847bf33cdea.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/fdb44e6caf6e14beb423b847bf33cdea.jpg",
+      "hidden_dimension_ids": [
+        1471
+      ],
+      "changed": true,
+      "finish_id": 16,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-187.jpg"
+    },
+    {
+      "product_id": 188,
+      "slug": "velora-letter-opener",
+      "collection": "velora",
+      "chosen_id": 1476,
+      "chosen_image": "products/reference-20261227/e8daeceb849eb23f4c571f48e00d384a.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/e8daeceb849eb23f4c571f48e00d384a.jpg",
+      "hidden_dimension_ids": [
+        1477
+      ],
+      "changed": true,
+      "finish_id": 16,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-188.jpg"
+    },
+    {
+      "product_id": 227,
+      "slug": "lilac-brown-desk-pad",
+      "collection": "lilac-brown",
+      "chosen_id": 1481,
+      "chosen_image": "products/reference-20261227/92f55a581a55b7a7519a3b2b8bf948d0.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/92f55a581a55b7a7519a3b2b8bf948d0.jpg",
+      "hidden_dimension_ids": [
+        1482,
+        1483
+      ],
+      "changed": true,
+      "finish_id": 20,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-227.jpg"
+    },
+    {
+      "product_id": 228,
+      "slug": "lilac-brown-nameplate",
+      "collection": "lilac-brown",
+      "chosen_id": 1520,
+      "chosen_image": "products/reference-20261227/4fafaf5be742cc8d77a126971b9b2a2d.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/4fafaf5be742cc8d77a126971b9b2a2d.jpg",
+      "hidden_dimension_ids": [
+        1521,
+        1522
+      ],
+      "changed": true,
+      "finish_id": 20,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-228.jpg"
+    },
+    {
+      "product_id": 229,
+      "slug": "lilac-brown-document-tray",
+      "collection": "lilac-brown",
+      "chosen_id": 1496,
+      "chosen_image": "products/reference-20261227/f6fccc6a0533e0dada41b93e644161f0.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/f6fccc6a0533e0dada41b93e644161f0.jpg",
+      "hidden_dimension_ids": [
+        1497,
+        1498,
+        1499
+      ],
+      "changed": true,
+      "finish_id": 20,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-229.jpg"
+    },
+    {
+      "product_id": 230,
+      "slug": "lilac-brown-note-holder",
+      "collection": "lilac-brown",
+      "chosen_id": 1513,
+      "chosen_image": "products/reference-20261227/ccaca0ee9a8763fe20051c9e43b72a86.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/ccaca0ee9a8763fe20051c9e43b72a86.jpg",
+      "hidden_dimension_ids": [
+        1514,
+        1515,
+        1516
+      ],
+      "changed": true,
+      "finish_id": 20,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-230.jpg"
+    },
+    {
+      "product_id": 231,
+      "slug": "lilac-brown-pen-holder",
+      "collection": "lilac-brown",
+      "chosen_id": 1488,
+      "chosen_image": "products/reference-20261227/297b309af2774ac8d2b69ee139938498.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/297b309af2774ac8d2b69ee139938498.jpg",
+      "hidden_dimension_ids": [
+        1489,
+        1490,
+        1491
+      ],
+      "changed": true,
+      "finish_id": 20,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-231.jpg"
+    },
+    {
+      "product_id": 232,
+      "slug": "lilac-brown-tissue-box",
+      "collection": "lilac-brown",
+      "chosen_id": 1509,
+      "chosen_image": "products/reference-20261227/25aa7283243c5dd552abe737017032d9.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/25aa7283243c5dd552abe737017032d9.jpg",
+      "hidden_dimension_ids": [
+        1510,
+        1511,
+        1512
+      ],
+      "changed": true,
+      "finish_id": 20,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-232.jpg"
+    },
+    {
+      "product_id": 233,
+      "slug": "lilac-brown-pen-stand",
+      "collection": "lilac-brown",
+      "chosen_id": 1503,
+      "chosen_image": "products/reference-20261227/15c5601e6fcff48194106fe152490fc9.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/15c5601e6fcff48194106fe152490fc9.jpg",
+      "hidden_dimension_ids": [
+        1504
+      ],
+      "changed": true,
+      "finish_id": 20,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-233.jpg"
+    },
+    {
+      "product_id": 234,
+      "slug": "lilac-brown-phone-stand",
+      "collection": "lilac-brown",
+      "chosen_id": 1500,
+      "chosen_image": "products/reference-20261227/0855bc1b264b9fb864c9a26a9b5ead52.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/0855bc1b264b9fb864c9a26a9b5ead52.jpg",
+      "hidden_dimension_ids": [
+        1501,
+        1502
+      ],
+      "changed": true,
+      "finish_id": 20,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-234.jpg"
+    },
+    {
+      "product_id": 235,
+      "slug": "lilac-brown-coaster-set",
+      "collection": "lilac-brown",
+      "chosen_id": 1492,
+      "chosen_image": "products/reference-20261227/ec17977b8d769eec2720f4e330c2c423.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/ec17977b8d769eec2720f4e330c2c423.jpg",
+      "hidden_dimension_ids": [
+        1493,
+        1494,
+        1495
+      ],
+      "changed": true,
+      "finish_id": 20,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-235.jpg"
+    },
+    {
+      "product_id": 236,
+      "slug": "lilac-brown-card-box",
+      "collection": "lilac-brown",
+      "chosen_id": 1484,
+      "chosen_image": "products/reference-20261227/b54def64d870bb9aa5dfb9bb9a1f7780.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/b54def64d870bb9aa5dfb9bb9a1f7780.jpg",
+      "hidden_dimension_ids": [
+        1485,
+        1486,
+        1487
+      ],
+      "changed": true,
+      "finish_id": 20,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-236.jpg"
+    },
+    {
+      "product_id": 237,
+      "slug": "lilac-brown-stamp-box",
+      "collection": "lilac-brown",
+      "chosen_id": 1505,
+      "chosen_image": "products/reference-20261227/07a5b0fd66f157a17c93f288f2b4ba8c.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/07a5b0fd66f157a17c93f288f2b4ba8c.jpg",
+      "hidden_dimension_ids": [
+        1506,
+        1507,
+        1508
+      ],
+      "changed": true,
+      "finish_id": 20,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-237.jpg"
+    },
+    {
+      "product_id": 238,
+      "slug": "lilac-brown-letter-opener",
+      "collection": "lilac-brown",
+      "chosen_id": 1517,
+      "chosen_image": "products/reference-20261227/c384fe1113782b685037851b8c4e4441.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/c384fe1113782b685037851b8c4e4441.jpg",
+      "hidden_dimension_ids": [
+        1518,
+        1519
+      ],
+      "changed": true,
+      "finish_id": 20,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-238.jpg"
+    },
+    {
+      "product_id": 203,
+      "slug": "lilac-desk-pad",
+      "collection": "lilac",
+      "chosen_id": 1524,
+      "chosen_image": "products/reference-20261227/39fa1d5e120899f7b73900b1698a5671.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/39fa1d5e120899f7b73900b1698a5671.jpg",
+      "hidden_dimension_ids": [
+        1526,
+        1527
+      ],
+      "changed": true,
+      "finish_id": 18,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-203.jpg"
+    },
+    {
+      "product_id": 204,
+      "slug": "lilac-nameplate",
+      "collection": "lilac",
+      "chosen_id": 1528,
+      "chosen_image": "products/reference-20261227/d43df68e3892c7eac1fc563db900f177.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/d43df68e3892c7eac1fc563db900f177.jpg",
+      "hidden_dimension_ids": [
+        1530,
+        1531
+      ],
+      "changed": true,
+      "finish_id": 18,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-204.jpg"
+    },
+    {
+      "product_id": 205,
+      "slug": "lilac-document-tray",
+      "collection": "lilac",
+      "chosen_id": 1532,
+      "chosen_image": "products/reference-20261227/2ce267ae6f589fee2a0dfcc1a43f727a.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/2ce267ae6f589fee2a0dfcc1a43f727a.jpg",
+      "hidden_dimension_ids": [
+        1534,
+        1535
+      ],
+      "changed": true,
+      "finish_id": 18,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-205.jpg"
+    },
+    {
+      "product_id": 206,
+      "slug": "lilac-note-holder",
+      "collection": "lilac",
+      "chosen_id": 1536,
+      "chosen_image": "products/reference-20261227/17f5075bacea9572cd37df04a3dda3ab.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/17f5075bacea9572cd37df04a3dda3ab.jpg",
+      "hidden_dimension_ids": [
+        1538,
+        1539
+      ],
+      "changed": true,
+      "finish_id": 18,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-206.jpg"
+    },
+    {
+      "product_id": 207,
+      "slug": "lilac-pen-holder",
+      "collection": "lilac",
+      "chosen_id": 1540,
+      "chosen_image": "products/reference-20261227/4868609a88224db93b34389a8949a07a.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/4868609a88224db93b34389a8949a07a.jpg",
+      "hidden_dimension_ids": [
+        1542,
+        1543
+      ],
+      "changed": true,
+      "finish_id": 18,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-207.jpg"
+    },
+    {
+      "product_id": 208,
+      "slug": "lilac-tissue-box",
+      "collection": "lilac",
+      "chosen_id": 1544,
+      "chosen_image": "products/reference-20261227/7e45c351754fe102c50ff50c8581ac36.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/7e45c351754fe102c50ff50c8581ac36.jpg",
+      "hidden_dimension_ids": [
+        1546,
+        1547
+      ],
+      "changed": true,
+      "finish_id": 18,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-208.jpg"
+    },
+    {
+      "product_id": 209,
+      "slug": "lilac-pen-stand",
+      "collection": "lilac",
+      "chosen_id": 1552,
+      "chosen_image": "products/reference-20261227/a8c9716908dd00940c9264c913268e93.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/a8c9716908dd00940c9264c913268e93.jpg",
+      "hidden_dimension_ids": [
+        841,
+        1553
+      ],
+      "changed": true,
+      "finish_id": 18,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-209.jpg"
+    },
+    {
+      "product_id": 210,
+      "slug": "lilac-phone-stand",
+      "collection": "lilac",
+      "chosen_id": 1548,
+      "chosen_image": "products/reference-20261227/b1d924f0afd9afd9abd2f5dd7d681a16.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/b1d924f0afd9afd9abd2f5dd7d681a16.jpg",
+      "hidden_dimension_ids": [
+        1550,
+        1551
+      ],
+      "changed": true,
+      "finish_id": 18,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-210.jpg"
+    },
+    {
+      "product_id": 211,
+      "slug": "lilac-coaster-set",
+      "collection": "lilac",
+      "chosen_id": 1558,
+      "chosen_image": "products/reference-20261227/a0855aec49a8beb71144f7c1cda92ae0.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/a0855aec49a8beb71144f7c1cda92ae0.jpg",
+      "hidden_dimension_ids": [
+        1560,
+        1561
+      ],
+      "changed": true,
+      "finish_id": 18,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-211.jpg"
+    },
+    {
+      "product_id": 212,
+      "slug": "lilac-card-box",
+      "collection": "lilac",
+      "chosen_id": 1554,
+      "chosen_image": "products/reference-20261227/fc8ead1257942f26d6b920eec970adbd.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/fc8ead1257942f26d6b920eec970adbd.jpg",
+      "hidden_dimension_ids": [
+        1556,
+        1557
+      ],
+      "changed": true,
+      "finish_id": 18,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-212.jpg"
+    },
+    {
+      "product_id": 213,
+      "slug": "lilac-stamp-box",
+      "collection": "lilac",
+      "chosen_id": 1562,
+      "chosen_image": "products/reference-20261227/aa2e26822d9ffd2d2a150a8e9994177f.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/aa2e26822d9ffd2d2a150a8e9994177f.jpg",
+      "hidden_dimension_ids": [
+        1564,
+        1565
+      ],
+      "changed": true,
+      "finish_id": 18,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-213.jpg"
+    },
+    {
+      "product_id": 214,
+      "slug": "lilac-letter-opener",
+      "collection": "lilac",
+      "chosen_id": 1566,
+      "chosen_image": "products/reference-20261227/253b95f388bc0926cba1703865dd68f8.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/253b95f388bc0926cba1703865dd68f8.jpg",
+      "hidden_dimension_ids": [
+        1568,
+        1569
+      ],
+      "changed": true,
+      "finish_id": 18,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-214.jpg"
+    },
+    {
+      "product_id": 89,
+      "slug": "trust-black-desk-pad",
+      "collection": "trust-black",
+      "chosen_id": 1572,
+      "chosen_image": "products/reference-20261227/e092d4d60fab52424ee9237527d88ced.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/e092d4d60fab52424ee9237527d88ced.jpg",
+      "hidden_dimension_ids": [
+        1573
+      ],
+      "changed": true,
+      "finish_id": 9,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-89.jpg"
+    },
+    {
+      "product_id": 90,
+      "slug": "trust-black-nameplate",
+      "collection": "trust-black",
+      "chosen_id": 1574,
+      "chosen_image": "products/reference-20261227/79f1c4a5215649a7d4ea9c97057fc092.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/79f1c4a5215649a7d4ea9c97057fc092.jpg",
+      "hidden_dimension_ids": [
+        1575
+      ],
+      "changed": true,
+      "finish_id": 9,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-90.jpg"
+    },
+    {
+      "product_id": 91,
+      "slug": "trust-black-document-tray",
+      "collection": "trust-black",
+      "chosen_id": 1576,
+      "chosen_image": "products/reference-20261227/927bc8a7ab917b80119677f3a87b8e25.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/927bc8a7ab917b80119677f3a87b8e25.jpg",
+      "hidden_dimension_ids": [
+        1577
+      ],
+      "changed": true,
+      "finish_id": 9,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-91.jpg"
+    },
+    {
+      "product_id": 92,
+      "slug": "trust-black-pen-holder",
+      "collection": "trust-black",
+      "chosen_id": 1580,
+      "chosen_image": "products/reference-20261227/dd220eaa8a7953412f4ba01edb276d05.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/dd220eaa8a7953412f4ba01edb276d05.jpg",
+      "hidden_dimension_ids": [
+        1581
+      ],
+      "changed": true,
+      "finish_id": 9,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-92.jpg"
+    },
+    {
+      "product_id": 93,
+      "slug": "trust-black-tissue-box",
+      "collection": "trust-black",
+      "chosen_id": 1582,
+      "chosen_image": "products/reference-20261227/dbbebb927de9c7e4424538c1680fe915.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/dbbebb927de9c7e4424538c1680fe915.jpg",
+      "hidden_dimension_ids": [
+        1583
+      ],
+      "changed": true,
+      "finish_id": 9,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-93.jpg"
+    },
+    {
+      "product_id": 94,
+      "slug": "trust-black-phone-stand",
+      "collection": "trust-black",
+      "chosen_id": 1584,
+      "chosen_image": "products/reference-20261227/2122a21a280e8d9d9f5f13ff0a0ec2a9.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/2122a21a280e8d9d9f5f13ff0a0ec2a9.jpg",
+      "hidden_dimension_ids": [
+        1585
+      ],
+      "changed": true,
+      "finish_id": 9,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-94.jpg"
+    },
+    {
+      "product_id": 95,
+      "slug": "trust-black-letter-holder",
+      "collection": "trust-black",
+      "chosen_id": 1586,
+      "chosen_image": "products/reference-20261227/8fed28710e2047774db8d5a5e30ce51e.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/8fed28710e2047774db8d5a5e30ce51e.jpg",
+      "hidden_dimension_ids": [
+        1587
+      ],
+      "changed": true,
+      "finish_id": 9,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-95.jpg"
+    },
+    {
+      "product_id": 96,
+      "slug": "trust-black-memo-holder",
+      "collection": "trust-black",
+      "chosen_id": 1588,
+      "chosen_image": "products/reference-20261227/ecc94994b29e0a9f3944fb5aa558a802.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/ecc94994b29e0a9f3944fb5aa558a802.jpg",
+      "hidden_dimension_ids": [
+        1589
+      ],
+      "changed": true,
+      "finish_id": 9,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-96.jpg"
+    },
+    {
+      "product_id": 97,
+      "slug": "trust-black-note-holder",
+      "collection": "trust-black",
+      "chosen_id": 1578,
+      "chosen_image": "products/reference-20261227/650445c4af47d79b74a1ca10a9fb439f.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/650445c4af47d79b74a1ca10a9fb439f.jpg",
+      "hidden_dimension_ids": [
+        1579
+      ],
+      "changed": true,
+      "finish_id": 9,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-97.jpg"
+    },
+    {
+      "product_id": 98,
+      "slug": "trust-black-coaster-set",
+      "collection": "trust-black",
+      "chosen_id": 1590,
+      "chosen_image": "products/reference-20261227/03f09a282c1431c3afe88dd43a4be4e4.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/03f09a282c1431c3afe88dd43a4be4e4.jpg",
+      "hidden_dimension_ids": [
+        1591
+      ],
+      "changed": true,
+      "finish_id": 9,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-98.jpg"
+    },
+    {
+      "product_id": 99,
+      "slug": "trust-black-stamp-box",
+      "collection": "trust-black",
+      "chosen_id": 1592,
+      "chosen_image": "products/reference-20261227/9e3b1e2f69ff9b625b4d692bd631dd04.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/9e3b1e2f69ff9b625b4d692bd631dd04.jpg",
+      "hidden_dimension_ids": [
+        1593
+      ],
+      "changed": true,
+      "finish_id": 9,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-99.jpg"
+    },
+    {
+      "product_id": 77,
+      "slug": "silver-desk-pad",
+      "collection": "silver",
+      "chosen_id": 1595,
+      "chosen_image": "products/reference-20261227/bde9bb81e9b6d148c488b713ab358360.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/bde9bb81e9b6d148c488b713ab358360.jpg",
+      "hidden_dimension_ids": [
+        1596
+      ],
+      "changed": true,
+      "finish_id": 8,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-77.jpg"
+    },
+    {
+      "product_id": 78,
+      "slug": "silver-nameplate",
+      "collection": "silver",
+      "chosen_id": 1597,
+      "chosen_image": "products/reference-20261227/39adc61b04fd79f37518ccf4a00f1c4a.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/39adc61b04fd79f37518ccf4a00f1c4a.jpg",
+      "hidden_dimension_ids": [
+        1598
+      ],
+      "changed": true,
+      "finish_id": 8,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-78.jpg"
+    },
+    {
+      "product_id": 79,
+      "slug": "silver-document-tray",
+      "collection": "silver",
+      "chosen_id": 1599,
+      "chosen_image": "products/reference-20261227/921e69d6ce2fa63eb2919573187bd87a.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/921e69d6ce2fa63eb2919573187bd87a.jpg",
+      "hidden_dimension_ids": [
+        1600
+      ],
+      "changed": true,
+      "finish_id": 8,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-79.jpg"
+    },
+    {
+      "product_id": 80,
+      "slug": "silver-pen-holder",
+      "collection": "silver",
+      "chosen_id": 1603,
+      "chosen_image": "products/reference-20261227/ab81ef6d3f21ccbc04d2a17a703ce93f.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/ab81ef6d3f21ccbc04d2a17a703ce93f.jpg",
+      "hidden_dimension_ids": [
+        1604
+      ],
+      "changed": true,
+      "finish_id": 8,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-80.jpg"
+    },
+    {
+      "product_id": 81,
+      "slug": "silver-tissue-box",
+      "collection": "silver",
+      "chosen_id": 1605,
+      "chosen_image": "products/reference-20261227/a4be4c9fabe391384ac84d08b8e94f70.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/a4be4c9fabe391384ac84d08b8e94f70.jpg",
+      "hidden_dimension_ids": [
+        1606
+      ],
+      "changed": true,
+      "finish_id": 8,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-81.jpg"
+    },
+    {
+      "product_id": 82,
+      "slug": "silver-phone-stand",
+      "collection": "silver",
+      "chosen_id": 1607,
+      "chosen_image": "products/reference-20261227/64e0bbbe486b267728e575c1375f48f0.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/64e0bbbe486b267728e575c1375f48f0.jpg",
+      "hidden_dimension_ids": [
+        1608
+      ],
+      "changed": true,
+      "finish_id": 8,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-82.jpg"
+    },
+    {
+      "product_id": 83,
+      "slug": "silver-letter-holder",
+      "collection": "silver",
+      "chosen_id": 1609,
+      "chosen_image": "products/reference-20261227/a50368eeb06d7a0dde88262bdd55a438.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/a50368eeb06d7a0dde88262bdd55a438.jpg",
+      "hidden_dimension_ids": [
+        1610
+      ],
+      "changed": true,
+      "finish_id": 8,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-83.jpg"
+    },
+    {
+      "product_id": 84,
+      "slug": "silver-memo-holder",
+      "collection": "silver",
+      "chosen_id": 1611,
+      "chosen_image": "products/reference-20261227/814a642db4aaed82249ebc1c7c0d4069.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/814a642db4aaed82249ebc1c7c0d4069.jpg",
+      "hidden_dimension_ids": [
+        1612
+      ],
+      "changed": true,
+      "finish_id": 8,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-84.jpg"
+    },
+    {
+      "product_id": 85,
+      "slug": "silver-note-holder",
+      "collection": "silver",
+      "chosen_id": 1601,
+      "chosen_image": "products/reference-20261227/67fda558e7c21a57d027f2af5a2ab64b.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/67fda558e7c21a57d027f2af5a2ab64b.jpg",
+      "hidden_dimension_ids": [
+        1602
+      ],
+      "changed": true,
+      "finish_id": 8,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-85.jpg"
+    },
+    {
+      "product_id": 86,
+      "slug": "silver-coaster-set",
+      "collection": "silver",
+      "chosen_id": 1613,
+      "chosen_image": "products/reference-20261227/4b270caee1c49d44a84258ad7460eeae.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/4b270caee1c49d44a84258ad7460eeae.jpg",
+      "hidden_dimension_ids": [
+        1614
+      ],
+      "changed": true,
+      "finish_id": 8,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-86.jpg"
+    },
+    {
+      "product_id": 87,
+      "slug": "silver-stamp-box",
+      "collection": "silver",
+      "chosen_id": 1615,
+      "chosen_image": "products/reference-20261227/f63a63e82be5d812f1ecf8bddfb6fff3.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/f63a63e82be5d812f1ecf8bddfb6fff3.jpg",
+      "hidden_dimension_ids": [
+        1616
+      ],
+      "changed": true,
+      "finish_id": 8,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-87.jpg"
+    },
+    {
+      "product_id": 66,
+      "slug": "trust-desk-pad",
+      "collection": "trust",
+      "chosen_id": 1619,
+      "chosen_image": "products/reference-20261227/f0a304550a120e3076f044c78ccdd1e2.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/f0a304550a120e3076f044c78ccdd1e2.jpg",
+      "hidden_dimension_ids": [
+        1620
+      ],
+      "changed": true,
+      "finish_id": 7,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-66.jpg"
+    },
+    {
+      "product_id": 67,
+      "slug": "trust-nameplate",
+      "collection": "trust",
+      "chosen_id": 1621,
+      "chosen_image": "products/reference-20261227/256cc63ba1f44808d8542b5a7520171d.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/256cc63ba1f44808d8542b5a7520171d.jpg",
+      "hidden_dimension_ids": [
+        1622
+      ],
+      "changed": true,
+      "finish_id": 7,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-67.jpg"
+    },
+    {
+      "product_id": 68,
+      "slug": "trust-document-tray",
+      "collection": "trust",
+      "chosen_id": 1623,
+      "chosen_image": "products/reference-20261227/c35c8d58f91de5d9839ffb3d11ce1e02.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/c35c8d58f91de5d9839ffb3d11ce1e02.jpg",
+      "hidden_dimension_ids": [
+        1624
+      ],
+      "changed": true,
+      "finish_id": 7,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-68.jpg"
+    },
+    {
+      "product_id": 69,
+      "slug": "trust-pen-holder",
+      "collection": "trust",
+      "chosen_id": 1627,
+      "chosen_image": "products/reference-20261227/d0d74f4475d0283e7edc3e0f190dd1f0.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/d0d74f4475d0283e7edc3e0f190dd1f0.jpg",
+      "hidden_dimension_ids": [
+        1628
+      ],
+      "changed": true,
+      "finish_id": 7,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-69.jpg"
+    },
+    {
+      "product_id": 70,
+      "slug": "trust-tissue-box",
+      "collection": "trust",
+      "chosen_id": 1629,
+      "chosen_image": "products/reference-20261227/7cb9887f486731f78faeb38f9dacc5e4.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/7cb9887f486731f78faeb38f9dacc5e4.jpg",
+      "hidden_dimension_ids": [
+        1630
+      ],
+      "changed": true,
+      "finish_id": 7,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-70.jpg"
+    },
+    {
+      "product_id": 71,
+      "slug": "trust-phone-stand",
+      "collection": "trust",
+      "chosen_id": 1631,
+      "chosen_image": "products/reference-20261227/948c9443020529fc11bd9e056df27711.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/948c9443020529fc11bd9e056df27711.jpg",
+      "hidden_dimension_ids": [
+        1632
+      ],
+      "changed": true,
+      "finish_id": 7,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-71.jpg"
+    },
+    {
+      "product_id": 72,
+      "slug": "trust-letter-holder",
+      "collection": "trust",
+      "chosen_id": 1633,
+      "chosen_image": "products/reference-20261227/01f003b33f44eb655eb43799f0e7bcce.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/01f003b33f44eb655eb43799f0e7bcce.jpg",
+      "hidden_dimension_ids": [
+        1634
+      ],
+      "changed": true,
+      "finish_id": 7,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-72.jpg"
+    },
+    {
+      "product_id": 73,
+      "slug": "trust-memo-holder",
+      "collection": "trust",
+      "chosen_id": 1635,
+      "chosen_image": "products/reference-20261227/bc52c4a022e92f75ad7b38d2710ae296.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/bc52c4a022e92f75ad7b38d2710ae296.jpg",
+      "hidden_dimension_ids": [
+        1636
+      ],
+      "changed": true,
+      "finish_id": 7,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-73.jpg"
+    },
+    {
+      "product_id": 74,
+      "slug": "trust-note-holder",
+      "collection": "trust",
+      "chosen_id": 1625,
+      "chosen_image": "products/reference-20261227/1169dda529381c79093bad70d6f78843.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/1169dda529381c79093bad70d6f78843.jpg",
+      "hidden_dimension_ids": [
+        1626
+      ],
+      "changed": true,
+      "finish_id": 7,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-74.jpg"
+    },
+    {
+      "product_id": 75,
+      "slug": "trust-coaster-set",
+      "collection": "trust",
+      "chosen_id": 1639,
+      "chosen_image": "products/reference-20261227/d903b24aacde5aec1a9063b5ea3a2cc2.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/d903b24aacde5aec1a9063b5ea3a2cc2.jpg",
+      "hidden_dimension_ids": [
+        1640
+      ],
+      "changed": true,
+      "finish_id": 7,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-75.jpg"
+    },
+    {
+      "product_id": 76,
+      "slug": "trust-stamp-box",
+      "collection": "trust",
+      "chosen_id": 1637,
+      "chosen_image": "products/reference-20261227/bd69cb59d960cdf812d2676488c8234d.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/bd69cb59d960cdf812d2676488c8234d.jpg",
+      "hidden_dimension_ids": [
+        1638
+      ],
+      "changed": true,
+      "finish_id": 7,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-76.jpg"
+    },
+    {
+      "product_id": 101,
+      "slug": "trust-brown-desk-pad",
+      "collection": "trust-brown",
+      "chosen_id": 734,
+      "chosen_image": "products/trust-brown-desk-pad/Kent-TrustBrown-01-desk-pad.png",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/trust-brown-desk-pad/Kent-TrustBrown-01-desk-pad.png",
+      "hidden_dimension_ids": [
+        1646
+      ],
+      "changed": true,
+      "finish_id": 10,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-101.jpg"
+    },
+    {
+      "product_id": 102,
+      "slug": "trust-brown-nameplate",
+      "collection": "trust-brown",
+      "chosen_id": 751,
+      "chosen_image": "products/trust-brown-nameplate/Kent-TrustBrown-02-nameplate.png",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/trust-brown-nameplate/Kent-TrustBrown-02-nameplate.png",
+      "hidden_dimension_ids": [
+        1645
+      ],
+      "changed": true,
+      "finish_id": 10,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-102.jpg"
+    },
+    {
+      "product_id": 103,
+      "slug": "trust-brown-document-tray",
+      "collection": "trust-brown",
+      "chosen_id": 767,
+      "chosen_image": "products/trust-brown-document-tray/Kent-TrustBrown-03-document-tray.png",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/trust-brown-document-tray/Kent-TrustBrown-03-document-tray.png",
+      "hidden_dimension_ids": [
+        1642
+      ],
+      "changed": true,
+      "finish_id": 10,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-103.jpg"
+    },
+    {
+      "product_id": 104,
+      "slug": "trust-brown-tissue-box",
+      "collection": "trust-brown",
+      "chosen_id": 784,
+      "chosen_image": "products/trust-brown-tissue-box/Kent-TrustBrown-04-tissue-box.png",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/trust-brown-tissue-box/Kent-TrustBrown-04-tissue-box.png",
+      "hidden_dimension_ids": [
+        1643
+      ],
+      "changed": true,
+      "finish_id": 10,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-104.jpg"
+    },
+    {
+      "product_id": 105,
+      "slug": "trust-brown-card-tray",
+      "collection": "trust-brown",
+      "chosen_id": 801,
+      "chosen_image": "products/trust-brown-card-tray/Kent-TrustBrown-05-card-tray.png",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/trust-brown-card-tray/Kent-TrustBrown-05-card-tray.png",
+      "hidden_dimension_ids": [
+        1653
+      ],
+      "changed": true,
+      "finish_id": 10,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-105.jpg"
+    },
+    {
+      "product_id": 106,
+      "slug": "trust-brown-pen-holder",
+      "collection": "trust-brown",
+      "chosen_id": 817,
+      "chosen_image": "products/trust-brown-pen-holder/Kent-TrustBrown-06-pen-holder.png",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/trust-brown-pen-holder/Kent-TrustBrown-06-pen-holder.png",
+      "hidden_dimension_ids": [
+        1650
+      ],
+      "changed": true,
+      "finish_id": 10,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-106.jpg"
+    },
+    {
+      "product_id": 107,
+      "slug": "trust-brown-letter-holder",
+      "collection": "trust-brown",
+      "chosen_id": 834,
+      "chosen_image": "products/trust-brown-letter-holder/Kent-TrustBrown-07-letter-holder.png",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/trust-brown-letter-holder/Kent-TrustBrown-07-letter-holder.png",
+      "hidden_dimension_ids": [
+        1644
+      ],
+      "changed": true,
+      "finish_id": 10,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-107.jpg"
+    },
+    {
+      "product_id": 108,
+      "slug": "trust-brown-memo-holder",
+      "collection": "trust-brown",
+      "chosen_id": 850,
+      "chosen_image": "products/trust-brown-memo-holder/Kent-TrustBrown-08-memo-holder.png",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/trust-brown-memo-holder/Kent-TrustBrown-08-memo-holder.png",
+      "hidden_dimension_ids": [
+        1647
+      ],
+      "changed": true,
+      "finish_id": 10,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-108.jpg"
+    },
+    {
+      "product_id": 109,
+      "slug": "trust-brown-coaster-set",
+      "collection": "trust-brown",
+      "chosen_id": 866,
+      "chosen_image": "products/trust-brown-coaster-set/Kent-TrustBrown-09-coaster-set.png",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/trust-brown-coaster-set/Kent-TrustBrown-09-coaster-set.png",
+      "hidden_dimension_ids": [
+        1649
+      ],
+      "changed": true,
+      "finish_id": 10,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-109.jpg"
+    },
+    {
+      "product_id": 110,
+      "slug": "trust-brown-stamp-box",
+      "collection": "trust-brown",
+      "chosen_id": 883,
+      "chosen_image": "products/trust-brown-stamp-box/Kent-TrustBrown-10-stamp-box.png",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/trust-brown-stamp-box/Kent-TrustBrown-10-stamp-box.png",
+      "hidden_dimension_ids": [
+        1651
+      ],
+      "changed": true,
+      "finish_id": 10,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-110.jpg"
+    },
+    {
+      "product_id": 111,
+      "slug": "trust-brown-phone-stand",
+      "collection": "trust-brown",
+      "chosen_id": 897,
+      "chosen_image": "products/trust-brown-phone-stand/Kent-TrustBrown-11-phone-stand.png",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/trust-brown-phone-stand/Kent-TrustBrown-11-phone-stand.png",
+      "hidden_dimension_ids": [
+        1648
+      ],
+      "changed": true,
+      "finish_id": 10,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-111.jpg"
+    },
+    {
+      "product_id": 113,
+      "slug": "trust-brown-letter-opener",
+      "collection": "trust-brown",
+      "chosen_id": 914,
+      "chosen_image": "products/trust-brown-letter-opener/Kent-TrustBrown-13-letter-opener.png",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/trust-brown-letter-opener/Kent-TrustBrown-13-letter-opener.png",
+      "hidden_dimension_ids": [
+        1652
+      ],
+      "changed": true,
+      "finish_id": 10,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-113.jpg"
+    },
+    {
+      "product_id": 150,
+      "slug": "doba-note-holder",
+      "collection": "doba",
+      "chosen_id": 1654,
+      "chosen_image": "products/reference-20261227/36fdae2a01a7428ca8c41fe46210acfe.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/36fdae2a01a7428ca8c41fe46210acfe.jpg",
+      "hidden_dimension_ids": [
+        1656,
+        1657
+      ],
+      "changed": true,
+      "finish_id": 13,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-150.jpg"
+    },
+    {
+      "product_id": 175,
+      "slug": "cardian-bino-note-holder",
+      "collection": "cardian-bino",
+      "chosen_id": 1658,
+      "chosen_image": "products/reference-20261227/59d72db919d0aecc2b925544be9cbbc6.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/59d72db919d0aecc2b925544be9cbbc6.jpg",
+      "hidden_dimension_ids": [
+        1662,
+        1663
+      ],
+      "changed": true,
+      "finish_id": 15,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-175.jpg"
+    },
+    {
+      "product_id": 141,
+      "slug": "doba-desk-pad",
+      "collection": "doba",
+      "chosen_id": 737,
+      "chosen_image": "products/doba-desk-pad/Kent-Doba-01-desk-pad.png",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/doba-desk-pad/Kent-Doba-01-desk-pad.png",
+      "hidden_dimension_ids": [
+        1680
+      ],
+      "changed": true,
+      "finish_id": 13,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-141.jpg"
+    },
+    {
+      "product_id": 142,
+      "slug": "doba-nameplate",
+      "collection": "doba",
+      "chosen_id": 1670,
+      "chosen_image": "products/reference-20261227/3827b5060a7d15930a1914689b2be245.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/3827b5060a7d15930a1914689b2be245.jpg",
+      "hidden_dimension_ids": [
+        1676,
+        1677
+      ],
+      "changed": true,
+      "finish_id": 13,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-142.jpg"
+    },
+    {
+      "product_id": 143,
+      "slug": "doba-document-tray",
+      "collection": "doba",
+      "chosen_id": 770,
+      "chosen_image": "products/doba-document-tray/Kent-Doba-03-document-tray.png",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/doba-document-tray/Kent-Doba-03-document-tray.png",
+      "hidden_dimension_ids": [
+        1678
+      ],
+      "changed": true,
+      "finish_id": 13,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-143.jpg"
+    },
+    {
+      "product_id": 144,
+      "slug": "doba-pen-holder",
+      "collection": "doba",
+      "chosen_id": 787,
+      "chosen_image": "products/doba-pen-holder/Kent-Doba-04-pen-holder.png",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/doba-pen-holder/Kent-Doba-04-pen-holder.png",
+      "hidden_dimension_ids": [
+        1679
+      ],
+      "changed": true,
+      "finish_id": 13,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-144.jpg"
+    },
+    {
+      "product_id": 145,
+      "slug": "doba-tissue-box",
+      "collection": "doba",
+      "chosen_id": 1682,
+      "chosen_image": "products/reference-20261227/d8b1be523b1275299f84bcf2eedbb43a.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/d8b1be523b1275299f84bcf2eedbb43a.jpg",
+      "hidden_dimension_ids": [
+        1685,
+        1686,
+        1687
+      ],
+      "changed": true,
+      "finish_id": 13,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-145.jpg"
+    },
+    {
+      "product_id": 146,
+      "slug": "doba-phone-stand",
+      "collection": "doba",
+      "chosen_id": 820,
+      "chosen_image": "products/doba-phone-stand/Kent-Doba-06-phone-stand.png",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/doba-phone-stand/Kent-Doba-06-phone-stand.png",
+      "hidden_dimension_ids": [
+        1669
+      ],
+      "changed": true,
+      "finish_id": 13,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-146.jpg"
+    },
+    {
+      "product_id": 147,
+      "slug": "doba-letter-holder",
+      "collection": "doba",
+      "chosen_id": 837,
+      "chosen_image": "products/doba-letter-holder/Kent-Doba-07-letter-holder.png",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/doba-letter-holder/Kent-Doba-07-letter-holder.png",
+      "hidden_dimension_ids": [
+        1668
+      ],
+      "changed": true,
+      "finish_id": 13,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-147.jpg"
+    },
+    {
+      "product_id": 148,
+      "slug": "doba-memo-holder",
+      "collection": "doba",
+      "chosen_id": 853,
+      "chosen_image": "products/doba-coaster-set/Kent-Doba-09-coaster-set.png",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/doba-coaster-set/Kent-Doba-09-coaster-set.png",
+      "hidden_dimension_ids": [
+        1681
+      ],
+      "changed": true,
+      "finish_id": 13,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-148.jpg"
+    },
+    {
+      "product_id": 149,
+      "slug": "doba-coaster-set",
+      "collection": "doba",
+      "chosen_id": 869,
+      "chosen_image": "products/doba-memo-holder/Kent-Doba-08-memo-holder.png",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/doba-memo-holder/Kent-Doba-08-memo-holder.png",
+      "hidden_dimension_ids": [
+        1667
+      ],
+      "changed": true,
+      "finish_id": 13,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-149.jpg"
+    },
+    {
+      "product_id": 151,
+      "slug": "doba-stamp-box",
+      "collection": "doba",
+      "chosen_id": 900,
+      "chosen_image": "products/doba-stamp-box/Kent-Doba-11-stamp-box.png",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/doba-stamp-box/Kent-Doba-11-stamp-box.png",
+      "hidden_dimension_ids": [
+        1666
+      ],
+      "changed": true,
+      "finish_id": 13,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-151.jpg"
+    },
+    {
+      "product_id": 392,
+      "slug": "doba-letter-opener",
+      "collection": "doba",
+      "chosen_id": 908,
+      "chosen_image": "products/doba-letter-opener/clean-no-dimensions-v1.png",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/doba-letter-opener/reviewed-351856.jpg",
+      "hidden_dimension_ids": [
+        908,
+        1688,
+        728
+      ],
+      "changed": true,
+      "finish_id": 13,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-392.jpg"
+    },
+    {
+      "product_id": 414,
+      "slug": "marron-serving-box",
+      "collection": "reference-accessories",
+      "chosen_id": 1693,
+      "chosen_image": "products/reference-20261227/754df4c45601d8d26141aa43f380cbdf.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/754df4c45601d8d26141aa43f380cbdf.jpg",
+      "hidden_dimension_ids": [
+        1695,
+        1696
+      ],
+      "changed": true,
+      "finish_id": 28,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-414.jpg"
+    },
+    {
+      "product_id": 415,
+      "slug": "handmade-gold-nameplate",
+      "collection": "reference-accessories",
+      "chosen_id": 1697,
+      "chosen_image": "products/reference-20261227/e62c150e06a78b11cf221382190ea0f8.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/e62c150e06a78b11cf221382190ea0f8.jpg",
+      "hidden_dimension_ids": [
+        1698,
+        1699,
+        1700
+      ],
+      "changed": true,
+      "finish_id": 39,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-415.jpg"
+    },
+    {
+      "product_id": 170,
+      "slug": "cardian-bino-tissue-box",
+      "collection": "cardian-bino",
+      "chosen_id": 1701,
+      "chosen_image": "products/reference-20261227/f8fb3a7bf6e85ff766ac1abfde99d848.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/f8fb3a7bf6e85ff766ac1abfde99d848.jpg",
+      "hidden_dimension_ids": [
+        1709,
+        1710,
+        1711
+      ],
+      "changed": true,
+      "finish_id": 15,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-170.jpg"
+    },
+    {
+      "product_id": 167,
+      "slug": "cardian-bino-nameplate",
+      "collection": "cardian-bino",
+      "chosen_id": 1712,
+      "chosen_image": "products/reference-20261227/2acafc8ac6aca5458919fce7d2c04deb.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/2acafc8ac6aca5458919fce7d2c04deb.jpg",
+      "hidden_dimension_ids": [
+        1722,
+        1723,
+        1724,
+        1725,
+        1726
+      ],
+      "changed": true,
+      "finish_id": 15,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-167.jpg"
+    },
+    {
+      "product_id": 416,
+      "slug": "handmade-brown-nameplate",
+      "collection": "reference-accessories",
+      "chosen_id": 1727,
+      "chosen_image": "products/reference-20261227/24e62856229c72c51d76da61f2c089ad.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/24e62856229c72c51d76da61f2c089ad.jpg",
+      "hidden_dimension_ids": [
+        1728,
+        1729,
+        1730
+      ],
+      "changed": true,
+      "finish_id": 40,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-416.jpg"
+    },
+    {
+      "product_id": 253,
+      "slug": "leyenda-black-nameplate",
+      "collection": "leyenda-black",
+      "chosen_id": 1731,
+      "chosen_image": "products/reference-20261227/5656b012f1ade92526d63e538d54000d.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/5656b012f1ade92526d63e538d54000d.jpg",
+      "hidden_dimension_ids": [
+        1737,
+        1738
+      ],
+      "changed": true,
+      "finish_id": 22,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-253.jpg"
+    },
+    {
+      "product_id": 417,
+      "slug": "leyenda-oval-nameplate",
+      "collection": "leyenda",
+      "chosen_id": 1739,
+      "chosen_image": "products/reference-20261227/d4c9fe62e0ca4ceb8f0a1d53a85895c9.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/d4c9fe62e0ca4ceb8f0a1d53a85895c9.jpg",
+      "hidden_dimension_ids": [
+        1742,
+        1743
+      ],
+      "changed": true,
+      "finish_id": 19,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-417.jpg"
+    },
+    {
+      "product_id": 128,
+      "slug": "green-desk-pad",
+      "collection": "green",
+      "chosen_id": 1762,
+      "chosen_image": "products/reference-20261227/b698545f8739eda8dbd92bc19f8afcb6.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/b698545f8739eda8dbd92bc19f8afcb6.jpg",
+      "hidden_dimension_ids": [
+        1763
+      ],
+      "changed": true,
+      "finish_id": 12,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-128.jpg"
+    },
+    {
+      "product_id": 129,
+      "slug": "green-nameplate",
+      "collection": "green",
+      "chosen_id": 1746,
+      "chosen_image": "products/reference-20261227/a261ba533da0c88b810a51cfa4e3e174.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/a261ba533da0c88b810a51cfa4e3e174.jpg",
+      "hidden_dimension_ids": [
+        1747
+      ],
+      "changed": true,
+      "finish_id": 12,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-129.jpg"
+    },
+    {
+      "product_id": 130,
+      "slug": "green-document-tray",
+      "collection": "green",
+      "chosen_id": 1768,
+      "chosen_image": "products/reference-20261227/a65c0ec529020f810b81b2d40657d9e3.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/a65c0ec529020f810b81b2d40657d9e3.jpg",
+      "hidden_dimension_ids": [
+        1769
+      ],
+      "changed": true,
+      "finish_id": 12,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-130.jpg"
+    },
+    {
+      "product_id": 131,
+      "slug": "green-pen-holder",
+      "collection": "green",
+      "chosen_id": 1760,
+      "chosen_image": "products/reference-20261227/b704302a56b7f78d36f9c69944234407.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/b704302a56b7f78d36f9c69944234407.jpg",
+      "hidden_dimension_ids": [
+        1761
+      ],
+      "changed": true,
+      "finish_id": 12,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-131.jpg"
+    },
+    {
+      "product_id": 132,
+      "slug": "green-tissue-box",
+      "collection": "green",
+      "chosen_id": 1766,
+      "chosen_image": "products/reference-20261227/1595e3c2258012df075a35e68d72de6b.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/1595e3c2258012df075a35e68d72de6b.jpg",
+      "hidden_dimension_ids": [
+        1767
+      ],
+      "changed": true,
+      "finish_id": 12,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-132.jpg"
+    },
+    {
+      "product_id": 133,
+      "slug": "green-phone-stand",
+      "collection": "green",
+      "chosen_id": 1758,
+      "chosen_image": "products/reference-20261227/46f724bda86ba72bb76a6735a5afdd72.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/46f724bda86ba72bb76a6735a5afdd72.jpg",
+      "hidden_dimension_ids": [
+        1759
+      ],
+      "changed": true,
+      "finish_id": 12,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-133.jpg"
+    },
+    {
+      "product_id": 134,
+      "slug": "green-letter-holder",
+      "collection": "green",
+      "chosen_id": 1754,
+      "chosen_image": "products/reference-20261227/06bd4535fbd00c85277ebb2ee372751f.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/06bd4535fbd00c85277ebb2ee372751f.jpg",
+      "hidden_dimension_ids": [
+        1755
+      ],
+      "changed": true,
+      "finish_id": 12,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-134.jpg"
+    },
+    {
+      "product_id": 135,
+      "slug": "green-memo-holder",
+      "collection": "green",
+      "chosen_id": 1764,
+      "chosen_image": "products/reference-20261227/b14e67cfe5a463d1d75cca4e52588b47.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/b14e67cfe5a463d1d75cca4e52588b47.jpg",
+      "hidden_dimension_ids": [
+        1765
+      ],
+      "changed": true,
+      "finish_id": 12,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-135.jpg"
+    },
+    {
+      "product_id": 136,
+      "slug": "green-note-holder",
+      "collection": "green",
+      "chosen_id": 1748,
+      "chosen_image": "products/reference-20261227/19c4e8a177c80880c871d51e5602b3ab.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/19c4e8a177c80880c871d51e5602b3ab.jpg",
+      "hidden_dimension_ids": [
+        1749
+      ],
+      "changed": true,
+      "finish_id": 12,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-136.jpg"
+    },
+    {
+      "product_id": 137,
+      "slug": "green-coaster-set",
+      "collection": "green",
+      "chosen_id": 1752,
+      "chosen_image": "products/reference-20261227/8da77ffd5a876666edb60110c527fb76.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/8da77ffd5a876666edb60110c527fb76.jpg",
+      "hidden_dimension_ids": [
+        1753
+      ],
+      "changed": true,
+      "finish_id": 12,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-137.jpg"
+    },
+    {
+      "product_id": 138,
+      "slug": "green-card-box",
+      "collection": "green",
+      "chosen_id": 1750,
+      "chosen_image": "products/reference-20261227/34b9e34f225e9a6b3c7f1862a79ffd12.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/34b9e34f225e9a6b3c7f1862a79ffd12.jpg",
+      "hidden_dimension_ids": [
+        1751
+      ],
+      "changed": true,
+      "finish_id": 12,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-138.jpg"
+    },
+    {
+      "product_id": 139,
+      "slug": "green-letter-opener",
+      "collection": "green",
+      "chosen_id": 1756,
+      "chosen_image": "products/reference-20261227/2ee2106b3dda654a54bc25d7028265e2.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/2ee2106b3dda654a54bc25d7028265e2.jpg",
+      "hidden_dimension_ids": [
+        1757
+      ],
+      "changed": true,
+      "finish_id": 12,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-139.jpg"
+    },
+    {
+      "product_id": 153,
+      "slug": "silver-v2-desk-pad",
+      "collection": "silver-v2",
+      "chosen_id": 1786,
+      "chosen_image": "products/reference-20261227/87e5871b8fcb26ff90752020c9a66810.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/87e5871b8fcb26ff90752020c9a66810.jpg",
+      "hidden_dimension_ids": [
+        1787
+      ],
+      "changed": true,
+      "finish_id": 14,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-153.jpg"
+    },
+    {
+      "product_id": 154,
+      "slug": "silver-v2-nameplate",
+      "collection": "silver-v2",
+      "chosen_id": 1772,
+      "chosen_image": "products/reference-20261227/837f1108122a75d574d2bfa93b46d569.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/837f1108122a75d574d2bfa93b46d569.jpg",
+      "hidden_dimension_ids": [
+        1773
+      ],
+      "changed": true,
+      "finish_id": 14,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-154.jpg"
+    },
+    {
+      "product_id": 155,
+      "slug": "silver-v2-document-tray",
+      "collection": "silver-v2",
+      "chosen_id": 1794,
+      "chosen_image": "products/reference-20261227/073a5ee6014063f79aea233807fec717.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/073a5ee6014063f79aea233807fec717.jpg",
+      "hidden_dimension_ids": [
+        1795
+      ],
+      "changed": true,
+      "finish_id": 14,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-155.jpg"
+    },
+    {
+      "product_id": 156,
+      "slug": "silver-v2-pen-holder",
+      "collection": "silver-v2",
+      "chosen_id": 1788,
+      "chosen_image": "products/reference-20261227/74aba79ca0d25f3d8e5a104be82905a9.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/74aba79ca0d25f3d8e5a104be82905a9.jpg",
+      "hidden_dimension_ids": [
+        1789
+      ],
+      "changed": true,
+      "finish_id": 14,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-156.jpg"
+    },
+    {
+      "product_id": 157,
+      "slug": "silver-v2-tissue-box",
+      "collection": "silver-v2",
+      "chosen_id": 1792,
+      "chosen_image": "products/reference-20261227/0bc1335cd0324844e028c85b515dc4a5.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/0bc1335cd0324844e028c85b515dc4a5.jpg",
+      "hidden_dimension_ids": [
+        1793
+      ],
+      "changed": true,
+      "finish_id": 14,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-157.jpg"
+    },
+    {
+      "product_id": 158,
+      "slug": "silver-v2-phone-stand",
+      "collection": "silver-v2",
+      "chosen_id": 1784,
+      "chosen_image": "products/reference-20261227/55c1a8f640f73e5e3f81321d7c4d9673.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/55c1a8f640f73e5e3f81321d7c4d9673.jpg",
+      "hidden_dimension_ids": [
+        1785
+      ],
+      "changed": true,
+      "finish_id": 14,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-158.jpg"
+    },
+    {
+      "product_id": 159,
+      "slug": "silver-v2-letter-holder",
+      "collection": "silver-v2",
+      "chosen_id": 1780,
+      "chosen_image": "products/reference-20261227/7433b49874fe6cf570eea54a035ecba5.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/7433b49874fe6cf570eea54a035ecba5.jpg",
+      "hidden_dimension_ids": [
+        1781
+      ],
+      "changed": true,
+      "finish_id": 14,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-159.jpg"
+    },
+    {
+      "product_id": 160,
+      "slug": "silver-v2-memo-holder",
+      "collection": "silver-v2",
+      "chosen_id": 1790,
+      "chosen_image": "products/reference-20261227/c0e749070f499942a299df8c8a07a785.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/c0e749070f499942a299df8c8a07a785.jpg",
+      "hidden_dimension_ids": [
+        1791
+      ],
+      "changed": true,
+      "finish_id": 14,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-160.jpg"
+    },
+    {
+      "product_id": 161,
+      "slug": "silver-v2-note-holder",
+      "collection": "silver-v2",
+      "chosen_id": 1774,
+      "chosen_image": "products/reference-20261227/0c7b3211c440d67ba8673805a5d99adb.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/0c7b3211c440d67ba8673805a5d99adb.jpg",
+      "hidden_dimension_ids": [
+        1775
+      ],
+      "changed": true,
+      "finish_id": 14,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-161.jpg"
+    },
+    {
+      "product_id": 162,
+      "slug": "silver-v2-coaster-set",
+      "collection": "silver-v2",
+      "chosen_id": 1778,
+      "chosen_image": "products/reference-20261227/326fe6a8889a631058b2f67fa9b4b789.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/326fe6a8889a631058b2f67fa9b4b789.jpg",
+      "hidden_dimension_ids": [
+        1779
+      ],
+      "changed": true,
+      "finish_id": 14,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-162.jpg"
+    },
+    {
+      "product_id": 163,
+      "slug": "silver-v2-card-box",
+      "collection": "silver-v2",
+      "chosen_id": 1776,
+      "chosen_image": "products/reference-20261227/e1a0a1dae76767d08ae0caeae84e3447.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/e1a0a1dae76767d08ae0caeae84e3447.jpg",
+      "hidden_dimension_ids": [
+        1777
+      ],
+      "changed": true,
+      "finish_id": 14,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-163.jpg"
+    },
+    {
+      "product_id": 164,
+      "slug": "silver-v2-letter-opener",
+      "collection": "silver-v2",
+      "chosen_id": 1782,
+      "chosen_image": "products/reference-20261227/bbd65fceda8d786650329f991a3a7494.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/bbd65fceda8d786650329f991a3a7494.jpg",
+      "hidden_dimension_ids": [
+        1783
+      ],
+      "changed": true,
+      "finish_id": 14,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-164.jpg"
+    },
+    {
+      "product_id": 419,
+      "slug": "lilac-letter-holder-clock",
+      "collection": "lilac",
+      "chosen_id": 1797,
+      "chosen_image": "products/reference-20261227/292c6fdd73ce1d62898a409c9a327d1e.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/292c6fdd73ce1d62898a409c9a327d1e.jpg",
+      "hidden_dimension_ids": [
+        1798
+      ],
+      "changed": true,
+      "finish_id": 18,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-419.jpg"
+    },
+    {
+      "product_id": 266,
+      "slug": "leyenda-brown-desk-pad",
+      "collection": "leyenda-brown",
+      "chosen_id": 1806,
+      "chosen_image": "products/reference-20261227/7cd797ad7350ee546d5c852b1d76c29d.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/7cd797ad7350ee546d5c852b1d76c29d.jpg",
+      "hidden_dimension_ids": [
+        1809
+      ],
+      "changed": true,
+      "finish_id": 23,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-266.jpg"
+    },
+    {
+      "product_id": 267,
+      "slug": "leyenda-brown-tissue-box",
+      "collection": "leyenda-brown",
+      "chosen_id": 1810,
+      "chosen_image": "products/reference-20261227/097aee9c429a2121cd1ae397e30a0640.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/097aee9c429a2121cd1ae397e30a0640.jpg",
+      "hidden_dimension_ids": [
+        1813
+      ],
+      "changed": true,
+      "finish_id": 23,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-267.jpg"
+    },
+    {
+      "product_id": 268,
+      "slug": "leyenda-brown-document-tray",
+      "collection": "leyenda-brown",
+      "chosen_id": 1814,
+      "chosen_image": "products/reference-20261227/de60400c474ed31c31847278a88dafbe.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/de60400c474ed31c31847278a88dafbe.jpg",
+      "hidden_dimension_ids": [
+        1816
+      ],
+      "changed": true,
+      "finish_id": 23,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-268.jpg"
+    },
+    {
+      "product_id": 269,
+      "slug": "leyenda-brown-pen-stand",
+      "collection": "leyenda-brown",
+      "chosen_id": 1833,
+      "chosen_image": "products/reference-20261227/81e411ae190a544bfbb27dd964c93788.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/81e411ae190a544bfbb27dd964c93788.jpg",
+      "hidden_dimension_ids": [
+        1836
+      ],
+      "changed": true,
+      "finish_id": 23,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-269.jpg"
+    },
+    {
+      "product_id": 270,
+      "slug": "leyenda-brown-pen-holder",
+      "collection": "leyenda-brown",
+      "chosen_id": 1837,
+      "chosen_image": "products/reference-20261227/5f8c038c3ed10bf885cae054887f0e80.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/5f8c038c3ed10bf885cae054887f0e80.jpg",
+      "hidden_dimension_ids": [
+        1840
+      ],
+      "changed": true,
+      "finish_id": 23,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-270.jpg"
+    },
+    {
+      "product_id": 271,
+      "slug": "leyenda-brown-phone-stand",
+      "collection": "leyenda-brown",
+      "chosen_id": 1829,
+      "chosen_image": "products/reference-20261227/50ea4c254be3a65b3caa41648d8901ad.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/50ea4c254be3a65b3caa41648d8901ad.jpg",
+      "hidden_dimension_ids": [
+        1832
+      ],
+      "changed": true,
+      "finish_id": 23,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-271.jpg"
+    },
+    {
+      "product_id": 272,
+      "slug": "leyenda-brown-memo-holder",
+      "collection": "leyenda-brown",
+      "chosen_id": 1822,
+      "chosen_image": "products/reference-20261227/db116e40f21adc6798eb3fcc04e1239b.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/db116e40f21adc6798eb3fcc04e1239b.jpg",
+      "hidden_dimension_ids": [
+        1825
+      ],
+      "changed": true,
+      "finish_id": 23,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-272.jpg"
+    },
+    {
+      "product_id": 273,
+      "slug": "leyenda-brown-note-holder",
+      "collection": "leyenda-brown",
+      "chosen_id": 1802,
+      "chosen_image": "products/reference-20261227/3d97c33c72b9b2e5a832d505c3cb927b.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/3d97c33c72b9b2e5a832d505c3cb927b.jpg",
+      "hidden_dimension_ids": [
+        1805
+      ],
+      "changed": true,
+      "finish_id": 23,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-273.jpg"
+    },
+    {
+      "product_id": 274,
+      "slug": "leyenda-brown-stamp-box",
+      "collection": "leyenda-brown",
+      "chosen_id": 1817,
+      "chosen_image": "products/reference-20261227/52c557964a3364d5fad6211fa4c7c43d.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/52c557964a3364d5fad6211fa4c7c43d.jpg",
+      "hidden_dimension_ids": [
+        1821
+      ],
+      "changed": true,
+      "finish_id": 23,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-274.jpg"
+    },
+    {
+      "product_id": 307,
+      "slug": "leyenda-brown-letter-holder",
+      "collection": "leyenda-brown",
+      "chosen_id": 1826,
+      "chosen_image": "products/reference-20261227/b3e8bbaebb0001967ad4b9da24189250.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/b3e8bbaebb0001967ad4b9da24189250.jpg",
+      "hidden_dimension_ids": [
+        1828
+      ],
+      "changed": true,
+      "finish_id": 23,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-307.jpg"
+    },
+    {
+      "product_id": 216,
+      "slug": "leyenda-desk-pad",
+      "collection": "leyenda",
+      "chosen_id": 1863,
+      "chosen_image": "products/reference-20261227/2e0658f7f5f2ec59f9bcc6ca0284ffc2.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/2e0658f7f5f2ec59f9bcc6ca0284ffc2.jpg",
+      "hidden_dimension_ids": [
+        1864
+      ],
+      "changed": true,
+      "finish_id": 19,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-216.jpg"
+    },
+    {
+      "product_id": 217,
+      "slug": "leyenda-tissue-box",
+      "collection": "leyenda",
+      "chosen_id": 1865,
+      "chosen_image": "products/reference-20261227/ff851f8d8a7863899a60e348d1ede4bf.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/ff851f8d8a7863899a60e348d1ede4bf.jpg",
+      "hidden_dimension_ids": [
+        1866
+      ],
+      "changed": true,
+      "finish_id": 19,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-217.jpg"
+    },
+    {
+      "product_id": 218,
+      "slug": "leyenda-document-tray",
+      "collection": "leyenda",
+      "chosen_id": 1878,
+      "chosen_image": "products/reference-20261227/c0d717ee24ca1b4a78f77abed0e54c65.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/c0d717ee24ca1b4a78f77abed0e54c65.jpg",
+      "hidden_dimension_ids": [
+        1879
+      ],
+      "changed": true,
+      "finish_id": 19,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-218.jpg"
+    },
+    {
+      "product_id": 219,
+      "slug": "leyenda-pen-stand",
+      "collection": "leyenda",
+      "chosen_id": 1857,
+      "chosen_image": "products/reference-20261227/834948cebea8ddc0b2d21f0b2298fa4f.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/834948cebea8ddc0b2d21f0b2298fa4f.jpg",
+      "hidden_dimension_ids": [
+        1858
+      ],
+      "changed": true,
+      "finish_id": 19,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-219.jpg"
+    },
+    {
+      "product_id": 220,
+      "slug": "leyenda-pen-holder",
+      "collection": "leyenda",
+      "chosen_id": 1859,
+      "chosen_image": "products/reference-20261227/f198313850a1196df7d1c3ea4f5dbc59.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/f198313850a1196df7d1c3ea4f5dbc59.jpg",
+      "hidden_dimension_ids": [
+        1860
+      ],
+      "changed": true,
+      "finish_id": 19,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-220.jpg"
+    },
+    {
+      "product_id": 221,
+      "slug": "leyenda-phone-stand",
+      "collection": "leyenda",
+      "chosen_id": 1876,
+      "chosen_image": "products/reference-20261227/432dd6774674d242b1b7710d15d4e887.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/432dd6774674d242b1b7710d15d4e887.jpg",
+      "hidden_dimension_ids": [
+        1877
+      ],
+      "changed": true,
+      "finish_id": 19,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-221.jpg"
+    },
+    {
+      "product_id": 222,
+      "slug": "leyenda-memo-holder",
+      "collection": "leyenda",
+      "chosen_id": 1870,
+      "chosen_image": "products/reference-20261227/143c30249e90cf5a07c7419286bd8f06.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/143c30249e90cf5a07c7419286bd8f06.jpg",
+      "hidden_dimension_ids": [
+        1873
+      ],
+      "changed": true,
+      "finish_id": 19,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-222.jpg"
+    },
+    {
+      "product_id": 223,
+      "slug": "leyenda-note-holder",
+      "collection": "leyenda",
+      "chosen_id": 1861,
+      "chosen_image": "products/reference-20261227/5077e52d72ba8327a4f3878d90cc2dcb.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/5077e52d72ba8327a4f3878d90cc2dcb.jpg",
+      "hidden_dimension_ids": [
+        1862
+      ],
+      "changed": true,
+      "finish_id": 19,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-223.jpg"
+    },
+    {
+      "product_id": 224,
+      "slug": "leyenda-letter-holder",
+      "collection": "leyenda",
+      "chosen_id": 1874,
+      "chosen_image": "products/reference-20261227/d0326d9f9ae62c944904115ef169a370.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/d0326d9f9ae62c944904115ef169a370.jpg",
+      "hidden_dimension_ids": [
+        1875
+      ],
+      "changed": true,
+      "finish_id": 19,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-224.jpg"
+    },
+    {
+      "product_id": 225,
+      "slug": "leyenda-stamp-box",
+      "collection": "leyenda",
+      "chosen_id": 1867,
+      "chosen_image": "products/reference-20261227/ae00c546424658c6f811818ade10724f.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/ae00c546424658c6f811818ade10724f.jpg",
+      "hidden_dimension_ids": [
+        1869
+      ],
+      "changed": true,
+      "finish_id": 19,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-225.jpg"
+    },
+    {
+      "product_id": 252,
+      "slug": "leyenda-black-desk-pad",
+      "collection": "leyenda-black",
+      "chosen_id": 1890,
+      "chosen_image": "products/reference-20261227/b103333613af46cd11d7b22ba5065ca7.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/b103333613af46cd11d7b22ba5065ca7.jpg",
+      "hidden_dimension_ids": [
+        1891
+      ],
+      "changed": true,
+      "finish_id": 22,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-252.jpg"
+    },
+    {
+      "product_id": 254,
+      "slug": "leyenda-black-document-tray",
+      "collection": "leyenda-black",
+      "chosen_id": 1896,
+      "chosen_image": "products/reference-20261227/bc95810db0cf8a325e55bd9fe735314b.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/bc95810db0cf8a325e55bd9fe735314b.jpg",
+      "hidden_dimension_ids": [
+        1897
+      ],
+      "changed": true,
+      "finish_id": 22,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-254.jpg"
+    },
+    {
+      "product_id": 255,
+      "slug": "leyenda-black-tissue-box",
+      "collection": "leyenda-black",
+      "chosen_id": 1894,
+      "chosen_image": "products/reference-20261227/e26c74ddbfecd40c12f6d39b0935749b.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/e26c74ddbfecd40c12f6d39b0935749b.jpg",
+      "hidden_dimension_ids": [
+        1895
+      ],
+      "changed": true,
+      "finish_id": 22,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-255.jpg"
+    },
+    {
+      "product_id": 257,
+      "slug": "leyenda-black-pen-holder",
+      "collection": "leyenda-black",
+      "chosen_id": 1886,
+      "chosen_image": "products/reference-20261227/fa771642dbc3a17b431a77d9112f7604.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/fa771642dbc3a17b431a77d9112f7604.jpg",
+      "hidden_dimension_ids": [
+        1887
+      ],
+      "changed": true,
+      "finish_id": 22,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-257.jpg"
+    },
+    {
+      "product_id": 258,
+      "slug": "leyenda-black-phone-stand",
+      "collection": "leyenda-black",
+      "chosen_id": 1884,
+      "chosen_image": "products/reference-20261227/e287f5e9d5e3e4aa3ef2e07581032df6.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/e287f5e9d5e3e4aa3ef2e07581032df6.jpg",
+      "hidden_dimension_ids": [
+        1885
+      ],
+      "changed": true,
+      "finish_id": 22,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-258.jpg"
+    },
+    {
+      "product_id": 259,
+      "slug": "leyenda-black-memo-holder",
+      "collection": "leyenda-black",
+      "chosen_id": 1901,
+      "chosen_image": "products/reference-20261227/ee1af88e1a9dfa6a01e70f08c4b4ee65.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/ee1af88e1a9dfa6a01e70f08c4b4ee65.jpg",
+      "hidden_dimension_ids": [
+        1903
+      ],
+      "changed": true,
+      "finish_id": 22,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-259.jpg"
+    },
+    {
+      "product_id": 260,
+      "slug": "leyenda-black-note-holder",
+      "collection": "leyenda-black",
+      "chosen_id": 1888,
+      "chosen_image": "products/reference-20261227/57f126a3a6b08d5cc4023c7cb6553ec1.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/57f126a3a6b08d5cc4023c7cb6553ec1.jpg",
+      "hidden_dimension_ids": [
+        1889
+      ],
+      "changed": true,
+      "finish_id": 22,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-260.jpg"
+    },
+    {
+      "product_id": 261,
+      "slug": "leyenda-black-letter-holder",
+      "collection": "leyenda-black",
+      "chosen_id": 1882,
+      "chosen_image": "products/reference-20261227/59b3f3806616a7948f825357a16b5e89.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/59b3f3806616a7948f825357a16b5e89.jpg",
+      "hidden_dimension_ids": [
+        892,
+        1883
+      ],
+      "changed": true,
+      "finish_id": 22,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-261.jpg"
+    },
+    {
+      "product_id": 262,
+      "slug": "leyenda-black-stamp-box",
+      "collection": "leyenda-black",
+      "chosen_id": 1898,
+      "chosen_image": "products/reference-20261227/59cb30e0ed3296c1da2ca54e6d6dc3b4.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/59cb30e0ed3296c1da2ca54e6d6dc3b4.jpg",
+      "hidden_dimension_ids": [
+        906,
+        1900
+      ],
+      "changed": true,
+      "finish_id": 22,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-262.jpg"
+    },
+    {
+      "product_id": 245,
+      "slug": "quadrad-tissue-box",
+      "collection": "quadrad",
+      "chosen_id": 1910,
+      "chosen_image": "products/reference-20261227/72af49d153adf178dc35fadbf2a93f58.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/72af49d153adf178dc35fadbf2a93f58.jpg",
+      "hidden_dimension_ids": [
+        1915,
+        1916,
+        1917
+      ],
+      "changed": true,
+      "finish_id": 21,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-245.jpg"
+    },
+    {
+      "product_id": 241,
+      "slug": "quadrad-nameplate",
+      "collection": "quadrad",
+      "chosen_id": 1918,
+      "chosen_image": "products/reference-20261227/f40670339c62ccd1574e89faad85acfb.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/f40670339c62ccd1574e89faad85acfb.jpg",
+      "hidden_dimension_ids": [
+        1927
+      ],
+      "changed": true,
+      "finish_id": 21,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-241.jpg"
+    },
+    {
+      "product_id": 166,
+      "slug": "cardian-bino-desk-pad",
+      "collection": "cardian-bino",
+      "chosen_id": 1946,
+      "chosen_image": "products/reference-20261227/0584a549df6f25114643bb3f2d79da38.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/0584a549df6f25114643bb3f2d79da38.jpg",
+      "hidden_dimension_ids": [
+        1947
+      ],
+      "changed": true,
+      "finish_id": 15,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-166.jpg"
+    },
+    {
+      "product_id": 168,
+      "slug": "cardian-bino-document-tray",
+      "collection": "cardian-bino",
+      "chosen_id": 1931,
+      "chosen_image": "products/reference-20261227/2f82e4a523c7b61286763977a54b3b97.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/2f82e4a523c7b61286763977a54b3b97.jpg",
+      "hidden_dimension_ids": [
+        1932
+      ],
+      "changed": true,
+      "finish_id": 15,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-168.jpg"
+    },
+    {
+      "product_id": 169,
+      "slug": "cardian-bino-pen-holder",
+      "collection": "cardian-bino",
+      "chosen_id": 1943,
+      "chosen_image": "products/reference-20261227/39c97834b4a14d19218e534f278b1b03.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/39c97834b4a14d19218e534f278b1b03.jpg",
+      "hidden_dimension_ids": [
+        1944
+      ],
+      "changed": true,
+      "finish_id": 15,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-169.jpg"
+    },
+    {
+      "product_id": 171,
+      "slug": "cardian-bino-phone-stand",
+      "collection": "cardian-bino",
+      "chosen_id": 1941,
+      "chosen_image": "products/reference-20261227/0873e81c1e4908f94a986f0bd7fb5e5f.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/0873e81c1e4908f94a986f0bd7fb5e5f.jpg",
+      "hidden_dimension_ids": [
+        1942
+      ],
+      "changed": true,
+      "finish_id": 15,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-171.jpg"
+    },
+    {
+      "product_id": 172,
+      "slug": "cardian-bino-letter-holder",
+      "collection": "cardian-bino",
+      "chosen_id": 1935,
+      "chosen_image": "products/reference-20261227/28392c99857f306d3ad111dee2236f0a.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/28392c99857f306d3ad111dee2236f0a.jpg",
+      "hidden_dimension_ids": [
+        1936
+      ],
+      "changed": true,
+      "finish_id": 15,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-172.jpg"
+    },
+    {
+      "product_id": 173,
+      "slug": "cardian-bino-memo-holder",
+      "collection": "cardian-bino",
+      "chosen_id": 1939,
+      "chosen_image": "products/reference-20261227/b8bbc706d6c87562349dc66034bbce94.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/b8bbc706d6c87562349dc66034bbce94.jpg",
+      "hidden_dimension_ids": [
+        1940
+      ],
+      "changed": true,
+      "finish_id": 15,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-173.jpg"
+    },
+    {
+      "product_id": 174,
+      "slug": "cardian-bino-coaster-set",
+      "collection": "cardian-bino",
+      "chosen_id": 1933,
+      "chosen_image": "products/reference-20261227/10fd800956c53352dc4773bfab828dba.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/10fd800956c53352dc4773bfab828dba.jpg",
+      "hidden_dimension_ids": [
+        1934
+      ],
+      "changed": true,
+      "finish_id": 15,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-174.jpg"
+    },
+    {
+      "product_id": 176,
+      "slug": "cardian-bino-stamp-box",
+      "collection": "cardian-bino",
+      "chosen_id": 1937,
+      "chosen_image": "products/reference-20261227/fffb276351c24cf9f39f550afc0cf173.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/fffb276351c24cf9f39f550afc0cf173.jpg",
+      "hidden_dimension_ids": [
+        1938
+      ],
+      "changed": true,
+      "finish_id": 15,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-176.jpg"
+    },
+    {
+      "product_id": 240,
+      "slug": "quadrad-desk-pad",
+      "collection": "quadrad",
+      "chosen_id": 1967,
+      "chosen_image": "products/reference-20261227/a32a03a3e943fcf77f2c62538258b391.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/a32a03a3e943fcf77f2c62538258b391.jpg",
+      "hidden_dimension_ids": [
+        1968
+      ],
+      "changed": true,
+      "finish_id": 21,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-240.jpg"
+    },
+    {
+      "product_id": 242,
+      "slug": "quadrad-double-tray",
+      "collection": "quadrad",
+      "chosen_id": 1963,
+      "chosen_image": "products/reference-20261227/79bca4c65bb8dd692de0c9c7789e2e07.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/79bca4c65bb8dd692de0c9c7789e2e07.jpg",
+      "hidden_dimension_ids": [
+        1964
+      ],
+      "changed": true,
+      "finish_id": 21,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-242.jpg"
+    },
+    {
+      "product_id": 243,
+      "slug": "quadrad-document-tray",
+      "collection": "quadrad",
+      "chosen_id": 1969,
+      "chosen_image": "products/reference-20261227/577f416e3cdc1ec6adac30dbf252cf1c.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/577f416e3cdc1ec6adac30dbf252cf1c.jpg",
+      "hidden_dimension_ids": [
+        1970
+      ],
+      "changed": true,
+      "finish_id": 21,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-243.jpg"
+    },
+    {
+      "product_id": 244,
+      "slug": "quadrad-pen-holder",
+      "collection": "quadrad",
+      "chosen_id": 1965,
+      "chosen_image": "products/reference-20261227/d95471f9bd231cff907ea858bff5386d.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/d95471f9bd231cff907ea858bff5386d.jpg",
+      "hidden_dimension_ids": [
+        1966
+      ],
+      "changed": true,
+      "finish_id": 21,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-244.jpg"
+    },
+    {
+      "product_id": 246,
+      "slug": "quadrad-letter-holder",
+      "collection": "quadrad",
+      "chosen_id": 1959,
+      "chosen_image": "products/reference-20261227/13b247bae9429ae38f8e61e7c9dcb39d.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/13b247bae9429ae38f8e61e7c9dcb39d.jpg",
+      "hidden_dimension_ids": [
+        1960
+      ],
+      "changed": true,
+      "finish_id": 21,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-246.jpg"
+    },
+    {
+      "product_id": 247,
+      "slug": "quadrad-memo-holder",
+      "collection": "quadrad",
+      "chosen_id": 1953,
+      "chosen_image": "products/reference-20261227/f713f9fb7fd6c8da35c0cfbb9a4f1844.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/f713f9fb7fd6c8da35c0cfbb9a4f1844.jpg",
+      "hidden_dimension_ids": [
+        1954
+      ],
+      "changed": true,
+      "finish_id": 21,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-247.jpg"
+    },
+    {
+      "product_id": 248,
+      "slug": "quadrad-coaster-set",
+      "collection": "quadrad",
+      "chosen_id": 1957,
+      "chosen_image": "products/reference-20261227/c36571f977d21b6abf94e0e87e47472f.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/c36571f977d21b6abf94e0e87e47472f.jpg",
+      "hidden_dimension_ids": [
+        1958
+      ],
+      "changed": true,
+      "finish_id": 21,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-248.jpg"
+    },
+    {
+      "product_id": 249,
+      "slug": "quadrad-card-box",
+      "collection": "quadrad",
+      "chosen_id": 1955,
+      "chosen_image": "products/reference-20261227/770aabd99fbf5020a824d4b1ef980b9c.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/770aabd99fbf5020a824d4b1ef980b9c.jpg",
+      "hidden_dimension_ids": [
+        1956
+      ],
+      "changed": true,
+      "finish_id": 21,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-249.jpg"
+    },
+    {
+      "product_id": 250,
+      "slug": "quadrad-phone-stand",
+      "collection": "quadrad",
+      "chosen_id": 1961,
+      "chosen_image": "products/reference-20261227/2482a90f9f8e87c2797001181cfb0ade.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/2482a90f9f8e87c2797001181cfb0ade.jpg",
+      "hidden_dimension_ids": [
+        1962
+      ],
+      "changed": true,
+      "finish_id": 21,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-250.jpg"
+    },
+    {
+      "product_id": 115,
+      "slug": "refinado-desk-pad",
+      "collection": "refinado",
+      "chosen_id": 1988,
+      "chosen_image": "products/reference-20261227/3a7e278a46002c22c7fbae23ec73e34c.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/3a7e278a46002c22c7fbae23ec73e34c.jpg",
+      "hidden_dimension_ids": [
+        1989
+      ],
+      "changed": true,
+      "finish_id": 11,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-115.jpg"
+    },
+    {
+      "product_id": 116,
+      "slug": "refinado-nameplate",
+      "collection": "refinado",
+      "chosen_id": 1974,
+      "chosen_image": "products/reference-20261227/c118fed5cf3f870fc60731d0d1e63175.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/c118fed5cf3f870fc60731d0d1e63175.jpg",
+      "hidden_dimension_ids": [
+        1975
+      ],
+      "changed": true,
+      "finish_id": 11,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-116.jpg"
+    },
+    {
+      "product_id": 117,
+      "slug": "refinado-document-tray",
+      "collection": "refinado",
+      "chosen_id": 1994,
+      "chosen_image": "products/reference-20261227/5e23b16a837915e32bc82869a69250d1.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/5e23b16a837915e32bc82869a69250d1.jpg",
+      "hidden_dimension_ids": [
+        1995
+      ],
+      "changed": true,
+      "finish_id": 11,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-117.jpg"
+    },
+    {
+      "product_id": 118,
+      "slug": "refinado-desk-organizer",
+      "collection": "refinado",
+      "chosen_id": 1996,
+      "chosen_image": "products/reference-20261227/88370714f293d1409725d4deb0920498.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/88370714f293d1409725d4deb0920498.jpg",
+      "hidden_dimension_ids": [
+        1997
+      ],
+      "changed": true,
+      "finish_id": 11,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-118.jpg"
+    },
+    {
+      "product_id": 119,
+      "slug": "refinado-card-holder",
+      "collection": "refinado",
+      "chosen_id": 1978,
+      "chosen_image": "products/reference-20261227/b46905a14306fee05b92ff97efb9a7a4.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/b46905a14306fee05b92ff97efb9a7a4.jpg",
+      "hidden_dimension_ids": [
+        1979
+      ],
+      "changed": true,
+      "finish_id": 11,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-119.jpg"
+    },
+    {
+      "product_id": 120,
+      "slug": "refinado-pen-stand",
+      "collection": "refinado",
+      "chosen_id": 1984,
+      "chosen_image": "products/reference-20261227/af17694c5800839ece7e2b4ec220b516.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/af17694c5800839ece7e2b4ec220b516.jpg",
+      "hidden_dimension_ids": [
+        1985
+      ],
+      "changed": true,
+      "finish_id": 11,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-120.jpg"
+    },
+    {
+      "product_id": 121,
+      "slug": "refinado-pen-holder",
+      "collection": "refinado",
+      "chosen_id": 1986,
+      "chosen_image": "products/reference-20261227/f323816ecb45bfb9c192f92383d2e8f1.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/f323816ecb45bfb9c192f92383d2e8f1.jpg",
+      "hidden_dimension_ids": [
+        1987
+      ],
+      "changed": true,
+      "finish_id": 11,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-121.jpg"
+    },
+    {
+      "product_id": 122,
+      "slug": "refinado-tissue-box",
+      "collection": "refinado",
+      "chosen_id": 1992,
+      "chosen_image": "products/reference-20261227/3c0f1e2ba391c8215da23ff6c64df241.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/3c0f1e2ba391c8215da23ff6c64df241.jpg",
+      "hidden_dimension_ids": [
+        1993
+      ],
+      "changed": true,
+      "finish_id": 11,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-122.jpg"
+    },
+    {
+      "product_id": 123,
+      "slug": "refinado-phone-stand",
+      "collection": "refinado",
+      "chosen_id": 1982,
+      "chosen_image": "products/reference-20261227/a7b4ea043d26da86ebf543102d45108a.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/a7b4ea043d26da86ebf543102d45108a.jpg",
+      "hidden_dimension_ids": [
+        1983
+      ],
+      "changed": true,
+      "finish_id": 11,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-123.jpg"
+    },
+    {
+      "product_id": 124,
+      "slug": "refinado-coaster-set",
+      "collection": "refinado",
+      "chosen_id": 1976,
+      "chosen_image": "products/reference-20261227/5aa68adaeb9362266927692b46f86420.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/5aa68adaeb9362266927692b46f86420.jpg",
+      "hidden_dimension_ids": [
+        1977
+      ],
+      "changed": true,
+      "finish_id": 11,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-124.jpg"
+    },
+    {
+      "product_id": 125,
+      "slug": "refinado-memo-holder",
+      "collection": "refinado",
+      "chosen_id": 1990,
+      "chosen_image": "products/reference-20261227/d33721b3d8c2ead8a7836903c95432e7.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/d33721b3d8c2ead8a7836903c95432e7.jpg",
+      "hidden_dimension_ids": [
+        1991
+      ],
+      "changed": true,
+      "finish_id": 11,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-125.jpg"
+    },
+    {
+      "product_id": 126,
+      "slug": "refinado-letter-opener",
+      "collection": "refinado",
+      "chosen_id": 1980,
+      "chosen_image": "products/reference-20261227/e076828a400bc0450449a50e74d8bf54.jpg",
+      "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/e076828a400bc0450449a50e74d8bf54.jpg",
+      "hidden_dimension_ids": [
+        1981
+      ],
+      "changed": true,
+      "finish_id": 11,
+      "preview": "G:\\kent_fine\\fine_touch_kent\\output\\clean-product-photos\\photo-126.jpg"
+    },
+    {
+      "product_id": 413,
+      "slug": "lilac-brown-letter-holder-clock",
+      "chosen_id": 2013,
+      "chosen_image": "products/clean-20261229/lilac-clock-eebcaf7e5057.png",
+      "hidden_dimension_ids": [
+        1691,
+        1692
+      ]
+    }
+  ],
+  "hidden_ids": [
+    136,
+    728,
+    841,
+    892,
+    906,
+    1459,
+    1461,
+    1463,
+    1465,
+    1467,
+    1469,
+    1471,
+    1473,
+    1475,
+    1477,
+    1479,
+    1482,
+    1483,
+    1485,
+    1486,
+    1487,
+    1489,
+    1490,
+    1491,
+    1493,
+    1494,
+    1495,
+    1497,
+    1498,
+    1499,
+    1501,
+    1502,
+    1504,
+    1506,
+    1507,
+    1508,
+    1510,
+    1511,
+    1512,
+    1514,
+    1515,
+    1516,
+    1518,
+    1519,
+    1521,
+    1522,
+    1526,
+    1527,
+    1530,
+    1531,
+    1534,
+    1535,
+    1538,
+    1539,
+    1542,
+    1543,
+    1546,
+    1547,
+    1550,
+    1551,
+    1553,
+    1556,
+    1557,
+    1560,
+    1561,
+    1564,
+    1565,
+    1568,
+    1569,
+    1573,
+    1575,
+    1577,
+    1579,
+    1581,
+    1583,
+    1585,
+    1587,
+    1589,
+    1591,
+    1593,
+    1596,
+    1598,
+    1600,
+    1602,
+    1604,
+    1606,
+    1608,
+    1610,
+    1612,
+    1614,
+    1616,
+    1620,
+    1622,
+    1624,
+    1626,
+    1628,
+    1630,
+    1632,
+    1634,
+    1636,
+    1638,
+    1640,
+    1642,
+    1643,
+    1644,
+    1645,
+    1646,
+    1647,
+    1648,
+    1649,
+    1650,
+    1651,
+    1652,
+    1653,
+    1656,
+    1657,
+    1662,
+    1663,
+    1666,
+    1667,
+    1668,
+    1669,
+    1676,
+    1677,
+    1678,
+    1679,
+    1680,
+    1681,
+    1685,
+    1686,
+    1687,
+    1688,
+    1691,
+    1692,
+    1695,
+    1696,
+    1698,
+    1699,
+    1700,
+    1709,
+    1710,
+    1711,
+    1722,
+    1723,
+    1724,
+    1725,
+    1726,
+    1728,
+    1729,
+    1730,
+    1737,
+    1738,
+    1742,
+    1743,
+    1747,
+    1749,
+    1751,
+    1753,
+    1755,
+    1757,
+    1759,
+    1761,
+    1763,
+    1765,
+    1767,
+    1769,
+    1773,
+    1775,
+    1777,
+    1779,
+    1781,
+    1783,
+    1785,
+    1787,
+    1789,
+    1791,
+    1793,
+    1795,
+    1798,
+    1805,
+    1809,
+    1813,
+    1816,
+    1821,
+    1825,
+    1828,
+    1832,
+    1836,
+    1840,
+    1858,
+    1860,
+    1862,
+    1864,
+    1866,
+    1869,
+    1873,
+    1875,
+    1877,
+    1879,
+    1883,
+    1885,
+    1887,
+    1889,
+    1891,
+    1895,
+    1897,
+    1900,
+    1903,
+    1915,
+    1916,
+    1917,
+    1927,
+    1932,
+    1934,
+    1936,
+    1938,
+    1940,
+    1942,
+    1944,
+    1947,
+    1954,
+    1956,
+    1958,
+    1960,
+    1962,
+    1964,
+    1966,
+    1968,
+    1970,
+    1975,
+    1977,
+    1979,
+    1981,
+    1983,
+    1985,
+    1987,
+    1989,
+    1991,
+    1993,
+    1995,
+    1997,
+    2000,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2008,
+    2009,
+    2010,
+    2011
+  ],
+  "edited_photo": "products/clean-20261229/lilac-clock-eebcaf7e5057.png",
+  "written_dimensions_and_prices_unchanged": true,
+  "secondary_contact_sheets_reviewed": 15,
+  "all_active_products_have_visible_images": true,
+  "active_products": 244
+}

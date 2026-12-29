@@ -1,0 +1,16 @@
+{
+  "scope": "Actual browser and Django handlers; isolated database. Paymob HTTP response and transaction events simulated with test credentials. No real charge.",
+  "checks": [
+    "piece/COD: checkout, delivery, total, payment status and admin saved",
+    "piece/PAYMOB: checkout, delivery, total, payment status and admin saved",
+    "set/COD: checkout, delivery, total, payment status and admin saved",
+    "set/PAYMOB: checkout, delivery, total, payment status and admin saved",
+    "crystal/COD: checkout, delivery, total, payment status and admin saved",
+    "crystal/PAYMOB: checkout, delivery, total, payment status and admin saved",
+    "declined online payment: retry succeeded on the same order, with two recorded attempts",
+    "piece/unpriced: delivery and online preference received by admin without a payment attempt",
+    "set/unpriced: delivery and online preference received by admin without a payment attempt",
+    "crystal/unpriced: delivery and online preference received by admin without a payment attempt"
+  ],
+  "page_errors": []
+}

@@ -1,0 +1,252 @@
+{
+  "source": "الاشكال الجديده (1).dxf",
+  "source_units": "inches",
+  "units": "mm",
+  "templates": {
+    "roseta": {
+      "label": "Roseta",
+      "number": 1,
+      "width_mm": 280.0,
+      "height_mm": 109.014,
+      "text_area_mm": [
+        20.543,
+        25.493,
+        240.411,
+        54.639
+      ],
+      "entities": 31,
+      "removed_label_entities": 9
+    },
+    "joooz": {
+      "label": "Joooz",
+      "number": 2,
+      "width_mm": 268.0,
+      "height_mm": 109.022,
+      "text_area_mm": [
+        23.797,
+        24.383,
+        221.288,
+        51.907
+      ],
+      "entities": 31,
+      "removed_label_entities": 8
+    },
+    "leyenda-1": {
+      "label": "Leyenda 1",
+      "number": 3,
+      "width_mm": 268.0,
+      "height_mm": 100.02,
+      "text_area_mm": [
+        19.237,
+        23.43,
+        229.484,
+        54.639
+      ],
+      "entities": 31,
+      "removed_label_entities": 12
+    },
+    "cardian": {
+      "label": "Cardian",
+      "number": 4,
+      "width_mm": 263.0,
+      "height_mm": 105.021,
+      "text_area_mm": [
+        18.383,
+        25.632,
+        224.02,
+        54.639
+      ],
+      "entities": 31,
+      "removed_label_entities": 11
+    },
+    "doba-2": {
+      "label": "Dubh 2",
+      "number": 5,
+      "width_mm": 352.949,
+      "height_mm": 64.877,
+      "text_area_mm": [
+        20.585,
+        8.112,
+        311.442,
+        35.515
+      ],
+      "entities": 2,
+      "removed_label_entities": 7
+    },
+    "round-3": {
+      "label": "Round 3",
+      "number": 6,
+      "width_mm": 269.962,
+      "height_mm": 96.815,
+      "text_area_mm": [
+        20.18,
+        15.608,
+        229.484,
+        49.175
+      ],
+      "entities": 1,
+      "removed_label_entities": 8
+    },
+    "new-round-4": {
+      "label": "New round 4",
+      "number": 7,
+      "width_mm": 267.5,
+      "height_mm": 96.52,
+      "text_area_mm": [
+        17.787,
+        20.811,
+        232.216,
+        46.443
+      ],
+      "entities": 31,
+      "removed_label_entities": 13
+    },
+    "refin-lilac-6": {
+      "label": "Refin lilac 6",
+      "number": 8,
+      "width_mm": 300.0,
+      "height_mm": 87.0,
+      "text_area_mm": [
+        20.216,
+        22.85,
+        259.535,
+        43.711
+      ],
+      "entities": 3,
+      "removed_label_entities": 16
+    },
+    "refin-pens-5": {
+      "label": "Refin pens 5",
+      "number": 9,
+      "width_mm": 268.0,
+      "height_mm": 87.0,
+      "text_area_mm": [
+        21.298,
+        22.617,
+        226.752,
+        43.711
+      ],
+      "entities": 3,
+      "removed_label_entities": 14
+    },
+    "pelle-8": {
+      "label": "Pelle 8",
+      "number": 10,
+      "width_mm": 289.0,
+      "height_mm": 89.31,
+      "text_area_mm": [
+        21.169,
+        24.593,
+        245.875,
+        40.979
+      ],
+      "entities": 31,
+      "removed_label_entities": 11
+    },
+    "marron-7": {
+      "label": "Marron 7",
+      "number": 11,
+      "width_mm": 350.017,
+      "height_mm": 82.186,
+      "text_area_mm": [
+        22.477,
+        18.612,
+        305.978,
+        38.247
+      ],
+      "entities": 31,
+      "removed_label_entities": 9
+    },
+    "mahogany": {
+      "label": "Mahogmay",
+      "number": 12,
+      "width_mm": 337.349,
+      "height_mm": 100.995,
+      "text_area_mm": [
+        22.02,
+        22.894,
+        292.318,
+        43.711
+      ],
+      "entities": 31,
+      "removed_label_entities": 12
+    },
+    "lilac-9": {
+      "label": "Lilac 9",
+      "number": 13,
+      "width_mm": 338.0,
+      "height_mm": 92.848,
+      "text_area_mm": [
+        21.094,
+        24.071,
+        295.05,
+        43.711
+      ],
+      "entities": 31,
+      "removed_label_entities": 9
+    },
+    "walnut": {
+      "label": "Walnut / طقم الجوز",
+      "number": 14,
+      "width_mm": 268.788,
+      "height_mm": 119.043,
+      "text_area_mm": [
+        24.129,
+        36.534,
+        224.02,
+        62.835
+      ],
+      "entities": 18,
+      "removed_label_entities": 15
+    },
+    "velora": {
+      "label": "Velora / فلورا",
+      "number": 15,
+      "width_mm": 333.724,
+      "height_mm": 111.852,
+      "text_area_mm": [
+        24.605,
+        36.357,
+        284.123,
+        54.639
+      ],
+      "entities": 18,
+      "removed_label_entities": 11
+    },
+    "linora": {
+      "label": "Linora / لينورا",
+      "number": 16,
+      "width_mm": 262.561,
+      "height_mm": 90.291,
+      "text_area_mm": [
+        19.447,
+        17.898,
+        218.556,
+        54.639
+      ],
+      "entities": 4,
+      "removed_label_entities": 23
+    }
+  },
+  "product_templates": {
+    "velora-nameplate": "velora",
+    "cardian-bino-nameplate": "cardian",
+    "doba-nameplate": "doba-2",
+    "lilac-nameplate": "lilac-9",
+    "lilac-brown-nameplate": "lilac-9",
+    "leyenda-black-nameplate": "leyenda-1",
+    "leyenda-brown-nameplate": "leyenda-1",
+    "leyenda-oval-nameplate": "round-3",
+    "leyenda-brown-oval-nameplate": "new-round-4",
+    "refinado-nameplate": "refin-pens-5",
+    "trust-nameplate": "roseta",
+    "trust-black-nameplate": "roseta",
+    "trust-brown-nameplate": "roseta",
+    "silver-nameplate": "roseta",
+    "green-nameplate": "pelle-8",
+    "silver-v2-nameplate": "pelle-8",
+    "quadrad-nameplate": "marron-7",
+    "handmade-brown-nameplate": "walnut",
+    "handmade-gold-nameplate": "walnut"
+  }
+}

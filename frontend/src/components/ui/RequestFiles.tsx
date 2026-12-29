@@ -5,9 +5,11 @@ import { useLang } from '@/lib/useLang'
 export function RequestFiles({
   files,
   onChange,
+  imagesOnly = false,
 }: {
   files: File[]
   onChange: (files: File[]) => void
+  imagesOnly?: boolean
 }) {
   const ar = useLang() === 'ar'
   const id = useId()
@@ -18,7 +20,7 @@ export function RequestFiles({
         <label htmlFor={id}>
           <Upload size={27} strokeWidth={1.2} />
           <span>{ar ? 'رفع شعار الجهة أو ملفات التصميم' : 'Upload your logo or artwork'}</span>
-          <small>{ar ? 'صور أو ملفات تصميم أو مستندات' : 'PNG · JPG · SVG · PDF · AI'}</small>
+          <small>{imagesOnly ? 'PNG · JPG · SVG' : ar ? 'صور أو ملفات تصميم أو مستندات' : 'PNG · JPG · SVG · PDF · AI'}</small>
           <small>
             {ar ? 'حتى ٣ ملفات، بحد أقصى ١٠ ميجابايت لكل ملف' : 'Up to 3 files, 10 MB per file'}
           </small>
@@ -27,7 +29,7 @@ export function RequestFiles({
           id={id}
           type="file"
           multiple
-          accept=".png,.jpg,.jpeg,.svg,.pdf,.ai"
+          accept={imagesOnly ? '.png,.jpg,.jpeg,.svg' : '.png,.jpg,.jpeg,.svg,.pdf,.ai'}
           // Visually hidden: the browser draws its own button in its own language
           // (“Choose Files / No file chosen”), so the site shows its own button below.
           className="upload-input sr-only"
@@ -39,7 +41,7 @@ export function RequestFiles({
               files.length + added.length > 3 ||
               added.some(
                 (file) =>
-                  file.size > 10 * 1024 * 1024 || !/\.(png|jpe?g|svg|pdf|ai)$/i.test(file.name),
+                  file.size > 10 * 1024 * 1024 || !(imagesOnly ? /\.(png|jpe?g|svg)$/i : /\.(png|jpe?g|svg|pdf|ai)$/i).test(file.name),
               )
             ) {
               setError(

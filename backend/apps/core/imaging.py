@@ -81,7 +81,8 @@ def image_payload(instance, source: str, alt: str = "") -> dict | None:
     urls = {}
     for name in names:
         try:
-            urls[name] = getattr(instance, rendition_attr(source, name)).url
+            url = getattr(instance, rendition_attr(source, name)).url
+            urls[name] = f"{url}?v=2" if "?" not in url else url
         except Exception:  # noqa: BLE001 - a broken source must never break the API
             logger.exception("Rendition URL failed for %s.%s", instance._meta.label, source)
     srcset = ", ".join(f"{urls[n]} {RENDITION_WIDTHS[n]}w" for n in names if n in urls)

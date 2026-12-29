@@ -1,0 +1,84 @@
+/* Shared storefront canvas. The approved pearl.webp / bronze.webp files have
+   not been supplied. Specification §18 requires the exact fallback colors,
+   with no substitute photography or requests for nonexistent assets.
+   Set --kent-page-art to the supplied Vite asset URL when those files arrive. */
+:root {
+  --kent-page-base: #f8f2eb;
+  --kent-page-art: none;
+  --kent-page-veil: linear-gradient(
+    90deg,
+    rgba(248, 242, 235, 0.03) 10%,
+    rgba(248, 242, 235, 0.69) 50%,
+    rgba(248, 242, 235, 0.03) 90%
+  );
+  background-color: var(--kent-page-base);
+}
+:root[data-theme='dark'] {
+  --kent-page-base: #1e1816;
+  --kent-page-veil: linear-gradient(
+    90deg,
+    rgba(30, 24, 22, 0.58) 10%,
+    rgba(30, 24, 22, 0.866) 50%,
+    rgba(30, 24, 22, 0.58) 90%
+  );
+}
+
+/* Retain the previous body's sizing; retire only its wooden canvas. The base
+   also covers first paint and the existing invalid-language error screen. */
+html body.bg-bg {
+  position: relative;
+  min-height: 100vh;
+  background: var(--kent-page-base);
+}
+.kent-store-canvas {
+  background-color: var(--kent-page-base);
+  background-image: var(--kent-page-veil), var(--kent-page-art);
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: 100% 100%;
+  background-attachment: scroll;
+}
+
+/* Restore only aman-1's dark walnut canvas. Its original image, repeat scale
+   and colour treatment are retained; isolate the filter from all content. */
+html[data-theme='dark'] .kent-store-canvas {
+  position: relative;
+  isolation: isolate;
+  background-image: none;
+}
+html[data-theme='dark'] .kent-store-canvas::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: url('../assets/textures/wood-dark.jpg') repeat center top / auto 100vh;
+  filter: brightness(0.69) saturate(0.68);
+}
+
+/* Reveal the shared canvas; leave all independently styled sections intact. */
+html .kent-home {
+  background: transparent;
+}
+
+/* Preserve the FAQ surfaces previously defined in wood-texture.css. */
+html.kent-home-route .kh-contact-band {
+  background: transparent;
+}
+html.kent-home-route .kh-help .faq-v2 li {
+  background: transparent;
+  box-shadow: none;
+}
+
+/* Approved service-strip appearance in both themes; geometry is untouched. */
+.kent-home .kh-service-band {
+  background: #2d251e;
+  color: #f5ede2;
+}
+.kent-home .kh-services a,
+.kent-home .kh-services svg {
+  color: #f5ede2;
+}
+.kent-home .kh-services li + li {
+  border-inline-start-color: rgba(215, 186, 137, 0.25);
+}

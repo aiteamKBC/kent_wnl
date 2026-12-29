@@ -1,0 +1,12 @@
+{
+  "phase": "interaction",
+  "asset_mode": "Existing local original photographs served in browser only for unavailable external assets",
+  "views": [],
+  "errors": [],
+  "theme_toggles": 4,
+  "theme_api_requests": [],
+  "theme_persisted": true,
+  "product_links": true,
+  "hover_visible": true,
+  "derivative_fallback": true
+}

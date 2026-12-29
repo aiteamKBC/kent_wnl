@@ -1,0 +1,4 @@
+﻿from pathlib import Path
+p=Path('scripts/prepare_home_sets.py');s=p.read_text('utf8');s=s.replace(" _,labels=cv2.connectedComponents(candidate,connectivity=8)","  # The reflective nameplate rim is product, not the photographic ground.\n  protect=np.zeros((h,w),np.uint8)\n  polygon=np.array([(202,630),(285,609),(402,590),(510,586),(625,593),(737,610),(830,632),(820,688),(212,691)],np.float32)\n  polygon[:,0]*=w/1000;polygon[:,1]*=h/1000\n  cv2.fillPoly(protect,[polygon.astype(np.int32)],1);candidate[protect>0]=0\n _,labels=cv2.connectedComponents(candidate,connectivity=8)")
+s=s.replace(" bg=np.isin(labels,list(selected))", " if key.startswith('3072'):\n  selected.add(labels[int(338*h/1000),int(272*w/1000)])\n selected.discard(0)\n bg=np.isin(labels,list(selected))")
+p.write_text(s,encoding='utf8')

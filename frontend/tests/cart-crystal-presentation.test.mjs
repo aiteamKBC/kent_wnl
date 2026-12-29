@@ -28,6 +28,7 @@ function render(file, exportName, checkout = false, mutation = {}, emptyCart = f
     '@/lib/whatsapp': { whatsappLink: () => '' },
     '@/stores/orders': { useMyOrders: () => ({ remember: () => {} }) },
     '@/stores/theme': { useTheme: selector => selector({ theme: 'dark' }) },
+    '@/stores/quote': { useQuote: () => () => {} },
     '@/stores/preview': { useDemoLabels: () => false },
     '@/lib/useLang': { useLang: () => 'ar', lp: (_, path) => path },
     '@/lib/queries': { useSettings: () => ({}) },

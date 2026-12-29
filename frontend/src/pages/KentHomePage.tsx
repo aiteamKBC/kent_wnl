@@ -9,6 +9,7 @@ import { assetUrl } from '@/lib/assets'
 import { HomeBlock, HomeLayout } from '@/components/home/HomeBlock'
 import { useHomeContent } from '@/lib/homeContent'
 import { HomeItems } from '@/components/home/HomeItems'
+import { HomeStudioImage } from '@/components/home/HomeStudioImage'
 import {
   Armchair,
   BookOpen,
@@ -24,7 +25,7 @@ import {
 } from 'lucide-react'
 import { useCallback, useEffect, useId, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { Availability } from '@/components/home/ShopBits'
+import { Availability, Price } from '@/components/home/ShopBits'
 import { HomeSetCard } from '@/components/home/HomeSetCard'
 import { HomeFaq } from '@/components/home/HomeFaq'
 import { HomePromoCard } from '@/components/home/HomePromoCard'
@@ -43,6 +44,7 @@ import '@/styles/crystal.css'
 import '@/styles/catalogue.css'
 import '@/styles/hero-reference.css'
 import '@/styles/home-categories.css'
+import '@/styles/home-studio.css'
 
 function HomeCardPlaceholders() {
   return <>{[0, 1, 2].map((key) => <div key={key} aria-hidden="true" className="rounded-lg border border-line bg-surface" style={{ minHeight: 'clamp(280px, 30vw, 420px)' }} />)}</>
@@ -381,7 +383,7 @@ export default function KentHomePage() {
       </HomeBlock>
       <HomeBlock
         blockKey="categories"
-        className="kh-wrap kh-section"
+        className="kh-wrap kh-section kh-category-editorial"
         aria-labelledby="kh-categories-title"
       >
         <div className="kh-heading kh-heading-center">
@@ -396,7 +398,7 @@ export default function KentHomePage() {
               <li key={t.slug}>
                 <Link to={lp(lang, `/products?type=${t.slug}`)}>
                   {t.image && (
-                    <CatalogImage source={t.image.renditions.card ?? t.image.src} src={categoryImageUrl(t.image.renditions.card ?? t.image.src)} alt="" loading="lazy" />
+                    <HomeStudioImage source={t.image.renditions.card ?? t.image.src} src={categoryImageUrl(t.image.renditions.card ?? t.image.src)} alt="" loading="lazy" />
                   )}
                   <span className="kh-category-caption"><strong>{t.name}</strong><Arrow size={20} aria-hidden="true" /></span>
                 </Link>
@@ -424,7 +426,8 @@ export default function KentHomePage() {
               <Link to={lp(lang, `/products/${p.slug}`)}>
                 {setImage(p) && (
                   <span className="kh-piece-media" {...stageAttributes(p, setImage(p))}>
-                    <CatalogImage
+                    <HomeStudioImage
+                      source={setImage(p)?.renditions.card ?? setImage(p)?.src}
                       src={studioImageUrl(setImage(p)?.renditions.card ?? setImage(p)?.src)}
                       alt={p.name}
                       loading="lazy"
@@ -469,6 +472,7 @@ export default function KentHomePage() {
               <CrystalCardMedia source={p.cover} alt={lang === 'ar' ? p.name.ar : p.name.en} />
               <div className="kc-card-body">
                 <h3>{lang === 'ar' ? p.name.ar : p.name.en}</h3>
+                {p.price !== null && p.show_price !== false && <Price value={p.price} note={false} />}
                 <span className={`kc-color-tag kc-${p.color}`}>
                   {p.color === 'gold' ? tr('ذهبي', 'Gold') : tr('فضي', 'Silver')}
                 </span>

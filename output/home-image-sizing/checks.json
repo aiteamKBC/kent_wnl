@@ -1,0 +1,378 @@
+{
+  "images": [
+    {
+      "theme": "light",
+      "width": 1440,
+      "section": "sets",
+      "images": [
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 43.2656,
+          "width": 360.65625
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 43.2656,
+          "width": 360.671875
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 43.2656,
+          "width": 360.65625
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "section": "categories",
+      "images": [
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 43.9062,
+          "width": 366
+        },
+        {
+          "loaded": false,
+          "fit": "contain",
+          "padding": 43.9062,
+          "width": 366
+        },
+        {
+          "loaded": false,
+          "fit": "contain",
+          "padding": 43.9062,
+          "width": 366
+        },
+        {
+          "loaded": false,
+          "fit": "contain",
+          "padding": 43.9062,
+          "width": 366
+        },
+        {
+          "loaded": false,
+          "fit": "contain",
+          "padding": 43.9062,
+          "width": 366
+        },
+        {
+          "loaded": false,
+          "fit": "contain",
+          "padding": 43.9062,
+          "width": 366
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "section": "pieces",
+      "images": [
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 17.2656,
+          "width": 144
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 17.2656,
+          "width": 144
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 17.2656,
+          "width": 144
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "section": "sets",
+      "images": [
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 13.7188,
+          "width": 124.796875
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 13.7188,
+          "width": 124.796875
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 13.7188,
+          "width": 124.796875
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "section": "categories",
+      "images": [
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 17.5938,
+          "width": 160
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 17.5938,
+          "width": 160
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 17.5938,
+          "width": 160
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 17.5938,
+          "width": 160
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 17.5938,
+          "width": 160
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 17.5938,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "section": "pieces",
+      "images": [
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 13.7188,
+          "width": 124.796875
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 13.7188,
+          "width": 124.796875
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 13.7188,
+          "width": 124.796875
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "section": "sets",
+      "images": [
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 43.2656,
+          "width": 360.65625
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 43.2656,
+          "width": 360.671875
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 43.2656,
+          "width": 360.65625
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "section": "categories",
+      "images": [
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 43.9062,
+          "width": 366
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 43.9062,
+          "width": 366
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 43.9062,
+          "width": 366
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 43.9062,
+          "width": 366
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 43.9062,
+          "width": 366
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 43.9062,
+          "width": 366
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "section": "pieces",
+      "images": [
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 17.2656,
+          "width": 144
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 17.2656,
+          "width": 144
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 17.2656,
+          "width": 144
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "section": "sets",
+      "images": [
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 13.7188,
+          "width": 124.796875
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 13.7188,
+          "width": 124.796875
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 13.7188,
+          "width": 124.796875
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "section": "categories",
+      "images": [
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 17.5938,
+          "width": 160
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 17.5938,
+          "width": 160
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 17.5938,
+          "width": 160
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 17.5938,
+          "width": 160
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 17.5938,
+          "width": 160
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 17.5938,
+          "width": 160
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "section": "pieces",
+      "images": [
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 13.7188,
+          "width": 124.796875
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 13.7188,
+          "width": 124.796875
+        },
+        {
+          "loaded": true,
+          "fit": "contain",
+          "padding": 13.7188,
+          "width": 124.796875
+        }
+      ]
+    }
+  ],
+  "cardAndActionGeometry": "unchanged",
+  "overflow": false
+}

@@ -1,0 +1,19 @@
+/* Blend the supplied wood grain with the current beige, on the light home
+   canvas only. Card surfaces, photographs and hero styling stay independent. */
+html.kent-home-route[data-theme='light'] #main.kent-store-canvas {
+  background-color: var(--kent-light-background);
+  background-image:
+    linear-gradient(90deg, rgb(232 217 198 / 48%), rgb(232 217 198 / 66%) 50%, rgb(232 217 198 / 48%)),
+    url('../assets/textures/wood-light.jpg');
+  background-position: center top;
+  background-size: 100% 100%, max(100%, 900px) auto;
+  background-repeat: no-repeat, repeat-y;
+}
+
+/* Reveal the continuous canvas through the neutral section backgrounds only. */
+html:root:root[data-theme='light'] #root #main .kent-home :is(
+  #home-sets, .kh-category-editorial, #home-pieces, #home-crystal,
+  .kh-promos, .kh-contact-band
+) {
+  background: transparent;
+}

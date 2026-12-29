@@ -10,6 +10,7 @@ const manifest = JSON.parse(readFileSync(new URL('frontend/src/assets/set-frames
 const hash = (bytes) => createHash('sha256').update(bytes).digest('hex')
 
 function load(file) {
+  if (file.endsWith('.json')) return { __esModule: true, default: JSON.parse(readFileSync(new URL(`frontend/src/lib/${file}`, root), 'utf8')) }
   const url = new URL(`frontend/src/lib/${file}.ts`, root)
   const context = {
     exports: {}, URL, Set, Map,

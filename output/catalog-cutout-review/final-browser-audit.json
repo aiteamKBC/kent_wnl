@@ -1,0 +1,3835 @@
+{
+  "views": [
+    {
+      "theme": "dark",
+      "route": "products/velora-desk-pad",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/velora-desk-pad",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/velora-nameplate",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/velora-nameplate",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/velora-document-tray",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/velora-document-tray",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/velora-pen-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/velora-pen-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/velora-tissue-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/velora-tissue-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/velora-phone-stand",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/velora-phone-stand",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/velora-letter-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/velora-letter-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/velora-memo-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/velora-memo-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/velora-card-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/velora-card-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/velora-coaster-set",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/velora-coaster-set",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/velora-letter-opener",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/velora-letter-opener",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-brown-desk-pad",
+      "overflow": false,
+      "cutouts": 10,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-brown-desk-pad",
+      "overflow": false,
+      "cutouts": 10,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-brown-nameplate",
+      "overflow": false,
+      "cutouts": 10,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-brown-nameplate",
+      "overflow": false,
+      "cutouts": 10,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-brown-document-tray",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-brown-document-tray",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-brown-note-holder",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-brown-note-holder",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-brown-pen-holder",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-brown-pen-holder",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-brown-tissue-box",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-brown-tissue-box",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-brown-pen-stand",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-brown-pen-stand",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-brown-phone-stand",
+      "overflow": false,
+      "cutouts": 10,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-brown-phone-stand",
+      "overflow": false,
+      "cutouts": 10,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-brown-coaster-set",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-brown-coaster-set",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-brown-card-box",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-brown-card-box",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-brown-stamp-box",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-brown-stamp-box",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-brown-letter-opener",
+      "overflow": false,
+      "cutouts": 10,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-brown-letter-opener",
+      "overflow": false,
+      "cutouts": 10,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-brown-letter-holder-clock",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-brown-letter-holder-clock",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-desk-pad",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-desk-pad",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-nameplate",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-nameplate",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-document-tray",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-document-tray",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-note-holder",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-note-holder",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-pen-holder",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-pen-holder",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-tissue-box",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-tissue-box",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-pen-stand",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-pen-stand",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-phone-stand",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-phone-stand",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-coaster-set",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-coaster-set",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-card-box",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-card-box",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-stamp-box",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-stamp-box",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-letter-opener",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-letter-opener",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-letter-holder-clock",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-letter-holder-clock",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-black-desk-pad",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-black-desk-pad",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-black-nameplate",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-black-nameplate",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-black-document-tray",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-black-document-tray",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-black-pen-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-black-pen-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-black-tissue-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-black-tissue-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-black-phone-stand",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-black-phone-stand",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-black-letter-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-black-letter-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-black-memo-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-black-memo-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-black-note-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-black-note-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-black-coaster-set",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-black-coaster-set",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-black-stamp-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-black-stamp-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/silver-desk-pad",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/silver-desk-pad",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/silver-nameplate",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/silver-nameplate",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/silver-document-tray",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/silver-document-tray",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/silver-pen-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/silver-pen-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/silver-tissue-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/silver-tissue-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/silver-phone-stand",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/silver-phone-stand",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/silver-letter-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/silver-letter-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/silver-memo-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/silver-memo-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/silver-note-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/silver-note-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/silver-coaster-set",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/silver-coaster-set",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/silver-stamp-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/silver-stamp-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-desk-pad",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-desk-pad",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-nameplate",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-nameplate",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-document-tray",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-document-tray",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-pen-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-pen-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-tissue-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-tissue-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-phone-stand",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-phone-stand",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-letter-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-letter-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-memo-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-memo-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-note-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-note-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-coaster-set",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-coaster-set",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-stamp-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-stamp-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-brown-desk-clock",
+      "overflow": false,
+      "cutouts": 3,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-brown-desk-clock",
+      "overflow": false,
+      "cutouts": 3,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-brown-desk-pad",
+      "overflow": false,
+      "cutouts": 3,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-brown-desk-pad",
+      "overflow": false,
+      "cutouts": 3,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-brown-nameplate",
+      "overflow": false,
+      "cutouts": 3,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-brown-nameplate",
+      "overflow": false,
+      "cutouts": 3,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-brown-document-tray",
+      "overflow": false,
+      "cutouts": 3,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-brown-document-tray",
+      "overflow": false,
+      "cutouts": 3,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-brown-tissue-box",
+      "overflow": false,
+      "cutouts": 3,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-brown-tissue-box",
+      "overflow": false,
+      "cutouts": 3,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-brown-card-tray",
+      "overflow": false,
+      "cutouts": 3,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-brown-card-tray",
+      "overflow": false,
+      "cutouts": 3,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-brown-pen-holder",
+      "overflow": false,
+      "cutouts": 3,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-brown-pen-holder",
+      "overflow": false,
+      "cutouts": 3,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-brown-letter-holder",
+      "overflow": false,
+      "cutouts": 3,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-brown-letter-holder",
+      "overflow": false,
+      "cutouts": 3,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-brown-memo-holder",
+      "overflow": false,
+      "cutouts": 3,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-brown-memo-holder",
+      "overflow": false,
+      "cutouts": 3,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-brown-coaster-set",
+      "overflow": false,
+      "cutouts": 3,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-brown-coaster-set",
+      "overflow": false,
+      "cutouts": 3,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-brown-stamp-box",
+      "overflow": false,
+      "cutouts": 3,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-brown-stamp-box",
+      "overflow": false,
+      "cutouts": 3,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-brown-phone-stand",
+      "overflow": false,
+      "cutouts": 3,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-brown-phone-stand",
+      "overflow": false,
+      "cutouts": 3,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-brown-letter-opener",
+      "overflow": false,
+      "cutouts": 3,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-brown-letter-opener",
+      "overflow": false,
+      "cutouts": 3,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/doba-note-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/doba-note-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/doba-desk-pad",
+      "overflow": false,
+      "cutouts": 6,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/doba-desk-pad",
+      "overflow": false,
+      "cutouts": 6,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/doba-nameplate",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/doba-nameplate",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/doba-document-tray",
+      "overflow": false,
+      "cutouts": 6,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/doba-document-tray",
+      "overflow": false,
+      "cutouts": 6,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/doba-pen-holder",
+      "overflow": false,
+      "cutouts": 6,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/doba-pen-holder",
+      "overflow": false,
+      "cutouts": 6,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/doba-tissue-box",
+      "overflow": false,
+      "cutouts": 12,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/doba-tissue-box",
+      "overflow": false,
+      "cutouts": 12,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/doba-phone-stand",
+      "overflow": false,
+      "cutouts": 6,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/doba-phone-stand",
+      "overflow": false,
+      "cutouts": 6,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/doba-letter-holder",
+      "overflow": false,
+      "cutouts": 6,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/doba-letter-holder",
+      "overflow": false,
+      "cutouts": 6,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/doba-memo-holder",
+      "overflow": false,
+      "cutouts": 6,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/doba-memo-holder",
+      "overflow": false,
+      "cutouts": 6,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/doba-coaster-set",
+      "overflow": false,
+      "cutouts": 6,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/doba-coaster-set",
+      "overflow": false,
+      "cutouts": 6,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/doba-stamp-box",
+      "overflow": false,
+      "cutouts": 6,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/doba-stamp-box",
+      "overflow": false,
+      "cutouts": 6,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/doba-letter-opener",
+      "overflow": false,
+      "cutouts": 6,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/doba-letter-opener",
+      "overflow": false,
+      "cutouts": 6,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/marron-serving-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/marron-serving-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/handmade-gold-nameplate",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/handmade-gold-nameplate",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/handmade-brown-nameplate",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/handmade-brown-nameplate",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/green-desk-pad",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/green-desk-pad",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/green-nameplate",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/green-nameplate",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/green-document-tray",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/green-document-tray",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/green-pen-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/green-pen-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/green-tissue-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/green-tissue-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/green-phone-stand",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/green-phone-stand",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/green-letter-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/green-letter-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/green-memo-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/green-memo-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/green-note-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/green-note-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/green-coaster-set",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/green-coaster-set",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/green-card-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/green-card-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/green-letter-opener",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/green-letter-opener",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/silver-v2-desk-pad",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/silver-v2-desk-pad",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/silver-v2-nameplate",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/silver-v2-nameplate",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/silver-v2-document-tray",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/silver-v2-document-tray",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/silver-v2-pen-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/silver-v2-pen-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/silver-v2-tissue-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/silver-v2-tissue-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/silver-v2-phone-stand",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/silver-v2-phone-stand",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/silver-v2-letter-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/silver-v2-letter-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/silver-v2-memo-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/silver-v2-memo-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/silver-v2-note-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/silver-v2-note-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/silver-v2-coaster-set",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/silver-v2-coaster-set",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/silver-v2-card-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/silver-v2-card-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/silver-v2-letter-opener",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/silver-v2-letter-opener",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-oval-nameplate",
+      "overflow": false,
+      "cutouts": 12,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-oval-nameplate",
+      "overflow": false,
+      "cutouts": 12,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-desk-pad",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-desk-pad",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-tissue-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-tissue-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-document-tray",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-document-tray",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-pen-stand",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-pen-stand",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-pen-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-pen-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-phone-stand",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-phone-stand",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-memo-holder",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-memo-holder",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-note-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-note-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-letter-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-letter-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-stamp-box",
+      "overflow": false,
+      "cutouts": 10,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-stamp-box",
+      "overflow": false,
+      "cutouts": 10,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-pens",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-pens",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-letter-opener",
+      "overflow": false,
+      "cutouts": 7,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-letter-opener",
+      "overflow": false,
+      "cutouts": 7,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-black-crystal-stand",
+      "overflow": false,
+      "cutouts": 6,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-black-crystal-stand",
+      "overflow": false,
+      "cutouts": 6,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-black-nameplate",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-black-nameplate",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-black-desk-pad",
+      "overflow": false,
+      "cutouts": 7,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-black-desk-pad",
+      "overflow": false,
+      "cutouts": 7,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-black-document-tray",
+      "overflow": false,
+      "cutouts": 7,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-black-document-tray",
+      "overflow": false,
+      "cutouts": 7,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-black-tissue-box",
+      "overflow": false,
+      "cutouts": 7,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-black-tissue-box",
+      "overflow": false,
+      "cutouts": 7,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-black-pen-stand",
+      "overflow": false,
+      "cutouts": 7,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-black-pen-stand",
+      "overflow": false,
+      "cutouts": 7,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-black-pen-holder",
+      "overflow": false,
+      "cutouts": 7,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-black-pen-holder",
+      "overflow": false,
+      "cutouts": 7,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-black-phone-stand",
+      "overflow": false,
+      "cutouts": 7,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-black-phone-stand",
+      "overflow": false,
+      "cutouts": 7,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-black-memo-holder",
+      "overflow": false,
+      "cutouts": 8,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-black-memo-holder",
+      "overflow": false,
+      "cutouts": 8,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-black-note-holder",
+      "overflow": false,
+      "cutouts": 7,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-black-note-holder",
+      "overflow": false,
+      "cutouts": 7,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-black-letter-holder",
+      "overflow": false,
+      "cutouts": 7,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-black-letter-holder",
+      "overflow": false,
+      "cutouts": 7,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-black-stamp-box",
+      "overflow": false,
+      "cutouts": 8,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-black-stamp-box",
+      "overflow": false,
+      "cutouts": 8,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-black-letter-opener",
+      "overflow": false,
+      "cutouts": 7,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-black-letter-opener",
+      "overflow": false,
+      "cutouts": 7,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-black-pens",
+      "overflow": false,
+      "cutouts": 7,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-black-pens",
+      "overflow": false,
+      "cutouts": 7,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/cardian-bino-note-holder",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/cardian-bino-note-holder",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/cardian-bino-tissue-box",
+      "overflow": false,
+      "cutouts": 18,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/cardian-bino-tissue-box",
+      "overflow": false,
+      "cutouts": 18,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/cardian-bino-nameplate",
+      "overflow": false,
+      "cutouts": 22,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/cardian-bino-nameplate",
+      "overflow": false,
+      "cutouts": 22,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/cardian-bino-desk-pad",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/cardian-bino-desk-pad",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/cardian-bino-document-tray",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/cardian-bino-document-tray",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/cardian-bino-pen-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/cardian-bino-pen-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/cardian-bino-phone-stand",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/cardian-bino-phone-stand",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/cardian-bino-letter-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/cardian-bino-letter-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/cardian-bino-memo-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/cardian-bino-memo-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/cardian-bino-coaster-set",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/cardian-bino-coaster-set",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/cardian-bino-stamp-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/cardian-bino-stamp-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/cardian-bino-letter-opener",
+      "overflow": false,
+      "cutouts": 7,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/quadrad-tissue-box",
+      "overflow": false,
+      "cutouts": 15,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/cardian-bino-letter-opener",
+      "overflow": false,
+      "cutouts": 7,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/quadrad-nameplate",
+      "overflow": false,
+      "cutouts": 17,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/quadrad-tissue-box",
+      "overflow": false,
+      "cutouts": 15,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/quadrad-desk-pad",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/quadrad-nameplate",
+      "overflow": false,
+      "cutouts": 17,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/quadrad-desk-pad",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/quadrad-double-tray",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/quadrad-double-tray",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/quadrad-document-tray",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/quadrad-document-tray",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/quadrad-pen-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/quadrad-pen-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/quadrad-letter-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/quadrad-letter-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/quadrad-memo-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/quadrad-memo-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/quadrad-coaster-set",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/quadrad-coaster-set",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/quadrad-card-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/quadrad-card-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/quadrad-phone-stand",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/quadrad-phone-stand",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/quadrad-letter-opener",
+      "overflow": false,
+      "cutouts": 7,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/refinado-desk-pad",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/quadrad-letter-opener",
+      "overflow": false,
+      "cutouts": 7,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/refinado-nameplate",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/refinado-desk-pad",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/refinado-document-tray",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/refinado-nameplate",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/refinado-desk-organizer",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/refinado-document-tray",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/refinado-card-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/refinado-desk-organizer",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/refinado-pen-stand",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/refinado-card-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/refinado-pen-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/refinado-pen-stand",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/refinado-tissue-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/refinado-pen-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/refinado-phone-stand",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/refinado-tissue-box",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/refinado-coaster-set",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/refinado-phone-stand",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/refinado-memo-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/refinado-coaster-set",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/refinado-letter-opener",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/refinado-memo-holder",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/refinado-letter-opener",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-brown-desk-pad",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-brown-tissue-box",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-brown-document-tray",
+      "overflow": false,
+      "cutouts": 10,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-brown-desk-pad",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-brown-pen-stand",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-brown-tissue-box",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-brown-pen-holder",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-brown-document-tray",
+      "overflow": false,
+      "cutouts": 10,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-brown-phone-stand",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-brown-pen-stand",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-brown-memo-holder",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-brown-pen-holder",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-brown-note-holder",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-brown-phone-stand",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-brown-stamp-box",
+      "overflow": false,
+      "cutouts": 12,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-brown-memo-holder",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-brown-letter-opener",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-brown-note-holder",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-brown-letter-holder",
+      "overflow": false,
+      "cutouts": 10,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-brown-stamp-box",
+      "overflow": false,
+      "cutouts": 12,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-brown-oval-nameplate",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-brown-letter-opener",
+      "overflow": false,
+      "cutouts": 11,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-brown-pens",
+      "overflow": false,
+      "cutouts": 12,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-brown-letter-holder",
+      "overflow": false,
+      "cutouts": 10,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-brown-nameplate",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-brown-oval-nameplate",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-brown-pens",
+      "overflow": false,
+      "cutouts": 12,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-brown-nameplate",
+      "overflow": false,
+      "cutouts": 9,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "",
+      "overflow": false,
+      "cutouts": 3,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "",
+      "overflow": false,
+      "cutouts": 3,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "sets",
+      "overflow": false,
+      "cutouts": 6,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "sets",
+      "overflow": false,
+      "cutouts": 6,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products",
+      "overflow": false,
+      "cutouts": 18,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products",
+      "overflow": false,
+      "cutouts": 18,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "office-setup",
+      "overflow": false,
+      "cutouts": 12,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "office-setup",
+      "overflow": false,
+      "cutouts": 12,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "collections",
+      "overflow": false,
+      "cutouts": 24,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "collections",
+      "overflow": false,
+      "cutouts": 24,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "catalogue",
+      "overflow": false,
+      "cutouts": 12,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "catalogue",
+      "overflow": false,
+      "cutouts": 12,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "personalization",
+      "overflow": false,
+      "cutouts": 0,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "personalization",
+      "overflow": false,
+      "cutouts": 0,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "cart",
+      "overflow": false,
+      "cutouts": 0,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "cart",
+      "overflow": false,
+      "cutouts": 0,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "checkout",
+      "overflow": false,
+      "cutouts": 0,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "checkout",
+      "overflow": false,
+      "cutouts": 0,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "orders",
+      "overflow": false,
+      "cutouts": 0,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "orders",
+      "overflow": false,
+      "cutouts": 0,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "about",
+      "overflow": false,
+      "cutouts": 0,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "about",
+      "overflow": false,
+      "cutouts": 0,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "contact",
+      "overflow": false,
+      "cutouts": 0,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "contact",
+      "overflow": false,
+      "cutouts": 0,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "corporate",
+      "overflow": false,
+      "cutouts": 0,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "corporate",
+      "overflow": false,
+      "cutouts": 0,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "showroom",
+      "overflow": false,
+      "cutouts": 0,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "showroom",
+      "overflow": false,
+      "cutouts": 0,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "crystal",
+      "overflow": false,
+      "cutouts": 0,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "crystal",
+      "overflow": false,
+      "cutouts": 0,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "legal/privacy",
+      "overflow": false,
+      "cutouts": 0,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "legal/privacy",
+      "overflow": false,
+      "cutouts": 0,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "legal/terms",
+      "overflow": false,
+      "cutouts": 0,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "legal/terms",
+      "overflow": false,
+      "cutouts": 0,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "legal/shipping-returns",
+      "overflow": false,
+      "cutouts": 0,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "legal/shipping-returns",
+      "overflow": false,
+      "cutouts": 0,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/velora-set",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/velora-set",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-brown-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-brown-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-black-set",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-black-set",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/silver-set",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/silver-set",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-set",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-set",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-brown-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-brown-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/doba-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/doba-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-brown-clock-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-brown-clock-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/green-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/green-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/silver-v2-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/silver-v2-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-clock-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-clock-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-brown-oval-set",
+      "overflow": false,
+      "cutouts": 15,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-brown-oval-set",
+      "overflow": false,
+      "cutouts": 15,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-brown-nameplate-set",
+      "overflow": false,
+      "cutouts": 15,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-brown-nameplate-set",
+      "overflow": false,
+      "cutouts": 15,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-set",
+      "overflow": false,
+      "cutouts": 15,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-set",
+      "overflow": false,
+      "cutouts": 15,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-black-set",
+      "overflow": false,
+      "cutouts": 15,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-black-set",
+      "overflow": false,
+      "cutouts": 15,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-black-crystal-set",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-black-crystal-set",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-brown-crystal-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-brown-crystal-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/cardian-bino-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/cardian-bino-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/quadrad-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/quadrad-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/refinado-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/refinado-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-brown-set",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-brown-set",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    }
+  ],
+  "unresolved_errors": [],
+  "notes": [
+    "All 221 detail pages in both themes plus 18 shared storefront routes per theme.",
+    "Detail sweep uses a read-only snapshot of the live API; verification screenshots and album/cart/checkout checks use live API requests.",
+    "Initial set heading checks expected API names; corrected harness waits for the rendered set album. All 22 set routes rechecked successfully.",
+    "Exact local originals substituted for unavailable remote images in route audit only. No production data changed."
+  ]
+}

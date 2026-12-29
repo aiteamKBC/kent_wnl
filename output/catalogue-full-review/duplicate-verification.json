@@ -1,0 +1,27 @@
+{
+  "displayed_sets": 8,
+  "preserved_set_configurations": 24,
+  "families": [
+    "joooz",
+    "linora",
+    "velora",
+    "lilac",
+    "trust",
+    "cardian",
+    "leyenda",
+    "refinado"
+  ],
+  "displayed_piece_groups": 125,
+  "duplicate_piece_groups": 0,
+  "archived_duplicate": "joooz-letter-holder",
+  "set_slugs": [
+    "joooz-set",
+    "linora-set",
+    "velora-set",
+    "lilac-brown-set",
+    "trust-black-set",
+    "doba-set",
+    "leyenda-brown-oval-set",
+    "refinado-set"
+  ]
+}

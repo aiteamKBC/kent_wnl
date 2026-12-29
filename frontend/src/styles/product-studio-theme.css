@@ -1,0 +1,84 @@
+/* The approved homepage studio palette, shared by product media on every route.
+   These tokens intentionally do not change the page canvas or surface colors. */
+html:root {
+  --kent-product-studio-color: #eadbc8;
+  --kent-product-studio-image: radial-gradient(ellipse at 48% 62%, #faf2e8 0%, #f2e3d2 48%, #e5cfb9 100%);
+}
+html:root[data-theme='dark'] {
+  --kent-product-studio-color: #745440;
+  --kent-product-studio-image: radial-gradient(ellipse at 48% 60%, #ab8367 0%, #795641 42%, #4a3227 75%, #35241d 100%);
+}
+
+/* Existing product wrappers only. Crystal scenes and engraved photo previews
+   retain their dedicated backgrounds. No sizing, image processing or filters. */
+html:root:root :is(#root, .kent-modal-layer) :is(
+  .tile,
+  .kset-media,
+  .set-media,
+  .shop-card-media,
+  .piece-card-media,
+  .piece-types-img,
+  .set-album-stage,
+  .set-album-strip button,
+  .collection-cover-image,
+  .collection-detail-photo,
+  .collection-column-image,
+  .collection-feature-image,
+  .cart-line-image,
+  .order-v2-thumb,
+  .kcat-hero,
+  .kcat-piece-media,
+  [data-product-stage='set'],
+  [data-product-stage='accessory'],
+  [data-product-backdrop='set'],
+  [data-product-backdrop='accessory'],
+  [data-product-studio='true']
+):not(.nameplate-photo):not([data-product-stage='crystal']):not(:has([data-product-stage='crystal'])) {
+  background-color: var(--kent-product-studio-color);
+  background-image: var(--kent-product-studio-image);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-blend-mode: normal;
+}
+
+/* The old multiply treatment tints products when their backdrop turns dark.
+   Keep photography at its original colors, including unknown opaque uploads. */
+html:root:root :is(#root, .kent-modal-layer) :is(
+  .tile, .kset-media, .set-media, .shop-card-media, .piece-card-media,
+  .piece-types-img, .set-album-stage, .set-album-strip button,
+  .collection-cover-image, .collection-detail-photo, .collection-column-image,
+  .collection-feature-image, .cart-line-image, .order-v2-thumb,
+  .kcat-hero, .kcat-piece-media,
+  [data-product-stage='set'], [data-product-stage='accessory'],
+  [data-product-backdrop='set'], [data-product-backdrop='accessory']
+) > img {
+  mix-blend-mode: normal;
+}
+
+/* Exact transparent catalogue previews only; editorial nameplate scenes stay intact. */
+html:root:root :is(#root, .kent-modal-layer) .nameplate-photo[data-catalog-cutout='true'] {
+  background-color: var(--kent-product-studio-color);
+  background-image: var(--kent-product-studio-image);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* Trimmed, reviewed derivatives already include a symmetric subject margin.
+   Override full-canvas photo framing only for those exact images. */
+html:root:root :is(#root, .kent-modal-layer) img[data-studio-cutout='true'],
+html:root:root :is(#root, .kent-modal-layer) :is(
+  .catalog-product-card .tile, .kset-media, .tile, .shop-card-media,
+  .piece-card-media, .set-media, .kcat-hero, .kcat-piece-media,
+  .set-album-stage, .set-album-strip button, [data-product-backdrop]
+) img[data-studio-cutout='true'] {
+  object-fit: contain;
+  object-position: center;
+  transform: none;
+  max-height: none;
+  padding: 7%;
+  mix-blend-mode: normal;
+  filter: none;
+}
+

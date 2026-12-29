@@ -61,7 +61,7 @@ export function LangLayout() {
       <AnnouncementBar />
       <Header home={home} />
       {navigation.state === 'loading' && <div role="status" className="fixed bottom-4 start-1/2 z-50 -translate-x-1/2 rounded-lg border border-line bg-surface px-4 py-2 text-text">{lang === 'ar' ? 'جارٍ فتح الصفحة…' : 'Opening page…'}</div>}
-      <main id="main" tabIndex={-1} className="flex-1 outline-none">
+      <main id="main" tabIndex={-1} className="kent-store-canvas flex-1 outline-none">
         <Suspense fallback={<div className="min-h-screen" aria-busy="true" />}>
           <Outlet />
         </Suspense>

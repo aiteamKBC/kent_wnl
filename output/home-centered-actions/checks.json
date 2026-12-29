@@ -1,0 +1,110 @@
+[
+  {
+    "theme": "light",
+    "width": 1440,
+    "section": "#home-sets",
+    "centered": true,
+    "below": true,
+    "headingCentered": true,
+    "href": "/ar/sets"
+  },
+  {
+    "theme": "light",
+    "width": 1440,
+    "section": "#home-pieces",
+    "centered": true,
+    "below": true,
+    "headingCentered": true,
+    "href": "/ar/products"
+  },
+  {
+    "theme": "light",
+    "width": 1440,
+    "section": "#home-crystal",
+    "centered": true,
+    "below": true,
+    "headingCentered": true,
+    "href": "/ar/crystal"
+  },
+  {
+    "theme": "light",
+    "width": 390,
+    "section": "#home-sets",
+    "centered": true,
+    "below": true,
+    "headingCentered": true,
+    "href": "/ar/sets"
+  },
+  {
+    "theme": "light",
+    "width": 390,
+    "section": "#home-pieces",
+    "centered": true,
+    "below": true,
+    "headingCentered": true,
+    "href": "/ar/products"
+  },
+  {
+    "theme": "light",
+    "width": 390,
+    "section": "#home-crystal",
+    "centered": true,
+    "below": true,
+    "headingCentered": true,
+    "href": "/ar/crystal"
+  },
+  {
+    "theme": "dark",
+    "width": 1440,
+    "section": "#home-sets",
+    "centered": true,
+    "below": true,
+    "headingCentered": true,
+    "href": "/ar/sets"
+  },
+  {
+    "theme": "dark",
+    "width": 1440,
+    "section": "#home-pieces",
+    "centered": true,
+    "below": true,
+    "headingCentered": true,
+    "href": "/ar/products"
+  },
+  {
+    "theme": "dark",
+    "width": 1440,
+    "section": "#home-crystal",
+    "centered": true,
+    "below": true,
+    "headingCentered": true,
+    "href": "/ar/crystal"
+  },
+  {
+    "theme": "dark",
+    "width": 390,
+    "section": "#home-sets",
+    "centered": true,
+    "below": true,
+    "headingCentered": true,
+    "href": "/ar/sets"
+  },
+  {
+    "theme": "dark",
+    "width": 390,
+    "section": "#home-pieces",
+    "centered": true,
+    "below": true,
+    "headingCentered": true,
+    "href": "/ar/products"
+  },
+  {
+    "theme": "dark",
+    "width": 390,
+    "section": "#home-crystal",
+    "centered": true,
+    "below": true,
+    "headingCentered": true,
+    "href": "/ar/crystal"
+  }
+]

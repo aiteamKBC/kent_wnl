@@ -1,0 +1,2306 @@
+[
+  {
+    "model": "Product",
+    "id": 431,
+    "slug": "joooz-set",
+    "name": "طقم مكتب الجوز",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/joooz-set/joooz-set.png",
+    "collection": "joooz",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-431.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 433,
+    "slug": "joooz-nameplate",
+    "name": "حامل اسم الجوز",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/joooz-nameplate.png",
+    "collection": "joooz",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-433.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 434,
+    "slug": "joooz-desk-pad",
+    "name": "قاعدة مكتب الجوز",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/joooz-desk-pad.png",
+    "collection": "joooz",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-434.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 435,
+    "slug": "joooz-pen-holder",
+    "name": "حامل أقلام الجوز",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/joooz-pen-holder.png",
+    "collection": "joooz",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-435.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 436,
+    "slug": "joooz-tissue-box",
+    "name": "علبة مناديل الجوز",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/joooz-tissue-box.png",
+    "collection": "joooz",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-436.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 437,
+    "slug": "joooz-document-tray",
+    "name": "صينية أوراق الجوز",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/joooz-document-tray.png",
+    "collection": "joooz",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-437.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 438,
+    "slug": "joooz-memo-holder",
+    "name": "حامل ورق ملاحظات الجوز",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/joooz-memo-holder.png",
+    "collection": "joooz",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-438.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 439,
+    "slug": "joooz-coaster-set",
+    "name": "طقم كوستر بحامل الجوز",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/joooz-coaster-set/joooz-coaster-set.png",
+    "collection": "joooz",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-439.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 440,
+    "slug": "joooz-phone-stand",
+    "name": "حامل موبايل الجوز",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/joooz-phone-stand.png",
+    "collection": "joooz",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-440.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 441,
+    "slug": "joooz-card-holder",
+    "name": "حامل بطاقات الجوز",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/joooz-card-holder_GW49Lq6.png",
+    "collection": "joooz",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-441.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 442,
+    "slug": "joooz-clock",
+    "name": "ساعة مكتب الجوز",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/joooz-clock.png",
+    "collection": "joooz",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-442.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 443,
+    "slug": "joooz-letter-holder",
+    "name": "حامل خطابات الجوز",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/joooz-letter-holder.png",
+    "collection": "joooz",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-443.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 55,
+    "slug": "linora-desk-pad",
+    "name": "دسك باد لينورا",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/linora-desk-pad/approved-20261223-r2.webp",
+    "collection": "linora",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-55.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 65,
+    "slug": "linora-set",
+    "name": "طقم مكتب لينورا - خشب زان",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/linora-set/approved-20261223-r2.webp",
+    "collection": "linora",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-65.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 56,
+    "slug": "linora-nameplate",
+    "name": "حامل لوحة اسم لينورا",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/linora-nameplate/Kent-Linora-02-nameplate-bg.png",
+    "collection": "linora",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-56.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 57,
+    "slug": "linora-document-tray",
+    "name": "صينية أوراق لينورا",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/linora-document-tray/Kent-Linora-03-document-tray-bg.png",
+    "collection": "linora",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-57.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 58,
+    "slug": "linora-pen-holder",
+    "name": "حامل أقلام لينورا",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/linora-pen-holder/Kent-Linora-04-pen-holder-bg.png",
+    "collection": "linora",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-58.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 59,
+    "slug": "linora-tissue-box",
+    "name": "علبة مناديل لينورا",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/linora-tissue-box/Kent-Linora-05-tissue-box-bg.png",
+    "collection": "linora",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-59.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 60,
+    "slug": "linora-phone-stand",
+    "name": "حامل موبايل لينورا",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/linora-phone-stand/Kent-Linora-06-phone-stand-bg.png",
+    "collection": "linora",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-60.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 61,
+    "slug": "linora-letter-holder",
+    "name": "حامل خطابات وقلم لينورا",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/linora-letter-holder/Kent-Linora-07-letter-holder-bg.png",
+    "collection": "linora",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-61.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 62,
+    "slug": "linora-memo-holder",
+    "name": "حامل ورق ملاحظات لينورا",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/linora-memo-holder/Kent-Linora-08-memo-holder-bg.png",
+    "collection": "linora",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-62.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 63,
+    "slug": "linora-coaster-set",
+    "name": "طقم كوستر لينورا",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/linora-coaster-set/Kent-Linora-09-coaster-set-bg.png",
+    "collection": "linora",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-63.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 64,
+    "slug": "linora-letter-opener",
+    "name": "فتاحة خطابات لينورا",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/linora-letter-opener/Kent-Linora-10-letter-opener-bg.png",
+    "collection": "linora",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-64.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 112,
+    "slug": "trust-brown-desk-clock",
+    "name": "ساعة كريستال تراست بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/trust-brown-desk-clock/clean-no-dimensions-v1.png",
+    "collection": "trust-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-112.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 264,
+    "slug": "leyenda-black-crystal-stand",
+    "name": "ستاند كريستال لييندا أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/leyenda-black-crystal-stand/reviewed-266609.png",
+    "collection": "leyenda-black",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-264.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 178,
+    "slug": "velora-desk-pad",
+    "name": "قاعدة مكتب فيلورا بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/5d87488c2ace193e066b57b0c0e196fb.jpg",
+    "collection": "velora",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-178.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 179,
+    "slug": "velora-nameplate",
+    "name": "حامل اسم فيلورا بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/0d7ba3cd28da1e4d402d7c1e67a35517.jpg",
+    "collection": "velora",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-179.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 180,
+    "slug": "velora-document-tray",
+    "name": "صينية أوراق بدورين فيلورا بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/3d110f43dc2d2a9cf88d84b6a304b59e.jpg",
+    "collection": "velora",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-180.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 181,
+    "slug": "velora-pen-holder",
+    "name": "حامل أقلام فيلورا بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/c61678f63b3de5f49e66c9c8e0022482.jpg",
+    "collection": "velora",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-181.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 182,
+    "slug": "velora-tissue-box",
+    "name": "علبة مناديل فيلورا بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/da78609842e3408d064ee967aa136399.jpg",
+    "collection": "velora",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-182.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 183,
+    "slug": "velora-phone-stand",
+    "name": "حامل موبايل فيلورا بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/b8afd86e1509a8b39b17a27c3d76f13c.jpg",
+    "collection": "velora",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-183.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 184,
+    "slug": "velora-letter-holder",
+    "name": "حامل ملفات فيلورا بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/cc8cb3e3e5bd505e221c8b4d2e11ced2.jpg",
+    "collection": "velora",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-184.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 185,
+    "slug": "velora-memo-holder",
+    "name": "حامل ورق ملاحظات فيلورا بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/b84c45f11f0ce4d152687722b81f9288.jpg",
+    "collection": "velora",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-185.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 186,
+    "slug": "velora-card-box",
+    "name": "علبة بغطاء فيلورا بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/16a0e3b7182540e97841c13861129b37.jpg",
+    "collection": "velora",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-186.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 187,
+    "slug": "velora-coaster-set",
+    "name": "طقم كوستر بحامل فيلورا بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/fdb44e6caf6e14beb423b847bf33cdea.jpg",
+    "collection": "velora",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-187.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 188,
+    "slug": "velora-letter-opener",
+    "name": "فتاحة خطابات فيلورا بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/e8daeceb849eb23f4c571f48e00d384a.jpg",
+    "collection": "velora",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-188.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 189,
+    "slug": "velora-set",
+    "name": "طقم مكتب فيلورا بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/8b28eaa0fdb65686fd918aebd88522e6.jpg",
+    "collection": "velora",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-189.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 227,
+    "slug": "lilac-brown-desk-pad",
+    "name": "قاعدة مكتب ليلك بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/92f55a581a55b7a7519a3b2b8bf948d0.jpg",
+    "collection": "lilac-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-227.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 228,
+    "slug": "lilac-brown-nameplate",
+    "name": "حامل اسم ليلك بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/4fafaf5be742cc8d77a126971b9b2a2d.jpg",
+    "collection": "lilac-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-228.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 229,
+    "slug": "lilac-brown-document-tray",
+    "name": "صينية أوراق بدورين ليلك بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/f6fccc6a0533e0dada41b93e644161f0.jpg",
+    "collection": "lilac-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-229.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 230,
+    "slug": "lilac-brown-note-holder",
+    "name": "حامل نتيجة ليلك بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/ccaca0ee9a8763fe20051c9e43b72a86.jpg",
+    "collection": "lilac-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-230.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 231,
+    "slug": "lilac-brown-pen-holder",
+    "name": "حامل أقلام ليلك بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/297b309af2774ac8d2b69ee139938498.jpg",
+    "collection": "lilac-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-231.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 232,
+    "slug": "lilac-brown-tissue-box",
+    "name": "علبة مناديل ليلك بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/25aa7283243c5dd552abe737017032d9.jpg",
+    "collection": "lilac-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-232.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 233,
+    "slug": "lilac-brown-pen-stand",
+    "name": "حامل خطابات ليلك بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/15c5601e6fcff48194106fe152490fc9.jpg",
+    "collection": "lilac-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-233.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 234,
+    "slug": "lilac-brown-phone-stand",
+    "name": "حامل موبايل ليلك بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/0855bc1b264b9fb864c9a26a9b5ead52.jpg",
+    "collection": "lilac-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-234.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 235,
+    "slug": "lilac-brown-coaster-set",
+    "name": "طقم كوستر بحامل ليلك بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/ec17977b8d769eec2720f4e330c2c423.jpg",
+    "collection": "lilac-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-235.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 236,
+    "slug": "lilac-brown-card-box",
+    "name": "حامل ورق ملاحظات ليلك بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/b54def64d870bb9aa5dfb9bb9a1f7780.jpg",
+    "collection": "lilac-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-236.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 237,
+    "slug": "lilac-brown-stamp-box",
+    "name": "علبة بغطاء ليلك بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/07a5b0fd66f157a17c93f288f2b4ba8c.jpg",
+    "collection": "lilac-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-237.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 238,
+    "slug": "lilac-brown-letter-opener",
+    "name": "فتاحة خطابات ليلك بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/c384fe1113782b685037851b8c4e4441.jpg",
+    "collection": "lilac-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-238.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 239,
+    "slug": "lilac-brown-set",
+    "name": "طقم مكتب ليلك بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/640aee4bdb40f0e59a52f6d4ceb2f7b1.jpg",
+    "collection": "lilac-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-239.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 203,
+    "slug": "lilac-desk-pad",
+    "name": "قاعدة مكتب ليلك أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/39fa1d5e120899f7b73900b1698a5671.jpg",
+    "collection": "lilac",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-203.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 204,
+    "slug": "lilac-nameplate",
+    "name": "حامل اسم ليلك أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/d43df68e3892c7eac1fc563db900f177.jpg",
+    "collection": "lilac",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-204.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 205,
+    "slug": "lilac-document-tray",
+    "name": "صينية أوراق بدورين ليلك أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/2ce267ae6f589fee2a0dfcc1a43f727a.jpg",
+    "collection": "lilac",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-205.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 206,
+    "slug": "lilac-note-holder",
+    "name": "حامل نتيجة ليلك أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/17f5075bacea9572cd37df04a3dda3ab.jpg",
+    "collection": "lilac",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-206.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 207,
+    "slug": "lilac-pen-holder",
+    "name": "حامل أقلام ليلك أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/4868609a88224db93b34389a8949a07a.jpg",
+    "collection": "lilac",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-207.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 208,
+    "slug": "lilac-tissue-box",
+    "name": "علبة مناديل ليلك أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/7e45c351754fe102c50ff50c8581ac36.jpg",
+    "collection": "lilac",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-208.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 209,
+    "slug": "lilac-pen-stand",
+    "name": "حامل خطابات ليلك أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/a8c9716908dd00940c9264c913268e93.jpg",
+    "collection": "lilac",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-209.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 210,
+    "slug": "lilac-phone-stand",
+    "name": "حامل موبايل ليلك أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/b1d924f0afd9afd9abd2f5dd7d681a16.jpg",
+    "collection": "lilac",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-210.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 211,
+    "slug": "lilac-coaster-set",
+    "name": "طقم كوستر بحامل ليلك أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/a0855aec49a8beb71144f7c1cda92ae0.jpg",
+    "collection": "lilac",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-211.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 212,
+    "slug": "lilac-card-box",
+    "name": "حامل ورق ملاحظات ليلك أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/fc8ead1257942f26d6b920eec970adbd.jpg",
+    "collection": "lilac",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-212.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 213,
+    "slug": "lilac-stamp-box",
+    "name": "علبة بغطاء ليلك أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/aa2e26822d9ffd2d2a150a8e9994177f.jpg",
+    "collection": "lilac",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-213.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 214,
+    "slug": "lilac-letter-opener",
+    "name": "فتاحة خطابات ليلك أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/253b95f388bc0926cba1703865dd68f8.jpg",
+    "collection": "lilac",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-214.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 215,
+    "slug": "lilac-set",
+    "name": "طقم مكتب ليلك أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/eb5e5dd9b99e47fc7c242cc826d57d85.jpg",
+    "collection": "lilac",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-215.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 89,
+    "slug": "trust-black-desk-pad",
+    "name": "قاعدة مكتب تراست أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/e092d4d60fab52424ee9237527d88ced.jpg",
+    "collection": "trust-black",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-89.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 90,
+    "slug": "trust-black-nameplate",
+    "name": "حامل اسم تراست أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/79f1c4a5215649a7d4ea9c97057fc092.jpg",
+    "collection": "trust-black",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-90.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 91,
+    "slug": "trust-black-document-tray",
+    "name": "صينية أوراق بدورين تراست أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/927bc8a7ab917b80119677f3a87b8e25.jpg",
+    "collection": "trust-black",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-91.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 92,
+    "slug": "trust-black-pen-holder",
+    "name": "حامل أقلام تراست أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/dd220eaa8a7953412f4ba01edb276d05.jpg",
+    "collection": "trust-black",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-92.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 93,
+    "slug": "trust-black-tissue-box",
+    "name": "علبة مناديل تراست أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/dbbebb927de9c7e4424538c1680fe915.jpg",
+    "collection": "trust-black",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-93.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 94,
+    "slug": "trust-black-phone-stand",
+    "name": "حامل موبايل تراست أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/2122a21a280e8d9d9f5f13ff0a0ec2a9.jpg",
+    "collection": "trust-black",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-94.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 95,
+    "slug": "trust-black-letter-holder",
+    "name": "حامل خطابات تراست أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/8fed28710e2047774db8d5a5e30ce51e.jpg",
+    "collection": "trust-black",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-95.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 96,
+    "slug": "trust-black-memo-holder",
+    "name": "حامل ورق ملاحظات تراست أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/ecc94994b29e0a9f3944fb5aa558a802.jpg",
+    "collection": "trust-black",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-96.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 97,
+    "slug": "trust-black-note-holder",
+    "name": "حامل نتيجة تراست أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/650445c4af47d79b74a1ca10a9fb439f.jpg",
+    "collection": "trust-black",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-97.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 98,
+    "slug": "trust-black-coaster-set",
+    "name": "طقم كوستر بحامل تراست أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/03f09a282c1431c3afe88dd43a4be4e4.jpg",
+    "collection": "trust-black",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-98.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 99,
+    "slug": "trust-black-stamp-box",
+    "name": "علبة بغطاء تراست أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/9e3b1e2f69ff9b625b4d692bd631dd04.jpg",
+    "collection": "trust-black",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-99.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 100,
+    "slug": "trust-black-set",
+    "name": "طقم مكتب تراست أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/a93995071e27588c1f387c0c394e9ce2.jpg",
+    "collection": "trust-black",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-100.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 77,
+    "slug": "silver-desk-pad",
+    "name": "قاعدة مكتب تراست سيلفر",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/bde9bb81e9b6d148c488b713ab358360.jpg",
+    "collection": "silver",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-77.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 78,
+    "slug": "silver-nameplate",
+    "name": "حامل اسم تراست سيلفر",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/39adc61b04fd79f37518ccf4a00f1c4a.jpg",
+    "collection": "silver",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-78.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 79,
+    "slug": "silver-document-tray",
+    "name": "صينية أوراق بدورين تراست سيلفر",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/921e69d6ce2fa63eb2919573187bd87a.jpg",
+    "collection": "silver",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-79.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 80,
+    "slug": "silver-pen-holder",
+    "name": "حامل أقلام تراست سيلفر",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/ab81ef6d3f21ccbc04d2a17a703ce93f.jpg",
+    "collection": "silver",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-80.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 81,
+    "slug": "silver-tissue-box",
+    "name": "علبة مناديل تراست سيلفر",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/a4be4c9fabe391384ac84d08b8e94f70.jpg",
+    "collection": "silver",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-81.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 82,
+    "slug": "silver-phone-stand",
+    "name": "حامل موبايل تراست سيلفر",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/64e0bbbe486b267728e575c1375f48f0.jpg",
+    "collection": "silver",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-82.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 83,
+    "slug": "silver-letter-holder",
+    "name": "حامل خطابات تراست سيلفر",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/a50368eeb06d7a0dde88262bdd55a438.jpg",
+    "collection": "silver",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-83.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 84,
+    "slug": "silver-memo-holder",
+    "name": "حامل ورق ملاحظات تراست سيلفر",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/814a642db4aaed82249ebc1c7c0d4069.jpg",
+    "collection": "silver",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-84.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 85,
+    "slug": "silver-note-holder",
+    "name": "حامل نتيجة تراست سيلفر",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/67fda558e7c21a57d027f2af5a2ab64b.jpg",
+    "collection": "silver",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-85.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 86,
+    "slug": "silver-coaster-set",
+    "name": "طقم كوستر بحامل تراست سيلفر",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/4b270caee1c49d44a84258ad7460eeae.jpg",
+    "collection": "silver",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-86.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 87,
+    "slug": "silver-stamp-box",
+    "name": "علبة بغطاء تراست سيلفر",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/f63a63e82be5d812f1ecf8bddfb6fff3.jpg",
+    "collection": "silver",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-87.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 88,
+    "slug": "silver-set",
+    "name": "طقم مكتب تراست سيلفر",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/935590dad803628cf18a5f940d6b0454.jpg",
+    "collection": "silver",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-88.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 42,
+    "slug": "trust-set",
+    "name": "طقم مكتب تراست زيتي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/4834ae7ac36238db589954530c056ccd.jpg",
+    "collection": "trust",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-42.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 66,
+    "slug": "trust-desk-pad",
+    "name": "قاعدة مكتب تراست زيتي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/f0a304550a120e3076f044c78ccdd1e2.jpg",
+    "collection": "trust",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-66.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 67,
+    "slug": "trust-nameplate",
+    "name": "حامل اسم تراست زيتي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/256cc63ba1f44808d8542b5a7520171d.jpg",
+    "collection": "trust",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-67.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 68,
+    "slug": "trust-document-tray",
+    "name": "صينية أوراق بدورين تراست زيتي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/c35c8d58f91de5d9839ffb3d11ce1e02.jpg",
+    "collection": "trust",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-68.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 69,
+    "slug": "trust-pen-holder",
+    "name": "حامل أقلام تراست زيتي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/d0d74f4475d0283e7edc3e0f190dd1f0.jpg",
+    "collection": "trust",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-69.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 70,
+    "slug": "trust-tissue-box",
+    "name": "علبة مناديل تراست زيتي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/7cb9887f486731f78faeb38f9dacc5e4.jpg",
+    "collection": "trust",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-70.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 71,
+    "slug": "trust-phone-stand",
+    "name": "حامل موبايل تراست زيتي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/948c9443020529fc11bd9e056df27711.jpg",
+    "collection": "trust",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-71.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 72,
+    "slug": "trust-letter-holder",
+    "name": "حامل خطابات تراست زيتي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/01f003b33f44eb655eb43799f0e7bcce.jpg",
+    "collection": "trust",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-72.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 73,
+    "slug": "trust-memo-holder",
+    "name": "حامل ورق ملاحظات تراست زيتي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/bc52c4a022e92f75ad7b38d2710ae296.jpg",
+    "collection": "trust",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-73.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 74,
+    "slug": "trust-note-holder",
+    "name": "حامل نتيجة تراست زيتي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/1169dda529381c79093bad70d6f78843.jpg",
+    "collection": "trust",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-74.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 75,
+    "slug": "trust-coaster-set",
+    "name": "طقم كوستر بحامل تراست زيتي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/d903b24aacde5aec1a9063b5ea3a2cc2.jpg",
+    "collection": "trust",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-75.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 76,
+    "slug": "trust-stamp-box",
+    "name": "علبة بغطاء تراست زيتي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/bd69cb59d960cdf812d2676488c8234d.jpg",
+    "collection": "trust",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-76.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 101,
+    "slug": "trust-brown-desk-pad",
+    "name": "قاعدة مكتب تراست بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/25ae02d54033251e44378091b371bcbf.jpg",
+    "collection": "trust-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-101.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 102,
+    "slug": "trust-brown-nameplate",
+    "name": "حامل اسم تراست بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/a6ba6a3d5914515588709fefc955a3a7.jpg",
+    "collection": "trust-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-102.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 103,
+    "slug": "trust-brown-document-tray",
+    "name": "صينية أوراق بدورين تراست بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/711d88f30d190680677ce39d49101386.jpg",
+    "collection": "trust-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-103.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 104,
+    "slug": "trust-brown-tissue-box",
+    "name": "علبة مناديل تراست بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/3f1cb932dfe1588722e24e517b11f41e.jpg",
+    "collection": "trust-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-104.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 105,
+    "slug": "trust-brown-card-tray",
+    "name": "حامل نتيجة تراست بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/d319dd7028a4e7ba5ecf07d3fc8f9c26.jpg",
+    "collection": "trust-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-105.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 106,
+    "slug": "trust-brown-pen-holder",
+    "name": "حامل أقلام تراست بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/909f3a768cffe4d1e15da6a661ff21c8.jpg",
+    "collection": "trust-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-106.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 107,
+    "slug": "trust-brown-letter-holder",
+    "name": "حامل خطابات تراست بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/47dc16add5efc8bf95f1649d0ed6cf04.jpg",
+    "collection": "trust-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-107.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 108,
+    "slug": "trust-brown-memo-holder",
+    "name": "حامل ورق ملاحظات تراست بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/1cfd0e0ce0e8450d23cad53982c11171.jpg",
+    "collection": "trust-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-108.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 109,
+    "slug": "trust-brown-coaster-set",
+    "name": "طقم كوستر بحامل تراست بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/c8b7808a74f68626aaeab60da3777fa9.jpg",
+    "collection": "trust-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-109.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 110,
+    "slug": "trust-brown-stamp-box",
+    "name": "علبة بغطاء تراست بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/6468469c4a35bf1663ff1c7a321d0f8c.jpg",
+    "collection": "trust-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-110.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 111,
+    "slug": "trust-brown-phone-stand",
+    "name": "حامل موبايل تراست بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/49bc4a2c6f6c285875f596c84e86d418.jpg",
+    "collection": "trust-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-111.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 113,
+    "slug": "trust-brown-letter-opener",
+    "name": "فتاحة خطابات تراست بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/52a0fd5f6b0a65126bd04135ebc0b042.jpg",
+    "collection": "trust-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-113.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 114,
+    "slug": "trust-brown-set",
+    "name": "طقم مكتب تراست بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/432562f881bb8877b727892888ec3c46.jpg",
+    "collection": "trust-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-114.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 150,
+    "slug": "doba-note-holder",
+    "name": "حامل النتيجة - دوبا (اسود)",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/36fdae2a01a7428ca8c41fe46210acfe.jpg",
+    "collection": "doba",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-150.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 175,
+    "slug": "cardian-bino-note-holder",
+    "name": "حامل النتيجة - كارديان بينو (بنى)",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/59d72db919d0aecc2b925544be9cbbc6.jpg",
+    "collection": "cardian-bino",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-175.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 141,
+    "slug": "doba-desk-pad",
+    "name": "قاعدة مكتب دوبا أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/c8756433ca540b30798fadf37a8d8fae.jpg",
+    "collection": "doba",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-141.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 142,
+    "slug": "doba-nameplate",
+    "name": "حامل اسم دوبا أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/3827b5060a7d15930a1914689b2be245.jpg",
+    "collection": "doba",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-142.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 143,
+    "slug": "doba-document-tray",
+    "name": "صينية أوراق بدورين دوبا أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/d317538bd7d9db1d01e5549cdaa6ca02.jpg",
+    "collection": "doba",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-143.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 144,
+    "slug": "doba-pen-holder",
+    "name": "حامل أقلام دوبا أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/56615d79cff08f173cda9bed72730de6.jpg",
+    "collection": "doba",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-144.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 145,
+    "slug": "doba-tissue-box",
+    "name": "علبة مناديل دوبا أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/d8b1be523b1275299f84bcf2eedbb43a.jpg",
+    "collection": "doba",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-145.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 146,
+    "slug": "doba-phone-stand",
+    "name": "حامل موبايل دوبا أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/0805235ede546502f2179cdbbbecbff5.jpg",
+    "collection": "doba",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-146.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 147,
+    "slug": "doba-letter-holder",
+    "name": "حامل خطابات دوبا أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/a513883860afa14f3490da2fe15359cb.jpg",
+    "collection": "doba",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-147.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 148,
+    "slug": "doba-memo-holder",
+    "name": "حامل ورق ملاحظات دوبا أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/29f17d50edbba81330a82935e632a625.jpg",
+    "collection": "doba",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-148.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 149,
+    "slug": "doba-coaster-set",
+    "name": "طقم كوستر بحامل دوبا أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/d2a2bdbf2c0096d34177ac184e76740b.jpg",
+    "collection": "doba",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-149.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 151,
+    "slug": "doba-stamp-box",
+    "name": "علبة بغطاء دوبا أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/dee2a42dba2f43996f97da35dbde6a97.jpg",
+    "collection": "doba",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-151.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 152,
+    "slug": "doba-set",
+    "name": "طقم مكتب دوبا أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/3072dd51fb6c86f088e223ec7738f8a1.jpg",
+    "collection": "doba",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-152.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 392,
+    "slug": "doba-letter-opener",
+    "name": "فتاحة خطابات دوبا أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/a842a8c3f795a15cad347392618059ac.jpg",
+    "collection": "doba",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-392.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 412,
+    "slug": "lilac-brown-clock-set",
+    "name": "طقم مكتب ليلك بني بساعة",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/134b6909357922e9b1a47bc24247dae9.jpg",
+    "collection": "lilac-brown-clock",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-412.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 413,
+    "slug": "lilac-brown-letter-holder-clock",
+    "name": "حامل خطابات بساعة ليلك بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/6138264343d9eac69429e56ba3d7edc7.jpg",
+    "collection": "lilac-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-413.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 414,
+    "slug": "marron-serving-box",
+    "name": "علبة تقديم حلوى (بونبون) مارون - بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/754df4c45601d8d26141aa43f380cbdf.jpg",
+    "collection": "reference-accessories",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-414.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 415,
+    "slug": "handmade-gold-nameplate",
+    "name": "حامل اسم هاند ميد فاخر - ذهبي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/e62c150e06a78b11cf221382190ea0f8.jpg",
+    "collection": "reference-accessories",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-415.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 170,
+    "slug": "cardian-bino-tissue-box",
+    "name": "حافظة مناديل كارديان- (اللون بني)",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/f8fb3a7bf6e85ff766ac1abfde99d848.jpg",
+    "collection": "cardian-bino",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-170.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 167,
+    "slug": "cardian-bino-nameplate",
+    "name": "حامل الاسم - كارديان بينو ( بنى غامق )",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/2acafc8ac6aca5458919fce7d2c04deb.jpg",
+    "collection": "cardian-bino",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-167.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 416,
+    "slug": "handmade-brown-nameplate",
+    "name": "حامل اسم هاند ميد فاخر - بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/24e62856229c72c51d76da61f2c089ad.jpg",
+    "collection": "reference-accessories",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-416.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 253,
+    "slug": "leyenda-black-nameplate",
+    "name": "حامل الاسم بيضاوي - أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/5656b012f1ade92526d63e538d54000d.jpg",
+    "collection": "leyenda-black",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-253.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 417,
+    "slug": "leyenda-oval-nameplate",
+    "name": "حامل الاسم بيضاوي - خشبي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/d4c9fe62e0ca4ceb8f0a1d53a85895c9.jpg",
+    "collection": "leyenda",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-417.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 128,
+    "slug": "green-desk-pad",
+    "name": "قاعدة مكتب جرين",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/b698545f8739eda8dbd92bc19f8afcb6.jpg",
+    "collection": "green",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-128.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 129,
+    "slug": "green-nameplate",
+    "name": "حامل اسم جرين",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/a261ba533da0c88b810a51cfa4e3e174.jpg",
+    "collection": "green",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-129.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 130,
+    "slug": "green-document-tray",
+    "name": "صينية أوراق بدورين جرين",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/a65c0ec529020f810b81b2d40657d9e3.jpg",
+    "collection": "green",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-130.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 131,
+    "slug": "green-pen-holder",
+    "name": "حامل أقلام جرين",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/b704302a56b7f78d36f9c69944234407.jpg",
+    "collection": "green",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-131.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 132,
+    "slug": "green-tissue-box",
+    "name": "علبة مناديل جرين",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/1595e3c2258012df075a35e68d72de6b.jpg",
+    "collection": "green",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-132.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 133,
+    "slug": "green-phone-stand",
+    "name": "حامل موبايل جرين",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/46f724bda86ba72bb76a6735a5afdd72.jpg",
+    "collection": "green",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-133.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 134,
+    "slug": "green-letter-holder",
+    "name": "حامل خطابات جرين",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/06bd4535fbd00c85277ebb2ee372751f.jpg",
+    "collection": "green",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-134.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 135,
+    "slug": "green-memo-holder",
+    "name": "حامل ورق ملاحظات جرين",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/b14e67cfe5a463d1d75cca4e52588b47.jpg",
+    "collection": "green",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-135.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 136,
+    "slug": "green-note-holder",
+    "name": "حامل نتيجة جرين",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/19c4e8a177c80880c871d51e5602b3ab.jpg",
+    "collection": "green",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-136.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 137,
+    "slug": "green-coaster-set",
+    "name": "طقم كوستر بحامل جرين",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/8da77ffd5a876666edb60110c527fb76.jpg",
+    "collection": "green",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-137.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 138,
+    "slug": "green-card-box",
+    "name": "علبة بغطاء جرين",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/34b9e34f225e9a6b3c7f1862a79ffd12.jpg",
+    "collection": "green",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-138.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 139,
+    "slug": "green-letter-opener",
+    "name": "فتاحة خطابات جرين",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/2ee2106b3dda654a54bc25d7028265e2.jpg",
+    "collection": "green",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-139.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 140,
+    "slug": "green-set",
+    "name": "طقم مكتب جرين",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/252b99e91aa0cbaf2ff322f25248fc21.jpg",
+    "collection": "green",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-140.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 153,
+    "slug": "silver-v2-desk-pad",
+    "name": "قاعدة مكتب سيلفر",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/87e5871b8fcb26ff90752020c9a66810.jpg",
+    "collection": "silver-v2",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-153.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 154,
+    "slug": "silver-v2-nameplate",
+    "name": "حامل اسم سيلفر",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/837f1108122a75d574d2bfa93b46d569.jpg",
+    "collection": "silver-v2",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-154.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 155,
+    "slug": "silver-v2-document-tray",
+    "name": "صينية أوراق بدورين سيلفر",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/073a5ee6014063f79aea233807fec717.jpg",
+    "collection": "silver-v2",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-155.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 156,
+    "slug": "silver-v2-pen-holder",
+    "name": "حامل أقلام سيلفر",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/74aba79ca0d25f3d8e5a104be82905a9.jpg",
+    "collection": "silver-v2",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-156.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 157,
+    "slug": "silver-v2-tissue-box",
+    "name": "علبة مناديل سيلفر",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/0bc1335cd0324844e028c85b515dc4a5.jpg",
+    "collection": "silver-v2",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-157.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 158,
+    "slug": "silver-v2-phone-stand",
+    "name": "حامل موبايل سيلفر",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/55c1a8f640f73e5e3f81321d7c4d9673.jpg",
+    "collection": "silver-v2",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-158.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 159,
+    "slug": "silver-v2-letter-holder",
+    "name": "حامل خطابات سيلفر",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/7433b49874fe6cf570eea54a035ecba5.jpg",
+    "collection": "silver-v2",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-159.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 160,
+    "slug": "silver-v2-memo-holder",
+    "name": "حامل ورق ملاحظات سيلفر",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/c0e749070f499942a299df8c8a07a785.jpg",
+    "collection": "silver-v2",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-160.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 161,
+    "slug": "silver-v2-note-holder",
+    "name": "حامل نتيجة سيلفر",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/0c7b3211c440d67ba8673805a5d99adb.jpg",
+    "collection": "silver-v2",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-161.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 162,
+    "slug": "silver-v2-coaster-set",
+    "name": "طقم كوستر بحامل سيلفر",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/326fe6a8889a631058b2f67fa9b4b789.jpg",
+    "collection": "silver-v2",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-162.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 163,
+    "slug": "silver-v2-card-box",
+    "name": "علبة بغطاء سيلفر",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/e1a0a1dae76767d08ae0caeae84e3447.jpg",
+    "collection": "silver-v2",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-163.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 164,
+    "slug": "silver-v2-letter-opener",
+    "name": "فتاحة خطابات سيلفر",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/bbd65fceda8d786650329f991a3a7494.jpg",
+    "collection": "silver-v2",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-164.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 165,
+    "slug": "silver-v2-set",
+    "name": "طقم مكتب سيلفر",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/9c96edff01ef683fcee7ed92c384b0b7.jpg",
+    "collection": "silver-v2",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-165.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 418,
+    "slug": "lilac-clock-set",
+    "name": "طقم مكتب ليلك أسود بساعة",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/7ce473ef4a993d0cd8bde8734c3f3621.jpg",
+    "collection": "lilac-clock",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-418.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 419,
+    "slug": "lilac-letter-holder-clock",
+    "name": "حامل خطابات بساعة ليلك أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/292c6fdd73ce1d62898a409c9a327d1e.jpg",
+    "collection": "lilac",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-419.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 266,
+    "slug": "leyenda-brown-desk-pad",
+    "name": "قاعدة مكتب لييندا بني بالقلمين",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/7cd797ad7350ee546d5c852b1d76c29d.jpg",
+    "collection": "leyenda-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-266.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 267,
+    "slug": "leyenda-brown-tissue-box",
+    "name": "علبة مناديل لييندا بني بالقلمين",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/097aee9c429a2121cd1ae397e30a0640.jpg",
+    "collection": "leyenda-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-267.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 268,
+    "slug": "leyenda-brown-document-tray",
+    "name": "صينية أوراق بدورين لييندا بني بالقلمين",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/de60400c474ed31c31847278a88dafbe.jpg",
+    "collection": "leyenda-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-268.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 269,
+    "slug": "leyenda-brown-pen-stand",
+    "name": "قاعدة أقلام لييندا بني بالقلمين",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/81e411ae190a544bfbb27dd964c93788.jpg",
+    "collection": "leyenda-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-269.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 270,
+    "slug": "leyenda-brown-pen-holder",
+    "name": "حامل أقلام لييندا بني بالقلمين",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/5f8c038c3ed10bf885cae054887f0e80.jpg",
+    "collection": "leyenda-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-270.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 271,
+    "slug": "leyenda-brown-phone-stand",
+    "name": "حامل موبايل لييندا بني بالقلمين",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/50ea4c254be3a65b3caa41648d8901ad.jpg",
+    "collection": "leyenda-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-271.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 272,
+    "slug": "leyenda-brown-memo-holder",
+    "name": "طقم كوستر بحامل لييندا بني بالقلمين",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/db116e40f21adc6798eb3fcc04e1239b.jpg",
+    "collection": "leyenda-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-272.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 273,
+    "slug": "leyenda-brown-note-holder",
+    "name": "حامل ورق ملاحظات لييندا بني بالقلمين",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/3d97c33c72b9b2e5a832d505c3cb927b.jpg",
+    "collection": "leyenda-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-273.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 274,
+    "slug": "leyenda-brown-stamp-box",
+    "name": "علبة بغطاء لييندا بني بالقلمين",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/52c557964a3364d5fad6211fa4c7c43d.jpg",
+    "collection": "leyenda-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-274.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 275,
+    "slug": "leyenda-brown-letter-opener",
+    "name": "فتاحة خطابات لييندا بني بالقلمين",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/06216ee61b2c906004b05d818d4b058f.jpg",
+    "collection": "leyenda-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-275.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 307,
+    "slug": "leyenda-brown-letter-holder",
+    "name": "حامل خطابات لييندا بني بالقلمين",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/b3e8bbaebb0001967ad4b9da24189250.jpg",
+    "collection": "leyenda-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-307.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 420,
+    "slug": "leyenda-brown-oval-set",
+    "name": "طقم مكتب لييندا بني بنيم تاج بيضاوي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/5f0138255df177c1cc680af193a11535.jpg",
+    "collection": "leyenda-brown-oval",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-420.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 421,
+    "slug": "leyenda-brown-oval-nameplate",
+    "name": "حامل اسم لييندا بني بالقلمين",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/9b6fa2e34bcaa9cb8880eea42a8ec658.jpg",
+    "collection": "leyenda-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-421.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 422,
+    "slug": "leyenda-brown-pens",
+    "name": "قلم مكتب لييندا بني بالقلمين",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/3d7c343239ddcd6696af254287eb94ef.jpg",
+    "collection": "leyenda-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-422.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 276,
+    "slug": "leyenda-brown-nameplate",
+    "name": "حامل اسم لييندا بني بالقلمين",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/60ddc0b30ccd8a0d49b71066426481de.jpg",
+    "collection": "leyenda-brown",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-276.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 423,
+    "slug": "leyenda-brown-nameplate-set",
+    "name": "طقم مكتب لييندا بني بحامل اسم",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/fc6566a844612555d17fc0f573814cd8.jpg",
+    "collection": "leyenda-brown-nameplate",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-423.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 216,
+    "slug": "leyenda-desk-pad",
+    "name": "قاعدة مكتب لييندا خشبي بنيم تاج بيضاوي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/2e0658f7f5f2ec59f9bcc6ca0284ffc2.jpg",
+    "collection": "leyenda",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-216.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 217,
+    "slug": "leyenda-tissue-box",
+    "name": "علبة مناديل لييندا خشبي بنيم تاج بيضاوي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/ff851f8d8a7863899a60e348d1ede4bf.jpg",
+    "collection": "leyenda",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-217.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 218,
+    "slug": "leyenda-document-tray",
+    "name": "صينية أوراق بدورين لييندا خشبي بنيم تاج بيضاوي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/c0d717ee24ca1b4a78f77abed0e54c65.jpg",
+    "collection": "leyenda",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-218.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 219,
+    "slug": "leyenda-pen-stand",
+    "name": "قاعدة أقلام لييندا خشبي بنيم تاج بيضاوي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/834948cebea8ddc0b2d21f0b2298fa4f.jpg",
+    "collection": "leyenda",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-219.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 220,
+    "slug": "leyenda-pen-holder",
+    "name": "حامل أقلام لييندا خشبي بنيم تاج بيضاوي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/f198313850a1196df7d1c3ea4f5dbc59.jpg",
+    "collection": "leyenda",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-220.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 221,
+    "slug": "leyenda-phone-stand",
+    "name": "حامل موبايل لييندا خشبي بنيم تاج بيضاوي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/432dd6774674d242b1b7710d15d4e887.jpg",
+    "collection": "leyenda",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-221.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 222,
+    "slug": "leyenda-memo-holder",
+    "name": "طقم كوستر بحامل لييندا خشبي بنيم تاج بيضاوي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/143c30249e90cf5a07c7419286bd8f06.jpg",
+    "collection": "leyenda",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-222.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 223,
+    "slug": "leyenda-note-holder",
+    "name": "حامل ورق ملاحظات لييندا خشبي بنيم تاج بيضاوي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/5077e52d72ba8327a4f3878d90cc2dcb.jpg",
+    "collection": "leyenda",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-223.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 224,
+    "slug": "leyenda-letter-holder",
+    "name": "حامل خطابات لييندا خشبي بنيم تاج بيضاوي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/d0326d9f9ae62c944904115ef169a370.jpg",
+    "collection": "leyenda",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-224.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 225,
+    "slug": "leyenda-stamp-box",
+    "name": "علبة بغطاء لييندا خشبي بنيم تاج بيضاوي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/ae00c546424658c6f811818ade10724f.jpg",
+    "collection": "leyenda",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-225.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 226,
+    "slug": "leyenda-set",
+    "name": "طقم مكتب لييندا خشبي بنيم تاج بيضاوي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/7932bc88132862e6fb7e2696b04b1eb3.jpg",
+    "collection": "leyenda",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-226.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 424,
+    "slug": "leyenda-pens",
+    "name": "قلم مكتب لييندا خشبي بنيم تاج بيضاوي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/3d7c343239ddcd6696af254287eb94ef.jpg",
+    "collection": "leyenda",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-424.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 425,
+    "slug": "leyenda-letter-opener",
+    "name": "فتاحة خطابات لييندا خشبي بنيم تاج بيضاوي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/f125cf5c62e20d58680b36d8c9cbe007.jpg",
+    "collection": "leyenda",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-425.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 252,
+    "slug": "leyenda-black-desk-pad",
+    "name": "قاعدة مكتب لييندا أسود بنيم تاج",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/b103333613af46cd11d7b22ba5065ca7.jpg",
+    "collection": "leyenda-black",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-252.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 254,
+    "slug": "leyenda-black-document-tray",
+    "name": "صينية أوراق بدورين لييندا أسود بنيم تاج",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/bc95810db0cf8a325e55bd9fe735314b.jpg",
+    "collection": "leyenda-black",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-254.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 255,
+    "slug": "leyenda-black-tissue-box",
+    "name": "علبة مناديل لييندا أسود بنيم تاج",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/e26c74ddbfecd40c12f6d39b0935749b.jpg",
+    "collection": "leyenda-black",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-255.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 256,
+    "slug": "leyenda-black-pen-stand",
+    "name": "قاعدة أقلام لييندا أسود بنيم تاج",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/83afd8ab409d52ea6c0994d74c484243.jpg",
+    "collection": "leyenda-black",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-256.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 257,
+    "slug": "leyenda-black-pen-holder",
+    "name": "حامل أقلام لييندا أسود بنيم تاج",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/fa771642dbc3a17b431a77d9112f7604.jpg",
+    "collection": "leyenda-black",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-257.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 258,
+    "slug": "leyenda-black-phone-stand",
+    "name": "حامل موبايل لييندا أسود بنيم تاج",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/e287f5e9d5e3e4aa3ef2e07581032df6.jpg",
+    "collection": "leyenda-black",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-258.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 259,
+    "slug": "leyenda-black-memo-holder",
+    "name": "طقم كوستر بحامل لييندا أسود بنيم تاج",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/ee1af88e1a9dfa6a01e70f08c4b4ee65.jpg",
+    "collection": "leyenda-black",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-259.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 260,
+    "slug": "leyenda-black-note-holder",
+    "name": "حامل ورق ملاحظات لييندا أسود بنيم تاج",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/57f126a3a6b08d5cc4023c7cb6553ec1.jpg",
+    "collection": "leyenda-black",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-260.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 261,
+    "slug": "leyenda-black-letter-holder",
+    "name": "حامل خطابات لييندا أسود بنيم تاج",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/59b3f3806616a7948f825357a16b5e89.jpg",
+    "collection": "leyenda-black",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-261.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 262,
+    "slug": "leyenda-black-stamp-box",
+    "name": "علبة بغطاء لييندا أسود بنيم تاج",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/59cb30e0ed3296c1da2ca54e6d6dc3b4.jpg",
+    "collection": "leyenda-black",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-262.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 263,
+    "slug": "leyenda-black-letter-opener",
+    "name": "فتاحة خطابات لييندا أسود بنيم تاج",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/604ea7bf71f6edb8774c7c563e3dd527.jpg",
+    "collection": "leyenda-black",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-263.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 265,
+    "slug": "leyenda-black-set",
+    "name": "طقم مكتب لييندا أسود بنيم تاج",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/5ad090ac4d286308b2163916dd0ae819.jpg",
+    "collection": "leyenda-black",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-265.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 426,
+    "slug": "leyenda-black-pens",
+    "name": "قلم مكتب لييندا أسود بنيم تاج",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/d19eaca31855063f29b6f7910ceace85.jpg",
+    "collection": "leyenda-black",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-426.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 427,
+    "slug": "leyenda-black-crystal-set",
+    "name": "طقم مكتب لييندا أسود بستاند كريستال",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/92aa2a093fc80709321822b14585894f.jpg",
+    "collection": "leyenda-black-crystal",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-427.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 428,
+    "slug": "leyenda-brown-crystal-set",
+    "name": "طقم مكتب لييندا بني بستاند كريستال",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/9026fa4ab9e74146516701adcf6c83e3.jpg",
+    "collection": "leyenda-brown-crystal",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-428.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 245,
+    "slug": "quadrad-tissue-box",
+    "name": "حافظة مناديل كوادرادا - خشبي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/72af49d153adf178dc35fadbf2a93f58.jpg",
+    "collection": "quadrad",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-245.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 241,
+    "slug": "quadrad-nameplate",
+    "name": "حامل الاسم - كوادرادا ( خشبي )",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/f40670339c62ccd1574e89faad85acfb.jpg",
+    "collection": "quadrad",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-241.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 166,
+    "slug": "cardian-bino-desk-pad",
+    "name": "قاعدة مكتب كارديان بينو بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/0584a549df6f25114643bb3f2d79da38.jpg",
+    "collection": "cardian-bino",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-166.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 168,
+    "slug": "cardian-bino-document-tray",
+    "name": "صينية أوراق بدورين كارديان بينو بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/2f82e4a523c7b61286763977a54b3b97.jpg",
+    "collection": "cardian-bino",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-168.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 169,
+    "slug": "cardian-bino-pen-holder",
+    "name": "حامل أقلام كارديان بينو بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/39c97834b4a14d19218e534f278b1b03.jpg",
+    "collection": "cardian-bino",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-169.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 171,
+    "slug": "cardian-bino-phone-stand",
+    "name": "حامل موبايل كارديان بينو بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/0873e81c1e4908f94a986f0bd7fb5e5f.jpg",
+    "collection": "cardian-bino",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-171.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 172,
+    "slug": "cardian-bino-letter-holder",
+    "name": "حامل خطابات كارديان بينو بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/28392c99857f306d3ad111dee2236f0a.jpg",
+    "collection": "cardian-bino",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-172.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 173,
+    "slug": "cardian-bino-memo-holder",
+    "name": "حامل ورق ملاحظات كارديان بينو بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/b8bbc706d6c87562349dc66034bbce94.jpg",
+    "collection": "cardian-bino",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-173.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 174,
+    "slug": "cardian-bino-coaster-set",
+    "name": "طقم كوستر بحامل كارديان بينو بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/10fd800956c53352dc4773bfab828dba.jpg",
+    "collection": "cardian-bino",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-174.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 176,
+    "slug": "cardian-bino-stamp-box",
+    "name": "علبة بغطاء كارديان بينو بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/fffb276351c24cf9f39f550afc0cf173.jpg",
+    "collection": "cardian-bino",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-176.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 177,
+    "slug": "cardian-bino-set",
+    "name": "طقم مكتب كارديان بينو بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/9f59b6a4f469935571038035e2c7fcec.jpg",
+    "collection": "cardian-bino",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-177.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 429,
+    "slug": "cardian-bino-letter-opener",
+    "name": "فتاحة خطابات كارديان بينو بني",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/1a9dedf0bd7e228398a60cfc27dfdc58.jpg",
+    "collection": "cardian-bino",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-429.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 240,
+    "slug": "quadrad-desk-pad",
+    "name": "قاعدة مكتب كوادرادا خشبي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/a32a03a3e943fcf77f2c62538258b391.jpg",
+    "collection": "quadrad",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-240.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 242,
+    "slug": "quadrad-double-tray",
+    "name": "صينية أوراق بدورين كوادرادا خشبي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/79bca4c65bb8dd692de0c9c7789e2e07.jpg",
+    "collection": "quadrad",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-242.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 243,
+    "slug": "quadrad-document-tray",
+    "name": "حامل نتيجة كوادرادا خشبي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/577f416e3cdc1ec6adac30dbf252cf1c.jpg",
+    "collection": "quadrad",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-243.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 244,
+    "slug": "quadrad-pen-holder",
+    "name": "حامل أقلام كوادرادا خشبي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/d95471f9bd231cff907ea858bff5386d.jpg",
+    "collection": "quadrad",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-244.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 246,
+    "slug": "quadrad-letter-holder",
+    "name": "حامل خطابات كوادرادا خشبي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/13b247bae9429ae38f8e61e7c9dcb39d.jpg",
+    "collection": "quadrad",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-246.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 247,
+    "slug": "quadrad-memo-holder",
+    "name": "حامل ورق ملاحظات كوادرادا خشبي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/f713f9fb7fd6c8da35c0cfbb9a4f1844.jpg",
+    "collection": "quadrad",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-247.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 248,
+    "slug": "quadrad-coaster-set",
+    "name": "طقم كوستر بحامل كوادرادا خشبي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/c36571f977d21b6abf94e0e87e47472f.jpg",
+    "collection": "quadrad",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-248.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 249,
+    "slug": "quadrad-card-box",
+    "name": "علبة بغطاء كوادرادا خشبي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/770aabd99fbf5020a824d4b1ef980b9c.jpg",
+    "collection": "quadrad",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-249.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 250,
+    "slug": "quadrad-phone-stand",
+    "name": "حامل موبايل كوادرادا خشبي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/2482a90f9f8e87c2797001181cfb0ade.jpg",
+    "collection": "quadrad",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-250.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 251,
+    "slug": "quadrad-set",
+    "name": "طقم مكتب كوادرادا خشبي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/5e2aca1fea302827f5da95e65c6165f7.jpg",
+    "collection": "quadrad",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-251.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 278,
+    "slug": "quadrad-letter-opener",
+    "name": "فتاحة خطابات كوادرادا خشبي",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/0db50d148ca54f03abf2a9ed847891fc.jpg",
+    "collection": "quadrad",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-278.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 115,
+    "slug": "refinado-desk-pad",
+    "name": "قاعدة مكتب ريفينادو أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/3a7e278a46002c22c7fbae23ec73e34c.jpg",
+    "collection": "refinado",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-115.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 116,
+    "slug": "refinado-nameplate",
+    "name": "حامل اسم ريفينادو أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/c118fed5cf3f870fc60731d0d1e63175.jpg",
+    "collection": "refinado",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-116.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 117,
+    "slug": "refinado-document-tray",
+    "name": "صينية أوراق بدورين ريفينادو أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/5e23b16a837915e32bc82869a69250d1.jpg",
+    "collection": "refinado",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-117.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 118,
+    "slug": "refinado-desk-organizer",
+    "name": "حامل نتيجة ريفينادو أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/88370714f293d1409725d4deb0920498.jpg",
+    "collection": "refinado",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-118.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 119,
+    "slug": "refinado-card-holder",
+    "name": "حامل خطابات ريفينادو أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/b46905a14306fee05b92ff97efb9a7a4.jpg",
+    "collection": "refinado",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-119.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 120,
+    "slug": "refinado-pen-stand",
+    "name": "قاعدة أقلام ريفينادو أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/af17694c5800839ece7e2b4ec220b516.jpg",
+    "collection": "refinado",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-120.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 121,
+    "slug": "refinado-pen-holder",
+    "name": "حامل أقلام ريفينادو أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/f323816ecb45bfb9c192f92383d2e8f1.jpg",
+    "collection": "refinado",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-121.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 122,
+    "slug": "refinado-tissue-box",
+    "name": "علبة مناديل ريفينادو أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/3c0f1e2ba391c8215da23ff6c64df241.jpg",
+    "collection": "refinado",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-122.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 123,
+    "slug": "refinado-phone-stand",
+    "name": "حامل موبايل ريفينادو أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/a7b4ea043d26da86ebf543102d45108a.jpg",
+    "collection": "refinado",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-123.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 124,
+    "slug": "refinado-coaster-set",
+    "name": "طقم كوستر بحامل ريفينادو أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/5aa68adaeb9362266927692b46f86420.jpg",
+    "collection": "refinado",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-124.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 125,
+    "slug": "refinado-memo-holder",
+    "name": "حامل ورق ملاحظات ريفينادو أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/d33721b3d8c2ead8a7836903c95432e7.jpg",
+    "collection": "refinado",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-125.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 126,
+    "slug": "refinado-letter-opener",
+    "name": "فتاحة خطابات ريفينادو أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/e076828a400bc0450449a50e74d8bf54.jpg",
+    "collection": "refinado",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-126.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 127,
+    "slug": "refinado-set",
+    "name": "طقم مكتب ريفينادو أسود",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/7c2a9dba4a23087034e981b42e699faf.jpg",
+    "collection": "refinado",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-127.jpg"
+  },
+  {
+    "model": "Product",
+    "id": 277,
+    "slug": "leyenda-brown-set",
+    "name": "طقم مكتب لييندا بني بالقلمين",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/products/reference-20261227/c886b17a7796932003caf73696ca64d9.jpg",
+    "collection": "leyenda-brown-base",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\Product-277.jpg"
+  },
+  {
+    "model": "CrystalProduct",
+    "id": 1,
+    "slug": "gold-crystal-watch",
+    "name": "دياموند",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-crystal-watch-1.jpg",
+    "collection": "crystals",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\CrystalProduct-1.jpg"
+  },
+  {
+    "model": "CrystalProduct",
+    "id": 2,
+    "slug": "gold-watch-cards-thick-pen",
+    "name": "ساعة ذهبية مع حامل بطاقات وقلم سميك",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-watch-cards-thick-pen-1.jpg",
+    "collection": "crystals",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\CrystalProduct-2.jpg"
+  },
+  {
+    "model": "CrystalProduct",
+    "id": 3,
+    "slug": "gold-watch-black-base-2pens",
+    "name": "ساعة ذهبية بقاعدة سوداء وحاملين أقلام",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-watch-black-base-2pens-1.jpg",
+    "collection": "crystals",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\CrystalProduct-3.jpg"
+  },
+  {
+    "model": "CrystalProduct",
+    "id": 4,
+    "slug": "silver-watch-black-base-2pens",
+    "name": "أرجنت",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-black-base-2pens-1.jpg",
+    "collection": "crystals",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\CrystalProduct-4.jpg"
+  },
+  {
+    "model": "CrystalProduct",
+    "id": 5,
+    "slug": "gold-watch-cards-thin-pen",
+    "name": "بيزنس كارد كريستال",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-watch-cards-thin-pen-1.jpg",
+    "collection": "crystals",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\CrystalProduct-5.jpg"
+  },
+  {
+    "model": "CrystalProduct",
+    "id": 6,
+    "slug": "gold-watch-cards-pen",
+    "name": "مقلمة كريستال بساعة",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-watch-cards-pen-1.jpg",
+    "collection": "crystals",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\CrystalProduct-6.jpg"
+  },
+  {
+    "model": "CrystalProduct",
+    "id": 7,
+    "slug": "gold-watch-black-pen",
+    "name": "بينور",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-watch-black-pen-1.jpg",
+    "collection": "crystals",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\CrystalProduct-7.jpg"
+  },
+  {
+    "model": "CrystalProduct",
+    "id": 8,
+    "slug": "gold-crystal-watch-black-base-pens",
+    "name": "ساعة كريستال ذهبية بقاعدة سوداء وحامل أقلام",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-crystal-watch-black-base-pens-1.jpg",
+    "collection": "crystals",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\CrystalProduct-8.jpg"
+  },
+  {
+    "model": "CrystalProduct",
+    "id": 9,
+    "slug": "silver-watch-black-base-2black-pens",
+    "name": "ساعة فضية بقاعدة سوداء وحاملين أسود للأقلام",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-black-base-2black-pens-1.jpg",
+    "collection": "crystals",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\CrystalProduct-9.jpg"
+  },
+  {
+    "model": "CrystalProduct",
+    "id": 10,
+    "slug": "silver-watch-cards-thin",
+    "name": "ساعة فضية مع حامل بطاقات رفيع",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-cards-thin-1.jpg",
+    "collection": "crystals",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\CrystalProduct-10.jpg"
+  },
+  {
+    "model": "CrystalProduct",
+    "id": 11,
+    "slug": "silver-watch-cards-thick-pen",
+    "name": "ساعة فضية مع حامل بطاقات وقلم سميك",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-cards-thick-pen-1.jpg",
+    "collection": "crystals",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\CrystalProduct-11.jpg"
+  },
+  {
+    "model": "CrystalProduct",
+    "id": 12,
+    "slug": "silver-watch-black-pen-card",
+    "name": "ساعة فضية مع حامل قلم أسود وكارد",
+    "url": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-black-pen-card-1.jpg",
+    "collection": "crystals",
+    "path": "G:\\kent_fine\\fine_touch_kent\\output\\catalogue-full-review\\thumbs\\CrystalProduct-12.jpg"
+  }
+]

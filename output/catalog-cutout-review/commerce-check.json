@@ -1,0 +1,54 @@
+[
+  {
+    "theme": "dark",
+    "route": "cart",
+    "images": [
+      {
+        "src": "http://localhost:5173/src/assets/catalog-cutouts/a93995071e27588c1f387c0c394e9ce2.webp?t=1798454737697",
+        "loaded": true
+      }
+    ]
+  },
+  {
+    "theme": "dark",
+    "route": "checkout",
+    "images": [
+      {
+        "src": "http://localhost:5173/src/assets/catalog-cutouts/a93995071e27588c1f387c0c394e9ce2.webp?t=1798454737697",
+        "loaded": true
+      }
+    ]
+  },
+  {
+    "theme": "dark",
+    "route": "album",
+    "background": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+    "thumbnail": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)"
+  },
+  {
+    "theme": "light",
+    "route": "cart",
+    "images": [
+      {
+        "src": "http://localhost:5173/src/assets/catalog-cutouts/a93995071e27588c1f387c0c394e9ce2.webp?t=1798454737697",
+        "loaded": true
+      }
+    ]
+  },
+  {
+    "theme": "light",
+    "route": "checkout",
+    "images": [
+      {
+        "src": "http://localhost:5173/src/assets/catalog-cutouts/a93995071e27588c1f387c0c394e9ce2.webp?t=1798454737697",
+        "loaded": true
+      }
+    ]
+  },
+  {
+    "theme": "light",
+    "route": "album",
+    "background": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+    "thumbnail": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)"
+  }
+]

@@ -1,53 +1,14 @@
+import { fontScale, ornamentPlacement, type NameplateOptions } from './nameplateDecoration'
 import { assetUrl } from '@/lib/assets'
 import { studioImageUrl } from '@/lib/studioImages'
 import { nameplateFace } from '@/lib/nameplateFaces'
+import { catalogCanvasImage } from '@/lib/catalogCutoutImages'
 /**
  * Nameplate preview geometry and the PNG snapshot (spec §9.5). The photo
  * (brand/reference-mockups/9.png, engraving painted out by scripts/crop_reference_images.py)
  * has an empty leather panel; the text is engraved over it.
  */
-// Engraving typefaces only (the customer's choice); the site's own fonts load in index.css.
-import '@fontsource/amiri/400.css'
-import '@fontsource/amiri/700.css'
-import '@fontsource/amiri/400-italic.css'
-import '@fontsource/cormorant-garamond/500.css'
-import '@fontsource/cormorant-garamond/500-italic.css'
-import '@fontsource/noto-naskh-arabic/700.css'
-import '@fontsource/noto-naskh-arabic/400.css'
-import '@fontsource/aref-ruqaa/700.css'
-import '@fontsource/aref-ruqaa/400.css'
-import '@fontsource/noto-nastaliq-urdu/700.css'
-import '@fontsource/noto-nastaliq-urdu/400.css'
-import '@fontsource/noto-kufi-arabic/600.css'
-import '@fontsource/noto-kufi-arabic/400.css'
-import '@fontsource/cairo/600.css'
-import '@fontsource/cairo/400.css'
-import '@fontsource/libre-baskerville/400.css'
-import '@fontsource/libre-baskerville/700.css'
-import '@fontsource/lora/500.css'
-import '@fontsource/lora/400.css'
-import '@fontsource/tajawal/400.css'
-import '@fontsource/tajawal/700.css'
-import '@fontsource/changa/400.css'
-import '@fontsource/changa/600.css'
-import '@fontsource/reem-kufi/400.css'
-import '@fontsource/reem-kufi/600.css'
-import '@fontsource/ibm-plex-sans-arabic/400.css'
-import '@fontsource/ibm-plex-sans-arabic/600.css'
-import '@fontsource/noto-sans-arabic/400.css'
-import '@fontsource/noto-sans-arabic/600.css'
-import '@fontsource/cormorant-garamond/400.css'
-import '@fontsource/playfair-display/400.css'
-import '@fontsource/playfair-display/500.css'
-import '@fontsource/cinzel/400.css'
-import '@fontsource/cinzel/500.css'
-import '@fontsource/montserrat/400.css'
-import '@fontsource/montserrat/500.css'
-import '@fontsource/raleway/400.css'
-import '@fontsource/raleway/500.css'
-import '@fontsource/great-vibes/400.css'
-import '@fontsource/dancing-script/400.css'
-import '@fontsource/dancing-script/500.css'
+import '@/styles/engraving-fonts.css'
 
 export const NAMEPLATE_PHOTO = {
   src: assetUrl('/images/ref/nameplate-photo.webp'),
@@ -69,248 +30,159 @@ export const TILT_DEG = -0.8
  */
 export const ENGRAVING_FONTS = [
   {
-    id: 'naskh',
+    id: 'af-jeddah',
     group: 'ar',
-    ar: 'نسخ كلاسيكي',
-    en: 'Classic Naskh',
-    font: 'Noto Naskh Arabic',
-    family: "'Noto Naskh Arabic', serif",
-    latin: "'Cormorant Garamond', serif",
-    weight: 700,
+    ar: 'جدة',
+    en: 'AF Jeddah',
+    font: 'AF_Jeddah',
+    family: "'AF_Jeddah', serif",
+    latin: "'AF_Jeddah', serif",
+    weight: 400,
     scale: 0.9,
   },
   {
-    id: 'classic',
+    id: 'diwani-letter',
     group: 'ar',
-    ar: 'أميري',
-    en: 'Amiri',
-    font: 'Amiri',
-    family: "'Amiri', serif",
-    latin: "'Cormorant Garamond', serif",
+    ar: 'ديواني',
+    en: 'Diwani Letter',
+    font: 'Diwani Letter',
+    family: "'Diwani Letter', cursive",
+    latin: "'Diwani Letter', cursive",
+    weight: 400,
+    scale: 0.85,
+    leading: 1.8,
+  },
+  {
+    id: 'tahoma',
+    group: 'ar',
+    ar: 'تاهوما',
+    en: 'Tahoma',
+    font: 'Tahoma',
+    family: "'Tahoma', sans-serif",
+    latin: "'Tahoma', sans-serif",
+    weight: 400,
+    scale: 0.9,
+  },
+  {
+    id: 'b-zar',
+    group: 'ar',
+    ar: 'بي زار',
+    en: 'B Zar',
+    font: 'B Zar',
+    family: "'B Zar', serif",
+    latin: "'B Zar', serif",
     weight: 700,
-    scale: 1,
-  },
-  {
-    id: 'ruqaa',
-    group: 'ar',
-    ar: 'رقعة',
-    en: 'Ruqaa',
-    font: 'Aref Ruqaa',
-    family: "'Aref Ruqaa', serif",
-    latin: "'Cormorant Garamond', serif",
-    weight: 700,
-    scale: 1,
-  },
-  {
-    id: 'kufi',
-    group: 'ar',
-    ar: 'كوفي',
-    en: 'Kufi',
-    font: 'Noto Kufi Arabic',
-    family: "'Noto Kufi Arabic', sans-serif",
-    latin: "'Inter', sans-serif",
-    weight: 600,
-    scale: 0.8,
-    leading: 1.6,
-  },
-  {
-    id: 'modern',
-    group: 'ar',
-    ar: 'عصري',
-    en: 'Modern',
-    font: 'Cairo',
-    family: "'Cairo', sans-serif",
-    latin: "'Inter', sans-serif",
-    weight: 600,
-    scale: 0.92,
-  },
-  {
-    id: 'nastaliq',
-    group: 'ar',
-    hidden: true,
-    ar: 'فارسي',
-    en: 'Farsi (Nastaliq)',
-    font: 'Noto Nastaliq Urdu',
-    family: "'Noto Nastaliq Urdu', serif",
-    latin: "'Cormorant Garamond', serif",
-    weight: 700,
-    scale: 0.72,
-    titleScale: 0.95,
-    leading: 2.1,
-  },
-  {
-    id: 'tajawal',
-    group: 'ar',
-    ar: 'تجوال',
-    en: 'Tajawal',
-    font: 'Tajawal',
-    family: "'Tajawal', sans-serif",
-    latin: "'Inter', sans-serif",
-    weight: 700,
-    scale: 0.95,
-  },
-  {
-    id: 'changa',
-    group: 'ar',
-    ar: 'شانجا',
-    en: 'Changa',
-    font: 'Changa',
-    family: "'Changa', sans-serif",
-    latin: "'Inter', sans-serif",
-    weight: 600,
     scale: 0.85,
   },
   {
-    id: 'reem-kufi',
+    id: 'mcs-topaz',
     group: 'ar',
-    ar: 'ريم كوفي',
-    en: 'Reem Kufi',
-    font: 'Reem Kufi',
-    family: "'Reem Kufi', sans-serif",
-    latin: "'Inter', sans-serif",
-    weight: 600,
-    scale: 0.9,
+    ar: 'توباز',
+    en: 'MCS Topaz',
+    font: 'MCS TOPAZ',
+    family: "'MCS TOPAZ', serif",
+    latin: "'MCS TOPAZ', serif",
+    weight: 400,
+    scale: 0.85,
   },
   {
-    id: 'ibm-arabic',
+    id: 'bassam-ostorah',
     group: 'ar',
-    ar: 'آي بي إم عربي',
-    en: 'IBM Plex Sans Arabic',
-    font: 'IBM Plex Sans Arabic',
-    family: "'IBM Plex Sans Arabic', sans-serif",
-    latin: "'Inter', sans-serif",
-    weight: 600,
-    scale: 0.92,
+    ar: 'بسام أسطورة',
+    en: 'Bassam Ostorah',
+    font: 'Bassam Ostorah',
+    family: "'Bassam Ostorah', serif",
+    latin: "'Bassam Ostorah', serif",
+    weight: 400,
+    scale: 0.9,
   },
   {
-    id: 'noto-sans-arabic',
+    id: 'alahram',
     group: 'ar',
-    ar: 'نوتو عربي',
-    en: 'Noto Sans Arabic',
-    font: 'Noto Sans Arabic',
-    family: "'Noto Sans Arabic', sans-serif",
-    latin: "'Inter', sans-serif",
-    weight: 600,
+    ar: 'الأهرام',
+    en: 'AlAhram',
+    font: 'AlAhram',
+    family: "'AlAhram', serif",
+    latin: "'AlAhram', serif",
+    weight: 400,
     scale: 0.9,
   },
   {
-    id: 'lora',
-    group: 'en',
-    ar: 'Lora',
-    en: 'Lora',
-    font: 'Lora',
-    family: "'Noto Naskh Arabic', serif",
-    latin: "'Lora', serif",
-    weight: 700,
-    scale: 0.9,
+    id: 'al-hor',
+    group: 'ar',
+    ar: 'الحر',
+    en: 'AL-Hor',
+    font: 'AL-Hor',
+    family: "'AL-Hor', serif",
+    latin: "'AL-Hor', serif",
+    weight: 400,
+    scale: 0.85,
   },
   {
-    id: 'baskerville',
-    group: 'en',
-    ar: 'Libre Baskerville',
-    en: 'Libre Baskerville',
-    font: 'Libre Baskerville',
-    latinWeight: 400,
-    family: "'Noto Naskh Arabic', serif",
-    latin: "'Libre Baskerville', serif",
-    weight: 700,
-    scale: 0.9,
+    id: 'al-homam',
+    group: 'ar',
+    ar: 'الهمام',
+    en: 'Al-Homam',
+    font: 'Al-Homam',
+    family: "'Al-Homam', serif",
+    latin: "'Al-Homam', serif",
+    weight: 400,
+    scale: 0.85,
   },
   {
-    id: 'inter',
-    group: 'en',
-    ar: 'Inter',
-    en: 'Inter',
-    font: 'Inter',
-    family: "'Cairo', sans-serif",
-    latin: "'Inter', sans-serif",
-    weight: 600,
-    scale: 0.92,
+    id: 'aga-sindibad',
+    group: 'ar',
+    ar: 'سندباد',
+    en: 'AGA Sindibad',
+    font: 'AGA Sindibad',
+    family: "'AGA Sindibad', serif",
+    latin: "'AGA Sindibad', serif",
+    weight: 400,
+    scale: 0.85,
   },
   {
-    id: 'cormorant',
-    group: 'en',
-    ar: 'Cormorant Garamond',
-    en: 'Cormorant Garamond',
-    font: 'Cormorant Garamond',
-    family: "'Noto Naskh Arabic', serif",
-    latin: "'Cormorant Garamond', serif",
-    weight: 700,
-    latinWeight: 500,
-    scale: 0.9,
+    id: 'aga-abasan',
+    group: 'ar',
+    ar: 'أباسان',
+    en: 'AGA Abasan',
+    font: 'AGA Abasan',
+    family: "'AGA Abasan', serif",
+    latin: "'AGA Abasan', serif",
+    weight: 400,
+    scale: 0.85,
   },
   {
-    id: 'playfair',
+    id: 'arial-unicode',
     group: 'en',
-    ar: 'Playfair Display',
-    en: 'Playfair Display',
-    font: 'Playfair Display',
-    family: "'Noto Naskh Arabic', serif",
-    latin: "'Playfair Display', serif",
-    weight: 700,
-    latinWeight: 500,
+    ar: 'أريال يونيكود',
+    en: 'Arial Unicode',
+    font: 'Arial Unicode MS',
+    family: "'Arial Unicode MS', sans-serif",
+    latin: "'Arial Unicode MS', sans-serif",
+    weight: 400,
     scale: 0.9,
   },
-  {
-    id: 'cinzel',
-    group: 'en',
-    ar: 'Cinzel',
-    en: 'Cinzel',
-    font: 'Cinzel',
-    family: "'Noto Naskh Arabic', serif",
-    latin: "'Cinzel', serif",
-    weight: 700,
-    latinWeight: 500,
-    scale: 0.9,
-  },
-  {
-    id: 'montserrat',
-    group: 'en',
-    ar: 'Montserrat',
-    en: 'Montserrat',
-    font: 'Montserrat',
-    family: "'Noto Naskh Arabic', serif",
-    latin: "'Montserrat', sans-serif",
-    weight: 700,
-    latinWeight: 500,
-    scale: 0.9,
-  },
-  {
-    id: 'raleway',
-    group: 'en',
-    ar: 'Raleway',
-    en: 'Raleway',
-    font: 'Raleway',
-    family: "'Noto Naskh Arabic', serif",
-    latin: "'Raleway', sans-serif",
-    weight: 700,
-    latinWeight: 500,
-    scale: 0.9,
-  },
-  {
-    id: 'great-vibes',
-    group: 'en',
-    ar: 'Great Vibes',
-    en: 'Great Vibes',
-    font: 'Great Vibes',
-    family: "'Noto Naskh Arabic', serif",
-    latin: "'Great Vibes', cursive",
-    weight: 700,
-    latinWeight: 400,
-    scale: 0.9,
-  },
-  {
-    id: 'dancing-script',
-    group: 'en',
-    ar: 'Dancing Script',
-    en: 'Dancing Script',
-    font: 'Dancing Script',
-    family: "'Noto Naskh Arabic', serif",
-    latin: "'Dancing Script', cursive",
-    weight: 700,
-    latinWeight: 500,
-    scale: 0.9,
-  },
+  { id: 'naskh', group: 'ar', hidden: true, ar: 'نسخ كلاسيكي', en: 'Classic Naskh', font: 'Noto Naskh Arabic', family: "'Noto Naskh Arabic', serif", latin: "'Cormorant Garamond', serif", weight: 700, scale: 0.9 },
+  { id: 'classic', group: 'ar', hidden: true, ar: 'أميري', en: 'Amiri', font: 'Amiri', family: "'Amiri', serif", latin: "'Cormorant Garamond', serif", weight: 700, scale: 1 },
+  { id: 'ruqaa', group: 'ar', hidden: true, ar: 'رقعة', en: 'Ruqaa', font: 'Aref Ruqaa', family: "'Aref Ruqaa', serif", latin: "'Cormorant Garamond', serif", weight: 700, scale: 1 },
+  { id: 'kufi', group: 'ar', hidden: true, ar: 'كوفي', en: 'Kufi', font: 'Noto Kufi Arabic', family: "'Noto Kufi Arabic', sans-serif", latin: "'Inter', sans-serif", weight: 600, scale: 0.8, leading: 1.6 },
+  { id: 'modern', group: 'ar', hidden: true, ar: 'عصري', en: 'Modern', font: 'Cairo', family: "'Cairo', sans-serif", latin: "'Inter', sans-serif", weight: 600, scale: 0.92 },
+  { id: 'nastaliq', group: 'ar', hidden: true, ar: 'فارسي', en: 'Farsi (Nastaliq)', font: 'Noto Nastaliq Urdu', family: "'Noto Nastaliq Urdu', serif", latin: "'Cormorant Garamond', serif", weight: 700, scale: 0.72, titleScale: 0.95, leading: 2.1 },
+  { id: 'tajawal', group: 'ar', hidden: true, ar: 'تجوال', en: 'Tajawal', font: 'Tajawal', family: "'Tajawal', sans-serif", latin: "'Inter', sans-serif", weight: 700, scale: 0.95 },
+  { id: 'changa', group: 'ar', hidden: true, ar: 'شانجا', en: 'Changa', font: 'Changa', family: "'Changa', sans-serif", latin: "'Inter', sans-serif", weight: 600, scale: 0.85 },
+  { id: 'reem-kufi', group: 'ar', hidden: true, ar: 'ريم كوفي', en: 'Reem Kufi', font: 'Reem Kufi', family: "'Reem Kufi', sans-serif", latin: "'Inter', sans-serif", weight: 600, scale: 0.9 },
+  { id: 'ibm-arabic', group: 'ar', hidden: true, ar: 'آي بي إم عربي', en: 'IBM Plex Sans Arabic', font: 'IBM Plex Sans Arabic', family: "'IBM Plex Sans Arabic', sans-serif", latin: "'Inter', sans-serif", weight: 600, scale: 0.92 },
+  { id: 'noto-sans-arabic', group: 'ar', hidden: true, ar: 'نوتو عربي', en: 'Noto Sans Arabic', font: 'Noto Sans Arabic', family: "'Noto Sans Arabic', sans-serif", latin: "'Inter', sans-serif", weight: 600, scale: 0.9 },
+  { id: 'lora', group: 'en', hidden: true, ar: 'Lora', en: 'Lora', font: 'Lora', family: "'Noto Naskh Arabic', serif", latin: "'Lora', serif", weight: 700, scale: 0.9 },
+  { id: 'baskerville', group: 'en', hidden: true, ar: 'Libre Baskerville', en: 'Libre Baskerville', font: 'Libre Baskerville', latinWeight: 400, family: "'Noto Naskh Arabic', serif", latin: "'Libre Baskerville', serif", weight: 700, scale: 0.9 },
+  { id: 'inter', group: 'en', hidden: true, ar: 'Inter', en: 'Inter', font: 'Inter', family: "'Cairo', sans-serif", latin: "'Inter', sans-serif", weight: 600, scale: 0.92 },
+  { id: 'cormorant', group: 'en', hidden: true, ar: 'Cormorant Garamond', en: 'Cormorant Garamond', font: 'Cormorant Garamond', family: "'Noto Naskh Arabic', serif", latin: "'Cormorant Garamond', serif", weight: 700, latinWeight: 500, scale: 0.9 },
+  { id: 'playfair', group: 'en', hidden: true, ar: 'Playfair Display', en: 'Playfair Display', font: 'Playfair Display', family: "'Noto Naskh Arabic', serif", latin: "'Playfair Display', serif", weight: 700, latinWeight: 500, scale: 0.9 },
+  { id: 'cinzel', group: 'en', hidden: true, ar: 'Cinzel', en: 'Cinzel', font: 'Cinzel', family: "'Noto Naskh Arabic', serif", latin: "'Cinzel', serif", weight: 700, latinWeight: 500, scale: 0.9 },
+  { id: 'montserrat', group: 'en', hidden: true, ar: 'Montserrat', en: 'Montserrat', font: 'Montserrat', family: "'Noto Naskh Arabic', serif", latin: "'Montserrat', sans-serif", weight: 700, latinWeight: 500, scale: 0.9 },
+  { id: 'raleway', group: 'en', hidden: true, ar: 'Raleway', en: 'Raleway', font: 'Raleway', family: "'Noto Naskh Arabic', serif", latin: "'Raleway', sans-serif", weight: 700, latinWeight: 500, scale: 0.9 },
+  { id: 'great-vibes', group: 'en', hidden: true, ar: 'Great Vibes', en: 'Great Vibes', font: 'Great Vibes', family: "'Noto Naskh Arabic', serif", latin: "'Great Vibes', cursive", weight: 700, latinWeight: 400, scale: 0.9 },
+  { id: 'dancing-script', group: 'en', hidden: true, ar: 'Dancing Script', en: 'Dancing Script', font: 'Dancing Script', family: "'Noto Naskh Arabic', serif", latin: "'Dancing Script', cursive", weight: 700, latinWeight: 500, scale: 0.9 },
 ] as const
 
 export type EngravingStyle = (typeof ENGRAVING_FONTS)[number]['id']
@@ -323,7 +195,7 @@ export type EngravingFont = (typeof ENGRAVING_FONTS)[number] & {
 }
 
 /** The lettering a new nameplate starts with. */
-export const DEFAULT_ENGRAVING: EngravingStyle = 'naskh'
+export const DEFAULT_ENGRAVING: EngravingStyle = 'af-jeddah'
 
 export const engravingFont = (style: string): EngravingFont =>
   ENGRAVING_FONTS.find((f) => f.id === style) ?? ENGRAVING_FONTS[0]
@@ -360,15 +232,17 @@ export async function renderNameplate(
   productPhoto?: string,
   samplePhoto = NAMEPLATE_PHOTO.src,
   engraving?: string,
+  logos: File[] = [],
+  options: NameplateOptions = {},
 ): Promise<HTMLCanvasElement | null> {
   try {
     const img = new Image()
     img.crossOrigin = 'anonymous'
     const photo = productPhoto ?? (nameplateFace(samplePhoto) ? samplePhoto : undefined)
     const face = photo ? nameplateFace(photo) : undefined
-    const source = studioImageUrl(photo ?? samplePhoto)!
+    const source = catalogCanvasImage(photo ?? samplePhoto) ?? studioImageUrl(photo ?? samplePhoto)!
     // Unknown uploads need their own reviewed engraving geometry.
-    if (photo && (!face || source === photo)) return null
+    if (photo && (!face || (source === photo && !face.reference))) return null
     img.src = source
     await img.decode()
     const scale = photo ? Math.min(2, 1600 / img.naturalWidth) : 2
@@ -396,11 +270,30 @@ export async function renderNameplate(
       ctx.restore()
     }
     await loadEngravingFonts(name, title, style)
-    paintNameplateText(ctx, name, title, style, photo, engraving)
+    paintNameplateText(ctx, name, title, style, photo, engraving, await loadNameplateLogos(logos), options)
     return canvas
   } catch {
     return null
   }
+}
+
+/** Decode customer artwork for both the live preview and the saved full proof. */
+export async function loadNameplateLogos(files: File[]): Promise<HTMLImageElement[]> {
+  return Promise.all(files.map(async (file) => {
+    if (!/\.(png|jpe?g|svg)$/i.test(file.name)) throw new Error('Use PNG, JPG or SVG for the logo')
+    const url = URL.createObjectURL(file)
+    try {
+      const image = new Image()
+      image.src = url
+      await image.decode()
+      if (!image.naturalWidth || !image.naturalHeight || image.naturalWidth * image.naturalHeight > 16000000) {
+        throw new Error('Logo dimensions are too large')
+      }
+      return image
+    } finally {
+      URL.revokeObjectURL(url)
+    }
+  }))
 }
 
 /** Only the selected engraving fonts are needed, never unrelated page fonts. */
@@ -428,6 +321,8 @@ export function paintNameplateText(
   style: EngravingStyle,
   productPhoto?: string,
   engraving?: string,
+  logos: HTMLImageElement[] = [],
+  options: NameplateOptions = {},
 ) {
   const { width: w, height: h } = ctx.canvas
   const face = productPhoto ? nameplateFace(productPhoto) : undefined
@@ -444,9 +339,47 @@ export function paintNameplateText(
         w: (PANEL.right - PANEL.left) * w,
         h: (PANEL.bottom - PANEL.top) * h,
       }
+  if (options.plate_color === 'gold' || options.plate_color === 'silver') {
+    ctx.save()
+    const surface = ctx.createLinearGradient(0, panel.y, 0, panel.y + panel.h)
+    const colors = options.plate_color === 'gold' ? ['#ead88a', '#c9ad48', '#e1c76c'] : ['#e0e2e4', '#b8bdc2', '#d9dde0']
+    colors.forEach((color, i) => surface.addColorStop(i / 2, color))
+    ctx.fillStyle = surface
+    if (face?.path) { ctx.scale(w / 100, h / 100); ctx.fill(new Path2D(face.path)) }
+    else ctx.fillRect(panel.x, panel.y, panel.w, panel.h)
+    ctx.restore()
+  }
   ctx.save()
   ctx.translate(panel.x + panel.w / 2, panel.y + panel.h / 2)
   ctx.rotate(((face?.tilt ?? (productPhoto ? 0 : TILT_DEG)) * Math.PI) / 180)
+  if (logos.length) {
+    const slotWidth = panel.w * 0.23
+    const slotHeight = panel.h * 0.86 / logos.length
+    logos.forEach((logo, index) => {
+      const scale = Math.min(slotWidth / logo.naturalWidth, slotHeight * 0.9 / logo.naturalHeight)
+      const width = logo.naturalWidth * scale
+      const height = logo.naturalHeight * scale
+      ctx.drawImage(logo, -panel.w * 0.36 - width / 2,
+        -panel.h * 0.43 + slotHeight * (index + 0.5) - height / 2, width, height)
+    })
+    ctx.translate(panel.w * 0.14, 0)
+    panel.w *= 0.68
+  }
+  if (options.ornament && options.ornament !== 'none') {
+    const decoration = ornamentPlacement(options.ornament, panel.w, panel.h)
+    ctx.save()
+    ctx.translate(-panel.w / 2, -panel.h / 2)
+    ctx.strokeStyle = engraving === 'silver' ? '#c0c5ce' : engraving === 'black' ? '#151515' : '#d2ad6a'
+    ctx.lineWidth = Math.max(0.65, panel.w / 1000)
+    ctx.beginPath()
+    for (const points of decoration.paths) points.forEach(([x, y], i) => i ? ctx.lineTo(x, y) : ctx.moveTo(x, y))
+    ctx.stroke()
+    ctx.restore()
+    const [x, y, width, height] = decoration.text
+    ctx.translate(x + width / 2 - panel.w / 2, y + height / 2 - panel.h / 2)
+    panel.w = width; panel.h = height
+  }
+  const scale = options.font_scale == null ? 1 : fontScale(options.font_scale)
   const gold = ctx.createLinearGradient(0, -panel.h / 2, 0, panel.h / 2)
   gold.addColorStop(0, '#f0d9a6')
   gold.addColorStop(0.5, '#d2ad6a')
@@ -461,7 +394,8 @@ export function paintNameplateText(
   ) => {
     const maxSize =
       heightLimit ?? (face ? panel.h * (title ? 0.48 : 0.85) : panel.h * (title ? 0.42 : 0.65))
-    const size = Math.min((sizeCqw / 100) * w, maxSize)
+    const baseSize = Math.min((sizeCqw / 100) * w, maxSize)
+    const size = Math.min(baseSize * scale, maxSize * 1.15)
     ctx.font = `${weight} ${size}px ${family}`
     const fitted = Math.min(
       size,
@@ -537,8 +471,10 @@ export async function nameplateSnapshot(
   productPhoto?: string,
   samplePhoto = NAMEPLATE_PHOTO.src,
   engraving?: string,
+  logos: File[] = [],
+  options: NameplateOptions = {},
 ): Promise<File | null> {
-  const canvas = await renderNameplate(name, title, style, productPhoto, samplePhoto, engraving)
+  const canvas = await renderNameplate(name, title, style, productPhoto, samplePhoto, engraving, logos, options)
   if (!canvas) return null
   const blob = await new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, 'image/png'))
   return blob ? new File([blob], 'nameplate-preview.png', { type: 'image/png' }) : null
@@ -546,7 +482,7 @@ export async function nameplateSnapshot(
 
 /** A cart line's design in one short line: name · title · lettering (page language). */
 export function designSummary(
-  design: { line1?: string; line2?: string; style?: string; engraving?: string },
+  design: { line1?: string; line2?: string; style?: string; engraving?: string; plate_color?: string; font_scale?: string; ornament?: string },
   lang: 'ar' | 'en',
 ): string {
   const lettering = design.style ? engravingFont(design.style)[lang] : ''
@@ -555,7 +491,10 @@ export function designSummary(
     silver: { ar: 'نقش فضي', en: 'Silver engraving' },
     black: { ar: 'نقش أسود', en: 'Black engraving' },
   }
-  return [design.line1, design.line2, lettering, colors[design.engraving ?? '']?.[lang]]
+  return [design.line1, design.line2, lettering, colors[design.engraving ?? '']?.[lang],
+    design.plate_color && design.plate_color !== 'original' ? (lang === 'ar' ? `لوحة ${design.plate_color === 'gold' ? 'ذهبية' : 'فضية'}` : `${design.plate_color} plate`) : '',
+    design.font_scale ? `${Math.round(Number(design.font_scale) * 100)}%` : '',
+    design.ornament && design.ornament !== 'none' ? `${lang === 'ar' ? 'زخرفة' : 'Ornament'} ${design.ornament.replace('cad-', '')}` : '']
     .filter(Boolean)
     .join(' · ')
 }

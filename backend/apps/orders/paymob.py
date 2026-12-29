@@ -17,7 +17,8 @@ import logging
 import re
 from datetime import timedelta
 from decimal import ROUND_HALF_UP, Decimal
-from urllib.parse import urlencode
+from ipaddress import ip_address
+from urllib.parse import urlencode, urlsplit
 
 import requests
 from django.conf import settings
@@ -78,6 +79,27 @@ def is_configured() -> bool:
         and cfg.get("HMAC_SECRET")
         and integration_ids()
     )
+
+
+def public_https_url(value: str) -> bool:
+    """Reject local callback/return URLs before opening a real hosted checkout."""
+    try:
+        parts = urlsplit(value)
+        host = (parts.hostname or '').lower()
+        if parts.scheme != 'https' or not host or parts.username or parts.password:
+            return False
+        if host == 'localhost' or host.endswith(('.localhost', '.local')) or '.' not in host:
+            return False
+        try:
+            return ip_address(host).is_global
+        except ValueError:
+            return True
+    except ValueError:
+        return False
+
+
+def is_checkout_ready() -> bool:
+    return is_configured() and public_https_url(notification_url()) and public_https_url(settings.SITE_URL)
 
 
 def integration_ids() -> list[int]:
@@ -180,7 +202,7 @@ def _items(order) -> list[dict]:
 
 def create_intention(order, token: str) -> dict:
     """Create a Paymob intention for ``order``; returns Paymob's JSON response."""
-    if not is_configured():
+    if not is_checkout_ready():
         raise PaymobError("Paymob is not configured")
     billing = _billing_data(order)
     payload = {

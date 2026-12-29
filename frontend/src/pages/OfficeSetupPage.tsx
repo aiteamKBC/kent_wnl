@@ -31,8 +31,8 @@ export default function OfficeSetupPage() {
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {sets.data.results.map((set) => {
             const image = setImage(set)
-            return <Link key={set.slug} className="flex min-w-0 flex-col overflow-hidden rounded-lg border border-line bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold" to={lp(lang, `/products/${set.slug}?tryon=1`)}>
-              {image ? <CatalogImage src={studioImageUrl(image.renditions.card ?? image.src)} alt={set.name} loading="lazy" className="aspect-[4/3] w-full object-contain" /> : <div className="flex aspect-[4/3] items-center justify-center"><Camera size={40} aria-hidden="true" /></div>}
+            return <Link key={set.slug} className="office-set-card flex min-w-0 flex-col overflow-hidden rounded-lg border border-line bg-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold" to={lp(lang, `/products/${set.slug}?tryon=1`)}>
+              {image ? <CatalogImage data-product-studio="true" src={studioImageUrl(image.renditions.card ?? image.src)} alt={set.name} loading="lazy" className="aspect-[4/3] w-full object-contain" /> : <div className="flex aspect-[4/3] items-center justify-center"><Camera size={40} aria-hidden="true" /></div>}
               <div className="flex flex-1 flex-col gap-3 p-4">
                 <h2 className="product-card-name">{set.name}</h2>
                 <p>{set.price === null ? tr('السعر عند الطلب', 'Price on request') : formatPrice(set.price, lang)}</p>

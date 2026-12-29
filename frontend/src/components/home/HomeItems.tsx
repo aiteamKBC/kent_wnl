@@ -1,5 +1,6 @@
 import { materialPhotoForTitle } from '@/lib/materialPhotos'
 import { CatalogImage } from '@/components/product/CatalogImage'
+import { HomeStudioImage } from './HomeStudioImage'
 import { categoryImageUrl } from '@/lib/categoryImageUrl'
 import type { ReactNode } from 'react'
 import { Link } from 'react-router-dom'
@@ -19,7 +20,9 @@ export function HomeItems({ blockKey, children }: { blockKey: string; children: 
         .filter((i) => i.visible)
         .map((i, index) => {
           const itemImage = i.image || (blockKey === 'materials' ? materialPhotoForTitle(i.title) : undefined)
-          const picture = itemImage && <CatalogImage source={itemImage} src={blockKey === 'categories' ? categoryImageUrl(itemImage) : itemImage} alt="" loading="lazy" />
+          const picture = itemImage && (blockKey === 'categories'
+            ? <HomeStudioImage source={itemImage} src={categoryImageUrl(itemImage)} alt="" loading="lazy" />
+            : <CatalogImage source={itemImage} src={itemImage} alt="" loading="lazy" />)
           const officeSetup = blockKey === 'services' && /تجهيز\s*المكاتب|office[\s-]*fit[\s-]*out/i.test(i.title)
           const link = officeSetup ? lp(lang, '/office-setup') : url(i.url, '#')
           if (blockKey === 'services')

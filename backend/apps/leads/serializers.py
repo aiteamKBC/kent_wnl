@@ -46,6 +46,7 @@ def clean_utm(value) -> dict:
 
 
 class QuoteRequestCreateSerializer(serializers.ModelSerializer):
+    personalization_preview = serializers.FileField(required=False, write_only=True, validators=[validate_attachment])
     files = serializers.ListField(
         child=serializers.FileField(validators=[validate_attachment]),
         max_length=3,
@@ -99,11 +100,17 @@ class QuoteRequestCreateSerializer(serializers.ModelSerializer):
             "request_details",
             "confidential",
             "files",
+            "personalization_preview",
             "privacy_consent",
         ]
 
     def validate_name(self, value):
         return value.strip()
+
+    def validate_personalization_preview(self, value):
+        if not value.name.lower().endswith('.png') or value.content_type != 'image/png':
+            raise serializers.ValidationError('معاينة النيم تاج يجب أن تكون صورة PNG.')
+        return value
 
     def validate_phone(self, value):
         return clean_phone(value)
@@ -135,6 +142,13 @@ class QuoteRequestCreateSerializer(serializers.ModelSerializer):
                 )
         product = attrs.get("product")
         finish = attrs.get("finish")
+        if kind == 'personalization' and attrs['request_details'].get('intent') == 'purchase':
+            if product is None or not product.can_personalize:
+                raise serializers.ValidationError({'product': 'اختاري طقمًا أو لوحة اسم قابلة للتخصيص.'})
+            if not attrs['request_details'].get('line1'):
+                raise serializers.ValidationError({'request_details': 'يرجى كتابة الاسم.'})
+            if product.track_stock and product.stock_quantity < (attrs.get('quantity') or 1):
+                raise serializers.ValidationError({'quantity': 'الكمية المطلوبة غير متاحة حاليًا.'})
         if product is not None:
             collection = attrs.get("collection")
             if collection is not None and collection.pk != product.collection_id:
@@ -144,6 +158,12 @@ class QuoteRequestCreateSerializer(serializers.ModelSerializer):
             attrs.setdefault("collection", product.collection)
             if attrs.get("collection") is None:
                 attrs["collection"] = product.collection
+            if kind == 'personalization' and attrs['request_details'].get('line1') and product.can_personalize:
+                from apps.orders.engraving import validated_details
+                try:
+                    attrs['request_details'] = validated_details(product, attrs['request_details'], finish)
+                except ValueError as error:
+                    raise serializers.ValidationError({'request_details': str(error)}) from error
         return attrs
 
     def create(self, validated_data):

@@ -4,6 +4,20 @@ from .models import Collection, Finish, Product, ProductType, SetComponent
 
 
 class ColorFamilyTests(TestCase):
+    def test_configurations_share_one_card_without_losing_stock_records(self):
+        kind = ProductType.objects.get(slug='full-sets')
+        for slug in ('leyenda-brown-oval', 'leyenda-brown-nameplate',
+                     'leyenda-brown-crystal', 'lilac', 'lilac-clock',
+                     'cardian-bino', 'quadrad'):
+            collection = Collection.objects.create(slug=slug, name_en=slug)
+            Product.objects.create(slug=slug+'-set', name_en=slug,
+                                   collection=collection, product_type=kind, is_full_set=True)
+        page = self.listing(type='full-sets', group_colors='1', page_size=48)
+        self.assertEqual(page['count'], 4)  # Trust, Cardian, Leyenda, Lilac
+        self.assertEqual(self.listing(type='full-sets')['count'], 13)
+        filtered = self.listing(type='full-sets', group_colors='1', collection='leyenda-brown-crystal')
+        self.assertEqual([p['slug'] for p in filtered['results']], ['leyenda-brown-crystal-set'])
+
     @classmethod
     def setUpTestData(cls):
         sets = ProductType.objects.create(slug="full-sets", name_en="Sets")
@@ -41,6 +55,14 @@ class ColorFamilyTests(TestCase):
     def test_filtered_colour_remains_available(self):
         page = self.listing(type="full-sets", group_colors="1", collection="trust-brown")
         self.assertEqual([item["slug"] for item in page["results"]], ["trust-brown-set"])
+
+    def test_piece_colour_duplicates_are_grouped_before_pagination(self):
+        page = self.listing(pieces_only='1', group_colors='1', page_size=1)
+        self.assertEqual(page['count'], 2)
+        self.assertEqual(len(page['results'][0]['color_variants']), 4)
+        filtered = self.listing(pieces_only='1', group_colors='1', collection='trust-brown')
+        self.assertEqual(filtered['results'][0]['slug'], 'trust-brown-desk-pad')
+        self.assertEqual(self.listing(pieces_only='1')['count'], 6)
 
     def test_admin_family_overrides_legacy_collection_group(self):
         Collection.objects.filter(slug='trust-black').update(color_family='trust-special-edition')

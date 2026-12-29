@@ -1,0 +1,1 @@
+An empty rendition correctly falls back to the original uploaded PDF image.

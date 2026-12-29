@@ -27,6 +27,7 @@ function render({
     'lucide-react': { Play: 'Play', ArrowLeft: 'ArrowLeft', ArrowRight: 'ArrowRight' },
     '@/lib/assets': { assetUrl: (path) => path },
     '@/lib/studioImages': { studioImageUrl: (src) => src },
+    '@/assets/product-cutouts/trust-olive-promo-4834ae7a.webp': { __esModule: true, default: 'reviewed-olive.webp' },
     '@/lib/useLang': { useLang: () => lang, lp: (l, path) => `/${l}${path}` },
     '@/lib/homeContent': {
       useHomeContent: () => ({
@@ -108,4 +109,47 @@ test('institutional visibility setting is respected', () => {
   const { root, nodes } = render({ corporate: { show: false } })
   assert.match(root.props.className, /product-only/)
   assert.equal(nodes.filter((n) => n.type === 'Link').length, 1)
+})
+
+test('olive promo uses only its reviewed original or rendition identity', () => {
+  for (const photo of [
+    'https://cdn.test/products/reference-20261227/4834ae7ac36238db589954530c056ccd.jpg',
+    'https://cdn.test/renditions/products/reference-20261227/4834ae7ac36238db589954530c056ccd/large.webp?v=1',
+  ]) {
+    const { nodes } = render({
+      preferProductDetails: true,
+      product: { slug: 'trust-set', name: 'Trust olive', image: { src: photo, renditions: {} } },
+    })
+    const image = nodes.find((node) => node.type === 'img')
+    assert.equal(image.props.src, 'reviewed-olive.webp')
+    assert.equal(image.props['data-promo-cutout'], 'true')
+    assert.equal(nodes.find((node) => node.props?.className === 'kh-promo-card-discover').props.to, '/ar/products/trust-set')
+  }
+  const { nodes } = render({
+    preferProductDetails: true,
+    product: { slug: 'trust-set', name: 'Trust olive', image: { src: 'replacement.jpg', renditions: {} } },
+  })
+  assert.equal(nodes.find((node) => node.type === 'img').props.src, 'replacement.jpg')
+})
+
+test('failed olive derivative restores the original frame once without an error loop', () => {
+  const photo = '/products/reference-20261227/4834ae7ac36238db589954530c056ccd.jpg'
+  const { nodes } = render({
+    preferProductDetails: true,
+    product: { slug: 'trust-set', name: 'Trust olive', image: { src: photo, renditions: {} } },
+  })
+  const image = nodes.find((node) => node.type === 'img')
+  let current = image.props.src
+  let writes = 0
+  const removed = []
+  const target = {
+    getAttribute: () => current,
+    removeAttribute: (name) => removed.push(name),
+    set src(value) { current = value; writes++ },
+  }
+  image.props.onError({ currentTarget: target })
+  image.props.onError({ currentTarget: target })
+  assert.equal(current, photo)
+  assert.equal(writes, 1)
+  assert.deepEqual(removed, ['data-promo-cutout'])
 })

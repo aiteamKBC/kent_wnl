@@ -1,9 +1,11 @@
+import type { NameplateOptions } from '@/lib/nameplateDecoration'
 import { cx } from '@/lib/format'
 import { useEffect, useRef, useState } from 'react'
 import { useLang } from '@/lib/useLang'
 import { backdropAttributes } from '@/lib/productPresentation'
 import { studioImageUrl } from '@/lib/studioImages'
 import { nameplateFace } from '@/lib/nameplateFaces'
+import { catalogCanvasImage } from '@/lib/catalogCutoutImages'
 import { engravingOptions } from '@/lib/engravingOptions'
 import {
   fitSize,
@@ -14,8 +16,12 @@ import {
   renderNameplate,
   paintNameplateText,
   loadEngravingFonts,
+  loadNameplateLogos,
   type EngravingStyle,
 } from '@/lib/nameplate'
+
+const NO_LOGOS: File[] = []
+const NO_OPTIONS: NameplateOptions = {}
 
 /** Live nameplate preview on a photograph, as in the approved design (spec §9.5). */
 export function NameplatePhoto({
@@ -28,6 +34,8 @@ export function NameplatePhoto({
   src = NAMEPLATE_PHOTO.src,
   productPhoto = false,
   alt = '',
+  logos = NO_LOGOS,
+  options = NO_OPTIONS,
 }: {
   name: string
   title?: string
@@ -38,13 +46,15 @@ export function NameplatePhoto({
   src?: string
   productPhoto?: boolean
   alt?: string
+  logos?: File[]
+  options?: NameplateOptions
 }) {
   const lang = useLang()
   const colorLabel = engravingOptions.find((option) => option.value === engraving)?.[lang]
   const previewAlt = [alt || (lang === 'ar' ? 'معاينة لوحة الاسم' : 'Nameplate preview'), colorLabel].filter(Boolean).join(' — ')
   const nameFont = fontFor(style, name)
   const titleFont = fontFor(style, title ?? '', 400)
-  if (productPhoto || nameplateFace(src)) {
+  if (productPhoto || nameplateFace(src) || options !== NO_OPTIONS) {
     return (
       <ProductNameplatePhoto
         name={name}
@@ -54,6 +64,9 @@ export function NameplatePhoto({
         alt={previewAlt}
         className={className}
         engraving={engraving}
+        logos={logos}
+        options={options}
+        productPhoto={productPhoto || Boolean(nameplateFace(src))}
       />
     )
   }
@@ -135,6 +148,9 @@ function ProductNameplatePhoto({
   alt,
   className,
   engraving,
+  logos,
+  options,
+  productPhoto,
 }: {
   name: string
   title: string
@@ -143,14 +159,31 @@ function ProductNameplatePhoto({
   alt: string
   engraving?: string
   className?: string
+  logos: File[]
+  options: NameplateOptions
+  productPhoto: boolean
 }) {
   const lang = useLang()
   const canvasRef = useRef<HTMLCanvasElement>(null)
   const [preview, setPreview] = useState<{ source: string; canvas: HTMLCanvasElement } | null>(null)
   const [failed, setFailed] = useState(false)
+  const [artwork, setArtwork] = useState<{ files: File[]; images: HTMLImageElement[] } | null>(null)
+  const [failedLogos, setFailedLogos] = useState<File[] | null>(null)
   useEffect(() => {
     let active = true
-    void renderNameplate('', '', 'classic', src).then((canvas) => {
+    void loadNameplateLogos(logos).then((images) => {
+      if (active) {
+        setArtwork({ files: logos, images })
+        setFailedLogos(null)
+      }
+    }).catch(() => {
+      if (active) setFailedLogos(logos)
+    })
+    return () => { active = false }
+  }, [logos])
+  useEffect(() => {
+    let active = true
+    void renderNameplate('', '', 'classic', productPhoto ? src : undefined, src).then((canvas) => {
       if (!active) return
       setFailed(!canvas)
       setPreview(canvas ? { source: src, canvas } : null)
@@ -158,7 +191,7 @@ function ProductNameplatePhoto({
     return () => {
       active = false
     }
-  }, [src])
+  }, [src, productPhoto])
   useEffect(() => {
     let active = true
     let frame = 0
@@ -174,7 +207,7 @@ function ProductNameplatePhoto({
       if (!ctx) return
       ctx.clearRect(0, 0, canvas.width, canvas.height)
       ctx.drawImage(preview.canvas, 0, 0)
-      paintNameplateText(ctx, name, title, style, src, engraving)
+      paintNameplateText(ctx, name, title, style, src, engraving, artwork?.files === logos ? artwork.images : [], options)
     }
     const scheduleDraw = () => {
       if (!active) return
@@ -189,11 +222,12 @@ function ProductNameplatePhoto({
       active = false
       cancelAnimationFrame(frame)
     }
-  }, [preview, name, title, style, src, engraving])
+  }, [preview, name, title, style, src, engraving, logos, artwork, options])
   return (
     <figure
       {...backdropAttributes(src)}
       className={cx('nameplate-photo is-product-photo is-engraving-preview', className)}
+      data-catalog-cutout={catalogCanvasImage(src) ? 'true' : undefined}
       aria-busy={!preview && !failed}
     >
       {preview?.source === src && (
@@ -210,6 +244,9 @@ function ProductNameplatePhoto({
             : 'Preview unavailable for this nameplate; you can submit your design for review.'}
         </p>
       )}
+      {failedLogos === logos && <p role="alert" className="signature-logo-error">{lang === 'ar'
+        ? 'تعذر عرض الشعار. ارفع صورة PNG أو JPG أو SVG صالحة قبل إرسال الطلب.'
+        : 'Could not display the logo. Upload a valid PNG, JPG or SVG before submitting.'}</p>}
     </figure>
   )
 }

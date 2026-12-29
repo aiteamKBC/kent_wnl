@@ -64,7 +64,8 @@ def product_image_payload(img: ProductImage, product: Product) -> dict | None:
         alt = product.name_en or "Product image"
     payload = image_payload(img, "image", alt)
     if payload is None and img.image_url:
-        payload = {"src": img.image_url, "alt": alt}
+        payload = {"src": img.image_url, "original": img.image_url, "alt": alt,
+                   "renditions": {}, "srcset": ""}
     if payload is None:
         return None
     return {

@@ -76,7 +76,7 @@ def clean_personalization(value) -> dict:
     """A small flat object of short strings (e.g. line1, line2, style, base_finish)."""
     if value in (None, "", {}):
         return {}
-    if not isinstance(value, dict) or len(value) > 10:
+    if not isinstance(value, dict) or len(value) > 16:
         raise serializers.ValidationError(msg("invalid_personalization"))
     cleaned = {}
     for key, item in value.items():
@@ -133,6 +133,12 @@ class OrderItemInputSerializer(serializers.Serializer):
         personalization = attrs.get("personalization") or {}
         if personalization and not (product.can_personalize and personalization.get("line1")):
             raise serializers.ValidationError({"personalization": msg("invalid_personalization")})
+        if personalization:
+            from .engraving import validated_details
+            try:
+                personalization = validated_details(product, personalization, finish)
+            except ValueError as error:
+                raise serializers.ValidationError({"personalization": str(error)}) from error
         attrs["product"] = product
         attrs["finish"] = finish
         attrs["personalization"] = personalization

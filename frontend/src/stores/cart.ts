@@ -22,6 +22,9 @@ export type CartLine = {
     style: string
     base_finish: string
     engraving: string
+    plate_color?: string
+    font_scale?: string
+    ornament?: string
   }
 }
 

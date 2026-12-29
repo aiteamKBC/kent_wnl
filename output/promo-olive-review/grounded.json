@@ -1,0 +1,367 @@
+{
+  "phase": "grounded",
+  "asset_mode": "Existing local original photographs served in browser only for unavailable external assets",
+  "views": [
+    {
+      "viewport": 320,
+      "theme": "light",
+      "width": 288,
+      "height": 529,
+      "background": "url(\"http://localhost:5173/src/assets/promo-gold-arch-v1.webp\")",
+      "photoWidth": 242,
+      "photoHeight": 190,
+      "src": "http://localhost:5173/src/assets/product-cutouts/trust-olive-promo-4834ae7a.webp",
+      "fit": "contain",
+      "position": "50% 100%",
+      "blend": "normal",
+      "transform": "none",
+      "padding": "12px 4px 24px",
+      "links": [
+        "/ar/products/trust-set",
+        "/ar/corporate"
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 375,
+      "theme": "light",
+      "width": 343,
+      "height": 477,
+      "background": "url(\"http://localhost:5173/src/assets/promo-gold-arch-v1.webp\")",
+      "photoWidth": 297,
+      "photoHeight": 190,
+      "src": "http://localhost:5173/src/assets/product-cutouts/trust-olive-promo-4834ae7a.webp",
+      "fit": "contain",
+      "position": "50% 100%",
+      "blend": "normal",
+      "transform": "none",
+      "padding": "12px 4px 24px",
+      "links": [
+        "/ar/products/trust-set",
+        "/ar/corporate"
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 390,
+      "theme": "light",
+      "width": 358,
+      "height": 477,
+      "background": "url(\"http://localhost:5173/src/assets/promo-gold-arch-v1.webp\")",
+      "photoWidth": 312,
+      "photoHeight": 190,
+      "src": "http://localhost:5173/src/assets/product-cutouts/trust-olive-promo-4834ae7a.webp",
+      "fit": "contain",
+      "position": "50% 100%",
+      "blend": "normal",
+      "transform": "none",
+      "padding": "12px 4px 24px",
+      "links": [
+        "/ar/products/trust-set",
+        "/ar/corporate"
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 430,
+      "theme": "light",
+      "width": 398,
+      "height": 477,
+      "background": "url(\"http://localhost:5173/src/assets/promo-gold-arch-v1.webp\")",
+      "photoWidth": 352,
+      "photoHeight": 190,
+      "src": "http://localhost:5173/src/assets/product-cutouts/trust-olive-promo-4834ae7a.webp",
+      "fit": "contain",
+      "position": "50% 100%",
+      "blend": "normal",
+      "transform": "none",
+      "padding": "12px 4px 24px",
+      "links": [
+        "/ar/products/trust-set",
+        "/ar/corporate"
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 768,
+      "theme": "light",
+      "width": 720,
+      "height": 345,
+      "background": "url(\"http://localhost:5173/src/assets/promo-gold-arch-v1.webp\")",
+      "photoWidth": 368,
+      "photoHeight": 282,
+      "src": "http://localhost:5173/src/assets/product-cutouts/trust-olive-promo-4834ae7a.webp",
+      "fit": "contain",
+      "position": "50% 100%",
+      "blend": "normal",
+      "transform": "none",
+      "padding": "12px 4px 24px",
+      "links": [
+        "/ar/products/trust-set",
+        "/ar/corporate"
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 1024,
+      "theme": "light",
+      "width": 976,
+      "height": 323,
+      "background": "url(\"http://localhost:5173/src/assets/promo-gold-arch-v1.webp\")",
+      "photoWidth": 500,
+      "photoHeight": 260,
+      "src": "http://localhost:5173/src/assets/product-cutouts/trust-olive-promo-4834ae7a.webp",
+      "fit": "contain",
+      "position": "50% 100%",
+      "blend": "normal",
+      "transform": "none",
+      "padding": "12px 4px 24px",
+      "links": [
+        "/ar/products/trust-set",
+        "/ar/corporate"
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 1280,
+      "theme": "light",
+      "width": 1216,
+      "height": 357,
+      "background": "url(\"http://localhost:5173/src/assets/promo-gold-arch-v1.webp\")",
+      "photoWidth": 623,
+      "photoHeight": 294,
+      "src": "http://localhost:5173/src/assets/product-cutouts/trust-olive-promo-4834ae7a.webp",
+      "fit": "contain",
+      "position": "50% 100%",
+      "blend": "normal",
+      "transform": "none",
+      "padding": "25.6px 30.72px",
+      "links": [
+        "/ar/products/trust-set",
+        "/ar/corporate"
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 1440,
+      "theme": "light",
+      "width": 1376,
+      "height": 399,
+      "background": "url(\"http://localhost:5173/src/assets/promo-gold-arch-v1.webp\")",
+      "photoWidth": 705,
+      "photoHeight": 331,
+      "src": "http://localhost:5173/src/assets/product-cutouts/trust-olive-promo-4834ae7a.webp",
+      "fit": "contain",
+      "position": "50% 100%",
+      "blend": "normal",
+      "transform": "none",
+      "padding": "28px 34.56px",
+      "links": [
+        "/ar/products/trust-set",
+        "/ar/corporate"
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 1920,
+      "theme": "light",
+      "width": 1480,
+      "height": 411,
+      "background": "url(\"http://localhost:5173/src/assets/promo-gold-arch-v1.webp\")",
+      "photoWidth": 756,
+      "photoHeight": 340,
+      "src": "http://localhost:5173/src/assets/product-cutouts/trust-olive-promo-4834ae7a.webp",
+      "fit": "contain",
+      "position": "50% 100%",
+      "blend": "normal",
+      "transform": "none",
+      "padding": "28px 36px",
+      "links": [
+        "/ar/products/trust-set",
+        "/ar/corporate"
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 320,
+      "theme": "dark",
+      "width": 288,
+      "height": 529,
+      "background": "url(\"http://localhost:5173/src/assets/promo-gold-arch-v1.webp\")",
+      "photoWidth": 242,
+      "photoHeight": 190,
+      "src": "http://localhost:5173/src/assets/product-cutouts/trust-olive-promo-4834ae7a.webp",
+      "fit": "contain",
+      "position": "50% 100%",
+      "blend": "normal",
+      "transform": "none",
+      "padding": "12px 4px 24px",
+      "links": [
+        "/ar/products/trust-set",
+        "/ar/corporate"
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 375,
+      "theme": "dark",
+      "width": 343,
+      "height": 477,
+      "background": "url(\"http://localhost:5173/src/assets/promo-gold-arch-v1.webp\")",
+      "photoWidth": 297,
+      "photoHeight": 190,
+      "src": "http://localhost:5173/src/assets/product-cutouts/trust-olive-promo-4834ae7a.webp",
+      "fit": "contain",
+      "position": "50% 100%",
+      "blend": "normal",
+      "transform": "none",
+      "padding": "12px 4px 24px",
+      "links": [
+        "/ar/products/trust-set",
+        "/ar/corporate"
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 390,
+      "theme": "dark",
+      "width": 358,
+      "height": 477,
+      "background": "url(\"http://localhost:5173/src/assets/promo-gold-arch-v1.webp\")",
+      "photoWidth": 312,
+      "photoHeight": 190,
+      "src": "http://localhost:5173/src/assets/product-cutouts/trust-olive-promo-4834ae7a.webp",
+      "fit": "contain",
+      "position": "50% 100%",
+      "blend": "normal",
+      "transform": "none",
+      "padding": "12px 4px 24px",
+      "links": [
+        "/ar/products/trust-set",
+        "/ar/corporate"
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 430,
+      "theme": "dark",
+      "width": 398,
+      "height": 477,
+      "background": "url(\"http://localhost:5173/src/assets/promo-gold-arch-v1.webp\")",
+      "photoWidth": 352,
+      "photoHeight": 190,
+      "src": "http://localhost:5173/src/assets/product-cutouts/trust-olive-promo-4834ae7a.webp",
+      "fit": "contain",
+      "position": "50% 100%",
+      "blend": "normal",
+      "transform": "none",
+      "padding": "12px 4px 24px",
+      "links": [
+        "/ar/products/trust-set",
+        "/ar/corporate"
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 768,
+      "theme": "dark",
+      "width": 720,
+      "height": 345,
+      "background": "url(\"http://localhost:5173/src/assets/promo-gold-arch-v1.webp\")",
+      "photoWidth": 368,
+      "photoHeight": 282,
+      "src": "http://localhost:5173/src/assets/product-cutouts/trust-olive-promo-4834ae7a.webp",
+      "fit": "contain",
+      "position": "50% 100%",
+      "blend": "normal",
+      "transform": "none",
+      "padding": "12px 4px 24px",
+      "links": [
+        "/ar/products/trust-set",
+        "/ar/corporate"
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 1024,
+      "theme": "dark",
+      "width": 976,
+      "height": 323,
+      "background": "url(\"http://localhost:5173/src/assets/promo-gold-arch-v1.webp\")",
+      "photoWidth": 500,
+      "photoHeight": 260,
+      "src": "http://localhost:5173/src/assets/product-cutouts/trust-olive-promo-4834ae7a.webp",
+      "fit": "contain",
+      "position": "50% 100%",
+      "blend": "normal",
+      "transform": "none",
+      "padding": "12px 4px 24px",
+      "links": [
+        "/ar/products/trust-set",
+        "/ar/corporate"
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 1280,
+      "theme": "dark",
+      "width": 1216,
+      "height": 357,
+      "background": "url(\"http://localhost:5173/src/assets/promo-gold-arch-v1.webp\")",
+      "photoWidth": 623,
+      "photoHeight": 294,
+      "src": "http://localhost:5173/src/assets/product-cutouts/trust-olive-promo-4834ae7a.webp",
+      "fit": "contain",
+      "position": "50% 100%",
+      "blend": "normal",
+      "transform": "none",
+      "padding": "25.6px 30.72px",
+      "links": [
+        "/ar/products/trust-set",
+        "/ar/corporate"
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 1440,
+      "theme": "dark",
+      "width": 1376,
+      "height": 399,
+      "background": "url(\"http://localhost:5173/src/assets/promo-gold-arch-v1.webp\")",
+      "photoWidth": 705,
+      "photoHeight": 331,
+      "src": "http://localhost:5173/src/assets/product-cutouts/trust-olive-promo-4834ae7a.webp",
+      "fit": "contain",
+      "position": "50% 100%",
+      "blend": "normal",
+      "transform": "none",
+      "padding": "28px 34.56px",
+      "links": [
+        "/ar/products/trust-set",
+        "/ar/corporate"
+      ],
+      "overflow": false
+    },
+    {
+      "viewport": 1920,
+      "theme": "dark",
+      "width": 1480,
+      "height": 411,
+      "background": "url(\"http://localhost:5173/src/assets/promo-gold-arch-v1.webp\")",
+      "photoWidth": 756,
+      "photoHeight": 340,
+      "src": "http://localhost:5173/src/assets/product-cutouts/trust-olive-promo-4834ae7a.webp",
+      "fit": "contain",
+      "position": "50% 100%",
+      "blend": "normal",
+      "transform": "none",
+      "padding": "28px 36px",
+      "links": [
+        "/ar/products/trust-set",
+        "/ar/corporate"
+      ],
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

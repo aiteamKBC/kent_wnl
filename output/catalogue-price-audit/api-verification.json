@@ -1,0 +1,1328 @@
+[
+  {
+    "slug": "trust-brown-desk-clock",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-black-crystal-stand",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "velora-desk-pad",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "velora-nameplate",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "velora-document-tray",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "velora-pen-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "velora-tissue-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "velora-phone-stand",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "velora-letter-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "velora-memo-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "velora-card-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "velora-coaster-set",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "velora-letter-opener",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "velora-set",
+    "price": 13500.0,
+    "piece_count": 11,
+    "component_total": 11
+  },
+  {
+    "slug": "lilac-brown-desk-pad",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "lilac-brown-nameplate",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "lilac-brown-document-tray",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "lilac-brown-note-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "lilac-brown-pen-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "lilac-brown-tissue-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "lilac-brown-pen-stand",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "lilac-brown-phone-stand",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "lilac-brown-coaster-set",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "lilac-brown-card-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "lilac-brown-stamp-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "lilac-brown-letter-opener",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "lilac-brown-set",
+    "price": 11500.0,
+    "piece_count": 12,
+    "component_total": 12
+  },
+  {
+    "slug": "lilac-desk-pad",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "lilac-nameplate",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "lilac-document-tray",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "lilac-note-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "lilac-pen-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "lilac-tissue-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "lilac-pen-stand",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "lilac-phone-stand",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "lilac-coaster-set",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "lilac-card-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "lilac-stamp-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "lilac-letter-opener",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "lilac-set",
+    "price": 11500.0,
+    "piece_count": 12,
+    "component_total": 12
+  },
+  {
+    "slug": "trust-black-desk-pad",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-black-nameplate",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-black-document-tray",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-black-pen-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-black-tissue-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-black-phone-stand",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-black-letter-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-black-memo-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-black-note-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-black-coaster-set",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-black-stamp-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-black-set",
+    "price": 9000.0,
+    "piece_count": 11,
+    "component_total": 11
+  },
+  {
+    "slug": "silver-desk-pad",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "silver-nameplate",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "silver-document-tray",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "silver-pen-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "silver-tissue-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "silver-phone-stand",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "silver-letter-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "silver-memo-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "silver-note-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "silver-coaster-set",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "silver-stamp-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "silver-set",
+    "price": 9000.0,
+    "piece_count": 11,
+    "component_total": 11
+  },
+  {
+    "slug": "trust-set",
+    "price": 9000.0,
+    "piece_count": 11,
+    "component_total": 11
+  },
+  {
+    "slug": "trust-desk-pad",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-nameplate",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-document-tray",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-pen-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-tissue-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-phone-stand",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-letter-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-memo-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-note-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-coaster-set",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-stamp-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-brown-desk-pad",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-brown-nameplate",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-brown-document-tray",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-brown-tissue-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-brown-card-tray",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-brown-pen-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-brown-letter-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-brown-memo-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-brown-coaster-set",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-brown-stamp-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-brown-phone-stand",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-brown-letter-opener",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "trust-brown-set",
+    "price": 10000.0,
+    "piece_count": 12,
+    "component_total": 12
+  },
+  {
+    "slug": "doba-note-holder",
+    "price": 550.0,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "cardian-bino-note-holder",
+    "price": 550.0,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "doba-desk-pad",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "doba-nameplate",
+    "price": 1000.0,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "doba-document-tray",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "doba-pen-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "doba-tissue-box",
+    "price": 900.0,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "doba-phone-stand",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "doba-letter-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "doba-memo-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "doba-coaster-set",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "doba-stamp-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "doba-set",
+    "price": 8000.0,
+    "piece_count": 12,
+    "component_total": 12
+  },
+  {
+    "slug": "doba-letter-opener",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "lilac-brown-clock-set",
+    "price": 12000.0,
+    "piece_count": 12,
+    "component_total": 12
+  },
+  {
+    "slug": "lilac-brown-letter-holder-clock",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "marron-serving-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "handmade-gold-nameplate",
+    "price": 2500.0,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "cardian-bino-tissue-box",
+    "price": 900.0,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "cardian-bino-nameplate",
+    "price": 1000.0,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "handmade-brown-nameplate",
+    "price": 2500.0,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-black-nameplate",
+    "price": 1000.0,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-oval-nameplate",
+    "price": 1000.0,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "green-desk-pad",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "green-nameplate",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "green-document-tray",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "green-pen-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "green-tissue-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "green-phone-stand",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "green-letter-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "green-memo-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "green-note-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "green-coaster-set",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "green-card-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "green-letter-opener",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "green-set",
+    "price": 8000.0,
+    "piece_count": 12,
+    "component_total": 12
+  },
+  {
+    "slug": "silver-v2-desk-pad",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "silver-v2-nameplate",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "silver-v2-document-tray",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "silver-v2-pen-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "silver-v2-tissue-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "silver-v2-phone-stand",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "silver-v2-letter-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "silver-v2-memo-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "silver-v2-note-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "silver-v2-coaster-set",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "silver-v2-card-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "silver-v2-letter-opener",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "silver-v2-set",
+    "price": 8000.0,
+    "piece_count": 12,
+    "component_total": 12
+  },
+  {
+    "slug": "lilac-clock-set",
+    "price": 12000.0,
+    "piece_count": 12,
+    "component_total": 12
+  },
+  {
+    "slug": "lilac-letter-holder-clock",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-brown-desk-pad",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-brown-tissue-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-brown-document-tray",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-brown-pen-stand",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-brown-pen-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-brown-phone-stand",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-brown-memo-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-brown-note-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-brown-stamp-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-brown-letter-opener",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-brown-letter-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-brown-oval-set",
+    "price": 16000.0,
+    "piece_count": 14,
+    "component_total": 14
+  },
+  {
+    "slug": "leyenda-brown-oval-nameplate",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-brown-pens",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-brown-nameplate",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-brown-nameplate-set",
+    "price": 16000.0,
+    "piece_count": 14,
+    "component_total": 14
+  },
+  {
+    "slug": "leyenda-desk-pad",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-tissue-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-document-tray",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-pen-stand",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-pen-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-phone-stand",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-memo-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-note-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-letter-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-stamp-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-set",
+    "price": 16000.0,
+    "piece_count": 14,
+    "component_total": 14
+  },
+  {
+    "slug": "leyenda-pens",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-letter-opener",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-black-desk-pad",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-black-document-tray",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-black-tissue-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-black-pen-stand",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-black-pen-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-black-phone-stand",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-black-memo-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-black-note-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-black-letter-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-black-stamp-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-black-letter-opener",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-black-set",
+    "price": 16000.0,
+    "piece_count": 14,
+    "component_total": 14
+  },
+  {
+    "slug": "leyenda-black-pens",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "leyenda-black-crystal-set",
+    "price": 16500.0,
+    "piece_count": 13,
+    "component_total": 13
+  },
+  {
+    "slug": "leyenda-brown-crystal-set",
+    "price": 16500.0,
+    "piece_count": 14,
+    "component_total": 14
+  },
+  {
+    "slug": "quadrad-tissue-box",
+    "price": 900.0,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "quadrad-nameplate",
+    "price": 1000.0,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "cardian-bino-desk-pad",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "cardian-bino-document-tray",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "cardian-bino-pen-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "cardian-bino-phone-stand",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "cardian-bino-letter-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "cardian-bino-memo-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "cardian-bino-coaster-set",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "cardian-bino-stamp-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "cardian-bino-set",
+    "price": 8000.0,
+    "piece_count": 12,
+    "component_total": 12
+  },
+  {
+    "slug": "cardian-bino-letter-opener",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "quadrad-desk-pad",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "quadrad-double-tray",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "quadrad-document-tray",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "quadrad-pen-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "quadrad-letter-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "quadrad-memo-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "quadrad-coaster-set",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "quadrad-card-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "quadrad-phone-stand",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "quadrad-set",
+    "price": 8000.0,
+    "piece_count": 12,
+    "component_total": 12
+  },
+  {
+    "slug": "quadrad-letter-opener",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "refinado-desk-pad",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "refinado-nameplate",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "refinado-document-tray",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "refinado-desk-organizer",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "refinado-card-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "refinado-pen-stand",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "refinado-pen-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "refinado-tissue-box",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "refinado-phone-stand",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "refinado-coaster-set",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "refinado-memo-holder",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "refinado-letter-opener",
+    "price": null,
+    "piece_count": null,
+    "component_total": 0
+  },
+  {
+    "slug": "refinado-set",
+    "price": 11500.0,
+    "piece_count": 12,
+    "component_total": 12
+  },
+  {
+    "slug": "leyenda-brown-set",
+    "price": 14500.0,
+    "piece_count": 12,
+    "component_total": 12
+  }
+]

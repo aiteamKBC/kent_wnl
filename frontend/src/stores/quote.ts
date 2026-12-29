@@ -8,9 +8,18 @@ export type QuoteContext = {
   finish?: { slug: string; name: string }
   source?: string
   requestKind?: 'personalization'
+  purchaseIntent?: boolean
   requestDetails?: Record<string, unknown>
   files?: File[]
+  personalizationPreview?: File
   quantity?: number
+  purchaseItems?: {
+    product?: string
+    crystal?: string
+    finish?: string
+    quantity: number
+    personalization?: Record<string, string>
+  }[]
 }
 
 type QuoteState = {

@@ -1,0 +1,23 @@
+[
+  {
+    "path": "/ar/products/velora-set",
+    "checkout": true,
+    "address": true,
+    "both_payment_choices": true,
+    "submitted": false
+  },
+  {
+    "path": "/ar/products/trust-set",
+    "checkout": true,
+    "address": true,
+    "both_payment_choices": true,
+    "submitted": false
+  },
+  {
+    "path": "/ar/crystal/gold-crystal-watch",
+    "checkout": true,
+    "address": true,
+    "both_payment_choices": true,
+    "submitted": false
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "leyenda-brown-crystal-set",
+    "price": 16500,
+    "count": 14,
+    "cart_verified": true
+  },
+  {
+    "slug": "leyenda-brown-oval-set",
+    "price": 16000,
+    "count": 14,
+    "cart_verified": true
+  },
+  {
+    "slug": "leyenda-brown-set",
+    "price": 14500,
+    "count": 13,
+    "cart_verified": true
+  }
+]

@@ -1,5 +1,6 @@
 import { ActionGate } from '@/components/product/ActionGate'
 import { CatalogImage } from '@/components/product/CatalogImage'
+import { CatalogueSpecifications } from '@/components/product/CatalogueSpecifications'
 import { studioImage, studioImageUrl } from '@/lib/studioImages'
 import { backdropAttributes, stageAttributes } from '@/lib/productPresentation'
 import { BackButton } from "@/components/layout/BackButton";
@@ -24,7 +25,8 @@ import { QtyStepper } from "@/components/ui/QtyStepper";
 import { SwatchDot } from "@/components/ui/Swatch";
 import { cx, formatNumber } from "@/lib/format";
 import type { Lang } from "@/lib/i18n-config";
-import { useSetColors, viewerColors } from "@/lib/setColors";
+import { useSetColors, useAllSets, viewerColors } from "@/lib/setColors";
+import { configurationOptions, configurationLabels, SET_CONFIGURATIONS } from '@/lib/setConfigurations';
 import { useInlineColor } from "@/lib/useInlineColor";
 import { cartLineFor, selectionCartLineFor, setTitle } from "@/lib/shop";
 import { useCartToggle } from "@/lib/useCartToggle";
@@ -273,6 +275,8 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
   const buyNow = useCart((s) => s.buyNow);
   // Its own finishes plus the other colours the same set comes in (each opens its own page).
   const colors = useSetColors(product);
+  const { data: allSets } = useAllSets();
+  const configurations = configurationOptions(product, allSets?.results ?? []);
   const [params] = useSearchParams();
   const [picked, setPicked] = useState<string | null>(() => {
     const requested = params.get("finish");
@@ -299,7 +303,7 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
     qty: String(qty),
   })}`);
   const nameplate = product.components.find((piece) =>
-    piece.product_type === 'nameplates' || piece.slug === 'leyenda-letter-holder'
+    piece.product_type === 'nameplates'
   );
   const inStock = product.in_stock !== false;
   const line = inStock ? cartLineFor(product, finish) : null;
@@ -397,19 +401,12 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
       });
     }
   }
-  const units = components.reduce((n, c) => n + c.quantity, 0);
-  const kinds = new Set(components.map((c) => c.product_type)).size;
+  const units = product.piece_count ?? components.reduce((n, c) => n + c.quantity, 0);
   const unitsText = counted(
     units,
     lang,
     ["وحدة", "وحدتان", "وحدات", "وحدة"],
     ["unit", "units"],
-  );
-  const kindsText = counted(
-    kinds,
-    lang,
-    ["نوع", "نوعان", "أنواع", "نوعًا"],
-    ["type", "types"],
   );
   const careImage = product.images.find((i) => i.id !== images[0]?.id) ?? null;
 
@@ -448,10 +445,8 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
               </>
             )}
           </h1>
-          {(product.short_description || product.description) && (
-            <p className="set-detail-lead">
-              {product.short_description || product.description}
-            </p>
+          {(product.materials || product.short_description || product.description) && (
+            <CatalogueSpecifications materials={product.materials} description={product.description || product.short_description} lang={lang} />
           )}
           <div className="set-detail-price">
             <div>
@@ -500,7 +495,39 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
             </div>
           )}
 
-          {product.related?.some((item) => item.is_full_set) && (
+          {configurations.length > 1 && (
+            <div className="set-detail-field" aria-busy={setColor.busy}>
+              <span className="set-detail-label">{tr('تجهيز الطقم', 'Set configuration')}</span>
+              <div className="flex flex-wrap gap-2" role="group" aria-label={tr('تجهيز الطقم', 'Set configuration')}>
+                {configurations.map(option => (
+                  <button key={option.kind} type="button" className="k-btn k-btn-outline"
+                    disabled={setColor.busy}
+                    aria-pressed={SET_CONFIGURATIONS[product.slug]?.kind === option.kind}
+                    onClick={() => {
+                      pieceColor.reset(); setShownPiece(null); setSignature(false); setMediaView('photos'); setPicked(null);
+                      void setColor.select(option.product.slug, option.product.finishes[0]?.slug ?? '');
+                    }}>
+                    {tr(...configurationLabels[option.kind])}
+                    {' · '}{option.product.price === null ? tr('السعر عند الطلب', 'Price on request') : `${formatNumber(option.product.price, lang)} ${tr('ج.م', 'EGP')}`}
+                    {option.changesColor && <small> ({option.product.finishes[0]?.name})</small>}
+                  </button>
+                ))}
+              </div>
+              <small>{tr('السعر والصورة والمحتويات حسب التجهيز واللون المختارين.', 'Price, photo and contents reflect the selected configuration and color.')}</small>
+              {SET_CONFIGURATIONS[product.slug]?.kind === 'nameplate' && SET_CONFIGURATIONS[product.slug]?.color === 'brown' && (
+                <div className="flex flex-wrap gap-2 mt-2" aria-label={tr('شكل لوحة الاسم', 'Nameplate shape')}>
+                  {(allSets?.results ?? []).filter(item => ['leyenda-brown-oval-set', 'leyenda-brown-nameplate-set'].includes(item.slug)).map(item => (
+                    <button key={item.slug} type="button" className="k-btn k-btn-outline" aria-pressed={product.slug === item.slug}
+                      onClick={() => { pieceColor.reset(); setShownPiece(null); setSignature(false); setMediaView('photos'); setPicked(null); void setColor.select(item.slug, item.finishes[0]?.slug ?? ''); }}>
+                      {item.slug === 'leyenda-brown-oval-set' ? tr('لوحة بيضاوية', 'Oval nameplate') : tr('لوحة مستطيلة', 'Rectangular nameplate')}
+                    </button>
+                  ))}
+                </div>
+              )}
+            </div>
+          )}
+
+          {!configurations.length && product.related?.some((item) => item.is_full_set) && (
             <div className="set-detail-field">
               <span className="set-detail-label">{tr('اختيارات الطقم', 'Set options')}</span>
               <div className="flex flex-wrap gap-2">
@@ -514,7 +541,7 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
             </div>
           )}
 
-          {line && (
+          {inStock && (
             <div className="set-detail-field is-row">
               <span className="set-detail-label">
                 {tr("الكمية", "Quantity")}
@@ -528,17 +555,16 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
           )}
 
           <div className="set-detail-actions">
-            {/* Shown on every set for now. It works once the admin gives the set a price and marks
-                it purchasable; until then it stays disabled with a short note. */}
+            {/* Priced items proceed to checkout; other available sets request price confirmation. */}
             <ActionGate group="sets" action="buy"><button
               type="button"
               className="k-btn k-btn-primary set-detail-buy"
-              disabled={!line || setColor.busy}
+              disabled={!inStock || setColor.busy}
               aria-describedby={line ? undefined : "set-buy-note"}
               onClick={() => {
-                if (!line) return;
-                buyNow(line, Math.min(qty, product.stock_left ?? 20));
-                navigate(lp(lang, "/checkout?pay=card"));
+                if (!inStock) return;
+                buyNow(selectionCartLineFor(product, finish), Math.min(qty, product.stock_left ?? 20));
+                navigate(lp(lang, "/checkout"));
               }}
             >
               <CreditCard size={18} strokeWidth={1.5} aria-hidden="true" />
@@ -595,7 +621,7 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
             {!line && (
               <p id="set-buy-note" className="set-detail-buy-note">
                 {inStock
-                  ? tr("الشراء أونلاين لهذا الطقم غير متاح حاليًا.", "Online purchase is currently unavailable for this set.")
+                  ? tr("يمكنك إرسال طلب الشراء الآن؛ نؤكد السعر والتوصيل معك قبل التنفيذ. لتسجيل النقش اختاري «خصّص طقمك» أولًا.", "You can submit a purchase request now; we will confirm price and delivery before production. Choose ‘Personalize your set’ first to add engraving.")
                   : tr("هذا الطقم غير متوفر حاليًا.", "This set is currently out of stock.")}
               </p>
             )}
@@ -713,15 +739,7 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
             <i aria-hidden="true" />
             <div>
               <p className="set-contents-count">
-                {lang === "ar"
-                  ? `${unitsText} في ${kindsText}`
-                  : `${unitsText} in ${kindsText}`}
-              </p>
-              <p>
-                {tr(
-                  `طقم متكامل من ${unitsText} مختلفة بتصميم متناسق`,
-                  `A complete set of ${unitsText} in one coordinated design`,
-                )}
+                {unitsText}
               </p>
             </div>
           </section>
@@ -759,13 +777,7 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
       )}
 
       <div className="set-accordions">
-        <AccordionItem title={tr("الخامات والتشطيب", "Materials & finish")}>
-          <p>
-            {tr(
-              "يتوفر الطقم بالتشطيبات التالية، مع إمكانية تجهيز المكاتب والطلبات بالكميات للجهات والشركات:",
-              "The set comes in the finishes below; office fit-out and bulk orders are available for organizations:",
-            )}
-          </p>
+        <AccordionItem title={tr("الألوان", "Colors")}>
           <ul className="set-accordion-list">
             {colors.map((c) => (
               <li key={`${c.slug}-${c.finish.slug}`}>{c.finish.name}</li>
@@ -775,8 +787,8 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
         <AccordionItem title={tr("التخصيص", "Personalization")}>
           <p>
             {tr(
-              "يمكن نقش الاسم على لوحة الاسم، وإضافة الشعار أو التوقيع حسب عرض السعر.",
-              "The name can be engraved on the nameplate; a logo or signature can be added on quotation.",
+              "أضف اسمك ومسمّاك الوظيفي إلى لوحة الاسم.",
+              "Add your name and job title to the nameplate.",
             )}{" "}
             <Link
               to={personalizationUrl}
@@ -786,8 +798,8 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
             </Link>
           </p>
         </AccordionItem>
-        <AccordionItem
-          title={tr("العناية والخامات", "Care & materials")}
+        {(product.materials || product.care) && <AccordionItem
+          title={tr("الخامات", "Materials")}
           defaultOpen
         >
           <div className="set-care">
@@ -800,32 +812,24 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
               />
             )}
             <div>
-              <h3>{tr("الخامات والعناية", "Materials & care")}</h3>
-              <p>
+              <h3>{tr("الخامات", "Materials")}</h3>
+              {product.materials && <p>
                 <Layers size={22} strokeWidth={1.3} aria-hidden="true" />
                 <span>
                   <strong>{tr("الخامات:", "Materials:")}</strong>{" "}
-                  {product.materials ||
-                    tr(
-                      "خشب طبيعي بملمس دافئ، جلد طبيعي فاخر، وتفاصيل من النحاس المصقول.",
-                      "Warm natural wood, fine natural leather and polished brass details.",
-                    )}
+                  {product.materials}
                 </span>
-              </p>
-              <p>
+              </p>}
+              {product.care && <p>
                 <HandHeart size={22} strokeWidth={1.3} aria-hidden="true" />
                 <span>
                   <strong>{tr("العناية:", "Care:")}</strong>{" "}
-                  {product.care ||
-                    tr(
-                      "يُنظف بقطعة قماش ناعمة وجافة. يُفضّل تجنب المواد الكيميائية القوية أو التعرض المباشر لأشعة الشمس والرطوبة.",
-                      "Wipe with a soft dry cloth. Avoid harsh chemicals, direct sunlight and damp.",
-                    )}
+                  {product.care}
                 </span>
-              </p>
+              </p>}
             </div>
           </div>
-        </AccordionItem>
+        </AccordionItem>}
         <AccordionItem title={tr("الشحن والتوصيل", "Shipping & delivery")}>
           <p>{t("product.shippingBody")}</p>
         </AccordionItem>

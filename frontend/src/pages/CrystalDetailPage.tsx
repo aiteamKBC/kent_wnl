@@ -63,10 +63,10 @@ function CrystalDetail({ product }: { product: CrystalProduct }) {
           </p>
           <div className="kc-price"><span>{tr('السعر', 'Price')}</span><strong>{product.price === null ? tr('السعر عند الطلب', 'Price on request') : `${product.price.toLocaleString(lang)} ${tr('ج.م.', 'EGP')}`}</strong></div>
           <div className="set-detail-actions" aria-describedby="crystal-actions-note">
-            <ActionGate group="crystals" action="buy"><button type="button" className="k-btn k-btn-primary set-detail-buy" disabled={!canBuy} onClick={() => {
-              if (!canBuy) return
+            <ActionGate group="crystals" action="buy"><button type="button" className="k-btn k-btn-primary set-detail-buy" disabled={product.in_stock === false} onClick={() => {
+              if (product.in_stock === false) return
               buyNow(line)
-              navigate(`/${lang}/checkout?pay=card`)
+              navigate(`/${lang}/checkout`)
             }}>
               <CreditCard size={18} aria-hidden="true" />{tr('اشترِ الآن', 'Buy now')}
             </button></ActionGate>

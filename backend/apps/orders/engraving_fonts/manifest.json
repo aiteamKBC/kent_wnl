@@ -1,0 +1,200 @@
+{
+  "af-jeddah": {
+    "ar_name": "af-jeddah.ttf",
+    "ar_title": "af-jeddah.ttf",
+    "en_name": "af-jeddah.ttf",
+    "en_title": "af-jeddah.ttf"
+  },
+  "diwani-letter": {
+    "ar_name": "diwani-letter.ttf",
+    "ar_title": "diwani-letter.ttf",
+    "en_name": "diwani-letter.ttf",
+    "en_title": "diwani-letter.ttf"
+  },
+  "tahoma": {
+    "ar_name": "tahoma.ttf",
+    "ar_title": "tahoma.ttf",
+    "en_name": "tahoma.ttf",
+    "en_title": "tahoma.ttf"
+  },
+  "b-zar": {
+    "ar_name": "b-zar.ttf",
+    "ar_title": "b-zar.ttf",
+    "en_name": "b-zar.ttf",
+    "en_title": "b-zar.ttf"
+  },
+  "mcs-topaz": {
+    "ar_name": "mcs-topaz.ttf",
+    "ar_title": "mcs-topaz.ttf",
+    "en_name": "mcs-topaz.ttf",
+    "en_title": "mcs-topaz.ttf"
+  },
+  "bassam-ostorah": {
+    "ar_name": "bassam-ostorah.ttf",
+    "ar_title": "bassam-ostorah.ttf",
+    "en_name": "bassam-ostorah.ttf",
+    "en_title": "bassam-ostorah.ttf"
+  },
+  "alahram": {
+    "ar_name": "alahram.ttf",
+    "ar_title": "alahram.ttf",
+    "en_name": "alahram.ttf",
+    "en_title": "alahram.ttf"
+  },
+  "al-hor": {
+    "ar_name": "al-hor.ttf",
+    "ar_title": "al-hor.ttf",
+    "en_name": "al-hor.ttf",
+    "en_title": "al-hor.ttf"
+  },
+  "al-homam": {
+    "ar_name": "al-homam.ttf",
+    "ar_title": "al-homam.ttf",
+    "en_name": "al-homam.ttf",
+    "en_title": "al-homam.ttf"
+  },
+  "aga-sindibad": {
+    "ar_name": "aga-sindibad.ttf",
+    "ar_title": "aga-sindibad.ttf",
+    "en_name": "aga-sindibad.ttf",
+    "en_title": "aga-sindibad.ttf"
+  },
+  "aga-abasan": {
+    "ar_name": "aga-abasan.ttf",
+    "ar_title": "aga-abasan.ttf",
+    "en_name": "aga-abasan.ttf",
+    "en_title": "aga-abasan.ttf"
+  },
+  "arial-unicode": {
+    "ar_name": "arial-unicode.ttf",
+    "ar_title": "arial-unicode.ttf",
+    "en_name": "arial-unicode.ttf",
+    "en_title": "arial-unicode.ttf"
+  },
+  "naskh": {
+    "ar_name": "noto-naskh-arabic-ar-700.ttf",
+    "ar_title": "noto-naskh-arabic-ar-500.ttf",
+    "en_name": "cormorant-garamond-en-500.ttf",
+    "en_title": "cormorant-garamond-en-500.ttf"
+  },
+  "classic": {
+    "ar_name": "amiri-ar-700.ttf",
+    "ar_title": "amiri-ar-400.ttf",
+    "en_name": "cormorant-garamond-en-500.ttf",
+    "en_title": "cormorant-garamond-en-500.ttf"
+  },
+  "ruqaa": {
+    "ar_name": "aref-ruqaa-ar-700.ttf",
+    "ar_title": "aref-ruqaa-ar-400.ttf",
+    "en_name": "cormorant-garamond-en-500.ttf",
+    "en_title": "cormorant-garamond-en-500.ttf"
+  },
+  "kufi": {
+    "ar_name": "noto-kufi-arabic-ar-600.ttf",
+    "ar_title": "noto-kufi-arabic-ar-500.ttf",
+    "en_name": "inter-en-500.ttf",
+    "en_title": "inter-en-500.ttf"
+  },
+  "modern": {
+    "ar_name": "cairo-ar-600.ttf",
+    "ar_title": "cairo-ar-500.ttf",
+    "en_name": "inter-en-500.ttf",
+    "en_title": "inter-en-500.ttf"
+  },
+  "nastaliq": {
+    "ar_name": "noto-nastaliq-urdu-ar-700.ttf",
+    "ar_title": "noto-nastaliq-urdu-ar-500.ttf",
+    "en_name": "cormorant-garamond-en-500.ttf",
+    "en_title": "cormorant-garamond-en-500.ttf"
+  },
+  "tajawal": {
+    "ar_name": "tajawal-ar-700.ttf",
+    "ar_title": "tajawal-ar-500.ttf",
+    "en_name": "inter-en-500.ttf",
+    "en_title": "inter-en-500.ttf"
+  },
+  "changa": {
+    "ar_name": "changa-ar-600.ttf",
+    "ar_title": "changa-ar-500.ttf",
+    "en_name": "inter-en-500.ttf",
+    "en_title": "inter-en-500.ttf"
+  },
+  "reem-kufi": {
+    "ar_name": "reem-kufi-ar-600.ttf",
+    "ar_title": "reem-kufi-ar-500.ttf",
+    "en_name": "inter-en-500.ttf",
+    "en_title": "inter-en-500.ttf"
+  },
+  "ibm-arabic": {
+    "ar_name": "ibm-plex-sans-arabic-ar-600.ttf",
+    "ar_title": "ibm-plex-sans-arabic-ar-500.ttf",
+    "en_name": "inter-en-500.ttf",
+    "en_title": "inter-en-500.ttf"
+  },
+  "noto-sans-arabic": {
+    "ar_name": "noto-sans-arabic-ar-600.ttf",
+    "ar_title": "noto-sans-arabic-ar-500.ttf",
+    "en_name": "inter-en-500.ttf",
+    "en_title": "inter-en-500.ttf"
+  },
+  "lora": {
+    "ar_name": "noto-naskh-arabic-ar-700.ttf",
+    "ar_title": "noto-naskh-arabic-ar-500.ttf",
+    "en_name": "lora-en-500.ttf",
+    "en_title": "lora-en-500.ttf"
+  },
+  "baskerville": {
+    "ar_name": "noto-naskh-arabic-ar-700.ttf",
+    "ar_title": "noto-naskh-arabic-ar-500.ttf",
+    "en_name": "libre-baskerville-en-400.ttf",
+    "en_title": "libre-baskerville-en-500.ttf"
+  },
+  "inter": {
+    "ar_name": "cairo-ar-600.ttf",
+    "ar_title": "cairo-ar-500.ttf",
+    "en_name": "inter-en-500.ttf",
+    "en_title": "inter-en-500.ttf"
+  },
+  "cormorant": {
+    "ar_name": "noto-naskh-arabic-ar-700.ttf",
+    "ar_title": "noto-naskh-arabic-ar-500.ttf",
+    "en_name": "cormorant-garamond-en-500.ttf",
+    "en_title": "cormorant-garamond-en-500.ttf"
+  },
+  "playfair": {
+    "ar_name": "noto-naskh-arabic-ar-700.ttf",
+    "ar_title": "noto-naskh-arabic-ar-500.ttf",
+    "en_name": "playfair-display-en-500.ttf",
+    "en_title": "playfair-display-en-500.ttf"
+  },
+  "cinzel": {
+    "ar_name": "noto-naskh-arabic-ar-700.ttf",
+    "ar_title": "noto-naskh-arabic-ar-500.ttf",
+    "en_name": "cinzel-en-500.ttf",
+    "en_title": "cinzel-en-500.ttf"
+  },
+  "montserrat": {
+    "ar_name": "noto-naskh-arabic-ar-700.ttf",
+    "ar_title": "noto-naskh-arabic-ar-500.ttf",
+    "en_name": "montserrat-en-500.ttf",
+    "en_title": "montserrat-en-500.ttf"
+  },
+  "raleway": {
+    "ar_name": "noto-naskh-arabic-ar-700.ttf",
+    "ar_title": "noto-naskh-arabic-ar-500.ttf",
+    "en_name": "raleway-en-500.ttf",
+    "en_title": "raleway-en-500.ttf"
+  },
+  "great-vibes": {
+    "ar_name": "noto-naskh-arabic-ar-700.ttf",
+    "ar_title": "noto-naskh-arabic-ar-500.ttf",
+    "en_name": "great-vibes-en-400.ttf",
+    "en_title": "great-vibes-en-400.ttf"
+  },
+  "dancing-script": {
+    "ar_name": "noto-naskh-arabic-ar-700.ttf",
+    "ar_title": "noto-naskh-arabic-ar-500.ttf",
+    "en_name": "dancing-script-en-500.ttf",
+    "en_title": "dancing-script-en-500.ttf"
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "source": "Kent – Fine Touch  Premium Portrait Catalogue — 8 Collection Review (1).pdf",
+  "source_sha256": "6cec112a44b43af5d5524709cfa2910a7e37151b90c287ee4692ea74ebd49ade",
+  "source_bytes": 488538966,
+  "page_count": 42,
+  "pages": [
+    {
+      "number": 1,
+      "file": "page-01.webp",
+      "sha256": "6ff4430d3371b52c0d07d5caabc5da947146f391e6f18c20c43c2cafd50ad9d4",
+      "bytes": 1206522
+    },
+    {
+      "number": 2,
+      "file": "page-02.webp",
+      "sha256": "f18ef6362df119d5595b3991b3762146e3ee2333eeeed3795bc21cdd01e7dbde",
+      "bytes": 550236
+    },
+    {
+      "number": 3,
+      "file": "page-03.webp",
+      "sha256": "94ec363d59da082e8ff2f1b6d2dc43800f5b99c841f945dfdd23c7628a1fab36",
+      "bytes": 491084
+    },
+    {
+      "number": 4,
+      "file": "page-04.webp",
+      "sha256": "565678b285b1c224476a3d26179cbd2ee068ceacc50c25825f1c8bada18f2981",
+      "bytes": 375876
+    },
+    {
+      "number": 5,
+      "file": "page-05.webp",
+      "sha256": "3d59e9255d322c92f1ac845e5f707f0661e259f16ee11df9620ae6dcbd2a4a04",
+      "bytes": 411272
+    },
+    {
+      "number": 6,
+      "file": "page-06.webp",
+      "sha256": "f2ae2292f03c577f44401964e8b5abca692bfca5a38e9036e3cb3e0cd3b905dc",
+      "bytes": 648568
+    },
+    {
+      "number": 7,
+      "file": "page-07.webp",
+      "sha256": "a6d40186fc1747ec05f0a6b04909f6167d5075716a2c5e44c1b166a1b8f7675d",
+      "bytes": 344216
+    },
+    {
+      "number": 8,
+      "file": "page-08.webp",
+      "sha256": "5f2bcc4f368f0b4c4f789f7cead560b515672d7ebd7987482125229cbd438a94",
+      "bytes": 386156
+    },
+    {
+      "number": 9,
+      "file": "page-09.webp",
+      "sha256": "4f88d30ce7a9f1de969000b7117ab34bcde4cd86b3e1fea08b87e6dfcabb894e",
+      "bytes": 595852
+    },
+    {
+      "number": 10,
+      "file": "page-10.webp",
+      "sha256": "e49b6cbeb15a7cf2700a7ea8b25a29d17eb43e7e6a80d8131e9c441c4d7642cc",
+      "bytes": 347282
+    },
+    {
+      "number": 11,
+      "file": "page-11.webp",
+      "sha256": "5c1a8cef8c47b6c1024f704cf1d843fd081eb1b72a67d66729c9f61979b994e3",
+      "bytes": 488160
+    },
+    {
+      "number": 12,
+      "file": "page-12.webp",
+      "sha256": "babd897010e143d25c2bb6d5318fd4a8e4553f4bccb2d2ae8df4afc53f0733d2",
+      "bytes": 479738
+    },
+    {
+      "number": 13,
+      "file": "page-13.webp",
+      "sha256": "3164b1589fceb93bab721b36d1e1fa350be0968b76f642e442bc9fba5f2d7319",
+      "bytes": 361456
+    },
+    {
+      "number": 14,
+      "file": "page-14.webp",
+      "sha256": "b4bd12d9d2a49a10684f478c5cad3114e0965d246bda93e6f659cd98ed534664",
+      "bytes": 504474
+    },
+    {
+      "number": 15,
+      "file": "page-15.webp",
+      "sha256": "c5dab45228bf407b8ead6959b965e491a0dddc2aa6365b91e94cbeda99b55ce3",
+      "bytes": 289798
+    },
+    {
+      "number": 16,
+      "file": "page-16.webp",
+      "sha256": "f5b993a6c15bfc00a762f3ee0c0d3c27c7882e8c2413c4a139fd4717ab34c48e",
+      "bytes": 515902
+    },
+    {
+      "number": 17,
+      "file": "page-17.webp",
+      "sha256": "0826862efd0f945b83f44707628ebee549243a5b6ca46b8ad7e898f4d9a1420b",
+      "bytes": 485514
+    },
+    {
+      "number": 18,
+      "file": "page-18.webp",
+      "sha256": "ce5bd9f9abe52d79d7e6125437b59680416dc7237bd4d75cd18a471409192224",
+      "bytes": 418894
+    },
+    {
+      "number": 19,
+      "file": "page-19.webp",
+      "sha256": "0c208098a230d7bfdf0534c88cfebce0d2581f00862ca89ff5a7c73eb4b334e2",
+      "bytes": 533004
+    },
+    {
+      "number": 20,
+      "file": "page-20.webp",
+      "sha256": "6b85a9a5a8f9b5ba88c5cd7027d04af2c55c898b76ca4e168e0fc93ae3eebd08",
+      "bytes": 292198
+    },
+    {
+      "number": 21,
+      "file": "page-21.webp",
+      "sha256": "361fe7f683bbf26afe10e9067f4dbc60ab9dcb7941772f11579158a54dd26c23",
+      "bytes": 518570
+    },
+    {
+      "number": 22,
+      "file": "page-22.webp",
+      "sha256": "d77b2530d1fc2bd0f9a74043dcee7b0506b47a63992b372a10abad8a34572be5",
+      "bytes": 503676
+    },
+    {
+      "number": 23,
+      "file": "page-23.webp",
+      "sha256": "1f461b0e5d4b4972cd851bbcbc85859763b789d9a596e30def37224867f78021",
+      "bytes": 507038
+    },
+    {
+      "number": 24,
+      "file": "page-24.webp",
+      "sha256": "a3db700ef6f8b0f44e3dfdc17cbe06dcb94fdc155125a09b3d124fa82c0501a7",
+      "bytes": 541770
+    },
+    {
+      "number": 25,
+      "file": "page-25.webp",
+      "sha256": "7e99375f545be0426ace8b7cc9223e6a9a49243451cdd30892fc3bab25c76cc3",
+      "bytes": 311082
+    },
+    {
+      "number": 26,
+      "file": "page-26.webp",
+      "sha256": "550b72d69adab4153c3ce7bf3a397051c35ad8698d2d548a1a1b44e13868abcf",
+      "bytes": 531648
+    },
+    {
+      "number": 27,
+      "file": "page-27.webp",
+      "sha256": "3e775f35aa689ecc45e71a8b286860c47bddfa14d0181c4f5d196fa4b51f20c4",
+      "bytes": 396656
+    },
+    {
+      "number": 28,
+      "file": "page-28.webp",
+      "sha256": "ee8e4f25db032bee609fd006ee14d5f3c5d9450acc1b70c72b176e383efca682",
+      "bytes": 590314
+    },
+    {
+      "number": 29,
+      "file": "page-29.webp",
+      "sha256": "7423f3b798b7f0bb7f324308e19722b1d48a8a63c2fd2dc85baed20198ae2f38",
+      "bytes": 321636
+    },
+    {
+      "number": 30,
+      "file": "page-30.webp",
+      "sha256": "b473c5a0a0895173ce2be8fc0d3ec0d2357fe33957b960e2a197de2b034faaa7",
+      "bytes": 397172
+    },
+    {
+      "number": 31,
+      "file": "page-31.webp",
+      "sha256": "339501172173bac242c3d28275bb674105335a1b7126beb6cb9217cd4ee52cf4",
+      "bytes": 549084
+    },
+    {
+      "number": 32,
+      "file": "page-32.webp",
+      "sha256": "3d0f5cf72f1a16551a85b32da5cbee099d5e5fda00d0b8ba5bdd0405695e4360",
+      "bytes": 337620
+    },
+    {
+      "number": 33,
+      "file": "page-33.webp",
+      "sha256": "ccc0ed94f65a8379fa3a6cdd7fbbfc8d4b2e1902a7587732cf13dc653ec9ab76",
+      "bytes": 512064
+    },
+    {
+      "number": 34,
+      "file": "page-34.webp",
+      "sha256": "1219f4ed91690b2e1daf4d1f91f1490c7f710c59ab9a56f8ccf091f67bae65fc",
+      "bytes": 531988
+    },
+    {
+      "number": 35,
+      "file": "page-35.webp",
+      "sha256": "1170decf3026b9cb4d843226f3cecc048477385a739d9792ed07f6d7473c20ff",
+      "bytes": 283998
+    },
+    {
+      "number": 36,
+      "file": "page-36.webp",
+      "sha256": "9833073de121fced357376ceaa2e6eeb53c80ece6879be34985b61aa50efeab5",
+      "bytes": 412584
+    },
+    {
+      "number": 37,
+      "file": "page-37.webp",
+      "sha256": "c3e65d2cb92164f0c48fc4007405e011b3bba62c91ec806ec2ee151ed473bda7",
+      "bytes": 534154
+    },
+    {
+      "number": 38,
+      "file": "page-38.webp",
+      "sha256": "f72a512cbc38c500e606854079ef4d15adc1c65d3518b11dfd34a631b2f13150",
+      "bytes": 424354
+    },
+    {
+      "number": 39,
+      "file": "page-39.webp",
+      "sha256": "3a27720279a374f28d79ab46aa2fd0031345aa94f708c347ab11aa0d3d66322f",
+      "bytes": 416978
+    },
+    {
+      "number": 40,
+      "file": "page-40.webp",
+      "sha256": "1810dcdb15b5914221990501ad78c6a87100de2f47b04e34265b11e1db89dd16",
+      "bytes": 413938
+    },
+    {
+      "number": 41,
+      "file": "page-41.webp",
+      "sha256": "ae2b33a9de68ad1eb5edf6d0cbf368fcece302a6450d856344ae678d36093a55",
+      "bytes": 409974
+    },
+    {
+      "number": 42,
+      "file": "page-42.webp",
+      "sha256": "0f421d8aa4b93310b1221a3ad7dfda09d873fefc06cb1e28dc86f45061f3e502",
+      "bytes": 915786
+    }
+  ]
+}

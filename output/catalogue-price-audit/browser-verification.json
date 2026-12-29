@@ -1,0 +1,31 @@
+{
+  "checks": [
+    {
+      "configuration": "With crystal stand",
+      "slug": "leyenda-brown-crystal-set",
+      "price": "16,500",
+      "passed": true
+    },
+    {
+      "configuration": "With nameplate",
+      "slug": "leyenda-brown-oval-set",
+      "price": "16,000",
+      "passed": true
+    },
+    {
+      "configuration": "With pen holder",
+      "slug": "leyenda-brown-set",
+      "price": "14,500",
+      "passed": true
+    },
+    {
+      "configuration": "Lilac black with clock",
+      "passed": true
+    },
+    {
+      "crystal_prices": 5,
+      "passed": true
+    }
+  ],
+  "errors": []
+}

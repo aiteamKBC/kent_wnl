@@ -1,0 +1,136 @@
+[
+  {
+    "theme": "light",
+    "result": [
+      {
+        "class": "tile",
+        "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)"
+      },
+      {
+        "class": "kset-media",
+        "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)"
+      },
+      {
+        "class": "set-media",
+        "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)"
+      },
+      {
+        "class": "shop-card-media",
+        "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)"
+      },
+      {
+        "class": "piece-card-media",
+        "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)"
+      },
+      {
+        "class": "piece-types-img",
+        "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)"
+      },
+      {
+        "class": "set-album-stage",
+        "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)"
+      },
+      {
+        "class": "collection-cover-image",
+        "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)"
+      },
+      {
+        "class": "collection-detail-photo",
+        "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)"
+      },
+      {
+        "class": "collection-column-image",
+        "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)"
+      },
+      {
+        "class": "collection-feature-image",
+        "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)"
+      },
+      {
+        "class": "cart-line-image",
+        "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)"
+      },
+      {
+        "class": "order-v2-thumb",
+        "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)"
+      },
+      {
+        "class": "kcat-hero",
+        "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)"
+      },
+      {
+        "class": "kcat-piece-media",
+        "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)"
+      }
+    ],
+    "excluded": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+    "expected": "radial-gradient(ellipse at 48% 62%, #faf2e8 0%, #f2e3d2 48%, #e5cfb9 100%)"
+  },
+  {
+    "theme": "dark",
+    "result": [
+      {
+        "class": "tile",
+        "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)"
+      },
+      {
+        "class": "kset-media",
+        "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)"
+      },
+      {
+        "class": "set-media",
+        "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)"
+      },
+      {
+        "class": "shop-card-media",
+        "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)"
+      },
+      {
+        "class": "piece-card-media",
+        "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)"
+      },
+      {
+        "class": "piece-types-img",
+        "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)"
+      },
+      {
+        "class": "set-album-stage",
+        "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)"
+      },
+      {
+        "class": "collection-cover-image",
+        "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)"
+      },
+      {
+        "class": "collection-detail-photo",
+        "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)"
+      },
+      {
+        "class": "collection-column-image",
+        "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)"
+      },
+      {
+        "class": "collection-feature-image",
+        "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)"
+      },
+      {
+        "class": "cart-line-image",
+        "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)"
+      },
+      {
+        "class": "order-v2-thumb",
+        "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)"
+      },
+      {
+        "class": "kcat-hero",
+        "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)"
+      },
+      {
+        "class": "kcat-piece-media",
+        "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)"
+      }
+    ],
+    "excluded": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+    "expected": "radial-gradient(ellipse at 48% 60%, #ab8367 0%, #795641 42%, #4a3227 75%, #35241d 100%)"
+  }
+]

@@ -1,0 +1,3122 @@
+[
+  {
+    "id": 66,
+    "slug": "trust-desk-pad",
+    "source_page": 10,
+    "before": {
+      "name": "قاعدة مكتب تراست زيتي",
+      "name_ar": "قاعدة مكتب تراست زيتي",
+      "name_en": "Desk pad — trust"
+    },
+    "after": {
+      "name": "سومانة المكتب",
+      "name_ar": "سومانة المكتب",
+      "name_en": "Desk pad"
+    }
+  },
+  {
+    "id": 67,
+    "slug": "trust-nameplate",
+    "source_page": 10,
+    "before": {
+      "name": "حامل اسم تراست زيتي",
+      "name_ar": "حامل اسم تراست زيتي",
+      "name_en": "Nameplate — trust"
+    },
+    "after": {
+      "name": "حامل لوحة الاسم",
+      "name_ar": "حامل لوحة الاسم",
+      "name_en": "Nameplate holder"
+    }
+  },
+  {
+    "id": 68,
+    "slug": "trust-document-tray",
+    "source_page": 10,
+    "before": {
+      "name": "صينية أوراق بدورين تراست زيتي",
+      "name_ar": "صينية أوراق بدورين تراست زيتي",
+      "name_en": "Two-tier document tray — trust"
+    },
+    "after": {
+      "name": "منظّم المستندات",
+      "name_ar": "منظّم المستندات",
+      "name_en": "Document organiser"
+    }
+  },
+  {
+    "id": 70,
+    "slug": "trust-tissue-box",
+    "source_page": 10,
+    "before": {
+      "name": "علبة مناديل تراست زيتي",
+      "name_ar": "علبة مناديل تراست زيتي",
+      "name_en": "Tissue box — trust"
+    },
+    "after": {
+      "name": "حافظة المناديل",
+      "name_ar": "حافظة المناديل",
+      "name_en": "Tissue holder"
+    }
+  },
+  {
+    "id": 69,
+    "slug": "trust-pen-holder",
+    "source_page": 10,
+    "before": {
+      "name": "حامل أقلام تراست زيتي",
+      "name_ar": "حامل أقلام تراست زيتي",
+      "name_en": "Pen cup — trust"
+    },
+    "after": {
+      "name": "مقلمة مكتبية",
+      "name_ar": "مقلمة مكتبية",
+      "name_en": "Pen cup"
+    }
+  },
+  {
+    "id": 71,
+    "slug": "trust-phone-stand",
+    "source_page": 10,
+    "before": {
+      "name": "حامل موبايل تراست زيتي",
+      "name_ar": "حامل موبايل تراست زيتي",
+      "name_en": "Phone stand — trust"
+    },
+    "after": {
+      "name": "حامل الهاتف",
+      "name_ar": "حامل الهاتف",
+      "name_en": "Phone holder"
+    }
+  },
+  {
+    "id": 73,
+    "slug": "trust-memo-holder",
+    "source_page": 10,
+    "before": {
+      "name": "حامل ورق ملاحظات تراست زيتي",
+      "name_ar": "حامل ورق ملاحظات تراست زيتي",
+      "name_en": "Memo holder — trust"
+    },
+    "after": {
+      "name": "حامل أوراق الملاحظات",
+      "name_ar": "حامل أوراق الملاحظات",
+      "name_en": "Memo paper holder"
+    }
+  },
+  {
+    "id": 72,
+    "slug": "trust-letter-holder",
+    "source_page": 10,
+    "before": {
+      "name": "حامل خطابات تراست زيتي",
+      "name_ar": "حامل خطابات تراست زيتي",
+      "name_en": "Letter holder — trust"
+    },
+    "after": {
+      "name": "حامل الأظرف",
+      "name_ar": "حامل الأظرف",
+      "name_en": "Envelope holder"
+    }
+  },
+  {
+    "id": 75,
+    "slug": "trust-coaster-set",
+    "source_page": 10,
+    "before": {
+      "name": "طقم كوستر بحامل تراست زيتي",
+      "name_ar": "طقم كوستر بحامل تراست زيتي",
+      "name_en": "Coaster set — trust"
+    },
+    "after": {
+      "name": "قواعد أكواب مع حامل",
+      "name_ar": "قواعد أكواب مع حامل",
+      "name_en": "Coasters with holder"
+    }
+  },
+  {
+    "id": 74,
+    "slug": "trust-note-holder",
+    "source_page": 10,
+    "before": {
+      "name": "حامل نتيجة تراست زيتي",
+      "name_ar": "حامل نتيجة تراست زيتي",
+      "name_en": "Calendar holder — trust"
+    },
+    "after": {
+      "name": "حامل التقويم المكتبي",
+      "name_ar": "حامل التقويم المكتبي",
+      "name_en": "Desk calendar holder"
+    }
+  },
+  {
+    "id": 76,
+    "slug": "trust-stamp-box",
+    "source_page": 10,
+    "before": {
+      "name": "علبة بغطاء تراست زيتي",
+      "name_ar": "علبة بغطاء تراست زيتي",
+      "name_en": "Covered box — trust"
+    },
+    "after": {
+      "name": "سكين فتح الأظرف",
+      "name_ar": "سكين فتح الأظرف",
+      "name_en": "Letter opener"
+    }
+  },
+  {
+    "id": 89,
+    "slug": "trust-black-desk-pad",
+    "source_page": 10,
+    "before": {
+      "name": "قاعدة مكتب تراست أسود",
+      "name_ar": "قاعدة مكتب تراست أسود",
+      "name_en": "Desk pad — trust-black"
+    },
+    "after": {
+      "name": "سومانة المكتب",
+      "name_ar": "سومانة المكتب",
+      "name_en": "Desk pad"
+    }
+  },
+  {
+    "id": 90,
+    "slug": "trust-black-nameplate",
+    "source_page": 10,
+    "before": {
+      "name": "حامل اسم تراست أسود",
+      "name_ar": "حامل اسم تراست أسود",
+      "name_en": "Nameplate — trust-black"
+    },
+    "after": {
+      "name": "حامل لوحة الاسم",
+      "name_ar": "حامل لوحة الاسم",
+      "name_en": "Nameplate holder"
+    }
+  },
+  {
+    "id": 91,
+    "slug": "trust-black-document-tray",
+    "source_page": 10,
+    "before": {
+      "name": "صينية أوراق بدورين تراست أسود",
+      "name_ar": "صينية أوراق بدورين تراست أسود",
+      "name_en": "Two-tier document tray — trust-black"
+    },
+    "after": {
+      "name": "منظّم المستندات",
+      "name_ar": "منظّم المستندات",
+      "name_en": "Document organiser"
+    }
+  },
+  {
+    "id": 93,
+    "slug": "trust-black-tissue-box",
+    "source_page": 10,
+    "before": {
+      "name": "علبة مناديل تراست أسود",
+      "name_ar": "علبة مناديل تراست أسود",
+      "name_en": "Tissue box — trust-black"
+    },
+    "after": {
+      "name": "حافظة المناديل",
+      "name_ar": "حافظة المناديل",
+      "name_en": "Tissue holder"
+    }
+  },
+  {
+    "id": 92,
+    "slug": "trust-black-pen-holder",
+    "source_page": 10,
+    "before": {
+      "name": "حامل أقلام تراست أسود",
+      "name_ar": "حامل أقلام تراست أسود",
+      "name_en": "Pen cup — trust-black"
+    },
+    "after": {
+      "name": "مقلمة مكتبية",
+      "name_ar": "مقلمة مكتبية",
+      "name_en": "Pen cup"
+    }
+  },
+  {
+    "id": 94,
+    "slug": "trust-black-phone-stand",
+    "source_page": 10,
+    "before": {
+      "name": "حامل موبايل تراست أسود",
+      "name_ar": "حامل موبايل تراست أسود",
+      "name_en": "Phone stand — trust-black"
+    },
+    "after": {
+      "name": "حامل الهاتف",
+      "name_ar": "حامل الهاتف",
+      "name_en": "Phone holder"
+    }
+  },
+  {
+    "id": 96,
+    "slug": "trust-black-memo-holder",
+    "source_page": 10,
+    "before": {
+      "name": "حامل ورق ملاحظات تراست أسود",
+      "name_ar": "حامل ورق ملاحظات تراست أسود",
+      "name_en": "Memo holder — trust-black"
+    },
+    "after": {
+      "name": "حامل أوراق الملاحظات",
+      "name_ar": "حامل أوراق الملاحظات",
+      "name_en": "Memo paper holder"
+    }
+  },
+  {
+    "id": 95,
+    "slug": "trust-black-letter-holder",
+    "source_page": 10,
+    "before": {
+      "name": "حامل خطابات تراست أسود",
+      "name_ar": "حامل خطابات تراست أسود",
+      "name_en": "Letter holder — trust-black"
+    },
+    "after": {
+      "name": "حامل الأظرف",
+      "name_ar": "حامل الأظرف",
+      "name_en": "Envelope holder"
+    }
+  },
+  {
+    "id": 98,
+    "slug": "trust-black-coaster-set",
+    "source_page": 10,
+    "before": {
+      "name": "طقم كوستر بحامل تراست أسود",
+      "name_ar": "طقم كوستر بحامل تراست أسود",
+      "name_en": "Coaster set — trust-black"
+    },
+    "after": {
+      "name": "قواعد أكواب مع حامل",
+      "name_ar": "قواعد أكواب مع حامل",
+      "name_en": "Coasters with holder"
+    }
+  },
+  {
+    "id": 97,
+    "slug": "trust-black-note-holder",
+    "source_page": 10,
+    "before": {
+      "name": "حامل نتيجة تراست أسود",
+      "name_ar": "حامل نتيجة تراست أسود",
+      "name_en": "Calendar holder — trust-black"
+    },
+    "after": {
+      "name": "حامل التقويم المكتبي",
+      "name_ar": "حامل التقويم المكتبي",
+      "name_en": "Desk calendar holder"
+    }
+  },
+  {
+    "id": 99,
+    "slug": "trust-black-stamp-box",
+    "source_page": 10,
+    "before": {
+      "name": "علبة بغطاء تراست أسود",
+      "name_ar": "علبة بغطاء تراست أسود",
+      "name_en": "Covered box — trust-black"
+    },
+    "after": {
+      "name": "سكين فتح الأظرف",
+      "name_ar": "سكين فتح الأظرف",
+      "name_en": "Letter opener"
+    }
+  },
+  {
+    "id": 101,
+    "slug": "trust-brown-desk-pad",
+    "source_page": 10,
+    "before": {
+      "name": "قاعدة مكتب تراست بني",
+      "name_ar": "قاعدة مكتب تراست بني",
+      "name_en": "Desk pad — trust-brown"
+    },
+    "after": {
+      "name": "سومانة المكتب",
+      "name_ar": "سومانة المكتب",
+      "name_en": "Desk pad"
+    }
+  },
+  {
+    "id": 102,
+    "slug": "trust-brown-nameplate",
+    "source_page": 10,
+    "before": {
+      "name": "حامل اسم تراست بني",
+      "name_ar": "حامل اسم تراست بني",
+      "name_en": "Nameplate — trust-brown"
+    },
+    "after": {
+      "name": "حامل لوحة الاسم",
+      "name_ar": "حامل لوحة الاسم",
+      "name_en": "Nameplate holder"
+    }
+  },
+  {
+    "id": 103,
+    "slug": "trust-brown-document-tray",
+    "source_page": 10,
+    "before": {
+      "name": "صينية أوراق بدورين تراست بني",
+      "name_ar": "صينية أوراق بدورين تراست بني",
+      "name_en": "Two-tier document tray — trust-brown"
+    },
+    "after": {
+      "name": "منظّم المستندات",
+      "name_ar": "منظّم المستندات",
+      "name_en": "Document organiser"
+    }
+  },
+  {
+    "id": 104,
+    "slug": "trust-brown-tissue-box",
+    "source_page": 10,
+    "before": {
+      "name": "علبة مناديل تراست بني",
+      "name_ar": "علبة مناديل تراست بني",
+      "name_en": "Tissue box — trust-brown"
+    },
+    "after": {
+      "name": "حافظة المناديل",
+      "name_ar": "حافظة المناديل",
+      "name_en": "Tissue holder"
+    }
+  },
+  {
+    "id": 106,
+    "slug": "trust-brown-pen-holder",
+    "source_page": 10,
+    "before": {
+      "name": "حامل أقلام تراست بني",
+      "name_ar": "حامل أقلام تراست بني",
+      "name_en": "Pen cup — trust-brown"
+    },
+    "after": {
+      "name": "مقلمة مكتبية",
+      "name_ar": "مقلمة مكتبية",
+      "name_en": "Pen cup"
+    }
+  },
+  {
+    "id": 111,
+    "slug": "trust-brown-phone-stand",
+    "source_page": 10,
+    "before": {
+      "name": "حامل موبايل تراست بني",
+      "name_ar": "حامل موبايل تراست بني",
+      "name_en": "Phone stand — trust-brown"
+    },
+    "after": {
+      "name": "حامل الهاتف",
+      "name_ar": "حامل الهاتف",
+      "name_en": "Phone holder"
+    }
+  },
+  {
+    "id": 108,
+    "slug": "trust-brown-memo-holder",
+    "source_page": 10,
+    "before": {
+      "name": "حامل ورق ملاحظات تراست بني",
+      "name_ar": "حامل ورق ملاحظات تراست بني",
+      "name_en": "Memo holder — trust-brown"
+    },
+    "after": {
+      "name": "حامل أوراق الملاحظات",
+      "name_ar": "حامل أوراق الملاحظات",
+      "name_en": "Memo paper holder"
+    }
+  },
+  {
+    "id": 107,
+    "slug": "trust-brown-letter-holder",
+    "source_page": 10,
+    "before": {
+      "name": "حامل خطابات تراست بني",
+      "name_ar": "حامل خطابات تراست بني",
+      "name_en": "Letter holder — trust-brown"
+    },
+    "after": {
+      "name": "حامل الأظرف",
+      "name_ar": "حامل الأظرف",
+      "name_en": "Envelope holder"
+    }
+  },
+  {
+    "id": 109,
+    "slug": "trust-brown-coaster-set",
+    "source_page": 10,
+    "before": {
+      "name": "طقم كوستر بحامل تراست بني",
+      "name_ar": "طقم كوستر بحامل تراست بني",
+      "name_en": "Coaster set — trust-brown"
+    },
+    "after": {
+      "name": "قواعد أكواب مع حامل",
+      "name_ar": "قواعد أكواب مع حامل",
+      "name_en": "Coasters with holder"
+    }
+  },
+  {
+    "id": 113,
+    "slug": "trust-brown-letter-opener",
+    "source_page": 10,
+    "before": {
+      "name": "فتاحة خطابات تراست بني",
+      "name_ar": "فتاحة خطابات تراست بني",
+      "name_en": "Letter opener — trust-brown"
+    },
+    "after": {
+      "name": "سكين فتح الأظرف",
+      "name_ar": "سكين فتح الأظرف",
+      "name_en": "Letter opener"
+    }
+  },
+  {
+    "id": 110,
+    "slug": "trust-brown-stamp-box",
+    "source_page": 10,
+    "before": {
+      "name": "علبة بغطاء تراست بني",
+      "name_ar": "علبة بغطاء تراست بني",
+      "name_en": "Covered box — trust-brown"
+    },
+    "after": {
+      "name": "سكين فتح الأظرف",
+      "name_ar": "سكين فتح الأظرف",
+      "name_en": "Letter opener"
+    }
+  },
+  {
+    "id": 77,
+    "slug": "silver-desk-pad",
+    "source_page": 10,
+    "before": {
+      "name": "قاعدة مكتب تراست سيلفر",
+      "name_ar": "قاعدة مكتب تراست سيلفر",
+      "name_en": "Desk pad — silver"
+    },
+    "after": {
+      "name": "سومانة المكتب",
+      "name_ar": "سومانة المكتب",
+      "name_en": "Desk pad"
+    }
+  },
+  {
+    "id": 78,
+    "slug": "silver-nameplate",
+    "source_page": 10,
+    "before": {
+      "name": "حامل اسم تراست سيلفر",
+      "name_ar": "حامل اسم تراست سيلفر",
+      "name_en": "Nameplate — silver"
+    },
+    "after": {
+      "name": "حامل لوحة الاسم",
+      "name_ar": "حامل لوحة الاسم",
+      "name_en": "Nameplate holder"
+    }
+  },
+  {
+    "id": 79,
+    "slug": "silver-document-tray",
+    "source_page": 10,
+    "before": {
+      "name": "صينية أوراق بدورين تراست سيلفر",
+      "name_ar": "صينية أوراق بدورين تراست سيلفر",
+      "name_en": "Two-tier document tray — silver"
+    },
+    "after": {
+      "name": "منظّم المستندات",
+      "name_ar": "منظّم المستندات",
+      "name_en": "Document organiser"
+    }
+  },
+  {
+    "id": 81,
+    "slug": "silver-tissue-box",
+    "source_page": 10,
+    "before": {
+      "name": "علبة مناديل تراست سيلفر",
+      "name_ar": "علبة مناديل تراست سيلفر",
+      "name_en": "Tissue box — silver"
+    },
+    "after": {
+      "name": "حافظة المناديل",
+      "name_ar": "حافظة المناديل",
+      "name_en": "Tissue holder"
+    }
+  },
+  {
+    "id": 80,
+    "slug": "silver-pen-holder",
+    "source_page": 10,
+    "before": {
+      "name": "حامل أقلام تراست سيلفر",
+      "name_ar": "حامل أقلام تراست سيلفر",
+      "name_en": "Pen cup — silver"
+    },
+    "after": {
+      "name": "مقلمة مكتبية",
+      "name_ar": "مقلمة مكتبية",
+      "name_en": "Pen cup"
+    }
+  },
+  {
+    "id": 82,
+    "slug": "silver-phone-stand",
+    "source_page": 10,
+    "before": {
+      "name": "حامل موبايل تراست سيلفر",
+      "name_ar": "حامل موبايل تراست سيلفر",
+      "name_en": "Phone stand — silver"
+    },
+    "after": {
+      "name": "حامل الهاتف",
+      "name_ar": "حامل الهاتف",
+      "name_en": "Phone holder"
+    }
+  },
+  {
+    "id": 84,
+    "slug": "silver-memo-holder",
+    "source_page": 10,
+    "before": {
+      "name": "حامل ورق ملاحظات تراست سيلفر",
+      "name_ar": "حامل ورق ملاحظات تراست سيلفر",
+      "name_en": "Memo holder — silver"
+    },
+    "after": {
+      "name": "حامل أوراق الملاحظات",
+      "name_ar": "حامل أوراق الملاحظات",
+      "name_en": "Memo paper holder"
+    }
+  },
+  {
+    "id": 83,
+    "slug": "silver-letter-holder",
+    "source_page": 10,
+    "before": {
+      "name": "حامل خطابات تراست سيلفر",
+      "name_ar": "حامل خطابات تراست سيلفر",
+      "name_en": "Letter holder — silver"
+    },
+    "after": {
+      "name": "حامل الأظرف",
+      "name_ar": "حامل الأظرف",
+      "name_en": "Envelope holder"
+    }
+  },
+  {
+    "id": 86,
+    "slug": "silver-coaster-set",
+    "source_page": 10,
+    "before": {
+      "name": "طقم كوستر بحامل تراست سيلفر",
+      "name_ar": "طقم كوستر بحامل تراست سيلفر",
+      "name_en": "Coaster set — silver"
+    },
+    "after": {
+      "name": "قواعد أكواب مع حامل",
+      "name_ar": "قواعد أكواب مع حامل",
+      "name_en": "Coasters with holder"
+    }
+  },
+  {
+    "id": 85,
+    "slug": "silver-note-holder",
+    "source_page": 10,
+    "before": {
+      "name": "حامل نتيجة تراست سيلفر",
+      "name_ar": "حامل نتيجة تراست سيلفر",
+      "name_en": "Calendar holder — silver"
+    },
+    "after": {
+      "name": "حامل التقويم المكتبي",
+      "name_ar": "حامل التقويم المكتبي",
+      "name_en": "Desk calendar holder"
+    }
+  },
+  {
+    "id": 87,
+    "slug": "silver-stamp-box",
+    "source_page": 10,
+    "before": {
+      "name": "علبة بغطاء تراست سيلفر",
+      "name_ar": "علبة بغطاء تراست سيلفر",
+      "name_en": "Covered box — silver"
+    },
+    "after": {
+      "name": "سكين فتح الأظرف",
+      "name_ar": "سكين فتح الأظرف",
+      "name_en": "Letter opener"
+    }
+  },
+  {
+    "id": 141,
+    "slug": "doba-desk-pad",
+    "source_page": 15,
+    "before": {
+      "name": "قاعدة مكتب دوبا أسود",
+      "name_ar": "قاعدة مكتب دوبا أسود",
+      "name_en": "Desk pad — doba"
+    },
+    "after": {
+      "name": "سومانة المكتب",
+      "name_ar": "سومانة المكتب",
+      "name_en": "Desk pad"
+    }
+  },
+  {
+    "id": 142,
+    "slug": "doba-nameplate",
+    "source_page": 15,
+    "before": {
+      "name": "حامل اسم دوبا أسود",
+      "name_ar": "حامل اسم دوبا أسود",
+      "name_en": "Nameplate — doba"
+    },
+    "after": {
+      "name": "حامل لوحة الاسم",
+      "name_ar": "حامل لوحة الاسم",
+      "name_en": "Nameplate holder"
+    }
+  },
+  {
+    "id": 143,
+    "slug": "doba-document-tray",
+    "source_page": 15,
+    "before": {
+      "name": "صينية أوراق بدورين دوبا أسود",
+      "name_ar": "صينية أوراق بدورين دوبا أسود",
+      "name_en": "Two-tier document tray — doba"
+    },
+    "after": {
+      "name": "منظّم المستندات",
+      "name_ar": "منظّم المستندات",
+      "name_en": "Document organiser"
+    }
+  },
+  {
+    "id": 145,
+    "slug": "doba-tissue-box",
+    "source_page": 15,
+    "before": {
+      "name": "علبة مناديل دوبا أسود",
+      "name_ar": "علبة مناديل دوبا أسود",
+      "name_en": "Tissue box — doba"
+    },
+    "after": {
+      "name": "حافظة المناديل",
+      "name_ar": "حافظة المناديل",
+      "name_en": "Tissue holder"
+    }
+  },
+  {
+    "id": 144,
+    "slug": "doba-pen-holder",
+    "source_page": 15,
+    "before": {
+      "name": "حامل أقلام دوبا أسود",
+      "name_ar": "حامل أقلام دوبا أسود",
+      "name_en": "Pen cup — doba"
+    },
+    "after": {
+      "name": "مقلمة مكتبية",
+      "name_ar": "مقلمة مكتبية",
+      "name_en": "Pen cup"
+    }
+  },
+  {
+    "id": 146,
+    "slug": "doba-phone-stand",
+    "source_page": 15,
+    "before": {
+      "name": "حامل موبايل دوبا أسود",
+      "name_ar": "حامل موبايل دوبا أسود",
+      "name_en": "Phone stand — doba"
+    },
+    "after": {
+      "name": "حامل الهاتف",
+      "name_ar": "حامل الهاتف",
+      "name_en": "Phone holder"
+    }
+  },
+  {
+    "id": 148,
+    "slug": "doba-memo-holder",
+    "source_page": 15,
+    "before": {
+      "name": "حامل ورق ملاحظات دوبا أسود",
+      "name_ar": "حامل ورق ملاحظات دوبا أسود",
+      "name_en": "Memo holder — doba"
+    },
+    "after": {
+      "name": "منظم للاوراق الصغيرة",
+      "name_ar": "منظم للاوراق الصغيرة",
+      "name_en": "Small paper organiser"
+    }
+  },
+  {
+    "id": 147,
+    "slug": "doba-letter-holder",
+    "source_page": 15,
+    "before": {
+      "name": "حامل خطابات دوبا أسود",
+      "name_ar": "حامل خطابات دوبا أسود",
+      "name_en": "Letter holder — doba"
+    },
+    "after": {
+      "name": "حامل اظرف",
+      "name_ar": "حامل اظرف",
+      "name_en": "Envelope holder"
+    }
+  },
+  {
+    "id": 149,
+    "slug": "doba-coaster-set",
+    "source_page": 15,
+    "before": {
+      "name": "طقم كوستر بحامل دوبا أسود",
+      "name_ar": "طقم كوستر بحامل دوبا أسود",
+      "name_en": "Coaster set — doba"
+    },
+    "after": {
+      "name": "قواعد أكواب مع حامل",
+      "name_ar": "قواعد أكواب مع حامل",
+      "name_en": "Coasters with holder"
+    }
+  },
+  {
+    "id": 392,
+    "slug": "doba-letter-opener",
+    "source_page": 15,
+    "before": {
+      "name": "فتاحة خطابات دوبا أسود",
+      "name_ar": "فتاحة خطابات دوبا أسود",
+      "name_en": "Letter opener — doba"
+    },
+    "after": {
+      "name": "سكين فتح الأظرف",
+      "name_ar": "سكين فتح الأظرف",
+      "name_en": "Letter opener"
+    }
+  },
+  {
+    "id": 150,
+    "slug": "doba-note-holder",
+    "source_page": 15,
+    "before": {
+      "name": "حامل النتيجة - دوبا (اسود)",
+      "name_ar": "حامل النتيجة - دوبا (اسود)",
+      "name_en": "Doba Note Holder"
+    },
+    "after": {
+      "name": "حامل النتيجة/التقويم",
+      "name_ar": "حامل النتيجة/التقويم",
+      "name_en": "Calendar holder"
+    }
+  },
+  {
+    "id": 151,
+    "slug": "doba-stamp-box",
+    "source_page": 15,
+    "before": {
+      "name": "علبة بغطاء دوبا أسود",
+      "name_ar": "علبة بغطاء دوبا أسود",
+      "name_en": "Covered box — doba"
+    },
+    "after": {
+      "name": "منظم كروت",
+      "name_ar": "منظم كروت",
+      "name_en": "Card organiser"
+    }
+  },
+  {
+    "id": 128,
+    "slug": "green-desk-pad",
+    "source_page": 15,
+    "before": {
+      "name": "قاعدة مكتب جرين",
+      "name_ar": "قاعدة مكتب جرين",
+      "name_en": "Desk pad — green"
+    },
+    "after": {
+      "name": "سومانة المكتب",
+      "name_ar": "سومانة المكتب",
+      "name_en": "Desk pad"
+    }
+  },
+  {
+    "id": 129,
+    "slug": "green-nameplate",
+    "source_page": 15,
+    "before": {
+      "name": "حامل اسم جرين",
+      "name_ar": "حامل اسم جرين",
+      "name_en": "Nameplate — green"
+    },
+    "after": {
+      "name": "حامل لوحة الاسم",
+      "name_ar": "حامل لوحة الاسم",
+      "name_en": "Nameplate holder"
+    }
+  },
+  {
+    "id": 130,
+    "slug": "green-document-tray",
+    "source_page": 15,
+    "before": {
+      "name": "صينية أوراق بدورين جرين",
+      "name_ar": "صينية أوراق بدورين جرين",
+      "name_en": "Two-tier document tray — green"
+    },
+    "after": {
+      "name": "منظّم المستندات",
+      "name_ar": "منظّم المستندات",
+      "name_en": "Document organiser"
+    }
+  },
+  {
+    "id": 132,
+    "slug": "green-tissue-box",
+    "source_page": 15,
+    "before": {
+      "name": "علبة مناديل جرين",
+      "name_ar": "علبة مناديل جرين",
+      "name_en": "Tissue box — green"
+    },
+    "after": {
+      "name": "حافظة المناديل",
+      "name_ar": "حافظة المناديل",
+      "name_en": "Tissue holder"
+    }
+  },
+  {
+    "id": 131,
+    "slug": "green-pen-holder",
+    "source_page": 15,
+    "before": {
+      "name": "حامل أقلام جرين",
+      "name_ar": "حامل أقلام جرين",
+      "name_en": "Pen cup — green"
+    },
+    "after": {
+      "name": "مقلمة مكتبية",
+      "name_ar": "مقلمة مكتبية",
+      "name_en": "Pen cup"
+    }
+  },
+  {
+    "id": 133,
+    "slug": "green-phone-stand",
+    "source_page": 15,
+    "before": {
+      "name": "حامل موبايل جرين",
+      "name_ar": "حامل موبايل جرين",
+      "name_en": "Phone stand — green"
+    },
+    "after": {
+      "name": "حامل الهاتف",
+      "name_ar": "حامل الهاتف",
+      "name_en": "Phone holder"
+    }
+  },
+  {
+    "id": 135,
+    "slug": "green-memo-holder",
+    "source_page": 15,
+    "before": {
+      "name": "حامل ورق ملاحظات جرين",
+      "name_ar": "حامل ورق ملاحظات جرين",
+      "name_en": "Memo holder — green"
+    },
+    "after": {
+      "name": "منظم للاوراق الصغيرة",
+      "name_ar": "منظم للاوراق الصغيرة",
+      "name_en": "Small paper organiser"
+    }
+  },
+  {
+    "id": 134,
+    "slug": "green-letter-holder",
+    "source_page": 15,
+    "before": {
+      "name": "حامل خطابات جرين",
+      "name_ar": "حامل خطابات جرين",
+      "name_en": "Letter holder — green"
+    },
+    "after": {
+      "name": "حامل اظرف",
+      "name_ar": "حامل اظرف",
+      "name_en": "Envelope holder"
+    }
+  },
+  {
+    "id": 137,
+    "slug": "green-coaster-set",
+    "source_page": 15,
+    "before": {
+      "name": "طقم كوستر بحامل جرين",
+      "name_ar": "طقم كوستر بحامل جرين",
+      "name_en": "Coaster set — green"
+    },
+    "after": {
+      "name": "قواعد أكواب مع حامل",
+      "name_ar": "قواعد أكواب مع حامل",
+      "name_en": "Coasters with holder"
+    }
+  },
+  {
+    "id": 139,
+    "slug": "green-letter-opener",
+    "source_page": 15,
+    "before": {
+      "name": "فتاحة خطابات جرين",
+      "name_ar": "فتاحة خطابات جرين",
+      "name_en": "Letter opener — green"
+    },
+    "after": {
+      "name": "سكين فتح الأظرف",
+      "name_ar": "سكين فتح الأظرف",
+      "name_en": "Letter opener"
+    }
+  },
+  {
+    "id": 136,
+    "slug": "green-note-holder",
+    "source_page": 15,
+    "before": {
+      "name": "حامل نتيجة جرين",
+      "name_ar": "حامل نتيجة جرين",
+      "name_en": "Calendar holder — green"
+    },
+    "after": {
+      "name": "حامل النتيجة/التقويم",
+      "name_ar": "حامل النتيجة/التقويم",
+      "name_en": "Calendar holder"
+    }
+  },
+  {
+    "id": 138,
+    "slug": "green-card-box",
+    "source_page": 15,
+    "before": {
+      "name": "علبة بغطاء جرين",
+      "name_ar": "علبة بغطاء جرين",
+      "name_en": "Covered box — green"
+    },
+    "after": {
+      "name": "منظم كروت",
+      "name_ar": "منظم كروت",
+      "name_en": "Card organiser"
+    }
+  },
+  {
+    "id": 153,
+    "slug": "silver-v2-desk-pad",
+    "source_page": 15,
+    "before": {
+      "name": "قاعدة مكتب سيلفر",
+      "name_ar": "قاعدة مكتب سيلفر",
+      "name_en": "Desk pad — silver-v2"
+    },
+    "after": {
+      "name": "سومانة المكتب",
+      "name_ar": "سومانة المكتب",
+      "name_en": "Desk pad"
+    }
+  },
+  {
+    "id": 154,
+    "slug": "silver-v2-nameplate",
+    "source_page": 15,
+    "before": {
+      "name": "حامل اسم سيلفر",
+      "name_ar": "حامل اسم سيلفر",
+      "name_en": "Nameplate — silver-v2"
+    },
+    "after": {
+      "name": "حامل لوحة الاسم",
+      "name_ar": "حامل لوحة الاسم",
+      "name_en": "Nameplate holder"
+    }
+  },
+  {
+    "id": 155,
+    "slug": "silver-v2-document-tray",
+    "source_page": 15,
+    "before": {
+      "name": "صينية أوراق بدورين سيلفر",
+      "name_ar": "صينية أوراق بدورين سيلفر",
+      "name_en": "Two-tier document tray — silver-v2"
+    },
+    "after": {
+      "name": "منظّم المستندات",
+      "name_ar": "منظّم المستندات",
+      "name_en": "Document organiser"
+    }
+  },
+  {
+    "id": 157,
+    "slug": "silver-v2-tissue-box",
+    "source_page": 15,
+    "before": {
+      "name": "علبة مناديل سيلفر",
+      "name_ar": "علبة مناديل سيلفر",
+      "name_en": "Tissue box — silver-v2"
+    },
+    "after": {
+      "name": "حافظة المناديل",
+      "name_ar": "حافظة المناديل",
+      "name_en": "Tissue holder"
+    }
+  },
+  {
+    "id": 156,
+    "slug": "silver-v2-pen-holder",
+    "source_page": 15,
+    "before": {
+      "name": "حامل أقلام سيلفر",
+      "name_ar": "حامل أقلام سيلفر",
+      "name_en": "Pen cup — silver-v2"
+    },
+    "after": {
+      "name": "مقلمة مكتبية",
+      "name_ar": "مقلمة مكتبية",
+      "name_en": "Pen cup"
+    }
+  },
+  {
+    "id": 158,
+    "slug": "silver-v2-phone-stand",
+    "source_page": 15,
+    "before": {
+      "name": "حامل موبايل سيلفر",
+      "name_ar": "حامل موبايل سيلفر",
+      "name_en": "Phone stand — silver-v2"
+    },
+    "after": {
+      "name": "حامل الهاتف",
+      "name_ar": "حامل الهاتف",
+      "name_en": "Phone holder"
+    }
+  },
+  {
+    "id": 160,
+    "slug": "silver-v2-memo-holder",
+    "source_page": 15,
+    "before": {
+      "name": "حامل ورق ملاحظات سيلفر",
+      "name_ar": "حامل ورق ملاحظات سيلفر",
+      "name_en": "Memo holder — silver-v2"
+    },
+    "after": {
+      "name": "منظم للاوراق الصغيرة",
+      "name_ar": "منظم للاوراق الصغيرة",
+      "name_en": "Small paper organiser"
+    }
+  },
+  {
+    "id": 159,
+    "slug": "silver-v2-letter-holder",
+    "source_page": 15,
+    "before": {
+      "name": "حامل خطابات سيلفر",
+      "name_ar": "حامل خطابات سيلفر",
+      "name_en": "Letter holder — silver-v2"
+    },
+    "after": {
+      "name": "حامل اظرف",
+      "name_ar": "حامل اظرف",
+      "name_en": "Envelope holder"
+    }
+  },
+  {
+    "id": 162,
+    "slug": "silver-v2-coaster-set",
+    "source_page": 15,
+    "before": {
+      "name": "طقم كوستر بحامل سيلفر",
+      "name_ar": "طقم كوستر بحامل سيلفر",
+      "name_en": "Coaster set — silver-v2"
+    },
+    "after": {
+      "name": "قواعد أكواب مع حامل",
+      "name_ar": "قواعد أكواب مع حامل",
+      "name_en": "Coasters with holder"
+    }
+  },
+  {
+    "id": 164,
+    "slug": "silver-v2-letter-opener",
+    "source_page": 15,
+    "before": {
+      "name": "فتاحة خطابات سيلفر",
+      "name_ar": "فتاحة خطابات سيلفر",
+      "name_en": "Letter opener — silver-v2"
+    },
+    "after": {
+      "name": "سكين فتح الأظرف",
+      "name_ar": "سكين فتح الأظرف",
+      "name_en": "Letter opener"
+    }
+  },
+  {
+    "id": 161,
+    "slug": "silver-v2-note-holder",
+    "source_page": 15,
+    "before": {
+      "name": "حامل نتيجة سيلفر",
+      "name_ar": "حامل نتيجة سيلفر",
+      "name_en": "Calendar holder — silver-v2"
+    },
+    "after": {
+      "name": "حامل النتيجة/التقويم",
+      "name_ar": "حامل النتيجة/التقويم",
+      "name_en": "Calendar holder"
+    }
+  },
+  {
+    "id": 163,
+    "slug": "silver-v2-card-box",
+    "source_page": 15,
+    "before": {
+      "name": "علبة بغطاء سيلفر",
+      "name_ar": "علبة بغطاء سيلفر",
+      "name_en": "Covered box — silver-v2"
+    },
+    "after": {
+      "name": "منظم كروت",
+      "name_ar": "منظم كروت",
+      "name_en": "Card organiser"
+    }
+  },
+  {
+    "id": 166,
+    "slug": "cardian-bino-desk-pad",
+    "source_page": 15,
+    "before": {
+      "name": "قاعدة مكتب كارديان بينو بني",
+      "name_ar": "قاعدة مكتب كارديان بينو بني",
+      "name_en": "Desk pad — cardian-bino"
+    },
+    "after": {
+      "name": "سومانة المكتب",
+      "name_ar": "سومانة المكتب",
+      "name_en": "Desk pad"
+    }
+  },
+  {
+    "id": 167,
+    "slug": "cardian-bino-nameplate",
+    "source_page": 15,
+    "before": {
+      "name": "حامل الاسم - كارديان بينو ( بنى غامق )",
+      "name_ar": "حامل الاسم - كارديان بينو ( بنى غامق )",
+      "name_en": "Cardian Bino Nameplate"
+    },
+    "after": {
+      "name": "حامل لوحة الاسم",
+      "name_ar": "حامل لوحة الاسم",
+      "name_en": "Nameplate holder"
+    }
+  },
+  {
+    "id": 168,
+    "slug": "cardian-bino-document-tray",
+    "source_page": 15,
+    "before": {
+      "name": "صينية أوراق بدورين كارديان بينو بني",
+      "name_ar": "صينية أوراق بدورين كارديان بينو بني",
+      "name_en": "Two-tier document tray — cardian-bino"
+    },
+    "after": {
+      "name": "منظّم المستندات",
+      "name_ar": "منظّم المستندات",
+      "name_en": "Document organiser"
+    }
+  },
+  {
+    "id": 170,
+    "slug": "cardian-bino-tissue-box",
+    "source_page": 15,
+    "before": {
+      "name": "حافظة مناديل كارديان- (اللون بني)",
+      "name_ar": "حافظة مناديل كارديان- (اللون بني)",
+      "name_en": "Cardian Bino Tissue Box"
+    },
+    "after": {
+      "name": "حافظة المناديل",
+      "name_ar": "حافظة المناديل",
+      "name_en": "Tissue holder"
+    }
+  },
+  {
+    "id": 169,
+    "slug": "cardian-bino-pen-holder",
+    "source_page": 15,
+    "before": {
+      "name": "حامل أقلام كارديان بينو بني",
+      "name_ar": "حامل أقلام كارديان بينو بني",
+      "name_en": "Pen cup — cardian-bino"
+    },
+    "after": {
+      "name": "مقلمة مكتبية",
+      "name_ar": "مقلمة مكتبية",
+      "name_en": "Pen cup"
+    }
+  },
+  {
+    "id": 171,
+    "slug": "cardian-bino-phone-stand",
+    "source_page": 15,
+    "before": {
+      "name": "حامل موبايل كارديان بينو بني",
+      "name_ar": "حامل موبايل كارديان بينو بني",
+      "name_en": "Phone stand — cardian-bino"
+    },
+    "after": {
+      "name": "حامل الهاتف",
+      "name_ar": "حامل الهاتف",
+      "name_en": "Phone holder"
+    }
+  },
+  {
+    "id": 173,
+    "slug": "cardian-bino-memo-holder",
+    "source_page": 15,
+    "before": {
+      "name": "حامل ورق ملاحظات كارديان بينو بني",
+      "name_ar": "حامل ورق ملاحظات كارديان بينو بني",
+      "name_en": "Memo holder — cardian-bino"
+    },
+    "after": {
+      "name": "منظم للاوراق الصغيرة",
+      "name_ar": "منظم للاوراق الصغيرة",
+      "name_en": "Small paper organiser"
+    }
+  },
+  {
+    "id": 172,
+    "slug": "cardian-bino-letter-holder",
+    "source_page": 15,
+    "before": {
+      "name": "حامل خطابات كارديان بينو بني",
+      "name_ar": "حامل خطابات كارديان بينو بني",
+      "name_en": "Letter holder — cardian-bino"
+    },
+    "after": {
+      "name": "حامل اظرف",
+      "name_ar": "حامل اظرف",
+      "name_en": "Envelope holder"
+    }
+  },
+  {
+    "id": 174,
+    "slug": "cardian-bino-coaster-set",
+    "source_page": 15,
+    "before": {
+      "name": "طقم كوستر بحامل كارديان بينو بني",
+      "name_ar": "طقم كوستر بحامل كارديان بينو بني",
+      "name_en": "Coaster set — cardian-bino"
+    },
+    "after": {
+      "name": "قواعد أكواب مع حامل",
+      "name_ar": "قواعد أكواب مع حامل",
+      "name_en": "Coasters with holder"
+    }
+  },
+  {
+    "id": 429,
+    "slug": "cardian-bino-letter-opener",
+    "source_page": 15,
+    "before": {
+      "name": "فتاحة خطابات كارديان بينو بني",
+      "name_ar": "فتاحة خطابات كارديان بينو بني",
+      "name_en": "Letter opener — cardian-bino"
+    },
+    "after": {
+      "name": "سكين فتح الأظرف",
+      "name_ar": "سكين فتح الأظرف",
+      "name_en": "Letter opener"
+    }
+  },
+  {
+    "id": 175,
+    "slug": "cardian-bino-note-holder",
+    "source_page": 15,
+    "before": {
+      "name": "حامل النتيجة - كارديان بينو (بنى)",
+      "name_ar": "حامل النتيجة - كارديان بينو (بنى)",
+      "name_en": "Cardian Bino Note Holder"
+    },
+    "after": {
+      "name": "حامل النتيجة/التقويم",
+      "name_ar": "حامل النتيجة/التقويم",
+      "name_en": "Calendar holder"
+    }
+  },
+  {
+    "id": 176,
+    "slug": "cardian-bino-stamp-box",
+    "source_page": 15,
+    "before": {
+      "name": "علبة بغطاء كارديان بينو بني",
+      "name_ar": "علبة بغطاء كارديان بينو بني",
+      "name_en": "Covered box — cardian-bino"
+    },
+    "after": {
+      "name": "منظم كروت",
+      "name_ar": "منظم كروت",
+      "name_en": "Card organiser"
+    }
+  },
+  {
+    "id": 240,
+    "slug": "quadrad-desk-pad",
+    "source_page": 15,
+    "before": {
+      "name": "قاعدة مكتب كوادرادا خشبي",
+      "name_ar": "قاعدة مكتب كوادرادا خشبي",
+      "name_en": "Desk pad — quadrad"
+    },
+    "after": {
+      "name": "سومانة المكتب",
+      "name_ar": "سومانة المكتب",
+      "name_en": "Desk pad"
+    }
+  },
+  {
+    "id": 241,
+    "slug": "quadrad-nameplate",
+    "source_page": 15,
+    "before": {
+      "name": "حامل الاسم - كوادرادا ( خشبي )",
+      "name_ar": "حامل الاسم - كوادرادا ( خشبي )",
+      "name_en": "Quadrad Nameplate"
+    },
+    "after": {
+      "name": "حامل لوحة الاسم",
+      "name_ar": "حامل لوحة الاسم",
+      "name_en": "Nameplate holder"
+    }
+  },
+  {
+    "id": 243,
+    "slug": "quadrad-document-tray",
+    "source_page": 15,
+    "before": {
+      "name": "حامل نتيجة كوادرادا خشبي",
+      "name_ar": "حامل نتيجة كوادرادا خشبي",
+      "name_en": "Calendar holder — quadrad"
+    },
+    "after": {
+      "name": "حامل النتيجة/التقويم",
+      "name_ar": "حامل النتيجة/التقويم",
+      "name_en": "Calendar holder"
+    }
+  },
+  {
+    "id": 245,
+    "slug": "quadrad-tissue-box",
+    "source_page": 15,
+    "before": {
+      "name": "حافظة مناديل كوادرادا - خشبي",
+      "name_ar": "حافظة مناديل كوادرادا - خشبي",
+      "name_en": "Quadrad Tissue Box"
+    },
+    "after": {
+      "name": "حافظة المناديل",
+      "name_ar": "حافظة المناديل",
+      "name_en": "Tissue holder"
+    }
+  },
+  {
+    "id": 244,
+    "slug": "quadrad-pen-holder",
+    "source_page": 15,
+    "before": {
+      "name": "حامل أقلام كوادرادا خشبي",
+      "name_ar": "حامل أقلام كوادرادا خشبي",
+      "name_en": "Pen cup — quadrad"
+    },
+    "after": {
+      "name": "مقلمة مكتبية",
+      "name_ar": "مقلمة مكتبية",
+      "name_en": "Pen cup"
+    }
+  },
+  {
+    "id": 250,
+    "slug": "quadrad-phone-stand",
+    "source_page": 15,
+    "before": {
+      "name": "حامل موبايل كوادرادا خشبي",
+      "name_ar": "حامل موبايل كوادرادا خشبي",
+      "name_en": "Phone stand — quadrad"
+    },
+    "after": {
+      "name": "حامل الهاتف",
+      "name_ar": "حامل الهاتف",
+      "name_en": "Phone holder"
+    }
+  },
+  {
+    "id": 247,
+    "slug": "quadrad-memo-holder",
+    "source_page": 15,
+    "before": {
+      "name": "حامل ورق ملاحظات كوادرادا خشبي",
+      "name_ar": "حامل ورق ملاحظات كوادرادا خشبي",
+      "name_en": "Memo holder — quadrad"
+    },
+    "after": {
+      "name": "منظم للاوراق الصغيرة",
+      "name_ar": "منظم للاوراق الصغيرة",
+      "name_en": "Small paper organiser"
+    }
+  },
+  {
+    "id": 246,
+    "slug": "quadrad-letter-holder",
+    "source_page": 15,
+    "before": {
+      "name": "حامل خطابات كوادرادا خشبي",
+      "name_ar": "حامل خطابات كوادرادا خشبي",
+      "name_en": "Letter holder — quadrad"
+    },
+    "after": {
+      "name": "حامل اظرف",
+      "name_ar": "حامل اظرف",
+      "name_en": "Envelope holder"
+    }
+  },
+  {
+    "id": 248,
+    "slug": "quadrad-coaster-set",
+    "source_page": 15,
+    "before": {
+      "name": "طقم كوستر بحامل كوادرادا خشبي",
+      "name_ar": "طقم كوستر بحامل كوادرادا خشبي",
+      "name_en": "Coaster set — quadrad"
+    },
+    "after": {
+      "name": "قواعد أكواب مع حامل",
+      "name_ar": "قواعد أكواب مع حامل",
+      "name_en": "Coasters with holder"
+    }
+  },
+  {
+    "id": 278,
+    "slug": "quadrad-letter-opener",
+    "source_page": 15,
+    "before": {
+      "name": "فتاحة خطابات كوادرادا خشبي",
+      "name_ar": "فتاحة خطابات كوادرادا خشبي",
+      "name_en": "Letter opener — quadrad"
+    },
+    "after": {
+      "name": "سكين فتح الأظرف",
+      "name_ar": "سكين فتح الأظرف",
+      "name_en": "Letter opener"
+    }
+  },
+  {
+    "id": 249,
+    "slug": "quadrad-card-box",
+    "source_page": 15,
+    "before": {
+      "name": "علبة بغطاء كوادرادا خشبي",
+      "name_ar": "علبة بغطاء كوادرادا خشبي",
+      "name_en": "Covered box — quadrad"
+    },
+    "after": {
+      "name": "منظم كروت",
+      "name_ar": "منظم كروت",
+      "name_en": "Card organiser"
+    }
+  },
+  {
+    "id": 242,
+    "slug": "quadrad-double-tray",
+    "source_page": 15,
+    "before": {
+      "name": "صينية أوراق بدورين كوادرادا خشبي",
+      "name_ar": "صينية أوراق بدورين كوادرادا خشبي",
+      "name_en": "Two-tier document tray — quadrad"
+    },
+    "after": {
+      "name": "منظّم المستندات",
+      "name_ar": "منظّم المستندات",
+      "name_en": "Document organiser"
+    }
+  },
+  {
+    "id": 216,
+    "slug": "leyenda-desk-pad",
+    "source_page": 20,
+    "before": {
+      "name": "قاعدة مكتب لييندا خشبي بنيم تاج بيضاوي",
+      "name_ar": "قاعدة مكتب لييندا خشبي بنيم تاج بيضاوي",
+      "name_en": "Desk pad — leyenda"
+    },
+    "after": {
+      "name": "سومانة المكتب",
+      "name_ar": "سومانة المكتب",
+      "name_en": "Desk pad"
+    }
+  },
+  {
+    "id": 218,
+    "slug": "leyenda-document-tray",
+    "source_page": 20,
+    "before": {
+      "name": "صينية أوراق بدورين لييندا خشبي بنيم تاج بيضاوي",
+      "name_ar": "صينية أوراق بدورين لييندا خشبي بنيم تاج بيضاوي",
+      "name_en": "Two-tier document tray — leyenda"
+    },
+    "after": {
+      "name": "منظّم المستندات",
+      "name_ar": "منظّم المستندات",
+      "name_en": "Document organiser"
+    }
+  },
+  {
+    "id": 217,
+    "slug": "leyenda-tissue-box",
+    "source_page": 20,
+    "before": {
+      "name": "علبة مناديل لييندا خشبي بنيم تاج بيضاوي",
+      "name_ar": "علبة مناديل لييندا خشبي بنيم تاج بيضاوي",
+      "name_en": "Tissue box — leyenda"
+    },
+    "after": {
+      "name": "حافظة المناديل",
+      "name_ar": "حافظة المناديل",
+      "name_en": "Tissue holder"
+    }
+  },
+  {
+    "id": 220,
+    "slug": "leyenda-pen-holder",
+    "source_page": 20,
+    "before": {
+      "name": "حامل أقلام لييندا خشبي بنيم تاج بيضاوي",
+      "name_ar": "حامل أقلام لييندا خشبي بنيم تاج بيضاوي",
+      "name_en": "Pen cup — leyenda"
+    },
+    "after": {
+      "name": "مقلمة مكتبية",
+      "name_ar": "مقلمة مكتبية",
+      "name_en": "Pen cup"
+    }
+  },
+  {
+    "id": 221,
+    "slug": "leyenda-phone-stand",
+    "source_page": 20,
+    "before": {
+      "name": "حامل موبايل لييندا خشبي بنيم تاج بيضاوي",
+      "name_ar": "حامل موبايل لييندا خشبي بنيم تاج بيضاوي",
+      "name_en": "Phone stand — leyenda"
+    },
+    "after": {
+      "name": "حامل الهاتف",
+      "name_ar": "حامل الهاتف",
+      "name_en": "Phone holder"
+    }
+  },
+  {
+    "id": 222,
+    "slug": "leyenda-memo-holder",
+    "source_page": 20,
+    "before": {
+      "name": "طقم كوستر بحامل لييندا خشبي بنيم تاج بيضاوي",
+      "name_ar": "طقم كوستر بحامل لييندا خشبي بنيم تاج بيضاوي",
+      "name_en": "Coaster set — leyenda"
+    },
+    "after": {
+      "name": "قواعد أكواب مع حامل",
+      "name_ar": "قواعد أكواب مع حامل",
+      "name_en": "Coasters with holder"
+    }
+  },
+  {
+    "id": 224,
+    "slug": "leyenda-letter-holder",
+    "source_page": 20,
+    "before": {
+      "name": "حامل خطابات لييندا خشبي بنيم تاج بيضاوي",
+      "name_ar": "حامل خطابات لييندا خشبي بنيم تاج بيضاوي",
+      "name_en": "Letter holder — leyenda"
+    },
+    "after": {
+      "name": "حامل الأظرف",
+      "name_ar": "حامل الأظرف",
+      "name_en": "Envelope holder"
+    }
+  },
+  {
+    "id": 425,
+    "slug": "leyenda-letter-opener",
+    "source_page": 20,
+    "before": {
+      "name": "فتاحة خطابات لييندا خشبي بنيم تاج بيضاوي",
+      "name_ar": "فتاحة خطابات لييندا خشبي بنيم تاج بيضاوي",
+      "name_en": "Letter opener — leyenda"
+    },
+    "after": {
+      "name": "سكين فتح الأظرف",
+      "name_ar": "سكين فتح الأظرف",
+      "name_en": "Letter opener"
+    }
+  },
+  {
+    "id": 223,
+    "slug": "leyenda-note-holder",
+    "source_page": 20,
+    "before": {
+      "name": "حامل ورق ملاحظات لييندا خشبي بنيم تاج بيضاوي",
+      "name_ar": "حامل ورق ملاحظات لييندا خشبي بنيم تاج بيضاوي",
+      "name_en": "Memo holder — leyenda"
+    },
+    "after": {
+      "name": "حامل أوراق الملاحظات",
+      "name_ar": "حامل أوراق الملاحظات",
+      "name_en": "Memo paper holder"
+    }
+  },
+  {
+    "id": 417,
+    "slug": "leyenda-oval-nameplate",
+    "source_page": 20,
+    "before": {
+      "name": "حامل الاسم بيضاوي - خشبي",
+      "name_ar": "حامل الاسم بيضاوي - خشبي",
+      "name_en": "Leyenda Oval Nameplate"
+    },
+    "after": {
+      "name": "حامل لوحة الاسم",
+      "name_ar": "حامل لوحة الاسم",
+      "name_en": "Nameplate holder"
+    }
+  },
+  {
+    "id": 225,
+    "slug": "leyenda-stamp-box",
+    "source_page": 20,
+    "before": {
+      "name": "علبة بغطاء لييندا خشبي بنيم تاج بيضاوي",
+      "name_ar": "علبة بغطاء لييندا خشبي بنيم تاج بيضاوي",
+      "name_en": "Covered box — leyenda"
+    },
+    "after": {
+      "name": "منظم الكروت",
+      "name_ar": "منظم الكروت",
+      "name_en": "Card organiser"
+    }
+  },
+  {
+    "id": 219,
+    "slug": "leyenda-pen-stand",
+    "source_page": 20,
+    "before": {
+      "name": "قاعدة أقلام لييندا خشبي بنيم تاج بيضاوي",
+      "name_ar": "قاعدة أقلام لييندا خشبي بنيم تاج بيضاوي",
+      "name_en": "Pen stand — leyenda"
+    },
+    "after": {
+      "name": "حامل أقلام ثنائي مع قلمين",
+      "name_ar": "حامل أقلام ثنائي مع قلمين",
+      "name_en": "Dual pen holder with two pens"
+    }
+  },
+  {
+    "id": 252,
+    "slug": "leyenda-black-desk-pad",
+    "source_page": 20,
+    "before": {
+      "name": "قاعدة مكتب لييندا أسود بنيم تاج",
+      "name_ar": "قاعدة مكتب لييندا أسود بنيم تاج",
+      "name_en": "Desk pad — leyenda-black"
+    },
+    "after": {
+      "name": "سومانة المكتب",
+      "name_ar": "سومانة المكتب",
+      "name_en": "Desk pad"
+    }
+  },
+  {
+    "id": 253,
+    "slug": "leyenda-black-nameplate",
+    "source_page": 20,
+    "before": {
+      "name": "حامل الاسم بيضاوي - أسود",
+      "name_ar": "حامل الاسم بيضاوي - أسود",
+      "name_en": "Leyenda Black Nameplate"
+    },
+    "after": {
+      "name": "حامل لوحة الاسم",
+      "name_ar": "حامل لوحة الاسم",
+      "name_en": "Nameplate holder"
+    }
+  },
+  {
+    "id": 254,
+    "slug": "leyenda-black-document-tray",
+    "source_page": 20,
+    "before": {
+      "name": "صينية أوراق بدورين لييندا أسود بنيم تاج",
+      "name_ar": "صينية أوراق بدورين لييندا أسود بنيم تاج",
+      "name_en": "Two-tier document tray — leyenda-black"
+    },
+    "after": {
+      "name": "منظّم المستندات",
+      "name_ar": "منظّم المستندات",
+      "name_en": "Document organiser"
+    }
+  },
+  {
+    "id": 255,
+    "slug": "leyenda-black-tissue-box",
+    "source_page": 20,
+    "before": {
+      "name": "علبة مناديل لييندا أسود بنيم تاج",
+      "name_ar": "علبة مناديل لييندا أسود بنيم تاج",
+      "name_en": "Tissue box — leyenda-black"
+    },
+    "after": {
+      "name": "حافظة المناديل",
+      "name_ar": "حافظة المناديل",
+      "name_en": "Tissue holder"
+    }
+  },
+  {
+    "id": 257,
+    "slug": "leyenda-black-pen-holder",
+    "source_page": 20,
+    "before": {
+      "name": "حامل أقلام لييندا أسود بنيم تاج",
+      "name_ar": "حامل أقلام لييندا أسود بنيم تاج",
+      "name_en": "Pen cup — leyenda-black"
+    },
+    "after": {
+      "name": "مقلمة مكتبية",
+      "name_ar": "مقلمة مكتبية",
+      "name_en": "Pen cup"
+    }
+  },
+  {
+    "id": 258,
+    "slug": "leyenda-black-phone-stand",
+    "source_page": 20,
+    "before": {
+      "name": "حامل موبايل لييندا أسود بنيم تاج",
+      "name_ar": "حامل موبايل لييندا أسود بنيم تاج",
+      "name_en": "Phone stand — leyenda-black"
+    },
+    "after": {
+      "name": "حامل الهاتف",
+      "name_ar": "حامل الهاتف",
+      "name_en": "Phone holder"
+    }
+  },
+  {
+    "id": 259,
+    "slug": "leyenda-black-memo-holder",
+    "source_page": 20,
+    "before": {
+      "name": "طقم كوستر بحامل لييندا أسود بنيم تاج",
+      "name_ar": "طقم كوستر بحامل لييندا أسود بنيم تاج",
+      "name_en": "Coaster set — leyenda-black"
+    },
+    "after": {
+      "name": "قواعد أكواب مع حامل",
+      "name_ar": "قواعد أكواب مع حامل",
+      "name_en": "Coasters with holder"
+    }
+  },
+  {
+    "id": 261,
+    "slug": "leyenda-black-letter-holder",
+    "source_page": 20,
+    "before": {
+      "name": "حامل خطابات لييندا أسود بنيم تاج",
+      "name_ar": "حامل خطابات لييندا أسود بنيم تاج",
+      "name_en": "Letter holder — leyenda-black"
+    },
+    "after": {
+      "name": "حامل الأظرف",
+      "name_ar": "حامل الأظرف",
+      "name_en": "Envelope holder"
+    }
+  },
+  {
+    "id": 263,
+    "slug": "leyenda-black-letter-opener",
+    "source_page": 20,
+    "before": {
+      "name": "فتاحة خطابات لييندا أسود بنيم تاج",
+      "name_ar": "فتاحة خطابات لييندا أسود بنيم تاج",
+      "name_en": "Letter opener — leyenda-black"
+    },
+    "after": {
+      "name": "سكين فتح الأظرف",
+      "name_ar": "سكين فتح الأظرف",
+      "name_en": "Letter opener"
+    }
+  },
+  {
+    "id": 260,
+    "slug": "leyenda-black-note-holder",
+    "source_page": 20,
+    "before": {
+      "name": "حامل ورق ملاحظات لييندا أسود بنيم تاج",
+      "name_ar": "حامل ورق ملاحظات لييندا أسود بنيم تاج",
+      "name_en": "Memo holder — leyenda-black"
+    },
+    "after": {
+      "name": "حامل أوراق الملاحظات",
+      "name_ar": "حامل أوراق الملاحظات",
+      "name_en": "Memo paper holder"
+    }
+  },
+  {
+    "id": 262,
+    "slug": "leyenda-black-stamp-box",
+    "source_page": 20,
+    "before": {
+      "name": "علبة بغطاء لييندا أسود بنيم تاج",
+      "name_ar": "علبة بغطاء لييندا أسود بنيم تاج",
+      "name_en": "Covered box — leyenda-black"
+    },
+    "after": {
+      "name": "منظم الكروت",
+      "name_ar": "منظم الكروت",
+      "name_en": "Card organiser"
+    }
+  },
+  {
+    "id": 256,
+    "slug": "leyenda-black-pen-stand",
+    "source_page": 20,
+    "before": {
+      "name": "قاعدة أقلام لييندا أسود بنيم تاج",
+      "name_ar": "قاعدة أقلام لييندا أسود بنيم تاج",
+      "name_en": "Pen stand — leyenda-black"
+    },
+    "after": {
+      "name": "حامل أقلام ثنائي مع قلمين",
+      "name_ar": "حامل أقلام ثنائي مع قلمين",
+      "name_en": "Dual pen holder with two pens"
+    }
+  },
+  {
+    "id": 266,
+    "slug": "leyenda-brown-desk-pad",
+    "source_page": 20,
+    "before": {
+      "name": "قاعدة مكتب لييندا بني بالقلمين",
+      "name_ar": "قاعدة مكتب لييندا بني بالقلمين",
+      "name_en": "Desk pad — leyenda-brown"
+    },
+    "after": {
+      "name": "سومانة المكتب",
+      "name_ar": "سومانة المكتب",
+      "name_en": "Desk pad"
+    }
+  },
+  {
+    "id": 276,
+    "slug": "leyenda-brown-nameplate",
+    "source_page": 20,
+    "before": {
+      "name": "حامل اسم لييندا بني بالقلمين",
+      "name_ar": "حامل اسم لييندا بني بالقلمين",
+      "name_en": "Nameplate — leyenda-brown"
+    },
+    "after": {
+      "name": "حامل لوحة الاسم",
+      "name_ar": "حامل لوحة الاسم",
+      "name_en": "Nameplate holder"
+    }
+  },
+  {
+    "id": 268,
+    "slug": "leyenda-brown-document-tray",
+    "source_page": 20,
+    "before": {
+      "name": "صينية أوراق بدورين لييندا بني بالقلمين",
+      "name_ar": "صينية أوراق بدورين لييندا بني بالقلمين",
+      "name_en": "Two-tier document tray — leyenda-brown"
+    },
+    "after": {
+      "name": "منظّم المستندات",
+      "name_ar": "منظّم المستندات",
+      "name_en": "Document organiser"
+    }
+  },
+  {
+    "id": 267,
+    "slug": "leyenda-brown-tissue-box",
+    "source_page": 20,
+    "before": {
+      "name": "علبة مناديل لييندا بني بالقلمين",
+      "name_ar": "علبة مناديل لييندا بني بالقلمين",
+      "name_en": "Tissue box — leyenda-brown"
+    },
+    "after": {
+      "name": "حافظة المناديل",
+      "name_ar": "حافظة المناديل",
+      "name_en": "Tissue holder"
+    }
+  },
+  {
+    "id": 270,
+    "slug": "leyenda-brown-pen-holder",
+    "source_page": 20,
+    "before": {
+      "name": "حامل أقلام لييندا بني بالقلمين",
+      "name_ar": "حامل أقلام لييندا بني بالقلمين",
+      "name_en": "Pen cup — leyenda-brown"
+    },
+    "after": {
+      "name": "مقلمة مكتبية",
+      "name_ar": "مقلمة مكتبية",
+      "name_en": "Pen cup"
+    }
+  },
+  {
+    "id": 271,
+    "slug": "leyenda-brown-phone-stand",
+    "source_page": 20,
+    "before": {
+      "name": "حامل موبايل لييندا بني بالقلمين",
+      "name_ar": "حامل موبايل لييندا بني بالقلمين",
+      "name_en": "Phone stand — leyenda-brown"
+    },
+    "after": {
+      "name": "حامل الهاتف",
+      "name_ar": "حامل الهاتف",
+      "name_en": "Phone holder"
+    }
+  },
+  {
+    "id": 272,
+    "slug": "leyenda-brown-memo-holder",
+    "source_page": 20,
+    "before": {
+      "name": "طقم كوستر بحامل لييندا بني بالقلمين",
+      "name_ar": "طقم كوستر بحامل لييندا بني بالقلمين",
+      "name_en": "Coaster set — leyenda-brown"
+    },
+    "after": {
+      "name": "قواعد أكواب مع حامل",
+      "name_ar": "قواعد أكواب مع حامل",
+      "name_en": "Coasters with holder"
+    }
+  },
+  {
+    "id": 307,
+    "slug": "leyenda-brown-letter-holder",
+    "source_page": 20,
+    "before": {
+      "name": "حامل خطابات لييندا بني بالقلمين",
+      "name_ar": "حامل خطابات لييندا بني بالقلمين",
+      "name_en": "Letter holder — leyenda-brown"
+    },
+    "after": {
+      "name": "حامل الأظرف",
+      "name_ar": "حامل الأظرف",
+      "name_en": "Envelope holder"
+    }
+  },
+  {
+    "id": 275,
+    "slug": "leyenda-brown-letter-opener",
+    "source_page": 20,
+    "before": {
+      "name": "فتاحة خطابات لييندا بني بالقلمين",
+      "name_ar": "فتاحة خطابات لييندا بني بالقلمين",
+      "name_en": "Letter opener — leyenda-brown"
+    },
+    "after": {
+      "name": "سكين فتح الأظرف",
+      "name_ar": "سكين فتح الأظرف",
+      "name_en": "Letter opener"
+    }
+  },
+  {
+    "id": 273,
+    "slug": "leyenda-brown-note-holder",
+    "source_page": 20,
+    "before": {
+      "name": "حامل ورق ملاحظات لييندا بني بالقلمين",
+      "name_ar": "حامل ورق ملاحظات لييندا بني بالقلمين",
+      "name_en": "Memo holder — leyenda-brown"
+    },
+    "after": {
+      "name": "حامل أوراق الملاحظات",
+      "name_ar": "حامل أوراق الملاحظات",
+      "name_en": "Memo paper holder"
+    }
+  },
+  {
+    "id": 421,
+    "slug": "leyenda-brown-oval-nameplate",
+    "source_page": 20,
+    "before": {
+      "name": "حامل اسم لييندا بني بالقلمين",
+      "name_ar": "حامل اسم لييندا بني بالقلمين",
+      "name_en": "Nameplate — leyenda-brown"
+    },
+    "after": {
+      "name": "حامل لوحة الاسم",
+      "name_ar": "حامل لوحة الاسم",
+      "name_en": "Nameplate holder"
+    }
+  },
+  {
+    "id": 274,
+    "slug": "leyenda-brown-stamp-box",
+    "source_page": 20,
+    "before": {
+      "name": "علبة بغطاء لييندا بني بالقلمين",
+      "name_ar": "علبة بغطاء لييندا بني بالقلمين",
+      "name_en": "Covered box — leyenda-brown"
+    },
+    "after": {
+      "name": "منظم الكروت",
+      "name_ar": "منظم الكروت",
+      "name_en": "Card organiser"
+    }
+  },
+  {
+    "id": 269,
+    "slug": "leyenda-brown-pen-stand",
+    "source_page": 20,
+    "before": {
+      "name": "قاعدة أقلام لييندا بني بالقلمين",
+      "name_ar": "قاعدة أقلام لييندا بني بالقلمين",
+      "name_en": "Pen stand — leyenda-brown"
+    },
+    "after": {
+      "name": "حامل أقلام ثنائي مع قلمين",
+      "name_ar": "حامل أقلام ثنائي مع قلمين",
+      "name_en": "Dual pen holder with two pens"
+    }
+  },
+  {
+    "id": 203,
+    "slug": "lilac-desk-pad",
+    "source_page": 25,
+    "before": {
+      "name": "قاعدة مكتب ليلك أسود",
+      "name_ar": "قاعدة مكتب ليلك أسود",
+      "name_en": "Desk pad — lilac"
+    },
+    "after": {
+      "name": "سومانة المكتب",
+      "name_ar": "سومانة المكتب",
+      "name_en": "Desk pad"
+    }
+  },
+  {
+    "id": 204,
+    "slug": "lilac-nameplate",
+    "source_page": 25,
+    "before": {
+      "name": "حامل اسم ليلك أسود",
+      "name_ar": "حامل اسم ليلك أسود",
+      "name_en": "Nameplate — lilac"
+    },
+    "after": {
+      "name": "حامل لوحة الاسم",
+      "name_ar": "حامل لوحة الاسم",
+      "name_en": "Nameplate holder"
+    }
+  },
+  {
+    "id": 205,
+    "slug": "lilac-document-tray",
+    "source_page": 25,
+    "before": {
+      "name": "صينية أوراق بدورين ليلك أسود",
+      "name_ar": "صينية أوراق بدورين ليلك أسود",
+      "name_en": "Two-tier document tray — lilac"
+    },
+    "after": {
+      "name": "منظّم المستندات",
+      "name_ar": "منظّم المستندات",
+      "name_en": "Document organiser"
+    }
+  },
+  {
+    "id": 208,
+    "slug": "lilac-tissue-box",
+    "source_page": 25,
+    "before": {
+      "name": "علبة مناديل ليلك أسود",
+      "name_ar": "علبة مناديل ليلك أسود",
+      "name_en": "Tissue box — lilac"
+    },
+    "after": {
+      "name": "حافظة المناديل",
+      "name_ar": "حافظة المناديل",
+      "name_en": "Tissue holder"
+    }
+  },
+  {
+    "id": 207,
+    "slug": "lilac-pen-holder",
+    "source_page": 25,
+    "before": {
+      "name": "حامل أقلام ليلك أسود",
+      "name_ar": "حامل أقلام ليلك أسود",
+      "name_en": "Pen cup — lilac"
+    },
+    "after": {
+      "name": "مقلمة مكتبية",
+      "name_ar": "مقلمة مكتبية",
+      "name_en": "Pen cup"
+    }
+  },
+  {
+    "id": 210,
+    "slug": "lilac-phone-stand",
+    "source_page": 25,
+    "before": {
+      "name": "حامل موبايل ليلك أسود",
+      "name_ar": "حامل موبايل ليلك أسود",
+      "name_en": "Phone stand — lilac"
+    },
+    "after": {
+      "name": "حامل الهاتف",
+      "name_ar": "حامل الهاتف",
+      "name_en": "Phone holder"
+    }
+  },
+  {
+    "id": 211,
+    "slug": "lilac-coaster-set",
+    "source_page": 25,
+    "before": {
+      "name": "طقم كوستر بحامل ليلك أسود",
+      "name_ar": "طقم كوستر بحامل ليلك أسود",
+      "name_en": "Coaster set — lilac"
+    },
+    "after": {
+      "name": "قواعد أكواب مع حامل",
+      "name_ar": "قواعد أكواب مع حامل",
+      "name_en": "Coasters with holder"
+    }
+  },
+  {
+    "id": 214,
+    "slug": "lilac-letter-opener",
+    "source_page": 25,
+    "before": {
+      "name": "فتاحة خطابات ليلك أسود",
+      "name_ar": "فتاحة خطابات ليلك أسود",
+      "name_en": "Letter opener — lilac"
+    },
+    "after": {
+      "name": "سكين فتح الأظرف",
+      "name_ar": "سكين فتح الأظرف",
+      "name_en": "Letter opener"
+    }
+  },
+  {
+    "id": 206,
+    "slug": "lilac-note-holder",
+    "source_page": 25,
+    "before": {
+      "name": "حامل نتيجة ليلك أسود",
+      "name_ar": "حامل نتيجة ليلك أسود",
+      "name_en": "Calendar holder — lilac"
+    },
+    "after": {
+      "name": "حامل التقويم المكتبي",
+      "name_ar": "حامل التقويم المكتبي",
+      "name_en": "Desk calendar holder"
+    }
+  },
+  {
+    "id": 212,
+    "slug": "lilac-card-box",
+    "source_page": 25,
+    "before": {
+      "name": "حامل ورق ملاحظات ليلك أسود",
+      "name_ar": "حامل ورق ملاحظات ليلك أسود",
+      "name_en": "Memo holder — lilac"
+    },
+    "after": {
+      "name": "منظم للاوراق الصغيرة",
+      "name_ar": "منظم للاوراق الصغيرة",
+      "name_en": "Small paper organiser"
+    }
+  },
+  {
+    "id": 213,
+    "slug": "lilac-stamp-box",
+    "source_page": 25,
+    "before": {
+      "name": "علبة بغطاء ليلك أسود",
+      "name_ar": "علبة بغطاء ليلك أسود",
+      "name_en": "Covered box — lilac"
+    },
+    "after": {
+      "name": "منظم كروت",
+      "name_ar": "منظم كروت",
+      "name_en": "Card organiser"
+    }
+  },
+  {
+    "id": 209,
+    "slug": "lilac-pen-stand",
+    "source_page": 25,
+    "before": {
+      "name": "حامل خطابات ليلك أسود",
+      "name_ar": "حامل خطابات ليلك أسود",
+      "name_en": "Letter holder — lilac"
+    },
+    "after": {
+      "name": "حامل الأظرف مع قلم",
+      "name_ar": "حامل الأظرف مع قلم",
+      "name_en": "Envelope holder with pen"
+    }
+  },
+  {
+    "id": 227,
+    "slug": "lilac-brown-desk-pad",
+    "source_page": 25,
+    "before": {
+      "name": "قاعدة مكتب ليلك بني",
+      "name_ar": "قاعدة مكتب ليلك بني",
+      "name_en": "Desk pad — lilac-brown"
+    },
+    "after": {
+      "name": "سومانة المكتب",
+      "name_ar": "سومانة المكتب",
+      "name_en": "Desk pad"
+    }
+  },
+  {
+    "id": 228,
+    "slug": "lilac-brown-nameplate",
+    "source_page": 25,
+    "before": {
+      "name": "حامل اسم ليلك بني",
+      "name_ar": "حامل اسم ليلك بني",
+      "name_en": "Nameplate — lilac-brown"
+    },
+    "after": {
+      "name": "حامل لوحة الاسم",
+      "name_ar": "حامل لوحة الاسم",
+      "name_en": "Nameplate holder"
+    }
+  },
+  {
+    "id": 229,
+    "slug": "lilac-brown-document-tray",
+    "source_page": 25,
+    "before": {
+      "name": "صينية أوراق بدورين ليلك بني",
+      "name_ar": "صينية أوراق بدورين ليلك بني",
+      "name_en": "Two-tier document tray — lilac-brown"
+    },
+    "after": {
+      "name": "منظّم المستندات",
+      "name_ar": "منظّم المستندات",
+      "name_en": "Document organiser"
+    }
+  },
+  {
+    "id": 232,
+    "slug": "lilac-brown-tissue-box",
+    "source_page": 25,
+    "before": {
+      "name": "علبة مناديل ليلك بني",
+      "name_ar": "علبة مناديل ليلك بني",
+      "name_en": "Tissue box — lilac-brown"
+    },
+    "after": {
+      "name": "حافظة المناديل",
+      "name_ar": "حافظة المناديل",
+      "name_en": "Tissue holder"
+    }
+  },
+  {
+    "id": 231,
+    "slug": "lilac-brown-pen-holder",
+    "source_page": 25,
+    "before": {
+      "name": "حامل أقلام ليلك بني",
+      "name_ar": "حامل أقلام ليلك بني",
+      "name_en": "Pen cup — lilac-brown"
+    },
+    "after": {
+      "name": "مقلمة مكتبية",
+      "name_ar": "مقلمة مكتبية",
+      "name_en": "Pen cup"
+    }
+  },
+  {
+    "id": 234,
+    "slug": "lilac-brown-phone-stand",
+    "source_page": 25,
+    "before": {
+      "name": "حامل موبايل ليلك بني",
+      "name_ar": "حامل موبايل ليلك بني",
+      "name_en": "Phone stand — lilac-brown"
+    },
+    "after": {
+      "name": "حامل الهاتف",
+      "name_ar": "حامل الهاتف",
+      "name_en": "Phone holder"
+    }
+  },
+  {
+    "id": 235,
+    "slug": "lilac-brown-coaster-set",
+    "source_page": 25,
+    "before": {
+      "name": "طقم كوستر بحامل ليلك بني",
+      "name_ar": "طقم كوستر بحامل ليلك بني",
+      "name_en": "Coaster set — lilac-brown"
+    },
+    "after": {
+      "name": "قواعد أكواب مع حامل",
+      "name_ar": "قواعد أكواب مع حامل",
+      "name_en": "Coasters with holder"
+    }
+  },
+  {
+    "id": 238,
+    "slug": "lilac-brown-letter-opener",
+    "source_page": 25,
+    "before": {
+      "name": "فتاحة خطابات ليلك بني",
+      "name_ar": "فتاحة خطابات ليلك بني",
+      "name_en": "Letter opener — lilac-brown"
+    },
+    "after": {
+      "name": "سكين فتح الأظرف",
+      "name_ar": "سكين فتح الأظرف",
+      "name_en": "Letter opener"
+    }
+  },
+  {
+    "id": 230,
+    "slug": "lilac-brown-note-holder",
+    "source_page": 25,
+    "before": {
+      "name": "حامل نتيجة ليلك بني",
+      "name_ar": "حامل نتيجة ليلك بني",
+      "name_en": "Calendar holder — lilac-brown"
+    },
+    "after": {
+      "name": "حامل التقويم المكتبي",
+      "name_ar": "حامل التقويم المكتبي",
+      "name_en": "Desk calendar holder"
+    }
+  },
+  {
+    "id": 236,
+    "slug": "lilac-brown-card-box",
+    "source_page": 25,
+    "before": {
+      "name": "حامل ورق ملاحظات ليلك بني",
+      "name_ar": "حامل ورق ملاحظات ليلك بني",
+      "name_en": "Memo holder — lilac-brown"
+    },
+    "after": {
+      "name": "منظم للاوراق الصغيرة",
+      "name_ar": "منظم للاوراق الصغيرة",
+      "name_en": "Small paper organiser"
+    }
+  },
+  {
+    "id": 237,
+    "slug": "lilac-brown-stamp-box",
+    "source_page": 25,
+    "before": {
+      "name": "علبة بغطاء ليلك بني",
+      "name_ar": "علبة بغطاء ليلك بني",
+      "name_en": "Covered box — lilac-brown"
+    },
+    "after": {
+      "name": "منظم كروت",
+      "name_ar": "منظم كروت",
+      "name_en": "Card organiser"
+    }
+  },
+  {
+    "id": 233,
+    "slug": "lilac-brown-pen-stand",
+    "source_page": 25,
+    "before": {
+      "name": "حامل خطابات ليلك بني",
+      "name_ar": "حامل خطابات ليلك بني",
+      "name_en": "Letter holder — lilac-brown"
+    },
+    "after": {
+      "name": "حامل الأظرف مع قلم",
+      "name_ar": "حامل الأظرف مع قلم",
+      "name_en": "Envelope holder with pen"
+    }
+  },
+  {
+    "id": 55,
+    "slug": "linora-desk-pad",
+    "source_page": 29,
+    "before": {
+      "name": "دسك باد لينورا",
+      "name_ar": "دسك باد لينورا",
+      "name_en": "Linora Desk Pad"
+    },
+    "after": {
+      "name": "سومانة المكتب",
+      "name_ar": "سومانة المكتب",
+      "name_en": "Desk pad"
+    }
+  },
+  {
+    "id": 56,
+    "slug": "linora-nameplate",
+    "source_page": 29,
+    "before": {
+      "name": "حامل لوحة اسم لينورا",
+      "name_ar": "حامل لوحة اسم لينورا",
+      "name_en": "Linora Nameplate Holder"
+    },
+    "after": {
+      "name": "حامل لوحة الاسم",
+      "name_ar": "حامل لوحة الاسم",
+      "name_en": "Nameplate holder"
+    }
+  },
+  {
+    "id": 57,
+    "slug": "linora-document-tray",
+    "source_page": 29,
+    "before": {
+      "name": "صينية أوراق لينورا",
+      "name_ar": "صينية أوراق لينورا",
+      "name_en": "Linora Document Tray"
+    },
+    "after": {
+      "name": "منظّم المستندات",
+      "name_ar": "منظّم المستندات",
+      "name_en": "Document organiser"
+    }
+  },
+  {
+    "id": 59,
+    "slug": "linora-tissue-box",
+    "source_page": 29,
+    "before": {
+      "name": "علبة مناديل لينورا",
+      "name_ar": "علبة مناديل لينورا",
+      "name_en": "Linora Tissue Box"
+    },
+    "after": {
+      "name": "حافظة المناديل",
+      "name_ar": "حافظة المناديل",
+      "name_en": "Tissue holder"
+    }
+  },
+  {
+    "id": 58,
+    "slug": "linora-pen-holder",
+    "source_page": 29,
+    "before": {
+      "name": "حامل أقلام لينورا",
+      "name_ar": "حامل أقلام لينورا",
+      "name_en": "Linora Pen Holder"
+    },
+    "after": {
+      "name": "مقلمة مكتبية",
+      "name_ar": "مقلمة مكتبية",
+      "name_en": "Pen cup"
+    }
+  },
+  {
+    "id": 60,
+    "slug": "linora-phone-stand",
+    "source_page": 29,
+    "before": {
+      "name": "حامل موبايل لينورا",
+      "name_ar": "حامل موبايل لينورا",
+      "name_en": "Linora Phone Stand"
+    },
+    "after": {
+      "name": "حامل الهاتف",
+      "name_ar": "حامل الهاتف",
+      "name_en": "Phone holder"
+    }
+  },
+  {
+    "id": 62,
+    "slug": "linora-memo-holder",
+    "source_page": 29,
+    "before": {
+      "name": "حامل ورق ملاحظات لينورا",
+      "name_ar": "حامل ورق ملاحظات لينورا",
+      "name_en": "Linora Memo Holder"
+    },
+    "after": {
+      "name": "حامل أوراق الملاحظات",
+      "name_ar": "حامل أوراق الملاحظات",
+      "name_en": "Memo paper holder"
+    }
+  },
+  {
+    "id": 61,
+    "slug": "linora-letter-holder",
+    "source_page": 29,
+    "before": {
+      "name": "حامل خطابات وقلم لينورا",
+      "name_ar": "حامل خطابات وقلم لينورا",
+      "name_en": "Linora Letter Holder with Pen"
+    },
+    "after": {
+      "name": "حامل الأظرف مع قلم",
+      "name_ar": "حامل الأظرف مع قلم",
+      "name_en": "Envelope holder with pen"
+    }
+  },
+  {
+    "id": 63,
+    "slug": "linora-coaster-set",
+    "source_page": 29,
+    "before": {
+      "name": "طقم كوستر لينورا",
+      "name_ar": "طقم كوستر لينورا",
+      "name_en": "Linora Coaster Set"
+    },
+    "after": {
+      "name": "قواعد أكواب مع حامل",
+      "name_ar": "قواعد أكواب مع حامل",
+      "name_en": "Coasters with holder"
+    }
+  },
+  {
+    "id": 64,
+    "slug": "linora-letter-opener",
+    "source_page": 29,
+    "before": {
+      "name": "فتاحة خطابات لينورا",
+      "name_ar": "فتاحة خطابات لينورا",
+      "name_en": "Linora Letter Opener"
+    },
+    "after": {
+      "name": "سكين فتح الأظرف",
+      "name_ar": "سكين فتح الأظرف",
+      "name_en": "Letter opener"
+    }
+  },
+  {
+    "id": 178,
+    "slug": "velora-desk-pad",
+    "source_page": 32,
+    "before": {
+      "name": "قاعدة مكتب فيلورا بني",
+      "name_ar": "قاعدة مكتب فيلورا بني",
+      "name_en": "Desk pad — velora"
+    },
+    "after": {
+      "name": "سومانة المكتب",
+      "name_ar": "سومانة المكتب",
+      "name_en": "Desk pad"
+    }
+  },
+  {
+    "id": 179,
+    "slug": "velora-nameplate",
+    "source_page": 32,
+    "before": {
+      "name": "حامل اسم فيلورا بني",
+      "name_ar": "حامل اسم فيلورا بني",
+      "name_en": "Nameplate — velora"
+    },
+    "after": {
+      "name": "حامل لوحة الاسم",
+      "name_ar": "حامل لوحة الاسم",
+      "name_en": "Nameplate holder"
+    }
+  },
+  {
+    "id": 180,
+    "slug": "velora-document-tray",
+    "source_page": 32,
+    "before": {
+      "name": "صينية أوراق بدورين فيلورا بني",
+      "name_ar": "صينية أوراق بدورين فيلورا بني",
+      "name_en": "Two-tier document tray — velora"
+    },
+    "after": {
+      "name": "منظّم المستندات",
+      "name_ar": "منظّم المستندات",
+      "name_en": "Document organiser"
+    }
+  },
+  {
+    "id": 182,
+    "slug": "velora-tissue-box",
+    "source_page": 32,
+    "before": {
+      "name": "علبة مناديل فيلورا بني",
+      "name_ar": "علبة مناديل فيلورا بني",
+      "name_en": "Tissue box — velora"
+    },
+    "after": {
+      "name": "حافظة المناديل",
+      "name_ar": "حافظة المناديل",
+      "name_en": "Tissue holder"
+    }
+  },
+  {
+    "id": 181,
+    "slug": "velora-pen-holder",
+    "source_page": 32,
+    "before": {
+      "name": "حامل أقلام فيلورا بني",
+      "name_ar": "حامل أقلام فيلورا بني",
+      "name_en": "Pen cup — velora"
+    },
+    "after": {
+      "name": "مقلمة مكتبية",
+      "name_ar": "مقلمة مكتبية",
+      "name_en": "Pen cup"
+    }
+  },
+  {
+    "id": 183,
+    "slug": "velora-phone-stand",
+    "source_page": 32,
+    "before": {
+      "name": "حامل موبايل فيلورا بني",
+      "name_ar": "حامل موبايل فيلورا بني",
+      "name_en": "Phone stand — velora"
+    },
+    "after": {
+      "name": "حامل الهاتف",
+      "name_ar": "حامل الهاتف",
+      "name_en": "Phone holder"
+    }
+  },
+  {
+    "id": 185,
+    "slug": "velora-memo-holder",
+    "source_page": 32,
+    "before": {
+      "name": "حامل ورق ملاحظات فيلورا بني",
+      "name_ar": "حامل ورق ملاحظات فيلورا بني",
+      "name_en": "Memo holder — velora"
+    },
+    "after": {
+      "name": "حامل أوراق الملاحظات",
+      "name_ar": "حامل أوراق الملاحظات",
+      "name_en": "Memo paper holder"
+    }
+  },
+  {
+    "id": 184,
+    "slug": "velora-letter-holder",
+    "source_page": 32,
+    "before": {
+      "name": "حامل ملفات فيلورا بني",
+      "name_ar": "حامل ملفات فيلورا بني",
+      "name_en": "File holder — velora"
+    },
+    "after": {
+      "name": "حامل الأظرف",
+      "name_ar": "حامل الأظرف",
+      "name_en": "Envelope holder"
+    }
+  },
+  {
+    "id": 187,
+    "slug": "velora-coaster-set",
+    "source_page": 32,
+    "before": {
+      "name": "طقم كوستر بحامل فيلورا بني",
+      "name_ar": "طقم كوستر بحامل فيلورا بني",
+      "name_en": "Coaster set — velora"
+    },
+    "after": {
+      "name": "قواعد أكواب مع حامل",
+      "name_ar": "قواعد أكواب مع حامل",
+      "name_en": "Coasters with holder"
+    }
+  },
+  {
+    "id": 188,
+    "slug": "velora-letter-opener",
+    "source_page": 32,
+    "before": {
+      "name": "فتاحة خطابات فيلورا بني",
+      "name_ar": "فتاحة خطابات فيلورا بني",
+      "name_en": "Letter opener — velora"
+    },
+    "after": {
+      "name": "سكين فتح الأظرف",
+      "name_ar": "سكين فتح الأظرف",
+      "name_en": "Letter opener"
+    }
+  },
+  {
+    "id": 186,
+    "slug": "velora-card-box",
+    "source_page": 32,
+    "before": {
+      "name": "علبة بغطاء فيلورا بني",
+      "name_ar": "علبة بغطاء فيلورا بني",
+      "name_en": "Covered box — velora"
+    },
+    "after": {
+      "name": "حامل التقويم المكتبي",
+      "name_ar": "حامل التقويم المكتبي",
+      "name_en": "Desk calendar holder"
+    }
+  },
+  {
+    "id": 115,
+    "slug": "refinado-desk-pad",
+    "source_page": 35,
+    "before": {
+      "name": "قاعدة مكتب ريفينادو أسود",
+      "name_ar": "قاعدة مكتب ريفينادو أسود",
+      "name_en": "Desk pad — refinado"
+    },
+    "after": {
+      "name": "سومانة المكتب",
+      "name_ar": "سومانة المكتب",
+      "name_en": "Desk pad"
+    }
+  },
+  {
+    "id": 116,
+    "slug": "refinado-nameplate",
+    "source_page": 35,
+    "before": {
+      "name": "حامل اسم ريفينادو أسود",
+      "name_ar": "حامل اسم ريفينادو أسود",
+      "name_en": "Nameplate — refinado"
+    },
+    "after": {
+      "name": "حامل لوحة الاسم مع قلمين",
+      "name_ar": "حامل لوحة الاسم مع قلمين",
+      "name_en": "Nameplate holder with two pens"
+    }
+  },
+  {
+    "id": 117,
+    "slug": "refinado-document-tray",
+    "source_page": 35,
+    "before": {
+      "name": "صينية أوراق بدورين ريفينادو أسود",
+      "name_ar": "صينية أوراق بدورين ريفينادو أسود",
+      "name_en": "Two-tier document tray — refinado"
+    },
+    "after": {
+      "name": "منظّم المستندات",
+      "name_ar": "منظّم المستندات",
+      "name_en": "Document organiser"
+    }
+  },
+  {
+    "id": 122,
+    "slug": "refinado-tissue-box",
+    "source_page": 35,
+    "before": {
+      "name": "علبة مناديل ريفينادو أسود",
+      "name_ar": "علبة مناديل ريفينادو أسود",
+      "name_en": "Tissue box — refinado"
+    },
+    "after": {
+      "name": "حافظة المناديل",
+      "name_ar": "حافظة المناديل",
+      "name_en": "Tissue holder"
+    }
+  },
+  {
+    "id": 121,
+    "slug": "refinado-pen-holder",
+    "source_page": 35,
+    "before": {
+      "name": "حامل أقلام ريفينادو أسود",
+      "name_ar": "حامل أقلام ريفينادو أسود",
+      "name_en": "Pen cup — refinado"
+    },
+    "after": {
+      "name": "مقلمة مكتبية",
+      "name_ar": "مقلمة مكتبية",
+      "name_en": "Pen cup"
+    }
+  },
+  {
+    "id": 123,
+    "slug": "refinado-phone-stand",
+    "source_page": 35,
+    "before": {
+      "name": "حامل موبايل ريفينادو أسود",
+      "name_ar": "حامل موبايل ريفينادو أسود",
+      "name_en": "Phone stand — refinado"
+    },
+    "after": {
+      "name": "حامل الهاتف",
+      "name_ar": "حامل الهاتف",
+      "name_en": "Phone holder"
+    }
+  },
+  {
+    "id": 125,
+    "slug": "refinado-memo-holder",
+    "source_page": 35,
+    "before": {
+      "name": "حامل ورق ملاحظات ريفينادو أسود",
+      "name_ar": "حامل ورق ملاحظات ريفينادو أسود",
+      "name_en": "Memo holder — refinado"
+    },
+    "after": {
+      "name": "منظم الأوراق الصغيره",
+      "name_ar": "منظم الأوراق الصغيره",
+      "name_en": "Small paper organiser"
+    }
+  },
+  {
+    "id": 124,
+    "slug": "refinado-coaster-set",
+    "source_page": 35,
+    "before": {
+      "name": "طقم كوستر بحامل ريفينادو أسود",
+      "name_ar": "طقم كوستر بحامل ريفينادو أسود",
+      "name_en": "Coaster set — refinado"
+    },
+    "after": {
+      "name": "قواعد أكواب مع حامل",
+      "name_ar": "قواعد أكواب مع حامل",
+      "name_en": "Coasters with holder"
+    }
+  },
+  {
+    "id": 126,
+    "slug": "refinado-letter-opener",
+    "source_page": 35,
+    "before": {
+      "name": "فتاحة خطابات ريفينادو أسود",
+      "name_ar": "فتاحة خطابات ريفينادو أسود",
+      "name_en": "Letter opener — refinado"
+    },
+    "after": {
+      "name": "سكين فتح الأظرف",
+      "name_ar": "سكين فتح الأظرف",
+      "name_en": "Letter opener"
+    }
+  },
+  {
+    "id": 118,
+    "slug": "refinado-desk-organizer",
+    "source_page": 35,
+    "before": {
+      "name": "حامل نتيجة ريفينادو أسود",
+      "name_ar": "حامل نتيجة ريفينادو أسود",
+      "name_en": "Calendar holder — refinado"
+    },
+    "after": {
+      "name": "حامل التقويم المكتبي",
+      "name_ar": "حامل التقويم المكتبي",
+      "name_en": "Desk calendar holder"
+    }
+  },
+  {
+    "id": 119,
+    "slug": "refinado-card-holder",
+    "source_page": 35,
+    "before": {
+      "name": "حامل خطابات ريفينادو أسود",
+      "name_ar": "حامل خطابات ريفينادو أسود",
+      "name_en": "Letter holder — refinado"
+    },
+    "after": {
+      "name": "حامل الأظرف",
+      "name_ar": "حامل الأظرف",
+      "name_en": "Envelope holder"
+    }
+  },
+  {
+    "id": 120,
+    "slug": "refinado-pen-stand",
+    "source_page": 35,
+    "before": {
+      "name": "قاعدة أقلام ريفينادو أسود",
+      "name_ar": "قاعدة أقلام ريفينادو أسود",
+      "name_en": "Pen stand — refinado"
+    },
+    "after": {
+      "name": "منظم الكروت مع قلم",
+      "name_ar": "منظم الكروت مع قلم",
+      "name_en": "Card organiser with pen"
+    }
+  },
+  {
+    "id": 434,
+    "slug": "joooz-desk-pad",
+    "source_page": 7,
+    "before": {
+      "name": "قاعدة مكتب الجوز",
+      "name_ar": "قاعدة مكتب الجوز",
+      "name_en": "Joooz Desk Pad"
+    },
+    "after": {
+      "name": "سومانة المكتب",
+      "name_ar": "سومانة المكتب",
+      "name_en": "Desk pad"
+    }
+  },
+  {
+    "id": 433,
+    "slug": "joooz-nameplate",
+    "source_page": 7,
+    "before": {
+      "name": "حامل اسم الجوز",
+      "name_ar": "حامل اسم الجوز",
+      "name_en": "Joooz Nameplate"
+    },
+    "after": {
+      "name": "حامل لوحة الاسم",
+      "name_ar": "حامل لوحة الاسم",
+      "name_en": "Nameplate holder"
+    }
+  },
+  {
+    "id": 437,
+    "slug": "joooz-document-tray",
+    "source_page": 7,
+    "before": {
+      "name": "صينية أوراق الجوز",
+      "name_ar": "صينية أوراق الجوز",
+      "name_en": "Joooz Document Tray"
+    },
+    "after": {
+      "name": "منظّم المستندات",
+      "name_ar": "منظّم المستندات",
+      "name_en": "Document organiser"
+    }
+  },
+  {
+    "id": 436,
+    "slug": "joooz-tissue-box",
+    "source_page": 7,
+    "before": {
+      "name": "علبة مناديل الجوز",
+      "name_ar": "علبة مناديل الجوز",
+      "name_en": "Joooz Tissue Box"
+    },
+    "after": {
+      "name": "حافظة المناديل",
+      "name_ar": "حافظة المناديل",
+      "name_en": "Tissue holder"
+    }
+  },
+  {
+    "id": 435,
+    "slug": "joooz-pen-holder",
+    "source_page": 7,
+    "before": {
+      "name": "حامل أقلام الجوز",
+      "name_ar": "حامل أقلام الجوز",
+      "name_en": "Joooz Pen Holder"
+    },
+    "after": {
+      "name": "حامل الأظرف مع قلمين",
+      "name_ar": "حامل الأظرف مع قلمين",
+      "name_en": "Envelope holder with two pens"
+    }
+  },
+  {
+    "id": 440,
+    "slug": "joooz-phone-stand",
+    "source_page": 7,
+    "before": {
+      "name": "حامل موبايل الجوز",
+      "name_ar": "حامل موبايل الجوز",
+      "name_en": "Joooz Phone Stand"
+    },
+    "after": {
+      "name": "حامل الهاتف",
+      "name_ar": "حامل الهاتف",
+      "name_en": "Phone holder"
+    }
+  },
+  {
+    "id": 438,
+    "slug": "joooz-memo-holder",
+    "source_page": 7,
+    "before": {
+      "name": "حامل ورق ملاحظات الجوز",
+      "name_ar": "حامل ورق ملاحظات الجوز",
+      "name_en": "Joooz Memo Holder"
+    },
+    "after": {
+      "name": "حامل أوراق الملاحظات",
+      "name_ar": "حامل أوراق الملاحظات",
+      "name_en": "Memo paper holder"
+    }
+  },
+  {
+    "id": 439,
+    "slug": "joooz-coaster-set",
+    "source_page": 7,
+    "before": {
+      "name": "طقم كوستر بحامل الجوز",
+      "name_ar": "طقم كوستر بحامل الجوز",
+      "name_en": "Joooz Coaster Set"
+    },
+    "after": {
+      "name": "قواعد أكواب مع حامل",
+      "name_ar": "قواعد أكواب مع حامل",
+      "name_en": "Coasters with holder"
+    }
+  },
+  {
+    "id": 441,
+    "slug": "joooz-card-holder",
+    "source_page": 7,
+    "before": {
+      "name": "حامل بطاقات الجوز",
+      "name_ar": "حامل بطاقات الجوز",
+      "name_en": "Joooz Card Holder"
+    },
+    "after": {
+      "name": "مقلمة مكتبية",
+      "name_ar": "مقلمة مكتبية",
+      "name_en": "Pen cup"
+    }
+  },
+  {
+    "id": 442,
+    "slug": "joooz-clock",
+    "source_page": 7,
+    "before": {
+      "name": "ساعة مكتب الجوز",
+      "name_ar": "ساعة مكتب الجوز",
+      "name_en": "Joooz Desk Clock"
+    },
+    "after": {
+      "name": "ساعة مكتبية خشبية",
+      "name_ar": "ساعة مكتبية خشبية",
+      "name_en": "Wooden desk clock"
+    }
+  }
+]

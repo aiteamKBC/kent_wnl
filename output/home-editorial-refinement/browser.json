@@ -1,0 +1,352 @@
+{
+  "views": [
+    {
+      "theme": "light",
+      "lang": "ar",
+      "width": 320,
+      "overflow": false,
+      "category_width": 288,
+      "actions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "theme": "light",
+      "lang": "ar",
+      "width": 390,
+      "overflow": false,
+      "category_width": 358,
+      "actions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "theme": "light",
+      "lang": "ar",
+      "width": 768,
+      "overflow": false,
+      "category_width": 725,
+      "actions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "theme": "light",
+      "lang": "ar",
+      "width": 1024,
+      "overflow": false,
+      "category_width": 676.90625,
+      "actions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "theme": "light",
+      "lang": "ar",
+      "width": 1440,
+      "overflow": false,
+      "category_width": 907.796875,
+      "actions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "theme": "light",
+      "lang": "ar",
+      "width": 1920,
+      "overflow": false,
+      "category_width": 907.796875,
+      "actions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "theme": "light",
+      "lang": "ar",
+      "swatch_changed_image": true,
+      "stayed_on_page": true,
+      "href": "/ar/products/lilac-set?finish=lilac-black"
+    },
+    {
+      "theme": "light",
+      "lang": "ar",
+      "swatch_changed_image": true,
+      "stayed_on_page": true,
+      "href": "/ar/products/green-set?finish=green"
+    },
+    {
+      "theme": "light",
+      "lang": "en",
+      "width": 320,
+      "overflow": false,
+      "category_width": 288,
+      "actions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "theme": "light",
+      "lang": "en",
+      "width": 390,
+      "overflow": false,
+      "category_width": 358,
+      "actions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "theme": "light",
+      "lang": "en",
+      "width": 768,
+      "overflow": false,
+      "category_width": 725,
+      "actions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "theme": "light",
+      "lang": "en",
+      "width": 1024,
+      "overflow": false,
+      "category_width": 676.90625,
+      "actions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "theme": "light",
+      "lang": "en",
+      "width": 1440,
+      "overflow": false,
+      "category_width": 907.796875,
+      "actions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "theme": "light",
+      "lang": "en",
+      "width": 1920,
+      "overflow": false,
+      "category_width": 907.796875,
+      "actions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "theme": "light",
+      "lang": "en",
+      "swatch_changed_image": true,
+      "stayed_on_page": true,
+      "href": "/en/products/lilac-set?finish=lilac-black"
+    },
+    {
+      "theme": "light",
+      "lang": "en",
+      "swatch_changed_image": true,
+      "stayed_on_page": true,
+      "href": "/en/products/green-set?finish=green"
+    },
+    {
+      "theme": "dark",
+      "lang": "ar",
+      "width": 320,
+      "overflow": false,
+      "category_width": 288,
+      "actions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "theme": "dark",
+      "lang": "ar",
+      "width": 390,
+      "overflow": false,
+      "category_width": 358,
+      "actions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "theme": "dark",
+      "lang": "ar",
+      "width": 768,
+      "overflow": false,
+      "category_width": 725,
+      "actions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "theme": "dark",
+      "lang": "ar",
+      "width": 1024,
+      "overflow": false,
+      "category_width": 676.90625,
+      "actions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "theme": "dark",
+      "lang": "ar",
+      "width": 1440,
+      "overflow": false,
+      "category_width": 907.796875,
+      "actions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "theme": "dark",
+      "lang": "ar",
+      "width": 1920,
+      "overflow": false,
+      "category_width": 907.796875,
+      "actions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "theme": "dark",
+      "lang": "ar",
+      "swatch_changed_image": true,
+      "stayed_on_page": true,
+      "href": "/ar/products/lilac-set?finish=lilac-black"
+    },
+    {
+      "theme": "dark",
+      "lang": "ar",
+      "swatch_changed_image": true,
+      "stayed_on_page": true,
+      "href": "/ar/products/green-set?finish=green"
+    },
+    {
+      "theme": "dark",
+      "lang": "en",
+      "width": 320,
+      "overflow": false,
+      "category_width": 288,
+      "actions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "theme": "dark",
+      "lang": "en",
+      "width": 390,
+      "overflow": false,
+      "category_width": 358,
+      "actions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "theme": "dark",
+      "lang": "en",
+      "width": 768,
+      "overflow": false,
+      "category_width": 725,
+      "actions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "theme": "dark",
+      "lang": "en",
+      "width": 1024,
+      "overflow": false,
+      "category_width": 676.90625,
+      "actions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "theme": "dark",
+      "lang": "en",
+      "width": 1440,
+      "overflow": false,
+      "category_width": 907.796875,
+      "actions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "theme": "dark",
+      "lang": "en",
+      "width": 1920,
+      "overflow": false,
+      "category_width": 907.796875,
+      "actions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "theme": "dark",
+      "lang": "en",
+      "swatch_changed_image": true,
+      "stayed_on_page": true,
+      "href": "/en/products/lilac-set?finish=lilac-black"
+    },
+    {
+      "theme": "dark",
+      "lang": "en",
+      "swatch_changed_image": true,
+      "stayed_on_page": true,
+      "href": "/en/products/green-set?finish=green"
+    }
+  ],
+  "errors": [],
+  "notes": [
+    "Read-only API requests. Unavailable remote images served from their identical local files in QA only."
+  ]
+}

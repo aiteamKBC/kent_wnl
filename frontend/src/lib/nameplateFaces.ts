@@ -2,12 +2,15 @@
  * Coordinates are percentages of the uncropped source image. The live preview
  * and catalogue previews share these surfaces; source files are never changed.
  */
+import referenceFaces from './referenceNameplateFaces.json'
+
 export type NameplateFace = {
   path: string
   panel: [number, number, number, number]
   tone: 'silver' | 'gold' | 'black' | 'wood'
   tilt?: number
   blank?: boolean
+  reference?: boolean
 }
 
 const silverArch: NameplateFace = {
@@ -114,6 +117,17 @@ export const NAMEPLATE_FACES: Record<string, NameplateFace> = {
 }
 
 export function nameplateFace(src: string): NameplateFace | undefined {
+  // Reviewed replacement photograph: same holder, newly cropped source canvas.
+  if (/\/products\/clean-20261229\/walnut-nameplate-4f0c2c15aeb7(?:\.|\/)/.test(src)) {
+    return {
+      path: 'M20 20 L79 20 Q82 20 82 25 L81.5 68 L18.5 68 L18.2 25 Q18 20 20 20 Z',
+      panel: [21, 25, 79, 60],
+      tone: 'gold',
+      reference: true,
+    }
+  }
+  const reference = src.match(/\/products\/reference-20261227\/([a-f0-9]{32})(?:\.|\/)/)?.[1]
+  if (reference) return (referenceFaces as unknown as Record<string, NameplateFace>)[reference]
   const slug = src.match(/\/products\/([^/]+)\//)?.[1]
   return slug ? NAMEPLATE_FACES[slug] : undefined
 }

@@ -25,6 +25,7 @@ import { cx, formatPrice } from '@/lib/format'
 import { lp, useLang } from '@/lib/useLang'
 import { designSummary } from '@/lib/nameplate'
 import { getUtm } from '@/lib/utm'
+import { purchaseRequestFor } from '@/lib/purchaseRequest'
 import { useSettings } from '@/lib/queries'
 import { cartSubtotal, cartCanCheckout, useCart } from '@/stores/cart'
 import { useLocalizedCartLines } from '@/lib/useLocalizedCartLines'
@@ -32,6 +33,7 @@ import { useMyOrders } from '@/stores/orders'
 
 type Zone = { id: number; governorate: string; fee_egp: string }
 type OrderCreated = {
+  request_only?: false
   total: string
   created_at: string
   reference: string
@@ -39,6 +41,7 @@ type OrderCreated = {
   token: string
   checkout_url: string | null
 }
+type PurchaseRequested = { request_only: true; reference: string; references: string[] }
 
 /** Item errors come back keyed by line index: {"items": {"1": {"product": ["…"]}}}. */
 function itemMessages(value: unknown): string[] {
@@ -56,6 +59,11 @@ export default function CheckoutPage() {
   const lines = useCart((s) => s.lines)
   const displayLines = useLocalizedCartLines(lines)
   const { data: settings } = useSettings()
+  const requestOnly = !cartCanCheckout(lines)
+  const paymentOptions = useQuery({
+    queryKey: ['checkout-options'],
+    queryFn: () => apiGet<{ online: boolean; mode: string }>('checkout-options/', lang),
+  })
   const [zoneId, setZoneId] = useState('')
   // «اشترِ الآن» on a set page links here with ?pay=card to start on card payment.
   const [method, setMethod] = useState<'COD' | 'PAYMOB'>(() =>
@@ -66,8 +74,13 @@ export default function CheckoutPage() {
     queryFn: () => apiGet<Zone[]>('shipping-zones/', lang),
   })
   const mutation = useMutation({
-    mutationFn: (data: Record<string, unknown>) => apiPost<OrderCreated>('orders/', data, lang),
+    mutationFn: (data: Record<string, unknown>) => apiPost<OrderCreated | PurchaseRequested>(
+      'checkout' in data ? 'purchase-requests/' : 'orders/', data, lang),
     onSuccess: (order) => {
+      if (order.request_only) {
+        useCart.getState().clear()
+        return
+      }
       useMyOrders.getState().remember({
         reference: order.reference,
         token: order.token,
@@ -91,7 +104,15 @@ export default function CheckoutPage() {
 
   // onSuccess clears the cart while a lazily loaded result route may still be opening.
   // Keep this page mounted during that handoff instead of redirecting it back to the cart.
-  if (!cartCanCheckout(lines) && !mutation.isPending && !mutation.isSuccess) return <Navigate to={lp(lang, '/cart')} replace />
+  if (!lines.length && !mutation.isPending && !mutation.isSuccess) return <Navigate to={lp(lang, '/cart')} replace />
+  if (mutation.isSuccess && mutation.data?.request_only) return (
+    <div className="container-k section pt-32" role="status">
+      <h1 className="t-h1">{tr('تم استلام طلبك', 'Your request was received')}</h1>
+      <p className="mt-5">{tr('حفظنا المنتجات وبيانات التوصيل وطريقة الدفع المختارة. سنتواصل معك لتأكيد السعر قبل التنفيذ؛ لم يتم تحصيل أي مبلغ.', 'Your products, delivery details and payment preference have been saved. We will confirm the price before production; no payment has been collected.')}</p>
+      <p className="num my-5" dir="ltr">{mutation.data.references.join(' · ')}</p>
+      <Link className="k-btn k-btn-outline" to={lp(lang, '/products')}>{tr('متابعة التسوق', 'Continue shopping')}</Link>
+    </div>
+  )
 
   const errors = fieldErrors(mutation.error)
   const body =
@@ -106,27 +127,37 @@ export default function CheckoutPage() {
         tr('تعذّر إتمام الطلب. يرجى المحاولة مرة أخرى.', 'We could not place your order. Please try again.'),
       )
     : undefined
-  const subtotal = cartSubtotal(lines) ?? 0
+  const subtotal = cartSubtotal(lines)
   const zone = zones.data?.find((z) => String(z.id) === zoneId)
   const threshold = settings?.site.free_shipping_threshold ?? 0
-  const fee = zone ? (threshold > 0 && subtotal >= threshold ? 0 : Number(zone.fee_egp)) : null
-  const price = (v: number) => <span className="num">{formatPrice(v, lang)}</span>
+  const fee = zone ? (subtotal !== null && threshold > 0 && subtotal >= threshold ? 0 : Number(zone.fee_egp)) : null
+  const price = (v: number | null) => <span className="num">{v === null ? tr('بانتظار تأكيد السعر', 'Pending price confirmation') : formatPrice(v, lang)}</span>
+  const onlineUnavailable = !requestOnly && method === 'PAYMOB' && paymentOptions.data?.online !== true
 
   function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
-    if (!cartCanCheckout(lines)) return
+    if (!lines.length || onlineUnavailable) return
     const form = new FormData(event.currentTarget)
     const value = (key: string) => String(form.get(key) ?? '').trim()
+    const delivery = {
+      governorate: Number(zoneId) || null,
+      city: value('city'), address_line1: value('address_line1'), address_line2: value('address_line2'),
+      notes: value('notes'), payment_method: method,
+    }
+    if (requestOnly) {
+      mutation.mutate({
+        name: value('name'), phone: value('phone'), email: value('email'), country: 'EG',
+        privacy_consent: form.has('terms'), checkout: delivery,
+        items: purchaseRequestFor(lines).purchaseItems, language: lang,
+        website: value('website'), utm: getUtm(),
+      })
+      return
+    }
     mutation.mutate({
       name: value('name'),
       phone: value('phone'),
       email: value('email'),
-      governorate: Number(zoneId) || null,
-      city: value('city'),
-      address_line1: value('address_line1'),
-      address_line2: value('address_line2'),
-      notes: value('notes'),
-      payment_method: method,
+      ...delivery,
       items: lines.map((l) => ({
         product: l.slug,
         kind: l.kind ?? 'product',
@@ -375,6 +406,9 @@ export default function CheckoutPage() {
                   </label>
                 ))}
               </div>
+              {requestOnly && <p className="mt-4 text-sm" role="status">{tr('اختيار طريقة الدفع يُحفظ مع الطلب. نؤكد السعر أولًا، ثم نستكمل الدفع الإلكتروني أو الدفع عند الاستلام. لن يتم خصم مبلغ الآن.', 'Your payment preference will be saved. We will confirm the price before online payment or cash on delivery. No payment is taken now.')}</p>}
+              {onlineUnavailable && <p className="mt-4 text-sm text-danger" role="status">{tr('الدفع الإلكتروني غير متاح حاليًا. يمكنك اختيار الدفع عند الاستلام لإتمام الطلب.', 'Online payment is currently unavailable. Choose cash on delivery to complete your order.')}</p>}
+              {!requestOnly && method === 'PAYMOB' && paymentOptions.data?.online && <p className="mt-4 text-sm">{tr('بعد التأكيد ستنتقل إلى صفحة Paymob لإدخال بيانات الدفع وإتمام العملية، ثم تعود لمتابعة حالة طلبك.', 'After confirmation you will continue to Paymob to enter payment details, then return to view your order status.')}</p>}
             </section>
             <div className="absolute -start-[9999px]" aria-hidden="true">
               <label>
@@ -403,7 +437,7 @@ export default function CheckoutPage() {
                       <small>{designSummary(l.personalization, lang)}</small>
                     )}
                   </span>
-                  <span className="checkout-item-price">{price((l.unitPrice ?? 0) * l.qty)}</span>
+                  <span className="checkout-item-price">{price(l.unitPrice === null ? null : l.unitPrice * l.qty)}</span>
                 </li>
               ))}
             </ul>
@@ -428,7 +462,7 @@ export default function CheckoutPage() {
               </div>
               <div className="cart-summary-total">
                 <dt>{tr('الإجمالي النهائي', 'Total')}</dt>
-                <dd>{price(subtotal + (fee ?? 0))}</dd>
+                <dd>{price(subtotal === null || fee === null ? null : subtotal + fee)}</dd>
               </div>
             </dl>
             {(itemErrors.length > 0 || formError) && (
@@ -458,11 +492,13 @@ export default function CheckoutPage() {
             <button
               type="submit"
               className="k-btn k-btn-primary w-full"
-              disabled={mutation.isPending || !zone || zones.isError}
+              disabled={mutation.isPending || !zone || zones.isError || onlineUnavailable}
             >
               {mutation.isPending
                 ? tr('جارٍ تأكيد الطلب…', 'Placing order…')
-                : tr('تأكيد الطلب', 'Place order')}
+                : requestOnly ? tr('إرسال الطلب لتأكيد السعر', 'Submit for price confirmation')
+                : method === 'PAYMOB' ? tr('المتابعة إلى Paymob', 'Continue to Paymob')
+                : tr('تأكيد الطلب — الدفع عند الاستلام', 'Place order — cash on delivery')}
             </button>
             <p className="text-xs text-fg-muted">
               {tr(

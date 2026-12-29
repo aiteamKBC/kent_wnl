@@ -5,7 +5,7 @@ from rest_framework.pagination import PageNumberPagination
 
 from apps.core.api import PublicReadMixin
 
-from .color_families import grouped_sets
+from .color_families import grouped_sets, grouped_pieces
 from .models import Collection, Finish, Product, ProductImage, ProductType
 from .serializers import (
     CollectionDetailSerializer,
@@ -134,7 +134,7 @@ class ProductListView(PublicReadMixin, generics.ListAPIView):
         if params.get("has_3d", "").lower() in TRUTHY:
             qs = qs.exclude(model_3d="")
         if params.get("group_colors", "").lower() in TRUTHY:
-            qs = grouped_sets(qs)
+            qs = grouped_pieces(qs) if params.get('pieces_only', '').lower() in TRUTHY else grouped_sets(qs)
         return qs
 
 

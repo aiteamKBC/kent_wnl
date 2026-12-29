@@ -7,7 +7,7 @@ import { ButtonLink } from '@/components/ui/Button'
 import { formatPrice } from '@/lib/format'
 import { lp, useLang } from '@/lib/useLang'
 import { designSummary } from '@/lib/nameplate'
-import { cartSubtotal, cartCanCheckout, cartProductPath, useCart } from '@/stores/cart'
+import { cartSubtotal, cartProductPath, useCart } from '@/stores/cart'
 import { useLocalizedCartLines } from '@/lib/useLocalizedCartLines'
 
 /** Slides in from the end side after "Add to cart" (spec §9.9). */
@@ -82,7 +82,7 @@ export function CartDrawer() {
           <span className="num">{cartSubtotal(lines) == null ? tr('بانتظار تأكيد الأسعار', 'Pending price confirmation') : formatPrice(cartSubtotal(lines)!, lang)}</span>
         </p>
         <div className="mt-5 grid gap-3">
-          <ButtonLink to={lp(lang, cartCanCheckout(lines) ? '/checkout' : '/cart')} onClick={closeDrawer}>
+          <ButtonLink to={lp(lang, '/checkout')} onClick={closeDrawer}>
             {tr('إتمام الشراء', 'Checkout')}
           </ButtonLink>
           <ButtonLink variant="secondary" to={lp(lang, '/cart')} onClick={closeDrawer}>

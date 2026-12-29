@@ -1,0 +1,7 @@
+﻿from pathlib import Path
+p=Path('output/home-studio-review/interactions.py');s=p.read_text('utf8');s=s.replace("page.route('**/src/assets/home-studio/*.webp',lambda route:route.abort())", "page.route('**/src/assets/home-studio/**',lambda route:route.abort() if route.request.resource_type=='image' else route.continue_())")
+s=s.replace("report['derivative_fallback']=True", "report['derivative_fallback']=True")
+s=s.replace(" # Reject a new derivative", " (out/'interaction.json').write_text(json.dumps(report,indent=2),encoding='utf8')\n print('Interaction checks passed; testing fallback',flush=True)\n # Reject a new derivative")
+s=s.replace("page.wait_for_function(\"document.querySelectorAll('[data-home-section=categories] img').length===6", "page.wait_for_timeout(3000)\n print(page.locator('[data-home-section=categories] img').evaluate_all('(imgs)=>imgs.map(i=>({src:i.currentSrc,cutout:i.dataset.homeCutout,loaded:i.complete&&i.naturalWidth}))'),flush=True)\n page.wait_for_function(\"document.querySelectorAll('[data-home-section=categories] img').length===6")
+p.write_text(s,encoding='utf8')
+p=Path('scripts/prepare_home_studio.py');s=p.read_text('utf8').replace('Original RGB/dimensions stay intact away from the two-pixel antialias boundary.','Keeps source dimensions; exports high-quality WebP after local matte refinement.').replace('The black set with white tissue is deliberately excluded pending a hand mask.','All three full sets are excluded pending reviewed masks for white details and gaps.');p.write_text(s,encoding='utf8')

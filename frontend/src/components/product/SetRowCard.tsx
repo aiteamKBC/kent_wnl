@@ -1,9 +1,10 @@
 import { stageAttributes } from '@/lib/productPresentation'
 import { studioImage } from '@/lib/studioImages'
+import { CatalogImage } from './CatalogImage'
 import { ArrowLeft, ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { formatPrice } from '@/lib/format'
-import { useSetColors } from '@/lib/setColors'
+import { useSetCardSelection } from '@/lib/useSetCardSelection'
 import { setTitle } from '@/lib/shop'
 import type { ProductTile } from '@/lib/types'
 import { lp, useLang } from '@/lib/useLang'
@@ -13,17 +14,17 @@ export function SetRowCard({ product }: { product: ProductTile }) {
   const lang = useLang()
   const tr = (ar: string, en: string) => (lang === 'ar' ? ar : en)
   const Arrow = lang === 'ar' ? ArrowLeft : ArrowRight
-  const to = lp(lang, `/products/${product.slug}`)
-  const source = product.image ?? product.card_image ?? null
+  const selection = useSetCardSelection(product, true)
+  const { active, source, colors } = selection
+  const to = lp(lang, selection.to)
   const image = studioImage(source)
-  const title = setTitle(product, lang)
-  const colors = useSetColors(product)
+  const title = setTitle(active, lang)
 
   return (
     <article className="kset-card">
-      <Link to={to} className="kset-media" {...stageAttributes(product, source)} tabIndex={-1} aria-hidden="true">
+      <Link to={to} className="kset-media" {...stageAttributes(active, source)} tabIndex={-1} aria-hidden="true">
         {image && (
-          <img
+          <CatalogImage
             src={image.renditions.card ?? image.src}
             srcSet={image.srcset || undefined}
             sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, 90vw"
@@ -37,10 +38,10 @@ export function SetRowCard({ product }: { product: ProductTile }) {
           <h2 className="kset-title">
             <Link to={to}>
               {title}
-              <span className="sr-only"> — {product.name}</span>
+              <span className="sr-only"> — {active.name}</span>
             </Link>
           </h2>
-          <p className="kset-subtitle">{product.subtitle || product.name}</p>
+          <p className="kset-subtitle">{active.subtitle || active.name}</p>
           {colors.length > 0 && (
             <ul
               className="kset-colors"
@@ -54,20 +55,15 @@ export function SetRowCard({ product }: { product: ProductTile }) {
                 }
                 return (
                   <li key={`${c.slug}-${c.finish.slug}`}>
-                    {c.current ? (
-                      <span className="kset-color" title={c.finish.name} style={style}>
-                        <span className="sr-only">{c.finish.name}</span>
-                      </span>
-                    ) : (
-                      // Another colour of the same set opens that colour's page.
-                      <Link
-                        className="kset-color"
-                        to={lp(lang, `/products/${c.slug}`)}
-                        title={c.finish.name}
-                        aria-label={c.finish.name}
-                        style={style}
-                      />
-                    )}
+                    <button
+                      type="button"
+                      className="kset-color"
+                      aria-pressed={selection.selected(c)}
+                      onClick={() => selection.select(c)}
+                      title={c.finish.name}
+                      aria-label={c.finish.name}
+                      style={style}
+                    />
                   </li>
                 )
               })}
@@ -75,13 +71,13 @@ export function SetRowCard({ product }: { product: ProductTile }) {
           )}
         </div>
         <p className="kset-price">
-          {product.price !== null ? (
-            <span className="num">{formatPrice(product.price, lang)}</span>
+          {active.price !== null ? (
+            <span className="num">{formatPrice(active.price, lang)}</span>
           ) : (
             tr('السعر عند الطلب', 'Price on request')
           )}
         </p>
-        <Link to={to} className="kset-btn" tabIndex={-1} aria-hidden="true">
+        <Link to={to} className="kset-btn">
           {tr('اكتشف الطقم', 'Discover the set')}
           <Arrow size={18} strokeWidth={1.5} aria-hidden="true" />
         </Link>

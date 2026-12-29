@@ -1,0 +1,583 @@
+[
+  {
+    "slug": "gold-crystal-watch",
+    "name": {
+      "ar": "دياموند",
+      "en": "Diamond"
+    },
+    "description": {
+      "ar": "ساعة كريستال مكتبية مستقلة بإطار ذهبي. الأقلام والألوان حسب التوافر وقت الطلب.",
+      "en": "A standalone crystal desk clock with a gold bezel. Pens and colours are subject to availability when ordering."
+    },
+    "color": "gold",
+    "price": 1500.0,
+    "show_price": true,
+    "is_purchasable": false,
+    "in_stock": true,
+    "stock_left": null,
+    "dimensions": {
+      "ar": "",
+      "en": ""
+    },
+    "materials": {
+      "ar": "",
+      "en": ""
+    },
+    "care": {
+      "ar": "",
+      "en": ""
+    },
+    "model_3d": null,
+    "cover": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/covers/gold-crystal-watch-1.jpg",
+    "images": [
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-crystal-watch-1.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-crystal-watch-2.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-crystal-watch-3.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-crystal-watch-4.jpg"
+    ],
+    "featured": true,
+    "seo": {
+      "title": {
+        "ar": "دياموند",
+        "en": "Diamond"
+      },
+      "description": {
+        "ar": "ساعة كريستال مكتبية مستقلة بإطار ذهبي. الأقلام والألوان حسب التوافر وقت الطلب.",
+        "en": "A standalone crystal desk clock with a gold bezel. Pens and colours are subject to availability when ordering."
+      }
+    }
+  },
+  {
+    "slug": "gold-watch-cards-thick-pen",
+    "name": {
+      "ar": "ساعة ذهبية مع حامل بطاقات وقلم سميك",
+      "en": "Gold Clock with Card Holder & Thick Pen"
+    },
+    "description": {
+      "ar": "ساعة كريستال ذهبية مع حامل بطاقات وقلمين ذهبيين.",
+      "en": "Gold crystal clock with card holder and two gold pens."
+    },
+    "color": "gold",
+    "price": null,
+    "show_price": true,
+    "is_purchasable": false,
+    "in_stock": true,
+    "stock_left": null,
+    "dimensions": {
+      "ar": "",
+      "en": ""
+    },
+    "materials": {
+      "ar": "",
+      "en": ""
+    },
+    "care": {
+      "ar": "",
+      "en": ""
+    },
+    "model_3d": null,
+    "cover": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/covers/gold-watch-cards-thick-pen-3.jpg",
+    "images": [
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-watch-cards-thick-pen-1.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-watch-cards-thick-pen-2.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-watch-cards-thick-pen-3.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-watch-cards-thick-pen-4.jpg"
+    ],
+    "featured": true,
+    "seo": {
+      "title": {
+        "ar": "ساعة ذهبية مع حامل بطاقات وقلم سميك",
+        "en": "Gold Clock with Card Holder & Thick Pen"
+      },
+      "description": {
+        "ar": "ساعة كريستال ذهبية مع حامل بطاقات وقلمين ذهبيين.",
+        "en": "Gold crystal clock with card holder and two gold pens."
+      }
+    }
+  },
+  {
+    "slug": "gold-watch-black-base-2pens",
+    "name": {
+      "ar": "ساعة ذهبية بقاعدة سوداء وحاملين أقلام",
+      "en": "Gold Clock with Black Base & 2 Pen Holders"
+    },
+    "description": {
+      "ar": "ساعة كريستال ذهبية على قاعدة سوداء مع حاملين أقلام وحامل بطاقات.",
+      "en": "Gold crystal clock on a black base with two pen holders and a card holder."
+    },
+    "color": "gold",
+    "price": null,
+    "show_price": true,
+    "is_purchasable": false,
+    "in_stock": true,
+    "stock_left": null,
+    "dimensions": {
+      "ar": "",
+      "en": ""
+    },
+    "materials": {
+      "ar": "",
+      "en": ""
+    },
+    "care": {
+      "ar": "",
+      "en": ""
+    },
+    "model_3d": null,
+    "cover": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/covers/gold-watch-black-base-2pens-2.jpg",
+    "images": [
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-watch-black-base-2pens-1.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-watch-black-base-2pens-2.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-watch-black-base-2pens-3.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-watch-black-base-2pens-4.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-watch-black-base-2pens-5.jpg"
+    ],
+    "featured": true,
+    "seo": {
+      "title": {
+        "ar": "ساعة ذهبية بقاعدة سوداء وحاملين أقلام",
+        "en": "Gold Clock with Black Base & 2 Pen Holders"
+      },
+      "description": {
+        "ar": "ساعة كريستال ذهبية على قاعدة سوداء مع حاملين أقلام وحامل بطاقات.",
+        "en": "Gold crystal clock on a black base with two pen holders and a card holder."
+      }
+    }
+  },
+  {
+    "slug": "silver-watch-black-base-2pens",
+    "name": {
+      "ar": "أرجنت",
+      "en": "Argent"
+    },
+    "description": {
+      "ar": "حامل اسم وساعة وحاملان للأقلام، بقاعدة سوداء وأقلام فضية. الأقلام والألوان حسب التوافر وقت الطلب.",
+      "en": "A nameplate holder, clock and two pen holders on a black base with silver pens. Pens and colours are subject to availability when ordering."
+    },
+    "color": "silver",
+    "price": 2400.0,
+    "show_price": true,
+    "is_purchasable": false,
+    "in_stock": true,
+    "stock_left": null,
+    "dimensions": {
+      "ar": "",
+      "en": ""
+    },
+    "materials": {
+      "ar": "",
+      "en": ""
+    },
+    "care": {
+      "ar": "",
+      "en": ""
+    },
+    "model_3d": null,
+    "cover": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/covers/silver-watch-black-base-2pens-2.jpg",
+    "images": [
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-black-base-2pens-1.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-black-base-2pens-2.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-black-base-2pens-3.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-black-base-2pens-4.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-black-base-2pens-5.jpg"
+    ],
+    "featured": true,
+    "seo": {
+      "title": {
+        "ar": "أرجنت",
+        "en": "Argent"
+      },
+      "description": {
+        "ar": "حامل اسم وساعة وحاملان للأقلام، بقاعدة سوداء وأقلام فضية. الأقلام والألوان حسب التوافر وقت الطلب.",
+        "en": "A nameplate holder, clock and two pen holders on a black base with silver pens. Pens and colours are subject to availability when ordering."
+      }
+    }
+  },
+  {
+    "slug": "gold-watch-cards-thin-pen",
+    "name": {
+      "ar": "بيزنس كارد كريستال",
+      "en": "Business Card Crystal Set"
+    },
+    "description": {
+      "ar": "حامل كروت وساعة وحاملان للأقلام. الأقلام والألوان حسب التوافر وقت الطلب.",
+      "en": "A card holder, clock and two pen holders. Pens and colours are subject to availability when ordering."
+    },
+    "color": "gold",
+    "price": 2400.0,
+    "show_price": true,
+    "is_purchasable": false,
+    "in_stock": true,
+    "stock_left": null,
+    "dimensions": {
+      "ar": "",
+      "en": ""
+    },
+    "materials": {
+      "ar": "",
+      "en": ""
+    },
+    "care": {
+      "ar": "",
+      "en": ""
+    },
+    "model_3d": null,
+    "cover": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/covers/gold-watch-cards-thin-pen-3.jpg",
+    "images": [
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-watch-cards-thin-pen-1.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-watch-cards-thin-pen-2.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-watch-cards-thin-pen-3.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-watch-cards-thin-pen-4.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-watch-cards-thin-pen-5.jpg"
+    ],
+    "featured": false,
+    "seo": {
+      "title": {
+        "ar": "بيزنس كارد كريستال",
+        "en": "Business Card Crystal Set"
+      },
+      "description": {
+        "ar": "حامل كروت وساعة وحاملان للأقلام. الأقلام والألوان حسب التوافر وقت الطلب.",
+        "en": "A card holder, clock and two pen holders. Pens and colours are subject to availability when ordering."
+      }
+    }
+  },
+  {
+    "slug": "gold-watch-cards-pen",
+    "name": {
+      "ar": "مقلمة كريستال بساعة",
+      "en": "Crystal Desk Organizer"
+    },
+    "description": {
+      "ar": "ساعة وحامل كروت ومقلمة كريستال. الأقلام والألوان حسب التوافر وقت الطلب.",
+      "en": "A crystal clock, card holder and pen cup. Pens and colours are subject to availability when ordering."
+    },
+    "color": "gold",
+    "price": 1800.0,
+    "show_price": true,
+    "is_purchasable": false,
+    "in_stock": true,
+    "stock_left": null,
+    "dimensions": {
+      "ar": "",
+      "en": ""
+    },
+    "materials": {
+      "ar": "",
+      "en": ""
+    },
+    "care": {
+      "ar": "",
+      "en": ""
+    },
+    "model_3d": null,
+    "cover": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/covers/gold-watch-cards-pen-1.jpg",
+    "images": [
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-watch-cards-pen-1.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-watch-cards-pen-2.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-watch-cards-pen-3.jpg"
+    ],
+    "featured": false,
+    "seo": {
+      "title": {
+        "ar": "مقلمة كريستال بساعة",
+        "en": "Crystal Desk Organizer"
+      },
+      "description": {
+        "ar": "ساعة وحامل كروت ومقلمة كريستال. الأقلام والألوان حسب التوافر وقت الطلب.",
+        "en": "A crystal clock, card holder and pen cup. Pens and colours are subject to availability when ordering."
+      }
+    }
+  },
+  {
+    "slug": "gold-watch-black-pen",
+    "name": {
+      "ar": "بينور",
+      "en": "Pennor"
+    },
+    "description": {
+      "ar": "ساعة كريستال مع حامل قلم، بقاعدة شفافة وتفاصيل ذهبية وقلم أسود وذهبي. الأقلام والألوان حسب التوافر وقت الطلب.",
+      "en": "A crystal clock with a pen holder on a clear base, with gold details and a black-and-gold pen. Pens and colours are subject to availability when ordering."
+    },
+    "color": "gold",
+    "price": 2000.0,
+    "show_price": true,
+    "is_purchasable": false,
+    "in_stock": true,
+    "stock_left": null,
+    "dimensions": {
+      "ar": "",
+      "en": ""
+    },
+    "materials": {
+      "ar": "",
+      "en": ""
+    },
+    "care": {
+      "ar": "",
+      "en": ""
+    },
+    "model_3d": null,
+    "cover": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/covers/gold-watch-black-pen-2.jpg",
+    "images": [
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-watch-black-pen-1.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-watch-black-pen-2.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-watch-black-pen-3.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-watch-black-pen-4.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-watch-black-pen-5.jpg"
+    ],
+    "featured": false,
+    "seo": {
+      "title": {
+        "ar": "بينور",
+        "en": "Pennor"
+      },
+      "description": {
+        "ar": "ساعة كريستال مع حامل قلم، بقاعدة شفافة وتفاصيل ذهبية وقلم أسود وذهبي. الأقلام والألوان حسب التوافر وقت الطلب.",
+        "en": "A crystal clock with a pen holder on a clear base, with gold details and a black-and-gold pen. Pens and colours are subject to availability when ordering."
+      }
+    }
+  },
+  {
+    "slug": "gold-crystal-watch-black-base-pens",
+    "name": {
+      "ar": "ساعة كريستال ذهبية بقاعدة سوداء وحامل أقلام",
+      "en": "Gold Crystal Clock with Black Base & Pen Holder"
+    },
+    "description": {
+      "ar": "ساعة كريستال ذهبية على قاعدة سوداء أنيقة مع حاملين للأقلام.",
+      "en": "Gold crystal clock on an elegant black base with pen holders."
+    },
+    "color": "gold",
+    "price": null,
+    "show_price": true,
+    "is_purchasable": false,
+    "in_stock": true,
+    "stock_left": null,
+    "dimensions": {
+      "ar": "",
+      "en": ""
+    },
+    "materials": {
+      "ar": "",
+      "en": ""
+    },
+    "care": {
+      "ar": "",
+      "en": ""
+    },
+    "model_3d": null,
+    "cover": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/covers/gold-crystal-watch-black-base-pens-1.jpg",
+    "images": [
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-crystal-watch-black-base-pens-1.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-crystal-watch-black-base-pens-2.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-crystal-watch-black-base-pens-3.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-crystal-watch-black-base-pens-4.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/gold-crystal-watch-black-base-pens-5.jpg"
+    ],
+    "featured": false,
+    "seo": {
+      "title": {
+        "ar": "ساعة كريستال ذهبية بقاعدة سوداء وحامل أقلام",
+        "en": "Gold Crystal Clock with Black Base & Pen Holder"
+      },
+      "description": {
+        "ar": "ساعة كريستال ذهبية على قاعدة سوداء أنيقة مع حاملين للأقلام.",
+        "en": "Gold crystal clock on an elegant black base with pen holders."
+      }
+    }
+  },
+  {
+    "slug": "silver-watch-black-base-2black-pens",
+    "name": {
+      "ar": "ساعة فضية بقاعدة سوداء وحاملين أسود للأقلام",
+      "en": "Silver Clock with Black Base & 2 Black Pen Holders"
+    },
+    "description": {
+      "ar": "ساعة كريستال فضية على قاعدة سوداء مع حاملين أسود للأقلام.",
+      "en": "Silver crystal clock on a black base with two black pen holders."
+    },
+    "color": "silver",
+    "price": null,
+    "show_price": true,
+    "is_purchasable": false,
+    "in_stock": true,
+    "stock_left": null,
+    "dimensions": {
+      "ar": "",
+      "en": ""
+    },
+    "materials": {
+      "ar": "",
+      "en": ""
+    },
+    "care": {
+      "ar": "",
+      "en": ""
+    },
+    "model_3d": null,
+    "cover": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/covers/silver-watch-black-base-2black-pens-3.jpg",
+    "images": [
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-black-base-2black-pens-1.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-black-base-2black-pens-2.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-black-base-2black-pens-3.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-black-base-2black-pens-4.jpg"
+    ],
+    "featured": false,
+    "seo": {
+      "title": {
+        "ar": "ساعة فضية بقاعدة سوداء وحاملين أسود للأقلام",
+        "en": "Silver Clock with Black Base & 2 Black Pen Holders"
+      },
+      "description": {
+        "ar": "ساعة كريستال فضية على قاعدة سوداء مع حاملين أسود للأقلام.",
+        "en": "Silver crystal clock on a black base with two black pen holders."
+      }
+    }
+  },
+  {
+    "slug": "silver-watch-cards-thin",
+    "name": {
+      "ar": "ساعة فضية مع حامل بطاقات رفيع",
+      "en": "Silver Clock with Thin Card Holder"
+    },
+    "description": {
+      "ar": "ساعة كريستال فضية على قاعدة شفافة مع حامل بطاقات وحاملين للأقلام وقلمين فضيين رفيعين.",
+      "en": "Silver crystal clock on a clear base with a card holder and two slim silver pens."
+    },
+    "color": "silver",
+    "price": null,
+    "show_price": true,
+    "is_purchasable": false,
+    "in_stock": true,
+    "stock_left": null,
+    "dimensions": {
+      "ar": "",
+      "en": ""
+    },
+    "materials": {
+      "ar": "",
+      "en": ""
+    },
+    "care": {
+      "ar": "",
+      "en": ""
+    },
+    "model_3d": null,
+    "cover": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/covers/silver-watch-cards-thin-4.jpg",
+    "images": [
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-cards-thin-1.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-cards-thin-2.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-cards-thin-3.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-cards-thin-4.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-cards-thin-5.jpg"
+    ],
+    "featured": false,
+    "seo": {
+      "title": {
+        "ar": "ساعة فضية مع حامل بطاقات رفيع",
+        "en": "Silver Clock with Thin Card Holder"
+      },
+      "description": {
+        "ar": "ساعة كريستال فضية على قاعدة شفافة مع حامل بطاقات وحاملين للأقلام وقلمين فضيين رفيعين.",
+        "en": "Silver crystal clock on a clear base with a card holder and two slim silver pens."
+      }
+    }
+  },
+  {
+    "slug": "silver-watch-cards-thick-pen",
+    "name": {
+      "ar": "ساعة فضية مع حامل بطاقات وقلم سميك",
+      "en": "Silver Clock with Card Holder & Thick Pen"
+    },
+    "description": {
+      "ar": "ساعة كريستال فضية على قاعدة شفافة مع حامل بطاقات وحاملين للأقلام وقلمين فضيين سميكين.",
+      "en": "Silver crystal clock on a clear base with a card holder and two thick silver pens."
+    },
+    "color": "silver",
+    "price": null,
+    "show_price": true,
+    "is_purchasable": false,
+    "in_stock": true,
+    "stock_left": null,
+    "dimensions": {
+      "ar": "",
+      "en": ""
+    },
+    "materials": {
+      "ar": "",
+      "en": ""
+    },
+    "care": {
+      "ar": "",
+      "en": ""
+    },
+    "model_3d": null,
+    "cover": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/covers/silver-watch-cards-thick-pen-2.jpg",
+    "images": [
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-cards-thick-pen-1.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-cards-thick-pen-2.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-cards-thick-pen-3.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-cards-thick-pen-4.jpg"
+    ],
+    "featured": false,
+    "seo": {
+      "title": {
+        "ar": "ساعة فضية مع حامل بطاقات وقلم سميك",
+        "en": "Silver Clock with Card Holder & Thick Pen"
+      },
+      "description": {
+        "ar": "ساعة كريستال فضية على قاعدة شفافة مع حامل بطاقات وحاملين للأقلام وقلمين فضيين سميكين.",
+        "en": "Silver crystal clock on a clear base with a card holder and two thick silver pens."
+      }
+    }
+  },
+  {
+    "slug": "silver-watch-black-pen-card",
+    "name": {
+      "ar": "ساعة فضية مع حامل قلم أسود وكارد",
+      "en": "Silver Clock with Black Pen Holder & Card"
+    },
+    "description": {
+      "ar": "ساعة كريستال فضية مع حامل قلم أسود وحامل كروت.",
+      "en": "Silver crystal clock with a black pen holder and card holder."
+    },
+    "color": "silver",
+    "price": null,
+    "show_price": true,
+    "is_purchasable": false,
+    "in_stock": true,
+    "stock_left": null,
+    "dimensions": {
+      "ar": "",
+      "en": ""
+    },
+    "materials": {
+      "ar": "",
+      "en": ""
+    },
+    "care": {
+      "ar": "",
+      "en": ""
+    },
+    "model_3d": null,
+    "cover": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/covers/silver-watch-black-pen-card-3.jpg",
+    "images": [
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-black-pen-card-1.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-black-pen-card-2.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-black-pen-card-3.jpg",
+      "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/crystal/gallery/silver-watch-black-pen-card-4.jpg"
+    ],
+    "featured": false,
+    "seo": {
+      "title": {
+        "ar": "ساعة فضية مع حامل قلم أسود وكارد",
+        "en": "Silver Clock with Black Pen Holder & Card"
+      },
+      "description": {
+        "ar": "ساعة كريستال فضية مع حامل قلم أسود وحامل كروت.",
+        "en": "Silver crystal clock with a black pen holder and card holder."
+      }
+    }
+  }
+]
