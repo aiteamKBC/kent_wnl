@@ -56,7 +56,6 @@ INSTALLED_APPS = [
     "anymail",
     "imagekit",
     "solo",
-    "axes",
     # Project apps
     "apps.core",
     "apps.catalog",
@@ -78,8 +77,6 @@ MIDDLEWARE = [
     "django.contrib.auth.middleware.AuthenticationMiddleware",
     "django.contrib.messages.middleware.MessageMiddleware",
     "django.middleware.clickjacking.XFrameOptionsMiddleware",
-    # django-axes must be last
-    "axes.middleware.AxesMiddleware",
 ]
 
 ROOT_URLCONF = "config.urls"
@@ -107,7 +104,6 @@ DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
 # --------------------------------------------------------------------------- auth
 AUTHENTICATION_BACKENDS = [
-    "axes.backends.AxesStandaloneBackend",
     "django.contrib.auth.backends.ModelBackend",
 ]
 AUTH_PASSWORD_VALIDATORS = [
@@ -119,9 +115,6 @@ AUTH_PASSWORD_VALIDATORS = [
     {"NAME": "django.contrib.auth.password_validation.CommonPasswordValidator"},
     {"NAME": "django.contrib.auth.password_validation.NumericPasswordValidator"},
 ]
-AXES_FAILURE_LIMIT = 5
-AXES_COOLOFF_TIME = 1  # hours
-AXES_RESET_ON_SUCCESS = True
 
 # --------------------------------------------------------------------------- i18n
 LANGUAGE_CODE = "ar"
@@ -443,12 +436,6 @@ UNFOLD_NAVIGATION = [
                 "admin:django_q_failure_changelist",
                 "error",
                 "django_q.view_failure",
-            ),
-            _nav(
-                _("Login lockouts"),
-                "admin:axes_accessattempt_changelist",
-                "lock",
-                "axes.view_accessattempt",
             ),
         ],
     },
