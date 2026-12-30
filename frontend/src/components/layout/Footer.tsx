@@ -49,7 +49,7 @@ export function Footer() {
           to: lp(lang, '/personalization'),
         },
         { label: tr('طلبات بالكميات', 'Bulk orders'), to: lp(lang, '/corporate') },
-        { label: tr('تجهيز المكاتب', 'Office fit-out'), to: lp(lang, '/corporate') },
+        { label: tr('تجهيز المكاتب', 'Office fit-out'), to: lp(lang, '/office-setup') },
       ],
     },
   ]

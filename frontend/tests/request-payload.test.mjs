@@ -39,6 +39,16 @@ test('requests without attachments keep a JSON body', () => {
   assert.equal(requestPayload(data), data)
 })
 
+test('a full nameplate proof has its own multipart field even without logo attachments', () => {
+  const preview = new File(['full proof'], 'nameplate-preview.png', { type: 'image/png' })
+  for (const files of [[], [new File(['logo'], 'one.png'), new File(['logo'], 'two.png'), new File(['logo'], 'three.png')]]) {
+    const body = requestPayload({ request_kind: 'personalization' }, files, preview)
+    assert.ok(body instanceof FormData)
+    assert.equal(body.get('personalization_preview').name, preview.name)
+    assert.equal(body.getAll('files').length, files.length)
+  }
+})
+
 test('minimum request date crosses calendar and year boundaries', () => {
   assert.equal(earliestRequestDate(new Date(2026, 11, 28, 23, 30)), '2027-01-04')
   assert.equal(earliestRequestDate(new Date(2028, 1, 25)), '2028-03-03')

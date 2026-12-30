@@ -1,3 +1,6 @@
+import { ActionGate } from '@/components/product/ActionGate'
+import { CatalogImage } from '@/components/product/CatalogImage'
+import { CatalogueSpecifications } from '@/components/product/CatalogueSpecifications'
 import { studioImage, studioImageUrl } from '@/lib/studioImages'
 import { backdropAttributes, stageAttributes } from '@/lib/productPresentation'
 import { BackButton } from "@/components/layout/BackButton";
@@ -22,8 +25,10 @@ import { QtyStepper } from "@/components/ui/QtyStepper";
 import { SwatchDot } from "@/components/ui/Swatch";
 import { cx, formatNumber } from "@/lib/format";
 import type { Lang } from "@/lib/i18n-config";
-import { type SetColor, useSetColors } from "@/lib/setColors";
-import { cartLineFor, setTitle } from "@/lib/shop";
+import { useSetColors, useAllSets, viewerColors } from "@/lib/setColors";
+import { configurationOptions, configurationLabels, SET_CONFIGURATIONS } from '@/lib/setConfigurations';
+import { useInlineColor } from "@/lib/useInlineColor";
+import { cartLineFor, selectionCartLineFor, setTitle } from "@/lib/shop";
 import { useCartToggle } from "@/lib/useCartToggle";
 import type {
   Finish,
@@ -90,27 +95,6 @@ function FinishTile({
   );
 }
 
-/** Another colour of the same set: looks like a finish tile, and opens that colour's set. */
-function ColorLinkTile({ color }: { color: SetColor }) {
-  const lang = useLang();
-  const { finish } = color;
-  return (
-    <li>
-      <Link className="finish-tile" to={lp(lang, `/products/${color.slug}`)}>
-        <span
-          className="finish-tile-swatch"
-          style={{
-            background: finish.swatch_image
-              ? `center/cover url(${finish.swatch_image})`
-              : `linear-gradient(135deg, ${finish.swatch_hex} 0 55%, color-mix(in srgb, ${finish.swatch_hex} 55%, #000) 55%)`,
-          }}
-        />
-        <span className="finish-tile-name">{finish.name}</span>
-      </Link>
-    </li>
-  );
-}
-
 /** “Add to cart”, or “remove from cart” once the item is in it, with a matching icon. */
 function CartToggleButton({
   inCart,
@@ -153,6 +137,8 @@ function PieceCard({
   set,
   shown,
   onShow,
+  onColor,
+  busy,
 }: {
   piece: SetComponent;
   set: ProductDetail;
@@ -160,10 +146,15 @@ function PieceCard({
   shown: boolean;
   /** Select this piece and show its photo first. */
   onShow: () => void;
+  onColor: (slug: string, finish: string) => void;
+  busy: boolean;
 }) {
   const lang = useLang();
   const tr = (ar: string, en: string) => (lang === "ar" ? ar : en);
   const to = lp(lang, `/products/${piece.slug}`);
+  const colors = piece.color_variants?.length
+    ? piece.color_variants
+    : (piece.finishes ?? []).map((finish) => ({ slug: piece.slug, finish }));
   const image = studioImage(piece.image);
   const canBuy =
     piece.is_available &&
@@ -171,11 +162,11 @@ function PieceCard({
     piece.price !== null &&
     piece.in_stock;
   const cart = useCartToggle(
-    canBuy
+    piece.is_available
       ? {
           slug: piece.slug,
           name: piece.name,
-          collection: set.collection.name,
+          collection: piece.collection?.name ?? set.collection.name,
           finish: piece.finish
             ? {
                 slug: piece.finish.slug,
@@ -184,7 +175,8 @@ function PieceCard({
               }
             : null,
           image: image?.renditions.thumb ?? image?.src ?? null,
-          unitPrice: piece.price!,
+          unitPrice: piece.price,
+          purchasable: Boolean(canBuy),
         }
       : null,
   );
@@ -192,25 +184,31 @@ function PieceCard({
     <article className={cx("piece-card", shown && "is-shown")}>
       <div className="piece-card-body">
         <h3>{piece.name}</h3>
-        {piece.finishes && piece.finishes.length > 0 && (
+        {piece.is_available && colors.length > 0 && (
           <ul
             className="shop-swatches"
             aria-label={tr("الألوان المتاحة", "Available finishes")}
           >
-            {piece.finishes.map((f) => (
-              <li key={f.slug}>
-                <Link
-                  to={`${to}?finish=${encodeURIComponent(f.slug)}`}
+            {colors.map(({ slug, finish: f }) => (
+              <li key={`${slug}-${f.slug}`}>
+                <button type="button"
+                  onClick={() => onColor(slug, f.slug)}
                   aria-label={f.name}
+                  title={f.name}
+                  aria-current={slug === piece.slug && f.slug === piece.finish?.slug ? 'true' : undefined}
                 >
                   <SwatchDot finish={f} size={16} />
-                </Link>
+                </button>
               </li>
             ))}
           </ul>
         )}
         <Availability inStock={piece.in_stock} className="is-plain" />
         <dl>
+          <div>
+            <dt>{tr("السعر:", "Price:")}</dt>
+            <dd>{piece.price === null ? tr("السعر عند الطلب", "Price on request") : `${formatNumber(piece.price, lang)} ${tr("ج.م", "EGP")}`}</dd>
+          </div>
           <div>
             <dt>{tr("المقاس:", "Size:")}</dt>
             <dd className="num">{piece.dimensions || "—"}</dd>
@@ -221,12 +219,12 @@ function PieceCard({
           </div>
         </dl>
         <div className="piece-card-actions">
-          <CartToggleButton
+          <ActionGate group="pieces" action="cart"><CartToggleButton
             inCart={cart.inCart}
-            disabled={!canBuy}
+            disabled={!piece.is_available || busy}
             onClick={() => cart.toggle()}
             label={piece.name}
-          />
+          /></ActionGate>
           {piece.is_available ? (
             <Link to={to} className="k-btn k-btn-outline">
               {tr("تفاصيل القطعة", "Piece details")}
@@ -246,7 +244,7 @@ function PieceCard({
             `Show ${piece.name} in the large photo`,
           )}
         >
-          <img
+          <CatalogImage
             src={image.renditions.card ?? image.src}
             srcSet={image.srcset || undefined}
             sizes="(min-width: 1024px) 220px, (min-width: 640px) 30vw, 40vw"
@@ -265,7 +263,11 @@ function PieceCard({
 }
 
 /** Full-set page from the approved design (22): the set, its pieces, contents and care. */
-export function SetDetail({ product }: { product: ProductDetail }) {
+export function SetDetail({ product: originalProduct }: { product: ProductDetail }) {
+  const setColor = useInlineColor(originalProduct.slug);
+  const product = setColor.selected?.product ?? originalProduct;
+  const [pieceChoices, setPieceChoices] = useState<{ owner: string; items: Record<number, { product: ProductDetail; finish: string }> }>({ owner: product.slug, items: {} });
+  const choices = pieceChoices.owner === product.slug ? pieceChoices.items : {};
   const navigate = useNavigate();
   const lang = useLang();
   const tr = (ar: string, en: string) => (lang === "ar" ? ar : en);
@@ -273,6 +275,8 @@ export function SetDetail({ product }: { product: ProductDetail }) {
   const buyNow = useCart((s) => s.buyNow);
   // Its own finishes plus the other colours the same set comes in (each opens its own page).
   const colors = useSetColors(product);
+  const { data: allSets } = useAllSets();
+  const configurations = configurationOptions(product, allSets?.results ?? []);
   const [params] = useSearchParams();
   const [picked, setPicked] = useState<string | null>(() => {
     const requested = params.get("finish");
@@ -283,6 +287,7 @@ export function SetDetail({ product }: { product: ProductDetail }) {
   const [qty, setQty] = useState(1);
   // A piece the visitor asked to see larger: its photo takes the set's main photo.
   const [shownPiece, setShownPiece] = useState<number | null>(null);
+  const pieceColor = useInlineColor(product.slug);
   // “Personalize your set”: the main photo becomes the nameplate, as on the home page.
   const [signature, setSignature] = useState(false);
   const galleryRef = useRef<HTMLDivElement>(null);
@@ -290,7 +295,7 @@ export function SetDetail({ product }: { product: ProductDetail }) {
   const finish =
     picked && product.finishes.some((f) => f.slug === picked)
       ? picked
-      : (product.default_finish ?? product.finishes[0]?.slug ?? null);
+      : (setColor.selected?.finish ?? product.default_finish ?? product.finishes[0]?.slug ?? null);
   const title = setTitle(product, lang);
   const personalizationUrl = lp(lang, `/personalization?${new URLSearchParams({
     product: product.slug,
@@ -298,11 +303,11 @@ export function SetDetail({ product }: { product: ProductDetail }) {
     qty: String(qty),
   })}`);
   const nameplate = product.components.find((piece) =>
-    piece.product_type === 'nameplates' || piece.slug === 'leyenda-letter-holder'
+    piece.product_type === 'nameplates'
   );
   const inStock = product.in_stock !== false;
   const line = inStock ? cartLineFor(product, finish) : null;
-  const heroCart = useCartToggle(line);
+  const heroCart = useCartToggle(selectionCartLineFor(product, finish));
 
   const images = useMemo<ProductImage[]>(() => {
     const byFinish = finish ? product.images_by_finish[finish] : undefined;
@@ -311,28 +316,38 @@ export function SetDetail({ product }: { product: ProductDetail }) {
       (image): image is ProductImage => Boolean(image),
     );
     // The admin's studio photo leads, as on the set cards.
-    return product.card_image && !picked
+    return product.card_image && !picked && !setColor.selected
       ? [
           { ...product.card_image, id: -1, finish: null, is_primary: true },
           ...gallery,
         ]
       : gallery;
-  }, [product, finish, picked]);
+  }, [product, finish, picked, setColor.selected]);
 
-  const components = product.components;
-  const shown = shownPiece !== null ? components[shownPiece] : undefined;
-  const displayedProduct = shown ?? product;
-  const galleryImages = useMemo<ProductImage[]>(
-    () =>
-      shown?.image
-        ? [
-            { ...shown.image, id: -2, alt: shown.image.alt || shown.name },
-          ]
-        : shown ? [] : images,
-    [shown, images],
-  );
+  const components = product.components.map((base, index): SetComponent => {
+    const choice = choices[index];
+    if (!choice) return base;
+    const item = choice.product;
+    const selected = item.finishes.find((f) => f.slug === choice.finish) ?? item.finishes[0] ?? null;
+    const photos = item.images_by_finish[choice.finish]?.length ? item.images_by_finish[choice.finish] : item.images;
+    return { ...base, collection: item.collection, slug: item.slug, name: item.name, finish: selected, finishes: item.finishes, image: photos[0] ?? item.image, price: item.price, dimensions: item.dimensions, in_stock: item.in_stock !== false, is_purchasable: item.is_purchasable, model_3d: item.model_3d, color_variants: item.color_variants };
+  });
+  const baseShown = shownPiece !== null ? components[shownPiece] : undefined;
+  const selectedChoice = shownPiece !== null ? choices[shownPiece] : undefined;
+  const selectedPiece = selectedChoice?.product;
+  const pieceFinish = selectedPiece?.finishes.find((f) => f.slug === selectedChoice?.finish) ?? selectedPiece?.finishes[0] ?? null;
+  const pieceImages = selectedPiece ? (selectedPiece.images_by_finish[pieceFinish?.slug ?? '']?.length ? selectedPiece.images_by_finish[pieceFinish!.slug] : selectedPiece.images) : [];
+  const shown = baseShown && selectedPiece ? { ...baseShown, slug: selectedPiece.slug, name: selectedPiece.name, finish: pieceFinish, image: pieceImages[0] ?? null, price: selectedPiece.price, in_stock: selectedPiece.in_stock !== false, model_3d: selectedPiece.model_3d, color_variants: selectedPiece.color_variants } : baseShown;
+  const displayedProduct = selectedPiece ?? shown ?? product;
+  const displayedColors = viewerColors(colors, shown);
+  const displayedColorState = shown ? pieceColor : setColor;
+  const pieceLine = selectedPiece ? selectionCartLineFor(selectedPiece, pieceFinish?.slug) : null;
+  const selectedPieceCart = useCartToggle(pieceLine);
+  const galleryImages: ProductImage[] = selectedPiece ? pieceImages : shown?.image
+    ? [{ ...shown.image, id: -2, alt: shown.image.alt || shown.name }]
+    : shown ? [] : images;
   // The album: the set's photos (in the chosen finish), then one photo per piece.
-  const album = useMemo<AlbumPhoto[]>(() => {
+  const album: AlbumPhoto[] = (() => {
     const seen = new Set<string>();
     const photos: AlbumPhoto[] = [];
     const push = (
@@ -347,8 +362,14 @@ export function SetDetail({ product }: { product: ProductDetail }) {
     images.forEach((img, i) => push(`set-${img.id}-${i}`, img, product.name));
     components.forEach((c, i) => push(`piece-${c.slug}-${i}`, c.image, c.name));
     return photos;
-  }, [images, components, product.name]);
+  })();
+  const selectPieceColor = async (i: number, slug: string, finish: string) => {
+    const choice = await pieceColor.select(slug, finish);
+    if (choice) setPieceChoices((previous) => ({ owner: product.slug, items: { ...(previous.owner === product.slug ? previous.items : {}), [i]: choice } }));
+  };
   const showPiece = (i: number | null) => {
+    const item = i !== null ? components[i] : undefined;
+    if (item && !choices[i!]) void selectPieceColor(i!, item.slug, item.finish?.slug ?? item.finishes?.[0]?.slug ?? '');
     setShownPiece(i);
     setSignature(i === null);
     setMediaView("photos");
@@ -380,25 +401,18 @@ export function SetDetail({ product }: { product: ProductDetail }) {
       });
     }
   }
-  const units = components.reduce((n, c) => n + c.quantity, 0);
-  const kinds = new Set(components.map((c) => c.product_type)).size;
+  const units = product.piece_count ?? components.reduce((n, c) => n + c.quantity, 0);
   const unitsText = counted(
     units,
     lang,
     ["وحدة", "وحدتان", "وحدات", "وحدة"],
     ["unit", "units"],
   );
-  const kindsText = counted(
-    kinds,
-    lang,
-    ["نوع", "نوعان", "أنواع", "نوعًا"],
-    ["type", "types"],
-  );
   const careImage = product.images.find((i) => i.id !== images[0]?.id) ?? null;
 
   return (
     <div className="set-detail container-k">
-      <BackButton fallback="/sets" />
+      <BackButton sticky fallback="/sets" label={tr("رجوع لكل الأطقم", "Back to all sets")} />
       <div className="set-detail-top">
         <nav
           aria-label={tr("مسار التصفح", "Breadcrumb")}
@@ -431,10 +445,8 @@ export function SetDetail({ product }: { product: ProductDetail }) {
               </>
             )}
           </h1>
-          {(product.short_description || product.description) && (
-            <p className="set-detail-lead">
-              {product.short_description || product.description}
-            </p>
+          {(product.materials || product.short_description || product.description) && (
+            <CatalogueSpecifications materials={product.materials} description={product.description || product.short_description} lang={lang} />
           )}
           <div className="set-detail-price">
             <div>
@@ -457,34 +469,79 @@ export function SetDetail({ product }: { product: ProductDetail }) {
             </div>
           </div>
 
-          {colors.length > 0 && (
+          {displayedColors.length > 0 && (
             <div className="set-detail-field" id="finish">
               <span className="set-detail-label">
-                {tr("الألوان المتاحة", "Available colours")}
+                {shown ? tr('ألوان القطعة المعروضة', 'Displayed piece colours') : tr("الألوان المتاحة", "Available colours")}
               </span>
               <ul className="finish-tiles">
-                {colors.map((c) =>
-                  c.current ? (
-                    <FinishTile
-                      key={c.finish.slug}
-                      finish={c.finish}
-                      selected={c.finish.slug === finish}
-                      onSelect={() => {
-                        setPicked(c.finish.slug);
-                        setShownPiece(null);
-                        setSignature(false);
-                        setMediaView("photos");
-                      }}
-                    />
-                  ) : (
-                    <ColorLinkTile key={c.slug} color={c} />
-                  ),
-                )}
+                {displayedColors.map((c) => <FinishTile
+                  key={`${c.slug}:${c.finish.slug}`}
+                  finish={c.finish}
+                  selected={c.current && (shown ? c.finish.slug === shown.finish?.slug : c.finish.slug === finish)}
+                  onSelect={() => {
+                    if (shown && shownPiece !== null) {
+                      setMediaView('photos');
+                      void selectPieceColor(shownPiece, c.slug, c.finish.slug);
+                      return;
+                    }
+                    pieceColor.reset(); setShownPiece(null); setSignature(false); setMediaView('photos');
+                    setPicked(null); void setColor.select(c.slug, c.finish.slug);
+                  }}
+                />)}
               </ul>
+              {displayedColorState.busy && <small role="status">{shown ? tr('جارٍ تحديث لون القطعة…', 'Updating piece color…') : tr('جارٍ تحديث لون الطقم…', 'Updating set color…')}</small>}
+              {displayedColorState.error && <small role="alert">{tr('تعذر تحميل اللون، حاولي مرة أخرى.', 'Unable to load color. Please retry.')}</small>}
             </div>
           )}
 
-          {line && (
+          {configurations.length > 1 && (
+            <div className="set-detail-field" aria-busy={setColor.busy}>
+              <span className="set-detail-label">{tr('تجهيز الطقم', 'Set configuration')}</span>
+              <div className="flex flex-wrap gap-2" role="group" aria-label={tr('تجهيز الطقم', 'Set configuration')}>
+                {configurations.map(option => (
+                  <button key={option.kind} type="button" className="k-btn k-btn-outline"
+                    disabled={setColor.busy}
+                    aria-pressed={SET_CONFIGURATIONS[product.slug]?.kind === option.kind}
+                    onClick={() => {
+                      pieceColor.reset(); setShownPiece(null); setSignature(false); setMediaView('photos'); setPicked(null);
+                      void setColor.select(option.product.slug, option.product.finishes[0]?.slug ?? '');
+                    }}>
+                    {tr(...configurationLabels[option.kind])}
+                    {' · '}{option.product.price === null ? tr('السعر عند الطلب', 'Price on request') : `${formatNumber(option.product.price, lang)} ${tr('ج.م', 'EGP')}`}
+                    {option.changesColor && <small> ({option.product.finishes[0]?.name})</small>}
+                  </button>
+                ))}
+              </div>
+              <small>{tr('السعر والصورة والمحتويات حسب التجهيز واللون المختارين.', 'Price, photo and contents reflect the selected configuration and color.')}</small>
+              {SET_CONFIGURATIONS[product.slug]?.kind === 'nameplate' && SET_CONFIGURATIONS[product.slug]?.color === 'brown' && (
+                <div className="flex flex-wrap gap-2 mt-2" aria-label={tr('شكل لوحة الاسم', 'Nameplate shape')}>
+                  {(allSets?.results ?? []).filter(item => ['leyenda-brown-oval-set', 'leyenda-brown-nameplate-set'].includes(item.slug)).map(item => (
+                    <button key={item.slug} type="button" className="k-btn k-btn-outline" aria-pressed={product.slug === item.slug}
+                      onClick={() => { pieceColor.reset(); setShownPiece(null); setSignature(false); setMediaView('photos'); setPicked(null); void setColor.select(item.slug, item.finishes[0]?.slug ?? ''); }}>
+                      {item.slug === 'leyenda-brown-oval-set' ? tr('لوحة بيضاوية', 'Oval nameplate') : tr('لوحة مستطيلة', 'Rectangular nameplate')}
+                    </button>
+                  ))}
+                </div>
+              )}
+            </div>
+          )}
+
+          {!configurations.length && product.related?.some((item) => item.is_full_set) && (
+            <div className="set-detail-field">
+              <span className="set-detail-label">{tr('اختيارات الطقم', 'Set options')}</span>
+              <div className="flex flex-wrap gap-2">
+                <span className="k-btn k-btn-outline" aria-current="true">{product.name}</span>
+                {product.related.filter((item) => item.is_full_set).map((item) => (
+                  <Link key={item.slug} className="k-btn k-btn-outline" to={lp(lang, `/products/${item.slug}`)}>
+                    {item.name}
+                  </Link>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {inStock && (
             <div className="set-detail-field is-row">
               <span className="set-detail-label">
                 {tr("الكمية", "Quantity")}
@@ -498,48 +555,47 @@ export function SetDetail({ product }: { product: ProductDetail }) {
           )}
 
           <div className="set-detail-actions">
-            {/* Shown on every set for now. It works once the admin gives the set a price and marks
-                it purchasable; until then it stays disabled with a short note. */}
-            <button
+            {/* Priced items proceed to checkout; other available sets request price confirmation. */}
+            <ActionGate group="sets" action="buy"><button
               type="button"
               className="k-btn k-btn-primary set-detail-buy"
-              disabled={!line}
+              disabled={!inStock || setColor.busy}
               aria-describedby={line ? undefined : "set-buy-note"}
               onClick={() => {
-                if (!line) return;
-                buyNow(line, Math.min(qty, product.stock_left ?? 20));
-                navigate(lp(lang, "/checkout?pay=card"));
+                if (!inStock) return;
+                buyNow(selectionCartLineFor(product, finish), Math.min(qty, product.stock_left ?? 20));
+                navigate(lp(lang, "/checkout"));
               }}
             >
               <CreditCard size={18} strokeWidth={1.5} aria-hidden="true" />
               {tr("اشترِ الآن", "Buy now")}
-            </button>
-            <CartToggleButton
+            </button></ActionGate>
+            <ActionGate group="sets" action="cart"><CartToggleButton
               inCart={heroCart.inCart}
-              disabled={!line}
+              disabled={setColor.busy}
               onClick={() =>
                 heroCart.toggle(Math.min(qty, product.stock_left ?? 20))
               }
               label={product.name}
-            />
+            /></ActionGate>
             <div className="set-detail-extras">
               {/* Opens the design page for this set, with the chosen finish and quantity. */}
               {product.is_personalizable ? (
-                <Link className="k-btn k-btn-outline set-detail-personalize" to={personalizationUrl}>
+                <ActionGate group="sets" action="personalize"><Link className="k-btn k-btn-outline set-detail-personalize" to={personalizationUrl}>
                   {tr("خصص طقمك", "Personalize your set")}
-                </Link>
+                </Link></ActionGate>
               ) : (
-                <button
+                <ActionGate group="sets" action="personalize"><button
                   type="button"
                   className="k-btn k-btn-outline set-detail-personalize"
                   disabled
                   title={tr("التخصيص غير متاح لهذا الطقم حاليًا", "Personalization is currently unavailable for this set")}
                 >
                   {tr("خصص طقمك", "Personalize your set")}
-                </button>
+                </button></ActionGate>
               )}
               {/* Use the selected piece's model, or the full set when no piece is selected. */}
-              <button
+              <ActionGate group="sets" action="model_3d"><button
                 type="button"
                 className="k-btn k-btn-outline set-detail-3d"
                 onClick={show3d}
@@ -555,17 +611,17 @@ export function SetDetail({ product }: { product: ProductDetail }) {
               >
                 <Box size={18} strokeWidth={1.5} aria-hidden="true" />
                 {tr("شاهد الطقم ثلاثي الأبعاد", "View the set in 3D")}
-              </button>
-              <TryOnDeskButton
+              </button></ActionGate>
+              <ActionGate group="sets" action="model_3d"><TryOnDeskButton
                 product={product}
                 finish={product.finishes.find((f) => f.slug === finish) ?? null}
                 className="k-btn k-btn-outline set-detail-3d"
-              />
+              /></ActionGate>
             </div>
             {!line && (
               <p id="set-buy-note" className="set-detail-buy-note">
                 {inStock
-                  ? tr("الشراء أونلاين لهذا الطقم غير متاح حاليًا.", "Online purchase is currently unavailable for this set.")
+                  ? tr("يمكنك إرسال طلب الشراء الآن؛ نؤكد السعر والتوصيل معك قبل التنفيذ. لتسجيل النقش اختاري «خصّص طقمك» أولًا.", "You can submit a purchase request now; we will confirm price and delivery before production. Choose ‘Personalize your set’ first to add engraving.")
                   : tr("هذا الطقم غير متوفر حاليًا.", "This set is currently out of stock.")}
               </p>
             )}
@@ -617,7 +673,13 @@ export function SetDetail({ product }: { product: ProductDetail }) {
                   <span className="sr-only">
                     {tr("معروض الآن:", "Now showing:")} {shown.name}
                   </span>
-                  <button type="button" onClick={() => { setShownPiece(null); setMediaView("photos"); }}>
+                  {shown.is_available && <Link
+                    className="set-detail-signature-link"
+                    to={lp(lang, `/products/${shown.slug}${shown.finish ? `?finish=${encodeURIComponent(shown.finish.slug)}` : ''}`)}
+                  >
+                    {tr("تفاصيل القطعة وألوانها", "Piece details and colors")}
+                  </Link>}
+                  <button type="button" onClick={() => { pieceColor.reset(); setShownPiece(null); setMediaView("photos"); }}>
                     <X size={15} strokeWidth={1.6} aria-hidden="true" />
                     {tr("عرض الطقم كاملاً", "Show the full set")}
                   </button>
@@ -630,11 +692,11 @@ export function SetDetail({ product }: { product: ProductDetail }) {
               className="set-detail-signature"
               src={nameplate.image.renditions.large ?? nameplate.image.src}
               productPhoto
-              name={tr("الاسم الكريم", "Your Name")}
+              name=""
             />
           ) : (
-            <ProductMedia
-              key={`${displayedProduct.slug}-${mediaAttempt}`}
+            <ProductMedia actionGroup="sets"
+              key={mediaAttempt}
               product={displayedProduct}
               finish={shown ? shown.finish : product.finishes.find((f) => f.slug === finish) ?? null}
               images={galleryImages}
@@ -642,14 +704,28 @@ export function SetDetail({ product }: { product: ProductDetail }) {
               onViewChange={setMediaView}
               gallery={
                 <ProductGallery
-                  key={`${product.slug}:${finish ?? "all"}:set`}
                   images={galleryImages}
+                  busy={displayedColorState.busy}
                   showThumbnails={false}
                   name={shown?.name ?? product.name}
                 />
               }
             />
           )}
+          {shown && <section className="mt-4 rounded-lg border border-line bg-surface p-4" aria-label={tr('القطعة المختارة', 'Selected piece')} aria-busy={pieceColor.busy}>
+            <h3>{shown.name}</h3>
+            <div className="my-3 flex flex-wrap gap-2" role="group" aria-label={tr('ألوان القطعة', 'Piece colors')}>
+              {displayedColors.map((variant) => <button
+                type="button" key={`${variant.slug}:${variant.finish.slug}`} className="k-btn k-btn-outline"
+                aria-pressed={variant.slug === shown.slug && variant.finish.slug === shown.finish?.slug}
+                onClick={() => { setMediaView('photos'); void selectPieceColor(shownPiece!, variant.slug, variant.finish.slug) }}
+              ><SwatchDot finish={variant.finish} size={18} />{variant.finish.name}</button>)}
+            </div>
+            {pieceColor.busy && <small role="status">{tr('جارٍ تحديث لون القطعة…', 'Updating piece color…')}</small>}
+            {pieceColor.error && <small role="alert">{tr('تعذر تحميل اللون. اختاريه مرة أخرى للمحاولة.', 'Unable to load this color. Select it again to retry.')}</small>}
+            <p>{shown.price === null ? tr('السعر عند الطلب', 'Price on request') : `${formatNumber(shown.price, lang)} ${tr('ج.م', 'EGP')}`}</p>
+            <CartToggleButton inCart={selectedPieceCart.inCart} disabled={!pieceLine || pieceColor.busy} onClick={() => selectedPieceCart.toggle()} label={shown.name} />
+          </section>}
         </div>
       </div>
 
@@ -663,15 +739,7 @@ export function SetDetail({ product }: { product: ProductDetail }) {
             <i aria-hidden="true" />
             <div>
               <p className="set-contents-count">
-                {lang === "ar"
-                  ? `${unitsText} في ${kindsText}`
-                  : `${unitsText} in ${kindsText}`}
-              </p>
-              <p>
-                {tr(
-                  `طقم متكامل من ${unitsText} مختلفة بتصميم متناسق`,
-                  `A complete set of ${unitsText} in one coordinated design`,
-                )}
+                {unitsText}
               </p>
             </div>
           </section>
@@ -692,26 +760,24 @@ export function SetDetail({ product }: { product: ProductDetail }) {
             <div className="piece-grid">
               {components.map((c, i) => (
                 <PieceCard
-                  key={`${c.slug}-${i}`}
+                  key={`${c.product_type}-${i}`}
                   piece={c}
                   set={product}
+                  busy={pieceColor.busy}
                   shown={shownPiece === i}
                   onShow={() => showPiece(i)}
+                  onColor={(slug, finish) => { void selectPieceColor(i, slug, finish) }}
                 />
               ))}
             </div>
+            {pieceColor.busy && <small role="status">{tr('جارٍ تحديث لون القطعة…', 'Updating piece color…')}</small>}
+            {pieceColor.error && <small role="alert">{tr('تعذر تحميل اللون، حاولي مرة أخرى.', 'Unable to load color. Please retry.')}</small>}
           </section>
         </>
       )}
 
       <div className="set-accordions">
-        <AccordionItem title={tr("الخامات والتشطيب", "Materials & finish")}>
-          <p>
-            {tr(
-              "يتوفر الطقم بالتشطيبات التالية، مع إمكانية تجهيز المكاتب والطلبات بالكميات للجهات والشركات:",
-              "The set comes in the finishes below; office fit-out and bulk orders are available for organizations:",
-            )}
-          </p>
+        <AccordionItem title={tr("الألوان", "Colors")}>
           <ul className="set-accordion-list">
             {colors.map((c) => (
               <li key={`${c.slug}-${c.finish.slug}`}>{c.finish.name}</li>
@@ -721,8 +787,8 @@ export function SetDetail({ product }: { product: ProductDetail }) {
         <AccordionItem title={tr("التخصيص", "Personalization")}>
           <p>
             {tr(
-              "يمكن نقش الاسم على لوحة الاسم، وإضافة الشعار أو التوقيع حسب عرض السعر.",
-              "The name can be engraved on the nameplate; a logo or signature can be added on quotation.",
+              "أضف اسمك ومسمّاك الوظيفي إلى لوحة الاسم.",
+              "Add your name and job title to the nameplate.",
             )}{" "}
             <Link
               to={personalizationUrl}
@@ -732,13 +798,13 @@ export function SetDetail({ product }: { product: ProductDetail }) {
             </Link>
           </p>
         </AccordionItem>
-        <AccordionItem
-          title={tr("العناية والخامات", "Care & materials")}
+        {(product.materials || product.care) && <AccordionItem
+          title={tr("الخامات", "Materials")}
           defaultOpen
         >
           <div className="set-care">
             {careImage && (
-              <img
+              <CatalogImage
                 {...backdropAttributes(careImage)}
                 src={studioImageUrl(careImage.renditions.card ?? careImage.src)}
                 alt=""
@@ -746,32 +812,24 @@ export function SetDetail({ product }: { product: ProductDetail }) {
               />
             )}
             <div>
-              <h3>{tr("الخامات والعناية", "Materials & care")}</h3>
-              <p>
+              <h3>{tr("الخامات", "Materials")}</h3>
+              {product.materials && <p>
                 <Layers size={22} strokeWidth={1.3} aria-hidden="true" />
                 <span>
                   <strong>{tr("الخامات:", "Materials:")}</strong>{" "}
-                  {product.materials ||
-                    tr(
-                      "خشب طبيعي بملمس دافئ، جلد طبيعي فاخر، وتفاصيل من النحاس المصقول.",
-                      "Warm natural wood, fine natural leather and polished brass details.",
-                    )}
+                  {product.materials}
                 </span>
-              </p>
-              <p>
+              </p>}
+              {product.care && <p>
                 <HandHeart size={22} strokeWidth={1.3} aria-hidden="true" />
                 <span>
                   <strong>{tr("العناية:", "Care:")}</strong>{" "}
-                  {product.care ||
-                    tr(
-                      "يُنظف بقطعة قماش ناعمة وجافة. يُفضّل تجنب المواد الكيميائية القوية أو التعرض المباشر لأشعة الشمس والرطوبة.",
-                      "Wipe with a soft dry cloth. Avoid harsh chemicals, direct sunlight and damp.",
-                    )}
+                  {product.care}
                 </span>
-              </p>
+              </p>}
             </div>
           </div>
-        </AccordionItem>
+        </AccordionItem>}
         <AccordionItem title={tr("الشحن والتوصيل", "Shipping & delivery")}>
           <p>{t("product.shippingBody")}</p>
         </AccordionItem>

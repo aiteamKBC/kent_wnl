@@ -67,4 +67,4 @@ class SectionInventoryTests(CatalogFixture):
                 for field in ["show_price", "track_stock", "stock_quantity", "dimensions_ar", "dimensions_en", "is_active"]:
                     self.assertIn(field, fields)
                 self.assertIn("price" if model is CrystalProduct else "price_egp", fields)
-        self.assertNotIn("is_purchasable", flatten_fieldsets(admin.site._registry[CrystalProduct].get_fieldsets(request)))
+        self.assertIn("is_purchasable", flatten_fieldsets(admin.site._registry[CrystalProduct].get_fieldsets(request)))

@@ -1,0 +1,113 @@
+/* Approved typography/spacing preview, isolated for one-step rollback.
+   Retains the existing font families, artwork and engraving preview styles. */
+html:root:root {
+  --fs-h1: clamp(2rem, 1.65rem + 1.3vw, 2.875rem);
+  --fs-h2: clamp(1.75rem, 1.5rem + 0.7vw, 2.125rem);
+  --fs-name: 1.25rem;
+  --body-leading: 1.8;
+  --ui-leading: 1.6;
+}
+html:root:root main :is(.product-card-name, .kset-title, .kh-set-title, .kh-piece h3, .kc-card-body h3) {
+  font-family: var(--font-body);
+  font-weight: 600;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+html:root:root main :is(.product-card-name, .kc-card-body h3) {
+  min-height: 3.3em;
+  height: auto;
+  -webkit-line-clamp: unset;
+  overflow: visible;
+}
+html:root:root main :is(.product-card-body, .kc-card-body) {
+  gap: 10px;
+}
+html:root:root main :is(.kh-piece p, .kc-card-body p, .signature-hint, .signature-product) {
+  line-height: 1.8;
+}
+html:root:root .kent-home :is(.kh-signature p, .kh-signature form > label, .kh-logo-link) {
+  color: #e3d7c5;
+}
+html:root:root :is(.k-btn, .kh-button, .kset-btn, .kc-button, .page-back-button) {
+  font-weight: 500;
+  min-height: 44px;
+  line-height: 1.5;
+  padding-block: 10px;
+}
+html:root:root .kh-signature form {
+  min-width: 0;
+}
+html:root:root .kh-signature form > label {
+  margin-block: 18px 8px;
+  font-size: 1rem;
+}
+html:root:root .kh-signature input:not([type=radio]) {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 14px;
+  font-size: 1rem;
+}
+html:root:root .kh-signature .signature-engraving-options {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-block: 16px;
+}
+html:root:root .kh-signature .signature-engraving-option {
+  justify-content: center;
+  min-width: 0;
+  padding: 10px 6px;
+  gap: 5px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+html:root:root .kh-signature-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+html:root:root .kh-signature-actions :is(button, a) {
+  margin: 0;
+  min-height: 44px;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+html:root:root .kh-signature-actions button {
+  width: 100%;
+  justify-content: center;
+}
+html:root:root .kh-signature-actions .kh-logo-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  text-underline-offset: 4px;
+}
+@media (max-width: 639px) {
+  html:root:root .catalog-page :is(.product-card-name, .product-card-price),
+  html:root:root .kset-page :is(.kset-title, .kset-price),
+  html:root:root #home-pieces .kh-piece h3 {
+    font-size: 1.0625rem;
+    line-height: 1.65;
+  }
+  html:root:root #home-pieces :is(.k-avail, .kh-piece > .kh-text-link) {
+    font-size: 0.875rem;
+    line-height: 1.6;
+  }
+  html:root:root #home-pieces .kh-piece > .kh-text-link { min-height: 44px; }
+  html:root:root .kh-signature .signature-engraving-options {
+    grid-template-columns: 1fr;
+  }
+  html:root:root .kh-signature .signature-engraving-option {
+    font-size: 1rem;
+    justify-content: flex-start;
+    padding-inline: 12px;
+    gap: 8px;
+  }
+  html:root:root .kh-signature-actions { flex-direction: column; align-items: stretch; }
+  html:root:root .kh-signature-actions :is(button, a) { white-space: nowrap; padding: 10px 8px; }
+}
+/* Preserve the visitor's larger-text accessibility setting. */
+html.kent-large-reading:root:root :is(.product-card-name, .kset-title, .kh-set-title) { font-size: 1.25rem; }

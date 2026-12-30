@@ -1,0 +1,1653 @@
+[
+  {
+    "slug": "joooz-set",
+    "price": 26000.0,
+    "piece_count": 11,
+    "component_total": 11,
+    "materials": "الخشب: خشب الجوز الطبيعي.\nالتشطيب: بني طبيعي داكن بعروق خشبية واضحة وحواف مستديرة.\nالجلد: جلد سكاى ممتاز في الأجزاء المكسوّة.\nالمعدن: استانلس في التفاصيل المعدنية الظاهرة.\nالتبطين السفلي: جوخ أخضر لحماية سطح المكتب من الخدوش.",
+    "components": [
+      {
+        "slug": "joooz-nameplate",
+        "name": "حامل اسم الجوز",
+        "quantity": 1
+      },
+      {
+        "slug": "joooz-desk-pad",
+        "name": "قاعدة مكتب الجوز",
+        "quantity": 1
+      },
+      {
+        "slug": "joooz-pen-holder",
+        "name": "حامل أقلام الجوز",
+        "quantity": 1
+      },
+      {
+        "slug": "joooz-tissue-box",
+        "name": "علبة مناديل الجوز",
+        "quantity": 1
+      },
+      {
+        "slug": "joooz-document-tray",
+        "name": "صينية أوراق الجوز",
+        "quantity": 1
+      },
+      {
+        "slug": "joooz-memo-holder",
+        "name": "حامل ورق ملاحظات الجوز",
+        "quantity": 1
+      },
+      {
+        "slug": "joooz-coaster-set",
+        "name": "طقم كوستر بحامل الجوز",
+        "quantity": 1
+      },
+      {
+        "slug": "joooz-phone-stand",
+        "name": "حامل موبايل الجوز",
+        "quantity": 1
+      },
+      {
+        "slug": "joooz-card-holder",
+        "name": "حامل بطاقات الجوز",
+        "quantity": 1
+      },
+      {
+        "slug": "joooz-clock",
+        "name": "ساعة مكتب الجوز",
+        "quantity": 1
+      },
+      {
+        "slug": "joooz-letter-holder",
+        "name": "حامل خطابات الجوز",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "slug": "velora-set",
+    "price": 13500.0,
+    "piece_count": 11,
+    "component_total": 11,
+    "materials": "الخشب: خشب الزان الروماني بتشطيب بني دافئ وحواف ناعمة.\nالجلد: جلد طبيعي في الأجزاء المكسوّة.\nالمعدن: نحاس في الأجزاء والتفاصيل المعدنية.\nالتبطين السفلي: جوخ أسود لحماية سطح المكتب من الخدوش.",
+    "components": [
+      {
+        "slug": "velora-desk-pad",
+        "name": "قاعدة مكتب فيلورا بني",
+        "quantity": 1
+      },
+      {
+        "slug": "velora-nameplate",
+        "name": "حامل اسم فيلورا بني",
+        "quantity": 1
+      },
+      {
+        "slug": "velora-letter-holder",
+        "name": "حامل ملفات فيلورا بني",
+        "quantity": 1
+      },
+      {
+        "slug": "velora-phone-stand",
+        "name": "حامل موبايل فيلورا بني",
+        "quantity": 1
+      },
+      {
+        "slug": "velora-document-tray",
+        "name": "صينية أوراق بدورين فيلورا بني",
+        "quantity": 1
+      },
+      {
+        "slug": "velora-tissue-box",
+        "name": "علبة مناديل فيلورا بني",
+        "quantity": 1
+      },
+      {
+        "slug": "velora-coaster-set",
+        "name": "طقم كوستر بحامل فيلورا بني",
+        "quantity": 1
+      },
+      {
+        "slug": "velora-pen-holder",
+        "name": "حامل أقلام فيلورا بني",
+        "quantity": 1
+      },
+      {
+        "slug": "velora-memo-holder",
+        "name": "حامل ورق ملاحظات فيلورا بني",
+        "quantity": 1
+      },
+      {
+        "slug": "velora-letter-opener",
+        "name": "فتاحة خطابات فيلورا بني",
+        "quantity": 1
+      },
+      {
+        "slug": "velora-card-box",
+        "name": "علبة بغطاء فيلورا بني",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "slug": "lilac-brown-set",
+    "price": 11500.0,
+    "piece_count": 12,
+    "component_total": 12,
+    "materials": "الخشب: خشب ليلك هندى بتشطيب أنيق.\nالجلد: جلد سكاى ممتاز في الأجزاء المكسوّة.\nالمعدن: نحاس في الأجزاء والتفاصيل المعدنية.\nالتبطين السفلي: جوخ أسود لحماية سطح المكتب من الخدوش.",
+    "components": [
+      {
+        "slug": "lilac-brown-desk-pad",
+        "name": "قاعدة مكتب ليلك بني",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-brown-card-box",
+        "name": "حامل ورق ملاحظات ليلك بني",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-brown-pen-holder",
+        "name": "حامل أقلام ليلك بني",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-brown-coaster-set",
+        "name": "طقم كوستر بحامل ليلك بني",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-brown-document-tray",
+        "name": "صينية أوراق بدورين ليلك بني",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-brown-phone-stand",
+        "name": "حامل موبايل ليلك بني",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-brown-pen-stand",
+        "name": "حامل خطابات ليلك بني",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-brown-stamp-box",
+        "name": "علبة بغطاء ليلك بني",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-brown-tissue-box",
+        "name": "علبة مناديل ليلك بني",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-brown-note-holder",
+        "name": "حامل نتيجة ليلك بني",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-brown-letter-opener",
+        "name": "فتاحة خطابات ليلك بني",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-brown-nameplate",
+        "name": "حامل اسم ليلك بني",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "slug": "lilac-set",
+    "price": 11500.0,
+    "piece_count": 12,
+    "component_total": 12,
+    "materials": "الخشب: خشب ليلك هندى بتشطيب أنيق.\nالجلد: جلد سكاى ممتاز في الأجزاء المكسوّة.\nالمعدن: نحاس في الأجزاء والتفاصيل المعدنية.\nالتبطين السفلي: جوخ أسود لحماية سطح المكتب من الخدوش.",
+    "components": [
+      {
+        "slug": "lilac-desk-pad",
+        "name": "قاعدة مكتب ليلك أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-nameplate",
+        "name": "حامل اسم ليلك أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-document-tray",
+        "name": "صينية أوراق بدورين ليلك أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-note-holder",
+        "name": "حامل نتيجة ليلك أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-pen-holder",
+        "name": "حامل أقلام ليلك أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-tissue-box",
+        "name": "علبة مناديل ليلك أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-phone-stand",
+        "name": "حامل موبايل ليلك أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-pen-stand",
+        "name": "حامل خطابات ليلك أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-card-box",
+        "name": "حامل ورق ملاحظات ليلك أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-coaster-set",
+        "name": "طقم كوستر بحامل ليلك أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-stamp-box",
+        "name": "علبة بغطاء ليلك أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-letter-opener",
+        "name": "فتاحة خطابات ليلك أسود",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "slug": "trust-black-set",
+    "price": 9000.0,
+    "piece_count": 11,
+    "component_total": 11,
+    "materials": "الخشب: خشب صناعي MDF بتشطيب متناسق وحواف مستديرة. سمك 1 سم.\nالجلد: جلد طبيعي في الأجزاء المكسوّة.\nالمعدن: نحاس في الأجزاء والتفاصيل المعدنية.\nالتبطين السفلي: جوخ أسود لحماية سطح المكتب من الخدوش.",
+    "components": [
+      {
+        "slug": "trust-black-desk-pad",
+        "name": "قاعدة مكتب تراست أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-black-nameplate",
+        "name": "حامل اسم تراست أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-black-document-tray",
+        "name": "صينية أوراق بدورين تراست أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-black-note-holder",
+        "name": "حامل نتيجة تراست أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-black-pen-holder",
+        "name": "حامل أقلام تراست أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-black-tissue-box",
+        "name": "علبة مناديل تراست أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-black-phone-stand",
+        "name": "حامل موبايل تراست أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-black-letter-holder",
+        "name": "حامل خطابات تراست أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-black-memo-holder",
+        "name": "حامل ورق ملاحظات تراست أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-black-coaster-set",
+        "name": "طقم كوستر بحامل تراست أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-black-stamp-box",
+        "name": "علبة بغطاء تراست أسود",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "slug": "silver-set",
+    "price": 9000.0,
+    "piece_count": 11,
+    "component_total": 11,
+    "materials": "الخشب: خشب صناعي MDF بتشطيب متناسق وحواف مستديرة. سمك 1 سم.\nالجلد: جلد طبيعي في الأجزاء المكسوّة.\nالمعدن: نحاس في الأجزاء والتفاصيل المعدنية.\nالتبطين السفلي: جوخ أسود لحماية سطح المكتب من الخدوش.",
+    "components": [
+      {
+        "slug": "silver-desk-pad",
+        "name": "قاعدة مكتب تراست سيلفر",
+        "quantity": 1
+      },
+      {
+        "slug": "silver-nameplate",
+        "name": "حامل اسم تراست سيلفر",
+        "quantity": 1
+      },
+      {
+        "slug": "silver-document-tray",
+        "name": "صينية أوراق بدورين تراست سيلفر",
+        "quantity": 1
+      },
+      {
+        "slug": "silver-note-holder",
+        "name": "حامل نتيجة تراست سيلفر",
+        "quantity": 1
+      },
+      {
+        "slug": "silver-pen-holder",
+        "name": "حامل أقلام تراست سيلفر",
+        "quantity": 1
+      },
+      {
+        "slug": "silver-tissue-box",
+        "name": "علبة مناديل تراست سيلفر",
+        "quantity": 1
+      },
+      {
+        "slug": "silver-phone-stand",
+        "name": "حامل موبايل تراست سيلفر",
+        "quantity": 1
+      },
+      {
+        "slug": "silver-letter-holder",
+        "name": "حامل خطابات تراست سيلفر",
+        "quantity": 1
+      },
+      {
+        "slug": "silver-memo-holder",
+        "name": "حامل ورق ملاحظات تراست سيلفر",
+        "quantity": 1
+      },
+      {
+        "slug": "silver-coaster-set",
+        "name": "طقم كوستر بحامل تراست سيلفر",
+        "quantity": 1
+      },
+      {
+        "slug": "silver-stamp-box",
+        "name": "علبة بغطاء تراست سيلفر",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "slug": "trust-set",
+    "price": 9000.0,
+    "piece_count": 11,
+    "component_total": 11,
+    "materials": "الخشب: خشب صناعي MDF بتشطيب متناسق وحواف مستديرة. سمك 1 سم.\nالجلد: جلد طبيعي في الأجزاء المكسوّة.\nالمعدن: نحاس في الأجزاء والتفاصيل المعدنية.\nالتبطين السفلي: جوخ أسود لحماية سطح المكتب من الخدوش.",
+    "components": [
+      {
+        "slug": "trust-desk-pad",
+        "name": "قاعدة مكتب تراست زيتي",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-nameplate",
+        "name": "حامل اسم تراست زيتي",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-document-tray",
+        "name": "صينية أوراق بدورين تراست زيتي",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-note-holder",
+        "name": "حامل نتيجة تراست زيتي",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-pen-holder",
+        "name": "حامل أقلام تراست زيتي",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-tissue-box",
+        "name": "علبة مناديل تراست زيتي",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-phone-stand",
+        "name": "حامل موبايل تراست زيتي",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-letter-holder",
+        "name": "حامل خطابات تراست زيتي",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-memo-holder",
+        "name": "حامل ورق ملاحظات تراست زيتي",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-stamp-box",
+        "name": "علبة بغطاء تراست زيتي",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-coaster-set",
+        "name": "طقم كوستر بحامل تراست زيتي",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "slug": "trust-brown-set",
+    "price": 10000.0,
+    "piece_count": 12,
+    "component_total": 12,
+    "materials": "الخشب: خشب صناعي MDF بتشطيب متناسق وحواف مستديرة. سمك 1 سم.\nالجلد: جلد طبيعي في الأجزاء المكسوّة.\nالمعدن: نحاس في الأجزاء والتفاصيل المعدنية.\nالتبطين السفلي: جوخ أسود لحماية سطح المكتب من الخدوش.",
+    "components": [
+      {
+        "slug": "trust-brown-document-tray",
+        "name": "صينية أوراق بدورين تراست بني",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-brown-tissue-box",
+        "name": "علبة مناديل تراست بني",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-brown-letter-holder",
+        "name": "حامل خطابات تراست بني",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-brown-nameplate",
+        "name": "حامل اسم تراست بني",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-brown-desk-pad",
+        "name": "قاعدة مكتب تراست بني",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-brown-memo-holder",
+        "name": "حامل ورق ملاحظات تراست بني",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-brown-phone-stand",
+        "name": "حامل موبايل تراست بني",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-brown-coaster-set",
+        "name": "طقم كوستر بحامل تراست بني",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-brown-pen-holder",
+        "name": "حامل أقلام تراست بني",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-brown-stamp-box",
+        "name": "علبة بغطاء تراست بني",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-brown-letter-opener",
+        "name": "فتاحة خطابات تراست بني",
+        "quantity": 1
+      },
+      {
+        "slug": "trust-brown-card-tray",
+        "name": "حامل نتيجة تراست بني",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "slug": "doba-set",
+    "price": 8000.0,
+    "piece_count": 12,
+    "component_total": 12,
+    "materials": "طقم مكتبي من خشب MDF لتنسيق أدوات المكتب وتنظيم مساحة العمل. سمك 8 مللي.\nالجلد: جلد سكاى ممتاز في الأجزاء المكسوّة.\nالمعدن: استانلس في الأجزاء المعدنية.\nالتبطين السفلي: قواعد مبطّنة بالجوخ الأسود لحماية سطح المكتب من الخدوش.",
+    "components": [
+      {
+        "slug": "doba-note-holder",
+        "name": "حامل النتيجة - دوبا (اسود)",
+        "quantity": 1
+      },
+      {
+        "slug": "doba-stamp-box",
+        "name": "علبة بغطاء دوبا أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "doba-coaster-set",
+        "name": "طقم كوستر بحامل دوبا أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "doba-letter-holder",
+        "name": "حامل خطابات دوبا أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "doba-phone-stand",
+        "name": "حامل موبايل دوبا أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "doba-nameplate",
+        "name": "حامل اسم دوبا أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "doba-document-tray",
+        "name": "صينية أوراق بدورين دوبا أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "doba-pen-holder",
+        "name": "حامل أقلام دوبا أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "doba-desk-pad",
+        "name": "قاعدة مكتب دوبا أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "doba-memo-holder",
+        "name": "حامل ورق ملاحظات دوبا أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "doba-tissue-box",
+        "name": "علبة مناديل دوبا أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "doba-letter-opener",
+        "name": "فتاحة خطابات دوبا أسود",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "slug": "lilac-brown-clock-set",
+    "price": 12000.0,
+    "piece_count": 12,
+    "component_total": 12,
+    "materials": "الخشب: خشب ليلك هندى بتشطيب أنيق.\nالجلد: جلد سكاى ممتاز في الأجزاء المكسوّة.\nالمعدن: نحاس في الأجزاء والتفاصيل المعدنية.\nالتبطين السفلي: جوخ أسود لحماية سطح المكتب من الخدوش.",
+    "components": [
+      {
+        "slug": "lilac-brown-card-box",
+        "name": "حامل ورق ملاحظات ليلك بني",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-brown-note-holder",
+        "name": "حامل نتيجة ليلك بني",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-brown-pen-holder",
+        "name": "حامل أقلام ليلك بني",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-brown-stamp-box",
+        "name": "علبة بغطاء ليلك بني",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-brown-coaster-set",
+        "name": "طقم كوستر بحامل ليلك بني",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-brown-nameplate",
+        "name": "حامل اسم ليلك بني",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-brown-tissue-box",
+        "name": "علبة مناديل ليلك بني",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-brown-letter-holder-clock",
+        "name": "حامل خطابات بساعة ليلك بني",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-brown-letter-opener",
+        "name": "فتاحة خطابات ليلك بني",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-brown-document-tray",
+        "name": "صينية أوراق بدورين ليلك بني",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-brown-phone-stand",
+        "name": "حامل موبايل ليلك بني",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-brown-desk-pad",
+        "name": "قاعدة مكتب ليلك بني",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "slug": "green-set",
+    "price": 8000.0,
+    "piece_count": 12,
+    "component_total": 12,
+    "materials": "طقم مكتبي من خشب MDF لتنسيق أدوات المكتب وتنظيم مساحة العمل. سمك 8 مللي.\nالجلد: جلد سكاى ممتاز في الأجزاء المكسوّة.\nالمعدن: استانلس في الأجزاء المعدنية.\nالتبطين السفلي: قواعد مبطّنة بالجوخ الأسود لحماية سطح المكتب من الخدوش.",
+    "components": [
+      {
+        "slug": "green-nameplate",
+        "name": "حامل اسم جرين",
+        "quantity": 1
+      },
+      {
+        "slug": "green-note-holder",
+        "name": "حامل نتيجة جرين",
+        "quantity": 1
+      },
+      {
+        "slug": "green-card-box",
+        "name": "علبة بغطاء جرين",
+        "quantity": 1
+      },
+      {
+        "slug": "green-coaster-set",
+        "name": "طقم كوستر بحامل جرين",
+        "quantity": 1
+      },
+      {
+        "slug": "green-letter-holder",
+        "name": "حامل خطابات جرين",
+        "quantity": 1
+      },
+      {
+        "slug": "green-letter-opener",
+        "name": "فتاحة خطابات جرين",
+        "quantity": 1
+      },
+      {
+        "slug": "green-phone-stand",
+        "name": "حامل موبايل جرين",
+        "quantity": 1
+      },
+      {
+        "slug": "green-pen-holder",
+        "name": "حامل أقلام جرين",
+        "quantity": 1
+      },
+      {
+        "slug": "green-desk-pad",
+        "name": "قاعدة مكتب جرين",
+        "quantity": 1
+      },
+      {
+        "slug": "green-memo-holder",
+        "name": "حامل ورق ملاحظات جرين",
+        "quantity": 1
+      },
+      {
+        "slug": "green-tissue-box",
+        "name": "علبة مناديل جرين",
+        "quantity": 1
+      },
+      {
+        "slug": "green-document-tray",
+        "name": "صينية أوراق بدورين جرين",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "slug": "silver-v2-set",
+    "price": 8000.0,
+    "piece_count": 12,
+    "component_total": 12,
+    "materials": "طقم مكتبي من خشب MDF لتنسيق أدوات المكتب وتنظيم مساحة العمل. سمك 8 مللي.\nالجلد: جلد سكاى ممتاز في الأجزاء المكسوّة.\nالمعدن: استانلس في الأجزاء المعدنية.\nالتبطين السفلي: قواعد مبطّنة بالجوخ الأسود لحماية سطح المكتب من الخدوش.",
+    "components": [
+      {
+        "slug": "silver-v2-nameplate",
+        "name": "حامل اسم سيلفر",
+        "quantity": 1
+      },
+      {
+        "slug": "silver-v2-note-holder",
+        "name": "حامل نتيجة سيلفر",
+        "quantity": 1
+      },
+      {
+        "slug": "silver-v2-card-box",
+        "name": "علبة بغطاء سيلفر",
+        "quantity": 1
+      },
+      {
+        "slug": "silver-v2-coaster-set",
+        "name": "طقم كوستر بحامل سيلفر",
+        "quantity": 1
+      },
+      {
+        "slug": "silver-v2-letter-holder",
+        "name": "حامل خطابات سيلفر",
+        "quantity": 1
+      },
+      {
+        "slug": "silver-v2-letter-opener",
+        "name": "فتاحة خطابات سيلفر",
+        "quantity": 1
+      },
+      {
+        "slug": "silver-v2-phone-stand",
+        "name": "حامل موبايل سيلفر",
+        "quantity": 1
+      },
+      {
+        "slug": "silver-v2-desk-pad",
+        "name": "قاعدة مكتب سيلفر",
+        "quantity": 1
+      },
+      {
+        "slug": "silver-v2-pen-holder",
+        "name": "حامل أقلام سيلفر",
+        "quantity": 1
+      },
+      {
+        "slug": "silver-v2-memo-holder",
+        "name": "حامل ورق ملاحظات سيلفر",
+        "quantity": 1
+      },
+      {
+        "slug": "silver-v2-tissue-box",
+        "name": "علبة مناديل سيلفر",
+        "quantity": 1
+      },
+      {
+        "slug": "silver-v2-document-tray",
+        "name": "صينية أوراق بدورين سيلفر",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "slug": "lilac-clock-set",
+    "price": 12000.0,
+    "piece_count": 12,
+    "component_total": 12,
+    "materials": "الخشب: خشب ليلك هندى بتشطيب أنيق.\nالجلد: جلد سكاى ممتاز في الأجزاء المكسوّة.\nالمعدن: نحاس في الأجزاء والتفاصيل المعدنية.\nالتبطين السفلي: جوخ أسود لحماية سطح المكتب من الخدوش.",
+    "components": [
+      {
+        "slug": "lilac-nameplate",
+        "name": "حامل اسم ليلك أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-desk-pad",
+        "name": "قاعدة مكتب ليلك أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-letter-holder-clock",
+        "name": "حامل خطابات بساعة ليلك أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-stamp-box",
+        "name": "علبة بغطاء ليلك أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-note-holder",
+        "name": "حامل نتيجة ليلك أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-phone-stand",
+        "name": "حامل موبايل ليلك أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-letter-opener",
+        "name": "فتاحة خطابات ليلك أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-coaster-set",
+        "name": "طقم كوستر بحامل ليلك أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-tissue-box",
+        "name": "علبة مناديل ليلك أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-pen-holder",
+        "name": "حامل أقلام ليلك أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-document-tray",
+        "name": "صينية أوراق بدورين ليلك أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "lilac-card-box",
+        "name": "حامل ورق ملاحظات ليلك أسود",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "slug": "leyenda-brown-oval-set",
+    "price": 16000.0,
+    "piece_count": 14,
+    "component_total": 14,
+    "materials": "الخشب: خشب الزان الروماني.\nالجلد: جلد سكاى ممتاز في الأجزاء المكسوّة.\nالمعدن: استانلس في الأجزاء والتفاصيل المعدنية.\nالتبطين السفلي: جوخ أسود لحماية سطح المكتب من الخدوش.",
+    "components": [
+      {
+        "slug": "leyenda-brown-oval-nameplate",
+        "name": "حامل اسم لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-note-holder",
+        "name": "حامل ورق ملاحظات لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-desk-pad",
+        "name": "قاعدة مكتب لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-tissue-box",
+        "name": "علبة مناديل لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-document-tray",
+        "name": "صينية أوراق بدورين لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-stamp-box",
+        "name": "علبة بغطاء لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-memo-holder",
+        "name": "طقم كوستر بحامل لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-letter-holder",
+        "name": "حامل خطابات لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-phone-stand",
+        "name": "حامل موبايل لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-pen-stand",
+        "name": "قاعدة أقلام لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-pen-holder",
+        "name": "حامل أقلام لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-letter-opener",
+        "name": "فتاحة خطابات لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-pens",
+        "name": "قلم مكتب لييندا بني بالقلمين",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "slug": "leyenda-brown-nameplate-set",
+    "price": 16000.0,
+    "piece_count": 14,
+    "component_total": 14,
+    "materials": "الخشب: خشب الزان الروماني.\nالجلد: جلد سكاى ممتاز في الأجزاء المكسوّة.\nالمعدن: استانلس في الأجزاء والتفاصيل المعدنية.\nالتبطين السفلي: جوخ أسود لحماية سطح المكتب من الخدوش.",
+    "components": [
+      {
+        "slug": "leyenda-brown-nameplate",
+        "name": "حامل اسم لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-note-holder",
+        "name": "حامل ورق ملاحظات لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-desk-pad",
+        "name": "قاعدة مكتب لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-tissue-box",
+        "name": "علبة مناديل لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-document-tray",
+        "name": "صينية أوراق بدورين لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-stamp-box",
+        "name": "علبة بغطاء لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-memo-holder",
+        "name": "طقم كوستر بحامل لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-phone-stand",
+        "name": "حامل موبايل لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-pen-stand",
+        "name": "قاعدة أقلام لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-pen-holder",
+        "name": "حامل أقلام لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-letter-opener",
+        "name": "فتاحة خطابات لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-pens",
+        "name": "قلم مكتب لييندا بني بالقلمين",
+        "quantity": 2
+      },
+      {
+        "slug": "leyenda-brown-letter-holder",
+        "name": "حامل خطابات لييندا بني بالقلمين",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "slug": "leyenda-set",
+    "price": 16000.0,
+    "piece_count": 14,
+    "component_total": 14,
+    "materials": "الخشب: خشب الزان الروماني.\nالجلد: جلد سكاى ممتاز في الأجزاء المكسوّة.\nالمعدن: استانلس في الأجزاء والتفاصيل المعدنية.\nالتبطين السفلي: جوخ أسود لحماية سطح المكتب من الخدوش.",
+    "components": [
+      {
+        "slug": "leyenda-pens",
+        "name": "قلم مكتب لييندا خشبي بنيم تاج بيضاوي",
+        "quantity": 2
+      },
+      {
+        "slug": "leyenda-letter-opener",
+        "name": "فتاحة خطابات لييندا خشبي بنيم تاج بيضاوي",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-pen-stand",
+        "name": "قاعدة أقلام لييندا خشبي بنيم تاج بيضاوي",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-pen-holder",
+        "name": "حامل أقلام لييندا خشبي بنيم تاج بيضاوي",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-note-holder",
+        "name": "حامل ورق ملاحظات لييندا خشبي بنيم تاج بيضاوي",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-desk-pad",
+        "name": "قاعدة مكتب لييندا خشبي بنيم تاج بيضاوي",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-tissue-box",
+        "name": "علبة مناديل لييندا خشبي بنيم تاج بيضاوي",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-stamp-box",
+        "name": "علبة بغطاء لييندا خشبي بنيم تاج بيضاوي",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-memo-holder",
+        "name": "طقم كوستر بحامل لييندا خشبي بنيم تاج بيضاوي",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-letter-holder",
+        "name": "حامل خطابات لييندا خشبي بنيم تاج بيضاوي",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-phone-stand",
+        "name": "حامل موبايل لييندا خشبي بنيم تاج بيضاوي",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-document-tray",
+        "name": "صينية أوراق بدورين لييندا خشبي بنيم تاج بيضاوي",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-oval-nameplate",
+        "name": "حامل الاسم بيضاوي - خشبي",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "slug": "leyenda-black-set",
+    "price": 16000.0,
+    "piece_count": 14,
+    "component_total": 14,
+    "materials": "الخشب: خشب الزان الروماني.\nالجلد: جلد سكاى ممتاز في الأجزاء المكسوّة.\nالمعدن: استانلس في الأجزاء والتفاصيل المعدنية.\nالتبطين السفلي: جوخ أسود لحماية سطح المكتب من الخدوش.",
+    "components": [
+      {
+        "slug": "leyenda-black-nameplate",
+        "name": "حامل الاسم بيضاوي - أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-black-letter-holder",
+        "name": "حامل خطابات لييندا أسود بنيم تاج",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-black-phone-stand",
+        "name": "حامل موبايل لييندا أسود بنيم تاج",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-black-pen-holder",
+        "name": "حامل أقلام لييندا أسود بنيم تاج",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-black-note-holder",
+        "name": "حامل ورق ملاحظات لييندا أسود بنيم تاج",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-black-desk-pad",
+        "name": "قاعدة مكتب لييندا أسود بنيم تاج",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-black-pen-stand",
+        "name": "قاعدة أقلام لييندا أسود بنيم تاج",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-black-tissue-box",
+        "name": "علبة مناديل لييندا أسود بنيم تاج",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-black-document-tray",
+        "name": "صينية أوراق بدورين لييندا أسود بنيم تاج",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-black-stamp-box",
+        "name": "علبة بغطاء لييندا أسود بنيم تاج",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-black-memo-holder",
+        "name": "طقم كوستر بحامل لييندا أسود بنيم تاج",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-black-letter-opener",
+        "name": "فتاحة خطابات لييندا أسود بنيم تاج",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-black-pens",
+        "name": "قلم مكتب لييندا أسود بنيم تاج",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "slug": "leyenda-black-crystal-set",
+    "price": 16500.0,
+    "piece_count": 14,
+    "component_total": 14,
+    "materials": "الخشب: خشب الزان الروماني.\nالجلد: جلد سكاى ممتاز في الأجزاء المكسوّة.\nالمعدن: استانلس في الأجزاء والتفاصيل المعدنية.\nالتبطين السفلي: جوخ أسود لحماية سطح المكتب من الخدوش.",
+    "components": [
+      {
+        "slug": "leyenda-black-crystal-stand",
+        "name": "ستاند كريستال لييندا أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-black-phone-stand",
+        "name": "حامل موبايل لييندا أسود بنيم تاج",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-black-pen-holder",
+        "name": "حامل أقلام لييندا أسود بنيم تاج",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-black-note-holder",
+        "name": "حامل ورق ملاحظات لييندا أسود بنيم تاج",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-black-desk-pad",
+        "name": "قاعدة مكتب لييندا أسود بنيم تاج",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-black-pen-stand",
+        "name": "قاعدة أقلام لييندا أسود بنيم تاج",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-black-tissue-box",
+        "name": "علبة مناديل لييندا أسود بنيم تاج",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-black-document-tray",
+        "name": "صينية أوراق بدورين لييندا أسود بنيم تاج",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-black-stamp-box",
+        "name": "علبة بغطاء لييندا أسود بنيم تاج",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-black-memo-holder",
+        "name": "طقم كوستر بحامل لييندا أسود بنيم تاج",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-black-letter-opener",
+        "name": "فتاحة خطابات لييندا أسود بنيم تاج",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-black-pens",
+        "name": "قلم مكتب لييندا أسود بنيم تاج",
+        "quantity": 2
+      },
+      {
+        "slug": "leyenda-black-letter-holder",
+        "name": "حامل خطابات لييندا أسود بنيم تاج",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "slug": "leyenda-brown-crystal-set",
+    "price": 16500.0,
+    "piece_count": 14,
+    "component_total": 14,
+    "materials": "الخشب: خشب الزان الروماني.\nالجلد: جلد سكاى ممتاز في الأجزاء المكسوّة.\nالمعدن: استانلس في الأجزاء والتفاصيل المعدنية.\nالتبطين السفلي: جوخ أسود لحماية سطح المكتب من الخدوش.",
+    "components": [
+      {
+        "slug": "leyenda-black-crystal-stand",
+        "name": "ستاند كريستال لييندا أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-pens",
+        "name": "قلم مكتب لييندا بني بالقلمين",
+        "quantity": 2
+      },
+      {
+        "slug": "leyenda-brown-note-holder",
+        "name": "حامل ورق ملاحظات لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-desk-pad",
+        "name": "قاعدة مكتب لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-tissue-box",
+        "name": "علبة مناديل لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-document-tray",
+        "name": "صينية أوراق بدورين لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-stamp-box",
+        "name": "علبة بغطاء لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-memo-holder",
+        "name": "طقم كوستر بحامل لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-phone-stand",
+        "name": "حامل موبايل لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-pen-stand",
+        "name": "قاعدة أقلام لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-pen-holder",
+        "name": "حامل أقلام لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-letter-opener",
+        "name": "فتاحة خطابات لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-letter-holder",
+        "name": "حامل خطابات لييندا بني بالقلمين",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "slug": "cardian-bino-set",
+    "price": 8000.0,
+    "piece_count": 12,
+    "component_total": 12,
+    "materials": "طقم مكتبي من خشب MDF لتنسيق أدوات المكتب وتنظيم مساحة العمل. سمك 8 مللي.\nالجلد: جلد سكاى ممتاز في الأجزاء المكسوّة.\nالمعدن: استانلس في الأجزاء المعدنية.\nالتبطين السفلي: قواعد مبطّنة بالجوخ الأسود لحماية سطح المكتب من الخدوش.",
+    "components": [
+      {
+        "slug": "cardian-bino-document-tray",
+        "name": "صينية أوراق بدورين كارديان بينو بني",
+        "quantity": 1
+      },
+      {
+        "slug": "cardian-bino-coaster-set",
+        "name": "طقم كوستر بحامل كارديان بينو بني",
+        "quantity": 1
+      },
+      {
+        "slug": "cardian-bino-note-holder",
+        "name": "حامل النتيجة - كارديان بينو (بنى)",
+        "quantity": 1
+      },
+      {
+        "slug": "cardian-bino-letter-holder",
+        "name": "حامل خطابات كارديان بينو بني",
+        "quantity": 1
+      },
+      {
+        "slug": "cardian-bino-tissue-box",
+        "name": "حافظة مناديل كارديان- (اللون بني)",
+        "quantity": 1
+      },
+      {
+        "slug": "cardian-bino-stamp-box",
+        "name": "علبة بغطاء كارديان بينو بني",
+        "quantity": 1
+      },
+      {
+        "slug": "cardian-bino-memo-holder",
+        "name": "حامل ورق ملاحظات كارديان بينو بني",
+        "quantity": 1
+      },
+      {
+        "slug": "cardian-bino-phone-stand",
+        "name": "حامل موبايل كارديان بينو بني",
+        "quantity": 1
+      },
+      {
+        "slug": "cardian-bino-pen-holder",
+        "name": "حامل أقلام كارديان بينو بني",
+        "quantity": 1
+      },
+      {
+        "slug": "cardian-bino-nameplate",
+        "name": "حامل الاسم - كارديان بينو ( بنى غامق )",
+        "quantity": 1
+      },
+      {
+        "slug": "cardian-bino-letter-opener",
+        "name": "فتاحة خطابات كارديان بينو بني",
+        "quantity": 1
+      },
+      {
+        "slug": "cardian-bino-desk-pad",
+        "name": "قاعدة مكتب كارديان بينو بني",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "slug": "quadrad-set",
+    "price": 8000.0,
+    "piece_count": 12,
+    "component_total": 12,
+    "materials": "طقم مكتبي من خشب MDF لتنسيق أدوات المكتب وتنظيم مساحة العمل. سمك 8 مللي.\nالجلد: جلد سكاى ممتاز في الأجزاء المكسوّة.\nالمعدن: استانلس في الأجزاء المعدنية.\nالتبطين السفلي: قواعد مبطّنة بالجوخ الأسود لحماية سطح المكتب من الخدوش.",
+    "components": [
+      {
+        "slug": "quadrad-memo-holder",
+        "name": "حامل ورق ملاحظات كوادرادا خشبي",
+        "quantity": 1
+      },
+      {
+        "slug": "quadrad-tissue-box",
+        "name": "حافظة مناديل كوادرادا - خشبي",
+        "quantity": 1
+      },
+      {
+        "slug": "quadrad-card-box",
+        "name": "علبة بغطاء كوادرادا خشبي",
+        "quantity": 1
+      },
+      {
+        "slug": "quadrad-coaster-set",
+        "name": "طقم كوستر بحامل كوادرادا خشبي",
+        "quantity": 1
+      },
+      {
+        "slug": "quadrad-letter-holder",
+        "name": "حامل خطابات كوادرادا خشبي",
+        "quantity": 1
+      },
+      {
+        "slug": "quadrad-phone-stand",
+        "name": "حامل موبايل كوادرادا خشبي",
+        "quantity": 1
+      },
+      {
+        "slug": "quadrad-nameplate",
+        "name": "حامل الاسم - كوادرادا ( خشبي )",
+        "quantity": 1
+      },
+      {
+        "slug": "quadrad-double-tray",
+        "name": "صينية أوراق بدورين كوادرادا خشبي",
+        "quantity": 1
+      },
+      {
+        "slug": "quadrad-pen-holder",
+        "name": "حامل أقلام كوادرادا خشبي",
+        "quantity": 1
+      },
+      {
+        "slug": "quadrad-desk-pad",
+        "name": "قاعدة مكتب كوادرادا خشبي",
+        "quantity": 1
+      },
+      {
+        "slug": "quadrad-document-tray",
+        "name": "حامل نتيجة كوادرادا خشبي",
+        "quantity": 1
+      },
+      {
+        "slug": "quadrad-letter-opener",
+        "name": "فتاحة خطابات كوادرادا خشبي",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "slug": "refinado-set",
+    "price": 11500.0,
+    "piece_count": 12,
+    "component_total": 12,
+    "materials": "الخامة الأساسية: خشب الزان الروماني.",
+    "components": [
+      {
+        "slug": "refinado-nameplate",
+        "name": "حامل اسم ريفينادو أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "refinado-coaster-set",
+        "name": "طقم كوستر بحامل ريفينادو أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "refinado-card-holder",
+        "name": "حامل خطابات ريفينادو أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "refinado-letter-opener",
+        "name": "فتاحة خطابات ريفينادو أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "refinado-phone-stand",
+        "name": "حامل موبايل ريفينادو أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "refinado-pen-stand",
+        "name": "قاعدة أقلام ريفينادو أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "refinado-pen-holder",
+        "name": "حامل أقلام ريفينادو أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "refinado-desk-pad",
+        "name": "قاعدة مكتب ريفينادو أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "refinado-memo-holder",
+        "name": "حامل ورق ملاحظات ريفينادو أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "refinado-tissue-box",
+        "name": "علبة مناديل ريفينادو أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "refinado-document-tray",
+        "name": "صينية أوراق بدورين ريفينادو أسود",
+        "quantity": 1
+      },
+      {
+        "slug": "refinado-desk-organizer",
+        "name": "حامل نتيجة ريفينادو أسود",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "slug": "leyenda-brown-set",
+    "price": 14500.0,
+    "piece_count": 13,
+    "component_total": 13,
+    "materials": "الخشب: خشب الزان الروماني.\nالجلد: جلد سكاى ممتاز في الأجزاء المكسوّة.\nالمعدن: استانلس في الأجزاء والتفاصيل المعدنية.\nالتبطين السفلي: جوخ أسود لحماية سطح المكتب من الخدوش.",
+    "components": [
+      {
+        "slug": "leyenda-brown-note-holder",
+        "name": "حامل ورق ملاحظات لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-desk-pad",
+        "name": "قاعدة مكتب لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-tissue-box",
+        "name": "علبة مناديل لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-document-tray",
+        "name": "صينية أوراق بدورين لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-stamp-box",
+        "name": "علبة بغطاء لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-memo-holder",
+        "name": "طقم كوستر بحامل لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-phone-stand",
+        "name": "حامل موبايل لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-pen-stand",
+        "name": "قاعدة أقلام لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-pen-holder",
+        "name": "حامل أقلام لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-letter-opener",
+        "name": "فتاحة خطابات لييندا بني بالقلمين",
+        "quantity": 1
+      },
+      {
+        "slug": "leyenda-brown-pens",
+        "name": "قلم مكتب لييندا بني بالقلمين",
+        "quantity": 2
+      },
+      {
+        "slug": "leyenda-brown-letter-holder",
+        "name": "حامل خطابات لييندا بني بالقلمين",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "slug": "linora-set",
+    "price": 14000.0,
+    "piece_count": 10,
+    "component_total": 10,
+    "materials": "الخشب: خشب الزان الروماني بتشطيب بني كستنائي وحواف خشبية أنيقة.\nالجلد: سكاى ممتاز في الأجزاء المكسوّة.\nالمعدن: استانلس في الأجزاء والتفاصيل المعدنية.\nالتبطين السفلي: جوخ أسود لحماية سطح المكتب من الخدوش.",
+    "components": [
+      {
+        "slug": "linora-desk-pad",
+        "name": "دسك باد لينورا",
+        "quantity": 1
+      },
+      {
+        "slug": "linora-nameplate",
+        "name": "حامل لوحة اسم لينورا",
+        "quantity": 1
+      },
+      {
+        "slug": "linora-document-tray",
+        "name": "صينية أوراق لينورا",
+        "quantity": 1
+      },
+      {
+        "slug": "linora-pen-holder",
+        "name": "حامل أقلام لينورا",
+        "quantity": 1
+      },
+      {
+        "slug": "linora-tissue-box",
+        "name": "علبة مناديل لينورا",
+        "quantity": 1
+      },
+      {
+        "slug": "linora-phone-stand",
+        "name": "حامل موبايل لينورا",
+        "quantity": 1
+      },
+      {
+        "slug": "linora-letter-holder",
+        "name": "حامل خطابات وقلم لينورا",
+        "quantity": 1
+      },
+      {
+        "slug": "linora-memo-holder",
+        "name": "حامل ورق ملاحظات لينورا",
+        "quantity": 1
+      },
+      {
+        "slug": "linora-coaster-set",
+        "name": "طقم كوستر لينورا",
+        "quantity": 1
+      },
+      {
+        "slug": "linora-letter-opener",
+        "name": "فتاحة خطابات لينورا",
+        "quantity": 1
+      }
+    ]
+  }
+]

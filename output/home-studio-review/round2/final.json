@@ -1,0 +1,2347 @@
+{
+  "phase": "interaction",
+  "asset_mode": "Existing local original photographs served in browser only for unavailable external assets",
+  "views": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "all_target_images_loaded": true,
+      "overflow": false,
+      "images": [
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/8b28eaa0fdb65686fd918aebd88522e6.webp?t=1798448665538",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/640aee4bdb40f0e59a52f6d4ceb2f7b1.webp?t=1798448668590",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3072dd51fb6c86f088e223ec7738f8a1.webp?t=1798448676865",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448650333",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp?t=1798448657354",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp?t=1798448660559",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        }
+      ],
+      "cards": [
+        {
+          "width": 387,
+          "height": 437
+        },
+        {
+          "width": 387,
+          "height": 437
+        },
+        {
+          "width": 387,
+          "height": 437
+        },
+        {
+          "width": 387,
+          "height": 178
+        },
+        {
+          "width": 387,
+          "height": 178
+        },
+        {
+          "width": 387,
+          "height": 178
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "all_target_images_loaded": true,
+      "overflow": false,
+      "images": [
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/8b28eaa0fdb65686fd918aebd88522e6.webp?t=1798448665538",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/640aee4bdb40f0e59a52f6d4ceb2f7b1.webp?t=1798448668590",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3072dd51fb6c86f088e223ec7738f8a1.webp?t=1798448676865",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448650333",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp?t=1798448657354",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp?t=1798448660559",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        }
+      ],
+      "cards": [
+        {
+          "width": 326,
+          "height": 164
+        },
+        {
+          "width": 326,
+          "height": 164
+        },
+        {
+          "width": 326,
+          "height": 164
+        },
+        {
+          "width": 358,
+          "height": 143
+        },
+        {
+          "width": 358,
+          "height": 143
+        },
+        {
+          "width": 358,
+          "height": 143
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "all_target_images_loaded": true,
+      "overflow": false,
+      "images": [
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/8b28eaa0fdb65686fd918aebd88522e6.webp?t=1798448665538",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/640aee4bdb40f0e59a52f6d4ceb2f7b1.webp?t=1798448668590",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3072dd51fb6c86f088e223ec7738f8a1.webp?t=1798448676865",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448650333",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp?t=1798448657354",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp?t=1798448660559",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        }
+      ],
+      "cards": [
+        {
+          "width": 256,
+          "height": 164
+        },
+        {
+          "width": 256,
+          "height": 192
+        },
+        {
+          "width": 256,
+          "height": 192
+        },
+        {
+          "width": 288,
+          "height": 128
+        },
+        {
+          "width": 288,
+          "height": 128
+        },
+        {
+          "width": 288,
+          "height": 140
+        }
+      ]
+    },
+    {
+      "width": 375,
+      "theme": "light",
+      "all_target_images_loaded": true,
+      "overflow": false,
+      "images": [
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/8b28eaa0fdb65686fd918aebd88522e6.webp?t=1798448665538",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/640aee4bdb40f0e59a52f6d4ceb2f7b1.webp?t=1798448668590",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3072dd51fb6c86f088e223ec7738f8a1.webp?t=1798448676865",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448650333",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp?t=1798448657354",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp?t=1798448660559",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        }
+      ],
+      "cards": [
+        {
+          "width": 311,
+          "height": 164
+        },
+        {
+          "width": 311,
+          "height": 164
+        },
+        {
+          "width": 311,
+          "height": 164
+        },
+        {
+          "width": 343,
+          "height": 138
+        },
+        {
+          "width": 343,
+          "height": 138
+        },
+        {
+          "width": 343,
+          "height": 138
+        }
+      ]
+    },
+    {
+      "width": 430,
+      "theme": "light",
+      "all_target_images_loaded": true,
+      "overflow": false,
+      "images": [
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/8b28eaa0fdb65686fd918aebd88522e6.webp?t=1798448665538",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/640aee4bdb40f0e59a52f6d4ceb2f7b1.webp?t=1798448668590",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3072dd51fb6c86f088e223ec7738f8a1.webp?t=1798448676865",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448650333",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp?t=1798448657354",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp?t=1798448660559",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        }
+      ],
+      "cards": [
+        {
+          "width": 366,
+          "height": 160
+        },
+        {
+          "width": 366,
+          "height": 160
+        },
+        {
+          "width": 366,
+          "height": 160
+        },
+        {
+          "width": 398,
+          "height": 150
+        },
+        {
+          "width": 398,
+          "height": 150
+        },
+        {
+          "width": 398,
+          "height": 150
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "all_target_images_loaded": true,
+      "overflow": false,
+      "images": [
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/8b28eaa0fdb65686fd918aebd88522e6.webp?t=1798448665538",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/640aee4bdb40f0e59a52f6d4ceb2f7b1.webp?t=1798448668590",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3072dd51fb6c86f088e223ec7738f8a1.webp?t=1798448676865",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448650333",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp?t=1798448657354",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp?t=1798448660559",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        }
+      ],
+      "cards": [
+        {
+          "width": 342,
+          "height": 399
+        },
+        {
+          "width": 342,
+          "height": 399
+        },
+        {
+          "width": 342,
+          "height": 399
+        },
+        {
+          "width": 350,
+          "height": 518
+        },
+        {
+          "width": 350,
+          "height": 518
+        },
+        {
+          "width": 350,
+          "height": 518
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "theme": "light",
+      "all_target_images_loaded": true,
+      "overflow": false,
+      "images": [
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/8b28eaa0fdb65686fd918aebd88522e6.webp?t=1798448665538",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/640aee4bdb40f0e59a52f6d4ceb2f7b1.webp?t=1798448668590",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3072dd51fb6c86f088e223ec7738f8a1.webp?t=1798448676865",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448650333",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp?t=1798448657354",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp?t=1798448660559",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        }
+      ],
+      "cards": [
+        {
+          "width": 470,
+          "height": 497
+        },
+        {
+          "width": 470,
+          "height": 497
+        },
+        {
+          "width": 470,
+          "height": 497
+        },
+        {
+          "width": 478,
+          "height": 647
+        },
+        {
+          "width": 478,
+          "height": 647
+        },
+        {
+          "width": 478,
+          "height": 647
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "all_target_images_loaded": true,
+      "overflow": false,
+      "images": [
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/8b28eaa0fdb65686fd918aebd88522e6.webp?t=1798448665538",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/640aee4bdb40f0e59a52f6d4ceb2f7b1.webp?t=1798448668590",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3072dd51fb6c86f088e223ec7738f8a1.webp?t=1798448676865",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448650333",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp?t=1798448657354",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp?t=1798448660559",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        }
+      ],
+      "cards": [
+        {
+          "width": 387,
+          "height": 434
+        },
+        {
+          "width": 387,
+          "height": 434
+        },
+        {
+          "width": 387,
+          "height": 434
+        },
+        {
+          "width": 387,
+          "height": 162
+        },
+        {
+          "width": 387,
+          "height": 162
+        },
+        {
+          "width": 387,
+          "height": 162
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "theme": "light",
+      "all_target_images_loaded": true,
+      "overflow": false,
+      "images": [
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/8b28eaa0fdb65686fd918aebd88522e6.webp?t=1798448665538",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/640aee4bdb40f0e59a52f6d4ceb2f7b1.webp?t=1798448668590",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3072dd51fb6c86f088e223ec7738f8a1.webp?t=1798448676865",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448650333",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp?t=1798448657354",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp?t=1798448660559",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        }
+      ],
+      "cards": [
+        {
+          "width": 387,
+          "height": 438
+        },
+        {
+          "width": 387,
+          "height": 438
+        },
+        {
+          "width": 387,
+          "height": 438
+        },
+        {
+          "width": 387,
+          "height": 178
+        },
+        {
+          "width": 387,
+          "height": 178
+        },
+        {
+          "width": 387,
+          "height": 178
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "all_target_images_loaded": true,
+      "overflow": false,
+      "images": [
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/8b28eaa0fdb65686fd918aebd88522e6.webp?t=1798448665538",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/640aee4bdb40f0e59a52f6d4ceb2f7b1.webp?t=1798448668590",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3072dd51fb6c86f088e223ec7738f8a1.webp?t=1798448676865",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448650333",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp?t=1798448657354",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp?t=1798448660559",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        }
+      ],
+      "cards": [
+        {
+          "width": 387,
+          "height": 437
+        },
+        {
+          "width": 387,
+          "height": 437
+        },
+        {
+          "width": 387,
+          "height": 437
+        },
+        {
+          "width": 387,
+          "height": 178
+        },
+        {
+          "width": 387,
+          "height": 178
+        },
+        {
+          "width": 387,
+          "height": 178
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "all_target_images_loaded": true,
+      "overflow": false,
+      "images": [
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/8b28eaa0fdb65686fd918aebd88522e6.webp?t=1798448665538",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/640aee4bdb40f0e59a52f6d4ceb2f7b1.webp?t=1798448668590",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3072dd51fb6c86f088e223ec7738f8a1.webp?t=1798448676865",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448650333",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp?t=1798448657354",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp?t=1798448660559",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        }
+      ],
+      "cards": [
+        {
+          "width": 326,
+          "height": 164
+        },
+        {
+          "width": 326,
+          "height": 164
+        },
+        {
+          "width": 326,
+          "height": 164
+        },
+        {
+          "width": 358,
+          "height": 143
+        },
+        {
+          "width": 358,
+          "height": 143
+        },
+        {
+          "width": 358,
+          "height": 143
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "all_target_images_loaded": true,
+      "overflow": false,
+      "images": [
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/8b28eaa0fdb65686fd918aebd88522e6.webp?t=1798448665538",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/640aee4bdb40f0e59a52f6d4ceb2f7b1.webp?t=1798448668590",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3072dd51fb6c86f088e223ec7738f8a1.webp?t=1798448676865",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448650333",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp?t=1798448657354",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp?t=1798448660559",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        }
+      ],
+      "cards": [
+        {
+          "width": 256,
+          "height": 164
+        },
+        {
+          "width": 256,
+          "height": 192
+        },
+        {
+          "width": 256,
+          "height": 192
+        },
+        {
+          "width": 288,
+          "height": 128
+        },
+        {
+          "width": 288,
+          "height": 128
+        },
+        {
+          "width": 288,
+          "height": 140
+        }
+      ]
+    },
+    {
+      "width": 375,
+      "theme": "dark",
+      "all_target_images_loaded": true,
+      "overflow": false,
+      "images": [
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/8b28eaa0fdb65686fd918aebd88522e6.webp?t=1798448665538",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/640aee4bdb40f0e59a52f6d4ceb2f7b1.webp?t=1798448668590",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3072dd51fb6c86f088e223ec7738f8a1.webp?t=1798448676865",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448650333",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp?t=1798448657354",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp?t=1798448660559",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        }
+      ],
+      "cards": [
+        {
+          "width": 311,
+          "height": 164
+        },
+        {
+          "width": 311,
+          "height": 164
+        },
+        {
+          "width": 311,
+          "height": 164
+        },
+        {
+          "width": 343,
+          "height": 138
+        },
+        {
+          "width": 343,
+          "height": 138
+        },
+        {
+          "width": 343,
+          "height": 138
+        }
+      ]
+    },
+    {
+      "width": 430,
+      "theme": "dark",
+      "all_target_images_loaded": true,
+      "overflow": false,
+      "images": [
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/8b28eaa0fdb65686fd918aebd88522e6.webp?t=1798448665538",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/640aee4bdb40f0e59a52f6d4ceb2f7b1.webp?t=1798448668590",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3072dd51fb6c86f088e223ec7738f8a1.webp?t=1798448676865",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448650333",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp?t=1798448657354",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp?t=1798448660559",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        }
+      ],
+      "cards": [
+        {
+          "width": 366,
+          "height": 160
+        },
+        {
+          "width": 366,
+          "height": 160
+        },
+        {
+          "width": 366,
+          "height": 160
+        },
+        {
+          "width": 398,
+          "height": 150
+        },
+        {
+          "width": 398,
+          "height": 150
+        },
+        {
+          "width": 398,
+          "height": 150
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "all_target_images_loaded": true,
+      "overflow": false,
+      "images": [
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/8b28eaa0fdb65686fd918aebd88522e6.webp?t=1798448665538",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/640aee4bdb40f0e59a52f6d4ceb2f7b1.webp?t=1798448668590",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3072dd51fb6c86f088e223ec7738f8a1.webp?t=1798448676865",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448650333",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp?t=1798448657354",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp?t=1798448660559",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        }
+      ],
+      "cards": [
+        {
+          "width": 342,
+          "height": 399
+        },
+        {
+          "width": 342,
+          "height": 399
+        },
+        {
+          "width": 342,
+          "height": 399
+        },
+        {
+          "width": 350,
+          "height": 518
+        },
+        {
+          "width": 350,
+          "height": 518
+        },
+        {
+          "width": 350,
+          "height": 518
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "theme": "dark",
+      "all_target_images_loaded": true,
+      "overflow": false,
+      "images": [
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/8b28eaa0fdb65686fd918aebd88522e6.webp?t=1798448665538",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/640aee4bdb40f0e59a52f6d4ceb2f7b1.webp?t=1798448668590",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3072dd51fb6c86f088e223ec7738f8a1.webp?t=1798448676865",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448650333",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp?t=1798448657354",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp?t=1798448660559",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        }
+      ],
+      "cards": [
+        {
+          "width": 470,
+          "height": 497
+        },
+        {
+          "width": 470,
+          "height": 497
+        },
+        {
+          "width": 470,
+          "height": 497
+        },
+        {
+          "width": 478,
+          "height": 647
+        },
+        {
+          "width": 478,
+          "height": 647
+        },
+        {
+          "width": 478,
+          "height": 647
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "all_target_images_loaded": true,
+      "overflow": false,
+      "images": [
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/8b28eaa0fdb65686fd918aebd88522e6.webp?t=1798448665538",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/640aee4bdb40f0e59a52f6d4ceb2f7b1.webp?t=1798448668590",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3072dd51fb6c86f088e223ec7738f8a1.webp?t=1798448676865",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448650333",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp?t=1798448657354",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp?t=1798448660559",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        }
+      ],
+      "cards": [
+        {
+          "width": 387,
+          "height": 434
+        },
+        {
+          "width": 387,
+          "height": 434
+        },
+        {
+          "width": 387,
+          "height": 434
+        },
+        {
+          "width": 387,
+          "height": 162
+        },
+        {
+          "width": 387,
+          "height": 162
+        },
+        {
+          "width": 387,
+          "height": 162
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "theme": "dark",
+      "all_target_images_loaded": true,
+      "overflow": false,
+      "images": [
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/8b28eaa0fdb65686fd918aebd88522e6.webp?t=1798448665538",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/640aee4bdb40f0e59a52f6d4ceb2f7b1.webp?t=1798448668590",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3072dd51fb6c86f088e223ec7738f8a1.webp?t=1798448676865",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448650333",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp?t=1798448657354",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp?t=1798448660559",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448641604",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448646229",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448653734",
+          "cutout": "true",
+          "fit": "contain",
+          "position": "50% 50%",
+          "transform": "none",
+          "complete": true
+        }
+      ],
+      "cards": [
+        {
+          "width": 387,
+          "height": 438
+        },
+        {
+          "width": 387,
+          "height": 438
+        },
+        {
+          "width": 387,
+          "height": 438
+        },
+        {
+          "width": 387,
+          "height": 178
+        },
+        {
+          "width": 387,
+          "height": 178
+        },
+        {
+          "width": 387,
+          "height": 178
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

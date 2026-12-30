@@ -1,0 +1,254 @@
+[
+  {
+    "width": 1440,
+    "theme": "light",
+    "section_geometry_equal": [
+      [
+        "hero",
+        true
+      ],
+      [
+        "services",
+        true
+      ],
+      [
+        "sets",
+        false
+      ],
+      [
+        "promos",
+        true
+      ],
+      [
+        "signature",
+        true
+      ],
+      [
+        "categories",
+        true
+      ],
+      [
+        "pieces",
+        true
+      ],
+      [
+        "catalogue",
+        true
+      ],
+      [
+        "crystal",
+        true
+      ],
+      [
+        "story",
+        true
+      ],
+      [
+        "materials",
+        true
+      ],
+      [
+        "contact",
+        true
+      ]
+    ]
+  },
+  {
+    "width": 390,
+    "theme": "light",
+    "section_geometry_equal": [
+      [
+        "hero",
+        true
+      ],
+      [
+        "services",
+        true
+      ],
+      [
+        "sets",
+        true
+      ],
+      [
+        "promos",
+        true
+      ],
+      [
+        "signature",
+        true
+      ],
+      [
+        "categories",
+        true
+      ],
+      [
+        "pieces",
+        true
+      ],
+      [
+        "catalogue",
+        true
+      ],
+      [
+        "crystal",
+        true
+      ],
+      [
+        "story",
+        true
+      ],
+      [
+        "materials",
+        true
+      ],
+      [
+        "contact",
+        true
+      ]
+    ]
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "section_geometry_equal": [
+      [
+        "hero",
+        true
+      ],
+      [
+        "services",
+        true
+      ],
+      [
+        "sets",
+        false
+      ],
+      [
+        "promos",
+        true
+      ],
+      [
+        "signature",
+        true
+      ],
+      [
+        "categories",
+        true
+      ],
+      [
+        "pieces",
+        false
+      ],
+      [
+        "catalogue",
+        true
+      ],
+      [
+        "crystal",
+        true
+      ],
+      [
+        "story",
+        true
+      ],
+      [
+        "materials",
+        true
+      ],
+      [
+        "contact",
+        true
+      ]
+    ]
+  },
+  {
+    "width": 390,
+    "theme": "dark",
+    "section_geometry_equal": [
+      [
+        "hero",
+        true
+      ],
+      [
+        "services",
+        true
+      ],
+      [
+        "sets",
+        true
+      ],
+      [
+        "promos",
+        true
+      ],
+      [
+        "signature",
+        true
+      ],
+      [
+        "categories",
+        true
+      ],
+      [
+        "pieces",
+        false
+      ],
+      [
+        "catalogue",
+        true
+      ],
+      [
+        "crystal",
+        true
+      ],
+      [
+        "story",
+        true
+      ],
+      [
+        "materials",
+        false
+      ],
+      [
+        "contact",
+        true
+      ]
+    ]
+  },
+  {
+    "theme": "light",
+    "section": "hero",
+    "same_dimensions": true,
+    "pixel_identical": true
+  },
+  {
+    "theme": "light",
+    "section": "signature",
+    "same_dimensions": true,
+    "pixel_identical": false
+  },
+  {
+    "theme": "light",
+    "section": "crystal",
+    "same_dimensions": true,
+    "pixel_identical": false
+  },
+  {
+    "theme": "dark",
+    "section": "hero",
+    "same_dimensions": true,
+    "pixel_identical": true
+  },
+  {
+    "theme": "dark",
+    "section": "signature",
+    "same_dimensions": true,
+    "pixel_identical": false
+  },
+  {
+    "theme": "dark",
+    "section": "crystal",
+    "same_dimensions": true,
+    "pixel_identical": false
+  }
+]

@@ -12,12 +12,15 @@ export default function CatalogPage() {
   const tr = (ar: string, en: string) => (lang === 'ar' ? ar : en)
   const [params, setParams] = useSearchParams()
   const navigate = useNavigate()
-  const { data: collections } = useCollections()
-  const { data: finishes } = useFinishes()
+  const collectionsQuery = useCollections()
+  const finishesQuery = useFinishes()
+  const collections = collectionsQuery.data
+  const finishes = finishesQuery.data
   const { data: types } = useProductTypes()
   const page = Math.max(1, Math.floor(Number(params.get('page')) || 1))
   const products = useProducts({
     piecesOnly: true,
+    groupColors: true,
     q: params.get('q') || undefined,
     type: params.get('type') || undefined,
     collection: params.get('collection') || undefined,
@@ -101,9 +104,12 @@ export default function CatalogPage() {
             <SlidersHorizontal size={20} />
             {tr('تصفية النتائج', 'Refine results')}
           </h2>
-          <details className="catalog-filter-dropdown">
+          <details name="catalog-filters" className="catalog-filter-dropdown">
             <summary>{tr('المجموعة', 'Collection')}<span className="catalog-filter-count">{(params.get('collection') ?? '').split(',').filter(Boolean).length || ''}</span></summary>
-            <div className="catalog-filter-options">
+            <div className="catalog-filter-options" aria-busy={collectionsQuery.isFetching}>
+            {collectionsQuery.isPending && <p role="status">{tr('جارٍ تحميل المجموعات…', 'Loading collections…')}</p>}
+            {collectionsQuery.isError && <p role="alert">{tr('تعذر تحميل المجموعات.', 'Unable to load collections.')} <button type="button" className="link-underline" onClick={() => void collectionsQuery.refetch()}>{tr('إعادة المحاولة', 'Retry')}</button></p>}
+            {collectionsQuery.isSuccess && collections?.length === 0 && <p role="status">{tr('لا توجد مجموعات متاحة حاليًا.', 'No collections are currently available.')}</p>}
             {collections?.map((collection) => (
               <label key={collection.slug}>
                 <input
@@ -116,9 +122,12 @@ export default function CatalogPage() {
             ))}
             </div>
           </details>
-          <details className="catalog-filter-dropdown">
+          <details name="catalog-filters" className="catalog-filter-dropdown">
             <summary>{tr('التشطيب', 'Finish')}<span className="catalog-filter-count">{(params.get('finish') ?? '').split(',').filter(Boolean).length || ''}</span></summary>
-            <div className="catalog-filter-options">
+            <div className="catalog-filter-options" aria-busy={finishesQuery.isFetching}>
+            {finishesQuery.isPending && <p role="status">{tr('جارٍ تحميل التشطيبات…', 'Loading finishes…')}</p>}
+            {finishesQuery.isError && <p role="alert">{tr('تعذر تحميل التشطيبات.', 'Unable to load finishes.')} <button type="button" className="link-underline" onClick={() => void finishesQuery.refetch()}>{tr('إعادة المحاولة', 'Retry')}</button></p>}
+            {finishesQuery.isSuccess && finishes?.length === 0 && <p role="status">{tr('لا توجد تشطيبات متاحة حاليًا.', 'No finishes are currently available.')}</p>}
             {finishes?.map((finish) => (
               <label key={finish.slug}>
                 <input
@@ -132,7 +141,7 @@ export default function CatalogPage() {
             ))}
             </div>
           </details>
-          <details className="catalog-filter-dropdown">
+          <details name="catalog-filters" className="catalog-filter-dropdown">
             <summary>{tr('التخصيص', 'Personalization')}<span className="catalog-filter-count">{Number(params.get('personalizable') === '1') + Number(params.get('type') === 'nameplates') || ''}</span></summary>
             <div className="catalog-filter-options">
             <label>

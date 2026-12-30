@@ -53,7 +53,7 @@ class HomeSectionAdmin(ModelAdmin):
     kent_head_count_label = _("sections")
     kent_head_add_url = "admin:core_homesection_add"
     kent_head_add_label = _("Add a section")
-    list_display = ["key", "title", "is_visible", "order"]
+    list_display = ["section_label", "title", "is_visible", "order"]
     list_editable = ["title", "is_visible"]
     ordering_field = "order"
     inlines = [HomeSectionItemInline]
@@ -97,6 +97,17 @@ class HomeSectionAdmin(ModelAdmin):
 
     def get_fieldsets(self, request, obj=None):
         fieldsets = super().get_fieldsets(request, obj)
+        if obj and obj.key in ("navigation", "footer"):
+            rest = [
+                (name, {**opts, "fields": [f for f in opts["fields"] if f != "image"]})
+                for name, opts in fieldsets[1:]
+            ]
+            logo = (
+                "شعار الموقع — Kent Fine Touch",
+                {"fields": ["client_logo_status", "image"],
+                 "description": "هذا الشعار يخص الصفحة الرئيسية وكل صفحات العميل، وليس شعار لوحة الإدارة."},
+            )
+            return [fieldsets[0], logo, *rest]
         if not obj or obj.key != "hero":
             return fieldsets
         # Hero: the background media gets its own box, right under the section switches.
@@ -118,7 +129,41 @@ class HomeSectionAdmin(ModelAdmin):
         return [fieldsets[0], media, *rest]
 
     def get_readonly_fields(self, request, obj=None):
-        return ["key", "media_preview"] if obj else []
+        return ["key", "media_preview", "client_logo_status"] if obj else []
+
+    @display(description=_("Section"), ordering="key")
+    def section_label(self, obj):
+        return {
+            "navigation": "الهيدر — القائمة وشعار الموقع",
+            "footer": "الفوتر — الروابط وشعار الموقع",
+        }.get(obj.key, obj.get_key_display())
+
+    @display(description="الشعار المستخدم حاليًا")
+    def client_logo_status(self, obj):
+        if obj.image:
+            return format_html(
+                '<strong>Kent Fine Touch — شعار مخصص</strong><br>'
+                '<img src="{}" alt="Kent Fine Touch" style="max-width:240px;max-height:100px;object-fit:contain">',
+                obj.image.url,
+            )
+        return (
+            "Kent Fine Touch — الشعار الافتراضي المعتمد. "
+            + ("نسختان حسب الوضع الفاتح والداكن." if obj.key == "navigation"
+               else "النسخة الفاتحة على خلفية الفوتر الداكنة في الوضعين.")
+        )
+
+    def get_form(self, request, obj=None, **kwargs):
+        form = super().get_form(request, obj, **kwargs)
+        if obj and obj.key in ("navigation", "footer") and "image" in form.base_fields:
+            image = form.base_fields["image"]
+            image.label = ("شعار الموقع في أعلى الصفحات (الهيدر)" if obj.key == "navigation"
+                           else "شعار الموقع في أسفل الصفحات (الفوتر)")
+            image.help_text = (
+                "استبدال شعار Kent Fine Touch في كل صفحات العميل. "
+                "اتركي الحقل فارغًا للاحتفاظ بالشعار الافتراضي المعتمد. "
+                "الصورة المرفوعة تُستخدم في الوضعين الفاتح والداكن."
+            )
+        return form
 
     @display(description=_("Now on the site"))
     def media_preview(self, obj):
@@ -219,7 +264,51 @@ class HomePageAdmin(SingletonModelAdmin, ModelAdmin):
 
 @admin.register(SiteSettings)
 class SiteSettingsAdmin(SingletonModelAdmin, ModelAdmin):
+    def get_fieldsets(self, request, obj=None):
+        fieldsets = super().get_fieldsets(request, obj)
+        if getattr(request, "LANGUAGE_CODE", "ar").startswith("en"):
+            return [("Product buttons", {**fieldsets[0][1], "description": "Switches save automatically. Sets, pieces and crystals are independent. Personalization is available only for supported products."}), *fieldsets[1:]]
+        return fieldsets
+
+    def get_form(self, request, obj=None, **kwargs):
+        form = super().get_form(request, obj, **kwargs)
+        if getattr(request, "LANGUAGE_CODE", "ar").startswith("en"):
+            groups = {"sets": "Sets", "pieces": "Pieces", "crystals": "Crystals"}
+            actions = {"model_3d": "Show 3D", "buy": "Buy now", "cart": "Add to cart", "personalize": "Personalize"}
+            for group, label in groups.items():
+                for action, title in actions.items():
+                    field = form.base_fields.get(f"{group}_show_{action}")
+                    if field is not None:
+                        field.label = f"{label} — {title}"
+        return form
+
+    class Media:
+        js = ["admin/kent/product-action-switches.js"]
+
+    def get_urls(self):
+        return [path("product-actions/", self.admin_site.admin_view(self.save_product_action), name="core_sitesettings_product_actions")] + super().get_urls()
+
+    def save_product_action(self, request):
+        if request.method != "POST":
+            return JsonResponse({"error": "POST required"}, status=405)
+        site = SiteSettings.get_solo()
+        if not self.has_change_permission(request, site):
+            return JsonResponse({"error": "Permission denied"}, status=403)
+        field = request.POST.get("field", "")
+        allowed = {f.name for f in SiteSettings._meta.fields if f.name.startswith(("sets_show_", "pieces_show_", "crystals_show_"))}
+        value = request.POST.get("value")
+        if field not in allowed or value not in ("true", "false"):
+            return JsonResponse({"error": "Invalid switch"}, status=400)
+        setattr(site, field, value == "true")
+        site.save(update_fields=[field])
+        return JsonResponse({"field": field, "value": getattr(site, field)})
+
     fieldsets = [
+        ("أزرار المنتجات", {"classes": ["tab"], "description": "تحكم في إظهار الأزرار حسب القسم. الإخفاء لا يحذف المنتجات أو يغيّر المخزون أو صلاحية الشراء. التخصيص يظهر فقط للأصناف التي تدعمه. تُحفظ المفاتيح تلقائيًا. انتظري رسالة تم الحفظ.", "fields": [
+            ('sets_show_model_3d', 'sets_show_buy', 'sets_show_cart', 'sets_show_personalize'),
+            ('pieces_show_model_3d', 'pieces_show_buy', 'pieces_show_cart', 'pieces_show_personalize'),
+            ('crystals_show_model_3d', 'crystals_show_buy', 'crystals_show_cart'),
+        ]}),
         (
             _("Company"),
             {

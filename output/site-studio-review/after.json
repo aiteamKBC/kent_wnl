@@ -1,0 +1,2171 @@
+{
+  "phase": "after",
+  "asset_mode": "Existing local original photographs served in browser only for unavailable external assets",
+  "views": [
+    {
+      "route": "office",
+      "theme": "light",
+      "width": 1440,
+      "overflow": false,
+      "media": []
+    },
+    {
+      "route": "office",
+      "theme": "light",
+      "width": 390,
+      "overflow": false,
+      "media": []
+    },
+    {
+      "route": "sets",
+      "theme": "light",
+      "width": 1440,
+      "overflow": false,
+      "media": [
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 383,
+          "height": 383,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 383,
+          "height": 383,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 383,
+          "height": 383,
+          "cutouts": []
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 383,
+          "height": 383,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 383,
+          "height": 383,
+          "cutouts": []
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 383,
+          "height": 383,
+          "cutouts": []
+        }
+      ]
+    },
+    {
+      "route": "sets",
+      "theme": "light",
+      "width": 390,
+      "overflow": false,
+      "media": [
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 156,
+          "height": 156,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 156,
+          "height": 156,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 156,
+          "height": 156,
+          "cutouts": []
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 156,
+          "height": 156,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 156,
+          "height": 156,
+          "cutouts": []
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 156,
+          "height": 156,
+          "cutouts": []
+        }
+      ]
+    },
+    {
+      "route": "products",
+      "theme": "light",
+      "width": 1440,
+      "overflow": false,
+      "media": [
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 412,
+          "height": 412,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 412,
+          "height": 412,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 412,
+          "height": 412,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 412,
+          "height": 412,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 412,
+          "height": 412,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 412,
+          "height": 412,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 412,
+          "height": 412,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 412,
+          "height": 412,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 412,
+          "height": 412,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 412,
+          "height": 412,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 412,
+          "height": 412,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 412,
+          "height": 412,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 412,
+          "height": 412,
+          "cutouts": []
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 412,
+          "height": 412,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 412,
+          "height": 412,
+          "cutouts": []
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 412,
+          "height": 412,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 412,
+          "height": 412,
+          "cutouts": []
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 412,
+          "height": 412,
+          "cutouts": []
+        }
+      ]
+    },
+    {
+      "route": "products",
+      "theme": "light",
+      "width": 390,
+      "overflow": false,
+      "media": [
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 174,
+          "height": 174,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 174,
+          "height": 174,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 174,
+          "height": 174,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 174,
+          "height": 174,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 174,
+          "height": 174,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 174,
+          "height": 174,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 174,
+          "height": 174,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 174,
+          "height": 174,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 174,
+          "height": 174,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 174,
+          "height": 174,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 174,
+          "height": 174,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 174,
+          "height": 174,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 174,
+          "height": 174,
+          "cutouts": []
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 174,
+          "height": 174,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 174,
+          "height": 174,
+          "cutouts": []
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 174,
+          "height": 174,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 174,
+          "height": 174,
+          "cutouts": []
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 174,
+          "height": 174,
+          "cutouts": []
+        }
+      ]
+    },
+    {
+      "route": "detail",
+      "theme": "light",
+      "width": 1440,
+      "overflow": false,
+      "media": [
+        {
+          "class": "tile aspect-square",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 648,
+          "height": 405,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 255,
+          "height": 259,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 255,
+          "height": 259,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 255,
+          "height": 259,
+          "cutouts": []
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 255,
+          "height": 259,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 255,
+          "height": 259,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 255,
+          "height": 259,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 255,
+          "height": 259,
+          "cutouts": []
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 255,
+          "height": 259,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 255,
+          "height": 259,
+          "cutouts": []
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 255,
+          "height": 259,
+          "cutouts": []
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 255,
+          "height": 259,
+          "cutouts": []
+        }
+      ]
+    },
+    {
+      "route": "detail",
+      "theme": "light",
+      "width": 390,
+      "overflow": false,
+      "media": [
+        {
+          "class": "tile aspect-square",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 358,
+          "height": 224,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 156,
+          "height": 156,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 156,
+          "height": 156,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 156,
+          "height": 156,
+          "cutouts": []
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 156,
+          "height": 156,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 156,
+          "height": 156,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 156,
+          "height": 156,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 156,
+          "height": 156,
+          "cutouts": []
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 156,
+          "height": 156,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 156,
+          "height": 156,
+          "cutouts": []
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 156,
+          "height": 156,
+          "cutouts": []
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 156,
+          "height": 156,
+          "cutouts": []
+        }
+      ]
+    },
+    {
+      "route": "catalogue",
+      "theme": "light",
+      "width": 1440,
+      "overflow": false,
+      "media": []
+    },
+    {
+      "route": "catalogue",
+      "theme": "light",
+      "width": 390,
+      "overflow": false,
+      "media": [
+        {
+          "class": "kcat-hero",
+          "stage": "set",
+          "bg": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+          "color": "rgb(234, 219, 200)",
+          "width": 308,
+          "height": 221,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "route": "crystal",
+      "theme": "light",
+      "width": 1440,
+      "overflow": false,
+      "media": [
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 387,
+          "height": 290,
+          "cutouts": []
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 387,
+          "height": 290,
+          "cutouts": []
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 387,
+          "height": 291,
+          "cutouts": []
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 387,
+          "height": 290,
+          "cutouts": []
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 387,
+          "height": 290,
+          "cutouts": []
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 387,
+          "height": 291,
+          "cutouts": []
+        }
+      ]
+    },
+    {
+      "route": "crystal",
+      "theme": "light",
+      "width": 390,
+      "overflow": false,
+      "media": [
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 160,
+          "height": 120,
+          "cutouts": []
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 160,
+          "height": 120,
+          "cutouts": []
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 160,
+          "height": 120,
+          "cutouts": []
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 160,
+          "height": 120,
+          "cutouts": []
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 160,
+          "height": 120,
+          "cutouts": []
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 160,
+          "height": 120,
+          "cutouts": []
+        }
+      ]
+    },
+    {
+      "route": "personalization",
+      "theme": "light",
+      "width": 1440,
+      "overflow": false,
+      "media": [
+        {
+          "class": "nameplate-photo",
+          "stage": null,
+          "bg": "none",
+          "color": "rgba(0, 0, 0, 0)",
+          "width": 718,
+          "height": 530,
+          "cutouts": []
+        }
+      ]
+    },
+    {
+      "route": "personalization",
+      "theme": "light",
+      "width": 390,
+      "overflow": false,
+      "media": [
+        {
+          "class": "nameplate-photo",
+          "stage": null,
+          "bg": "none",
+          "color": "rgba(0, 0, 0, 0)",
+          "width": 356,
+          "height": 263,
+          "cutouts": []
+        }
+      ]
+    },
+    {
+      "route": "office",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": false,
+      "media": []
+    },
+    {
+      "route": "office",
+      "theme": "dark",
+      "width": 390,
+      "overflow": false,
+      "media": []
+    },
+    {
+      "route": "sets",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": false,
+      "media": [
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 383,
+          "height": 383,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 383,
+          "height": 383,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 383,
+          "height": 383,
+          "cutouts": []
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 383,
+          "height": 383,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 383,
+          "height": 383,
+          "cutouts": []
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 383,
+          "height": 383,
+          "cutouts": []
+        }
+      ]
+    },
+    {
+      "route": "sets",
+      "theme": "dark",
+      "width": 390,
+      "overflow": false,
+      "media": [
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 156,
+          "height": 156,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 156,
+          "height": 156,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 156,
+          "height": 156,
+          "cutouts": []
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 156,
+          "height": 156,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 156,
+          "height": 156,
+          "cutouts": []
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 156,
+          "height": 156,
+          "cutouts": []
+        }
+      ]
+    },
+    {
+      "route": "products",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": false,
+      "media": [
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 412,
+          "height": 412,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 412,
+          "height": 412,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 412,
+          "height": 412,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 412,
+          "height": 412,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 412,
+          "height": 412,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 412,
+          "height": 412,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 412,
+          "height": 412,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 412,
+          "height": 412,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 412,
+          "height": 412,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 412,
+          "height": 412,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 412,
+          "height": 412,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 412,
+          "height": 412,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 412,
+          "height": 412,
+          "cutouts": []
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 412,
+          "height": 412,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 412,
+          "height": 412,
+          "cutouts": []
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 412,
+          "height": 412,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 412,
+          "height": 412,
+          "cutouts": []
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 412,
+          "height": 412,
+          "cutouts": []
+        }
+      ]
+    },
+    {
+      "route": "products",
+      "theme": "dark",
+      "width": 390,
+      "overflow": false,
+      "media": [
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 174,
+          "height": 174,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 174,
+          "height": 174,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 174,
+          "height": 174,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 174,
+          "height": 174,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 174,
+          "height": 174,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 174,
+          "height": 174,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 174,
+          "height": 174,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 174,
+          "height": 174,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 174,
+          "height": 174,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 174,
+          "height": 174,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 174,
+          "height": 174,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 174,
+          "height": 174,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 174,
+          "height": 174,
+          "cutouts": []
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 174,
+          "height": 174,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 174,
+          "height": 174,
+          "cutouts": []
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 174,
+          "height": 174,
+          "cutouts": []
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 174,
+          "height": 174,
+          "cutouts": []
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 174,
+          "height": 174,
+          "cutouts": []
+        }
+      ]
+    },
+    {
+      "route": "detail",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": false,
+      "media": [
+        {
+          "class": "tile aspect-square",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 648,
+          "height": 405,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 255,
+          "height": 259,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 255,
+          "height": 259,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 255,
+          "height": 259,
+          "cutouts": []
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 255,
+          "height": 259,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 255,
+          "height": 259,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 255,
+          "height": 259,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 255,
+          "height": 259,
+          "cutouts": []
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 255,
+          "height": 259,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 255,
+          "height": 259,
+          "cutouts": []
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 255,
+          "height": 259,
+          "cutouts": []
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 255,
+          "height": 259,
+          "cutouts": []
+        }
+      ]
+    },
+    {
+      "route": "detail",
+      "theme": "dark",
+      "width": 390,
+      "overflow": false,
+      "media": [
+        {
+          "class": "tile aspect-square",
+          "stage": null,
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 358,
+          "height": 224,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 156,
+          "height": 156,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 156,
+          "height": 156,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 156,
+          "height": 156,
+          "cutouts": []
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 156,
+          "height": 156,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 156,
+          "height": 156,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 156,
+          "height": 156,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 156,
+          "height": 156,
+          "cutouts": []
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 156,
+          "height": 156,
+          "cutouts": [
+            {
+              "transform": "none",
+              "blend": "normal",
+              "fit": "contain"
+            }
+          ]
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 156,
+          "height": 156,
+          "cutouts": []
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 156,
+          "height": 156,
+          "cutouts": []
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+          "color": "rgb(116, 84, 64)",
+          "width": 156,
+          "height": 156,
+          "cutouts": []
+        }
+      ]
+    },
+    {
+      "route": "catalogue",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": false,
+      "media": []
+    },
+    {
+      "route": "catalogue",
+      "theme": "dark",
+      "width": 390,
+      "overflow": false,
+      "media": []
+    },
+    {
+      "route": "crystal",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": false,
+      "media": [
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 387,
+          "height": 290,
+          "cutouts": []
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 387,
+          "height": 290,
+          "cutouts": []
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 387,
+          "height": 291,
+          "cutouts": []
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 387,
+          "height": 290,
+          "cutouts": []
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 387,
+          "height": 290,
+          "cutouts": []
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 387,
+          "height": 291,
+          "cutouts": []
+        }
+      ]
+    },
+    {
+      "route": "crystal",
+      "theme": "dark",
+      "width": 390,
+      "overflow": false,
+      "media": [
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 160,
+          "height": 120,
+          "cutouts": []
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 160,
+          "height": 120,
+          "cutouts": []
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 160,
+          "height": 120,
+          "cutouts": []
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 160,
+          "height": 120,
+          "cutouts": []
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 160,
+          "height": 120,
+          "cutouts": []
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 160,
+          "height": 120,
+          "cutouts": []
+        }
+      ]
+    },
+    {
+      "route": "personalization",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": false,
+      "media": [
+        {
+          "class": "nameplate-photo",
+          "stage": null,
+          "bg": "none",
+          "color": "rgba(0, 0, 0, 0)",
+          "width": 718,
+          "height": 530,
+          "cutouts": []
+        }
+      ]
+    },
+    {
+      "route": "personalization",
+      "theme": "dark",
+      "width": 390,
+      "overflow": false,
+      "media": [
+        {
+          "class": "nameplate-photo",
+          "stage": null,
+          "bg": "none",
+          "color": "rgba(0, 0, 0, 0)",
+          "width": 356,
+          "height": 263,
+          "cutouts": []
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

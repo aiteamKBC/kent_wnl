@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next'
 import { Reveal } from '@/components/ui/Reveal'
 import { TileSkeleton } from '@/components/ui/States'
 import type { ProductTile as Tile } from '@/lib/types'
+import { isCrystalPiece } from '@/lib/setColors'
 import { ProductTile } from './ProductTile'
 
 /** 3 columns desktop, 2 compact columns from 375px, 1 below (spec §9.1). */
@@ -19,6 +20,7 @@ export function ProductGrid({
   skeletonCount?: number
 }) {
   const { t } = useTranslation()
+  products = products?.filter((product) => !isCrystalPiece(product))
   if (!loading && products && products.length === 0) {
     return (
       <p id={id} className="border-y border-line py-12 text-center text-fg-muted">

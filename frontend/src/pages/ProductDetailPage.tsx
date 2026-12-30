@@ -1,10 +1,11 @@
+import { ActionGate } from '@/components/product/ActionGate'
 import { BackButton } from '@/components/layout/BackButton'
 import { Box, CreditCard, Gift, Lock, ShieldCheck, ShoppingCart, Trash2 } from 'lucide-react'
 import { useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link, useParams, useNavigate, useSearchParams } from 'react-router-dom'
 import { Availability } from '@/components/home/ShopBits'
-import { cartLineFor } from '@/lib/shop'
+import { cartLineFor, selectionCartLineFor } from '@/lib/shop'
 import { useCartToggle } from '@/lib/useCartToggle'
 import { FinishPicker } from '@/components/product/FinishPicker'
 import { ProductGallery } from '@/components/product/ProductGallery'
@@ -16,6 +17,7 @@ import { AccordionItem } from '@/components/ui/Accordion'
 import { ErrorState } from '@/components/ui/States'
 import { ApiError } from '@/lib/api'
 import { useProduct } from '@/lib/queries'
+import { useInlineColor } from '@/lib/useInlineColor'
 import { lp, useLang } from '@/lib/useLang'
 import { QtyStepper } from '@/components/ui/QtyStepper'
 import { useCart } from '@/stores/cart'
@@ -28,8 +30,13 @@ export default function ProductDetailPage() {
   const { slug } = useParams()
   const { t } = useTranslation()
   const lang = useLang()
-  const { data: product, isError, error, refetch } = useProduct(slug)
-  const [picked, setPicked] = useState<string | null>(null)
+  const { data: originalProduct, isError, error, refetch } = useProduct(slug)
+  const color = useInlineColor(slug)
+  const product = color.selected?.product ?? originalProduct
+  const colorKey = `${slug}:${searchParams.get('finish') ?? ''}`
+  const [choice, setChoice] = useState<{ key: string; finish: string | null } | null>(null)
+  const picked = choice?.key === colorKey ? choice.finish : null
+  const setPicked = (finish: string | null) => setChoice({ key: colorKey, finish })
   const [qty, setQty] = useState(1)
   const buyNow = useCart((s) => s.buyNow)
   // "View in 3D" in the side panel switches the media to the 3D viewer and brings it into view.
@@ -51,9 +58,9 @@ export default function ProductDetailPage() {
   const finish =
     picked && product?.finishes.some((f) => f.slug === picked)
       ? picked
-      : product?.finishes.some((f) => f.slug === searchParams.get('finish'))
+      : color.selected?.finish ?? (product?.finishes.some((f) => f.slug === searchParams.get('finish'))
         ? searchParams.get('finish')
-        : (product?.default_finish ?? product?.finishes[0]?.slug ?? null)
+        : (product?.default_finish ?? product?.finishes[0]?.slug ?? null))
 
   const images = useMemo(() => {
     if (!product) return []
@@ -64,7 +71,7 @@ export default function ProductDetailPage() {
   // The line “add to cart” puts in the cart; once it is there the button removes it.
   const selected = product?.finishes.find((f) => f.slug === finish)
   const cart = useCartToggle(
-    product && product.price !== null
+    product
       ? {
           slug: product.slug,
           name: product.name,
@@ -74,6 +81,7 @@ export default function ProductDetailPage() {
             : null,
           image: images[0]?.renditions.thumb ?? images[0]?.src ?? null,
           unitPrice: product.price,
+          purchasable: product.is_purchasable && product.price !== null && product.in_stock !== false,
         }
       : null,
   )
@@ -86,7 +94,7 @@ export default function ProductDetailPage() {
         <ErrorState onRetry={() => refetch()} />
       </div>
     )
-  if (!product) return <div className="min-h-screen" aria-busy="true" />
+  if (!product) return <div className="container-k min-h-screen pt-28 lg:pt-32" aria-busy="true"><BackButton fallback="/products" /></div>
 
   const selectedFinish = product.finishes.find((f) => f.slug === finish)
   const tr = (ar: string, en: string) => (lang === 'ar' ? ar : en)
@@ -103,7 +111,7 @@ export default function ProductDetailPage() {
   return (
     <>
       <div className="product-editorial container-k pt-28 lg:pt-32">
-        <BackButton />
+        <BackButton sticky fallback="/products" label={tr('رجوع لكل القطع', 'Back to all pieces')} />
         <nav aria-label={t('product.breadcrumb')} className="text-sm text-fg-muted">
           <ol className="flex flex-wrap items-center gap-2">
             <li>
@@ -129,7 +137,7 @@ export default function ProductDetailPage() {
 
         <div className="mt-8 grid gap-12 pb-20 lg:grid-cols-12 lg:gap-16 lg:pb-28">
           <div className="lg:col-span-7" ref={mediaRef}>
-            <ProductMedia
+            <ProductMedia actionGroup="pieces"
               key={`${product.slug}-${mediaAttempt}`}
               product={product}
               finish={selectedFinish ?? null}
@@ -161,11 +169,25 @@ export default function ProductDetailPage() {
 
               <div className="mt-8">
                 <Availability inStock={product.in_stock !== false} stockLeft={product.stock_left} />
-                <FinishPicker finishes={product.finishes} value={finish} onChange={setPicked} />
+                {product.color_variants && product.color_variants.length > 1 ? (
+                  <div className="flex flex-wrap gap-3" aria-label={tr('الألوان المتاحة', 'Available colors')}>
+                    {product.color_variants.map((variant) => (
+                      <button type="button" key={`${variant.slug}:${variant.finish.slug}`}
+                        onClick={() => { setChoice(null); setMediaView('photos'); void color.select(variant.slug, variant.finish.slug) }}
+                        className="k-btn k-btn-outline"
+                        aria-pressed={variant.slug === product.slug && variant.finish.slug === finish}>
+                        <i className="h-5 w-5 rounded-full border" style={{ background: variant.finish.swatch_hex }} />
+                        {variant.finish.name}
+                      </button>
+                    ))}
+                  </div>
+                ) : <FinishPicker finishes={product.finishes} value={finish} onChange={setPicked} />}
+                {color.busy && <small role="status">{tr('جارٍ تحديث لون القطعة…', 'Updating piece color…')}</small>}
+                {color.error && <small role="alert">{tr('تعذر تحميل اللون. اضغطي عليه للمحاولة مرة أخرى.', 'Unable to load this color. Select it to retry.')}</small>}
               </div>
 
               {/* ── Action buttons (matches the set-detail layout) ── */}
-              {line && (
+              {product.in_stock !== false && (
                 <div className="mt-8 flex items-center gap-3">
                   <span className="text-sm text-fg-muted">
                     {tr('الكمية', 'Quantity')}
@@ -174,24 +196,23 @@ export default function ProductDetailPage() {
                 </div>
               )}
               <div className="set-detail-actions mt-6">
-                <button
+                <ActionGate group="pieces" action="buy"><button
                   type="button"
                   className="k-btn k-btn-primary set-detail-buy"
-                  disabled={!line}
+                  disabled={product.in_stock === false || color.busy}
                   onClick={() => {
-                    if (!line) return
-                    buyNow(line, Math.min(qty, product.stock_left ?? 20))
+                    if (product.in_stock === false) return
+                    buyNow(selectionCartLineFor(product, finish), Math.min(qty, product.stock_left ?? 20))
                     navigate(lp(lang, '/checkout'))
                   }}
                 >
                   <CreditCard size={18} strokeWidth={1.5} aria-hidden="true" />
                   {tr('اشترِ الآن', 'Buy now')}
-                </button>
-                <button
+                </button></ActionGate>
+                <ActionGate group="pieces" action="cart"><button
                   type="button"
                   className="k-btn k-btn-outline set-detail-cart"
-                  disabled={!line}
-                  title={!line ? tr('الشراء غير متاح لهذه القطعة حاليًا', 'Purchase is currently unavailable for this item') : undefined}
+                  disabled={color.busy}
                   onClick={() => cart.toggle(Math.min(qty, product.stock_left ?? 20))}
                 >
                   {cart.inCart ? (
@@ -202,10 +223,10 @@ export default function ProductDetailPage() {
                   {cart.inCart
                     ? tr('إزالة من السلة', 'Remove from cart')
                     : tr('أضف إلى السلة', 'Add to cart')}
-                </button>
+                </button></ActionGate>
                 <div className="set-detail-extras">
                   {product.is_personalizable && product.product_type === 'nameplates' ? (
-                    <Link
+                    <ActionGate group="pieces" action="personalize"><Link
                       className="k-btn k-btn-outline set-detail-personalize"
                       to={lp(
                         lang,
@@ -217,14 +238,9 @@ export default function ProductDetailPage() {
                       )}
                     >
                       {tr('خصص قطعتك', 'Personalize')}
-                    </Link>
-                  ) : (
-                    <button type="button" className="k-btn k-btn-outline set-detail-personalize" disabled
-                      title={tr('التخصيص غير متاح لهذه القطعة حاليًا', 'Personalization is currently unavailable for this item')}>
-                      {tr('خصص قطعتك', 'Personalize')}
-                    </button>
-                  )}
-                  <button
+                    </Link></ActionGate>
+                  ) : null}
+                  <ActionGate group="pieces" action="model_3d"><button
                     type="button"
                     className="k-btn k-btn-outline set-detail-3d"
                     onClick={show3d}
@@ -240,20 +256,18 @@ export default function ProductDetailPage() {
                   >
                     <Box size={18} strokeWidth={1.5} aria-hidden="true" />
                     {tr('شاهد القطعة ثلاثية الأبعاد', 'View in 3D')}
-                  </button>
-                  <TryOnDeskButton
+                  </button></ActionGate>
+                  <ActionGate group="pieces" action="model_3d"><TryOnDeskButton
                     product={product}
                     finish={selectedFinish ?? null}
                     className="k-btn k-btn-outline set-detail-3d"
-                  />
+                  /></ActionGate>
                 </div>
               </div>
 
               {!line && product.in_stock !== false && (
                 <p className="mt-3 text-sm text-fg-muted">
-                  {product.price === null
-                    ? tr('السعر عند الطلب. الشراء أونلاين متاح بعد تحديد سعر القطعة.', 'Price on request. Online purchase is available once this piece is priced.')
-                    : tr('الشراء أونلاين غير متاح لهذه القطعة حاليًا.', 'Online purchase is currently unavailable for this piece.')}
+                  {tr('أرسلي طلب الشراء الآن؛ نؤكد السعر والتوصيل قبل التنفيذ، بدون تحصيل مبلغ الآن.', 'Submit a purchase request now; we will confirm price and delivery before production. No payment is collected now.')}
                 </p>
               )}
               {product.description && <p className="mt-10 text-fg-muted">{product.description}</p>}
@@ -292,7 +306,7 @@ export default function ProductDetailPage() {
         </div>
       </div>
 
-      {product.related.length > 0 && (
+      {(originalProduct?.related ?? product.related).length > 0 && (
         <section
           className="section container-k border-t border-line"
           aria-labelledby="related-title"
@@ -300,7 +314,7 @@ export default function ProductDetailPage() {
           <h2 id="related-title" className="t-h2 mb-12">
             {t('product.related')}
           </h2>
-          <ProductGrid products={product.related.slice(0, 3)} />
+          <ProductGrid products={(originalProduct?.related ?? product.related).slice(0, 3)} />
         </section>
       )}
     </>

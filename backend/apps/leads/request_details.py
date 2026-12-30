@@ -6,6 +6,7 @@ from defusedxml.common import DefusedXmlException
 from django.utils import timezone
 from PIL import Image, UnidentifiedImageError
 from rest_framework import serializers
+from apps.orders.nameplate_ornaments import ORNAMENTS
 
 # Engraving lettering offered on the personalization page (frontend lib/nameplate.ts).
 # Arabic scripts, then the Latin typefaces (for a name written in English).
@@ -35,6 +36,10 @@ ENGRAVING_STYLES = [
 
 
 class PersonalizationDetails(serializers.Serializer):
+    plate_color = serializers.ChoiceField(choices=["original", "gold", "silver"], required=False)
+    font_scale = serializers.FloatField(min_value=.7, max_value=1.3, required=False)
+    ornament = serializers.ChoiceField(choices=["none", *ORNAMENTS], required=False)
+    intent = serializers.ChoiceField(choices=['purchase', 'quote'], required=False, default='quote')
     # name = engraved text; logo / signature = the customer's file, reviewed by the designers.
     mode = serializers.ChoiceField(
         choices=["name", "logo", "signature"], required=False, default="name"
@@ -47,6 +52,7 @@ class PersonalizationDetails(serializers.Serializer):
     # The piece's finish slug (any catalog finish, e.g. "walnut-black").
     base_finish = serializers.SlugField(max_length=120, allow_blank=True, required=False)
     engraving = serializers.CharField(max_length=40, allow_blank=True, required=False)
+    surface = serializers.ChoiceField(choices=["body", "original"], required=False)
     nameplate_product = serializers.SlugField(max_length=120, allow_blank=True, required=False)
     nameplate_image = serializers.CharField(max_length=2000, allow_blank=True, required=False)
     notes = serializers.CharField(max_length=1000, allow_blank=True, required=False)

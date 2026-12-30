@@ -1,3 +1,4 @@
+import { CatalogImage } from '@/components/product/CatalogImage'
 import { stageAttributes } from '@/lib/productPresentation'
 import { studioImage } from '@/lib/studioImages'
 import { ArrowLeft, ArrowRight } from 'lucide-react'
@@ -11,7 +12,7 @@ function SetImage({ product, sizes }: { product: ProductTile; sizes: string }) {
   const image = studioImage(product.image)
   if (!image) return null
   return (
-    <img
+    <CatalogImage
       className="set-media-img"
       src={image.renditions.card ?? image.src}
       srcSet={image.srcset || undefined}

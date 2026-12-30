@@ -6,6 +6,8 @@ import { useSettings } from '@/lib/queries'
 import type { Finish, TryOnStatus } from '@/lib/types'
 import { useLang } from '@/lib/useLang'
 import '@/styles/tryon.css'
+import { useSearchParams } from 'react-router-dom'
+import { DeskCamera } from './DeskCamera'
 
 type Point = [number, number]
 type Step = 'photo' | 'corners' | 'waiting' | 'done' | 'error'
@@ -22,25 +24,45 @@ export function TryOnDeskButton({
   product,
   finish,
   className,
+  label,
+  showUnavailable = false,
 }: {
   product: { slug: string; name: string; model_3d?: string | null }
   finish: Finish | null
   className?: string
+  label?: string
+  showUnavailable?: boolean
 }) {
   const lang = useLang()
   const tr = (ar: string, en: string) => (lang === 'ar' ? ar : en)
-  const { data: settings } = useSettings()
+  const { data: settings, isPending } = useSettings()
+  const availabilityId = useId()
+  const [params, setParams] = useSearchParams()
   const [open, setOpen] = useState(false)
+  const requested = params.get('tryon') === '1'
+  const close = () => {
+    setOpen(false)
+    if (requested) {
+      const next = new URLSearchParams(params)
+      next.delete('tryon')
+      setParams(next, { replace: true })
+    }
+  }
   const enabled = settings?.site.features?.try_on && !!product.model_3d
-  if (!enabled) return null
+  if (!enabled && !showUnavailable && !requested) return null
   return (
     <>
-      <button type="button" className={className} onClick={() => setOpen(true)}>
+      <button type="button" className={className} disabled={!enabled} aria-describedby={!enabled ? availabilityId : undefined} onClick={() => setOpen(true)}>
         <Camera size={18} strokeWidth={1.5} aria-hidden="true" />
-        {tr('جرّبه على مكتبك', 'Try it on your desk')}
+        {label ?? tr('جرّبه على مكتبك', 'Try it on your desk')}
       </button>
-      {open && (
-        <TryOnDialog product={product} finish={finish} onClose={() => setOpen(false)} />
+      {!enabled && <small id={availabilityId} role="status">
+        {isPending ? tr('جارٍ التحقق من توفر المعاينة…', 'Checking preview availability…')
+          : !product.model_3d ? tr('معاينة هذا الطقم على المكتب تتاح عند تجهيز عرضه ثلاثي الأبعاد.', 'This set’s desk preview will be available when its 3D model is ready.')
+            : tr('معاينة المكتب غير متاحة حاليًا. يمكنك استكمال التخصيص.', 'Desk previews are currently unavailable. You can continue personalizing.')}
+      </small>}
+      {enabled && (open || requested) && (
+        <TryOnDialog key={`${product.slug}:${finish?.slug ?? ''}`} product={product} finish={finish} onClose={close} />
       )}
     </>
   )
@@ -253,6 +275,7 @@ function TryOnDialog({
             className="sr-only"
             onChange={(e) => choose(e.target.files?.[0])}
           />
+          <DeskCamera onPhoto={choose} />
           {error && <p className="tryon-error" role="alert">{error}</p>}
           <p className="tryon-note">
             {tr(

@@ -1,0 +1,84 @@
+{
+  "views": [
+    {
+      "theme": "light",
+      "role": "primary",
+      "hover": {
+        "bg": "rgba(0, 0, 0, 0) linear-gradient(rgb(112, 71, 46), rgb(68, 43, 28)) repeat scroll 0% 0% / auto padding-box border-box",
+        "color": "rgb(255, 247, 228)",
+        "href": "http://localhost:5173/ar/products/velora-set?finish=velora-brown"
+      },
+      "size_unchanged": true
+    },
+    {
+      "theme": "light",
+      "role": "secondary",
+      "hover": {
+        "bg": "rgb(246, 230, 205) none repeat scroll 0% 0% / auto padding-box border-box",
+        "color": "rgb(48, 33, 23)",
+        "href": "http://localhost:5173/ar/products/velora-set"
+      },
+      "size_unchanged": true
+    },
+    {
+      "theme": "light",
+      "focus": {
+        "visible": true,
+        "outline": "2px solid rgb(117, 68, 20)"
+      }
+    },
+    {
+      "theme": "light",
+      "swatch_selected": "true",
+      "selected_after_toggle": "true",
+      "theme_after_toggle": "dark"
+    },
+    {
+      "theme": "light",
+      "navigation_target": "/ar/products/velora-set?finish=velora-brown",
+      "navigation_actual": "http://localhost:5173/ar/products/velora-set?finish=velora-brown"
+    },
+    {
+      "theme": "dark",
+      "role": "primary",
+      "hover": {
+        "bg": "rgba(0, 0, 0, 0) linear-gradient(rgb(255, 233, 183), rgb(226, 177, 100)) repeat scroll 0% 0% / auto padding-box border-box",
+        "color": "rgb(41, 25, 8)",
+        "href": "http://localhost:5173/ar/products/velora-set?finish=velora-brown"
+      },
+      "size_unchanged": true
+    },
+    {
+      "theme": "dark",
+      "role": "secondary",
+      "hover": {
+        "bg": "rgb(74, 52, 36) none repeat scroll 0% 0% / auto padding-box border-box",
+        "color": "rgb(255, 246, 232)",
+        "href": "http://localhost:5173/ar/products/velora-set"
+      },
+      "size_unchanged": true
+    },
+    {
+      "theme": "dark",
+      "focus": {
+        "visible": true,
+        "outline": "2px solid rgb(255, 225, 165)"
+      }
+    },
+    {
+      "theme": "dark",
+      "swatch_selected": "true",
+      "selected_after_toggle": "true",
+      "theme_after_toggle": "light"
+    },
+    {
+      "theme": "dark",
+      "navigation_target": "/ar/products/velora-set?finish=velora-brown",
+      "navigation_actual": "http://localhost:5173/ar/products/velora-set?finish=velora-brown"
+    }
+  ],
+  "errors": [],
+  "notes": [
+    "Read-only API requests. Unavailable remote images served from their identical local files in QA only."
+  ]
+}

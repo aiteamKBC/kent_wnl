@@ -1,0 +1,10 @@
+<section class="kent-order-workflow">
+  <nav class="kent-order-stages">
+    {% for stage in quote_stages %}
+      <a href="{{ stage.url }}" data-stage="{{ stage.key }}" {% if stage.active %}aria-current="page"{% endif %}>
+        <span>{{ stage.label }}</span><strong>{{ stage.count }}</strong>
+      </a>
+    {% endfor %}
+  </nav>
+  <p>{{ quote_workflow_help }}</p>
+</section>

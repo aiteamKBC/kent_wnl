@@ -1,3 +1,4 @@
+import { CatalogImage } from '@/components/product/CatalogImage'
 import { backdropAttributes } from '@/lib/productPresentation'
 import { studioImageUrl } from '@/lib/studioImages'
 import { ZoomIn } from "lucide-react";
@@ -16,10 +17,12 @@ export function ProductGallery({
   images,
   name,
   showThumbnails = true,
+  busy = false,
 }: {
   images: ProductImage[];
   name: string;
   showThumbnails?: boolean;
+  busy?: boolean;
 }) {
   const { t } = useTranslation();
   const [index, setIndex] = useState(0);
@@ -34,7 +37,8 @@ export function ProductGallery({
   if (!current) return <div className="tile aspect-square" />;
 
   return (
-    <div>
+    <div className="relative" aria-busy={busy}>
+      {busy && <span role="status" className="absolute start-3 top-3 z-10 rounded border border-line bg-surface px-3 py-2 text-sm">{t('common.loading', { defaultValue: '…' })}</span>}
       <button
         type="button"
         onClick={() => setZoom(true)}
@@ -102,7 +106,7 @@ export function ProductGallery({
             )}
             aria-label={t("product.zoom")}
           >
-            <img
+            <CatalogImage
               src={studioImageUrl(current.renditions.zoom ?? current.src)}
               alt={current.alt || name}
               className={cx(

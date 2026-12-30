@@ -854,6 +854,19 @@
   padding-block: 14px;
   border-block: 1px solid var(--k-line);
 }
+.catalogue-specifications { margin-top: 22px; }
+html:root:root .set-detail .catalogue-specifications .catalogue-primary-material {
+  margin: 0 0 18px;
+  color: var(--fg);
+  font-size: clamp(1.25rem, 1.7vw, 1.6rem);
+  line-height: 1.65;
+}
+.catalogue-primary-material strong { font-weight: 750; }
+html:root:root .set-detail .catalogue-specifications ul { list-style: disc; padding-inline-start: 1.25em; margin: 0; color: var(--fg); }
+.catalogue-specifications li { padding-inline-start: .15em; margin-block: 8px; }
+.catalogue-additional-description { margin-top: 18px; font-size: .9em; }
+.catalogue-additional-description summary { cursor: pointer; text-decoration: underline; text-underline-offset: 4px; }
+.catalogue-additional-description p { margin-top: 10px; }
 .set-detail-price > div {
   display: grid;
   gap: 2px;

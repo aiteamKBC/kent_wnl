@@ -1,0 +1,121 @@
+/* Homepage card surfaces only. No inherited page/hero/media playback changes.
+   Loaded after the neutral canvas and flat-card presentation layers. */
+html[data-theme] #main .kent-home {
+  --home-card-paper: #fcf0e2;
+  --home-card-fill: linear-gradient(155deg, #fff5e7, #fcf0e2 58%, #f7e7d6);
+  --home-card-border: rgba(151, 99, 58, .26);
+  --home-card-shadow: 0 14px 28px rgba(93, 51, 25, .16), 0 4px 9px rgba(93, 51, 25, .09), inset 0 1px 0 rgba(255, 255, 255, .65);
+  --home-card-ink: #382014;
+  --home-card-muted: #593a29;
+  --home-card-studio: radial-gradient(ellipse at 50% 42%, #fff5e7, #f5e4d2 60%, #e8d0b8);
+}
+html[data-theme='dark'] #main .kent-home {
+  --home-card-paper: #795b45;
+  --home-card-fill: linear-gradient(155deg, #382719, #2b1d13 58%, #21170f);
+  --home-card-border: rgba(184, 139, 83, .42);
+  --home-card-shadow: 0 14px 30px rgba(0, 0, 0, .32), 0 4px 10px rgba(0, 0, 0, .18), inset 0 1px 0 rgba(245, 230, 207, .08);
+  --home-card-ink: #fff2df;
+  --home-card-muted: #dcc7aa;
+  --home-card-studio: radial-gradient(ellipse at 50% 58%, #c7a686 0%, #a17d5f 45%, #795b45 75%, #58402f 100%);
+}
+html:root:root[data-theme] #root #main .kent-home :is(.kh-set, .kh-piece, a.kc-card, .kh-categories > li > a) {
+  --fg: var(--home-card-ink);
+  --fg-muted: var(--home-card-muted);
+  background: var(--home-card-fill);
+  color: var(--home-card-ink);
+  border: 1px solid var(--home-card-border);
+  border-radius: 14px;
+  box-shadow: var(--home-card-shadow);
+}
+html:root:root[data-theme] #root #main .kent-home :is(.kh-set-body, .kc-card-body, .kh-category-caption) {
+  background: var(--home-card-fill);
+  color: var(--home-card-ink);
+}
+/* Keep the photograph and every existing detail inside one continuous shell. */
+html:root:root[data-theme] #root #main .kent-home :is(.kh-set, a.kc-card, .kh-categories > li > a) { overflow: hidden; }
+html:root:root[data-theme] #root #main .kent-home :is(.kh-set-title, .kh-piece h3, .kc-card h3, .kh-category-caption strong) { color: var(--home-card-ink); }
+html:root:root[data-theme] #root #main .kent-home :is(.kh-set-media, .kh-piece-media) {
+  /* Override only the legacy background-image:none!important media reset. */
+  background-image: var(--home-card-studio) !important;
+  background-color: var(--home-card-paper);
+}
+html:root:root[data-theme] #root #main .kent-home .kh-categories img {
+  background: var(--home-card-studio);
+}
+html:root:root[data-theme] #root #main .kent-home .kh-set-body { border-top: 1px solid var(--home-card-border); }
+html:root:root[data-theme] #root #main .kent-home .kh-set-actions .kh-button {
+  border-radius: 9px !important;
+  min-height: 44px;
+  background: linear-gradient(#60371f, #4b2816);
+  border: 1px solid #704327;
+  color: #fff1de;
+}
+html:root:root[data-theme='dark'] #root #main .kent-home .kh-set-actions .kh-button {
+  background: linear-gradient(#efdaa4, #c9a66b);
+  color: #2b1b0d;
+  border-color: #d7b57b;
+}
+html:root:root[data-theme='dark'] #root #main .kent-home .kh-set-actions .kh-button:hover {
+  background: linear-gradient(#f7e6bd, #d8b77c);
+}
+/* Warm ivory labels and muted gold details on the reference's walnut cards. */
+html:root:root[data-theme='dark'] #root #main .kent-home :is(.kh-set, .kh-piece, a.kc-card, .kh-categories > li > a) {
+  --gold-text: #e0bc7f;
+  --success: #c1c99b;
+  --danger: #f0aaa0;
+  --line: rgba(184, 139, 83, .3);
+}
+html:root:root[data-theme='dark'] #root #main .kent-home :is(.kh-set, .kh-piece, a.kc-card) :is(.k-price, .k-price strong, .k-avail, .kh-text-link, .kc-color-tag) {
+  color: var(--home-card-ink);
+}
+html:root:root[data-theme] #root #main .kent-home :is(.kh-set, .kh-piece, .kc-card, .kh-categories) :focus-visible {
+  outline: 2px solid var(--home-card-ink);
+  outline-offset: 3px;
+}
+@media (hover: hover) {
+  html:root:root[data-theme] #root #main .kent-home :is(.kh-set, .kh-piece, a.kc-card, .kh-categories > li > a):hover {
+    border-color: var(--gold);
+    box-shadow: var(--home-card-shadow);
+  }
+}
+
+/* Restore collection headings above their grids and view-all links below them.
+   Card actions, promo actions, hero and other section layouts are untouched. */
+html:root:root #main .kent-home :is(#home-sets, #home-pieces, #home-crystal, .kh-category-editorial) {
+  display: block;
+}
+html:root:root #main .kent-home :is(#home-sets, #home-pieces, #home-crystal, .kh-category-editorial) > .kh-heading {
+  align-items: center;
+  text-align: center;
+  margin: 0 auto 22px;
+}
+html:root:root #main .kent-home .kh-category-editorial > .kh-heading h2 {
+  max-width: none;
+}
+html:root:root #main .kent-home :is(#home-sets, #home-pieces, #home-crystal) > .kh-section-cta {
+  display: flex;
+  justify-content: center;
+  margin: 24px auto 0;
+  text-align: center;
+}
+
+/* Give isolated products breathing room without resizing their card/media box.
+   Crystal lifestyle photography, promo artwork and hero media keep their framing. */
+html:root:root #root #main .kent-home :is(.kh-set-media > img, .kh-piece-media > img, .kh-categories img) {
+  box-sizing: border-box;
+  padding: 14%;
+  object-fit: contain;
+  object-position: center;
+}
+/* Trimmed images already frame the subject. Legacy photo zoom and hover scale
+   must not enlarge them beyond the shared breathing room. */
+html:root:root #root #main .kent-home
+  :is(.kh-set-media > img, .kh-piece-media > img, .kh-categories img):is([data-home-cutout='true'], [data-studio-cutout='true']) {
+  transform: none;
+  max-height: none;
+}
+@media (max-width: 767px) {
+  html:root:root #root #main .kent-home :is(.kh-set-media > img, .kh-piece-media > img, .kh-categories img) {
+    padding: 12%;
+  }
+}

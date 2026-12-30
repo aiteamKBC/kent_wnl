@@ -43,6 +43,30 @@ const engraving = {
   engraving: 'gold',
 }
 
+test('unpriced selections persist without a zero total or checkout eligibility', () => {
+  const { useCart, cartSubtotal, cartCanCheckout, saved } = store()
+  useCart.getState().add({ ...piece, unitPrice: null, purchasable: false }, 2)
+  useCart.getState().add({ ...piece, slug: 'priced', unitPrice: 100 })
+  assert.equal(useCart.getState().lines.length, 2)
+  assert.equal(cartSubtotal(useCart.getState().lines), null)
+  assert.equal(cartCanCheckout(useCart.getState().lines), false)
+  assert.equal(JSON.parse(saved.get('kent-cart')).state.lines[0].unitPrice, null)
+  useCart.getState().remove(useCart.getState().lines[0].key)
+  assert.equal(cartCanCheckout(useCart.getState().lines), true)
+  assert.equal(cartSubtotal(useCart.getState().lines), 100)
+})
+
+test('crystal and catalog identities cannot collide and link to their own pages', () => {
+  const { useCart, cartProductPath, cartCanCheckout } = store()
+  useCart.getState().add(piece)
+  useCart.getState().add({ ...piece, kind: 'crystal', purchasable: false })
+  const lines = useCart.getState().lines
+  assert.equal(lines.length, 2)
+  assert.equal(cartProductPath(lines[0]), '/products/nameplate')
+  assert.equal(cartProductPath(lines[1]), '/crystal/nameplate')
+  assert.equal(cartCanCheckout(lines), false)
+})
+
 test('distinct engraved names and plain pieces remain separate cart lines', () => {
   const { useCart, cartSubtotal } = store()
   useCart.getState().add(piece)

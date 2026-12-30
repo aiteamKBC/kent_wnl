@@ -1,0 +1,30 @@
+[
+  {
+    "slug": "leyenda-brown-crystal-set",
+    "price": 17000,
+    "count": 14,
+    "cart_verified": true
+  },
+  {
+    "slug": "leyenda-brown-oval-set",
+    "price": 16500,
+    "count": 14,
+    "cart_verified": true
+  },
+  {
+    "slug": "leyenda-brown-set",
+    "price": 15500,
+    "count": 13,
+    "cart_verified": true
+  },
+  {
+    "slug": "lilac-brown-clock-set",
+    "price": 12500,
+    "cart_verified": true
+  },
+  {
+    "slug": "lilac-brown-set",
+    "price": 12000,
+    "cart_verified": true
+  }
+]

@@ -1,0 +1,360 @@
+{
+  "views": [
+    {
+      "theme": "dark",
+      "route": "products/velora-set",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/velora-set",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-brown-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-brown-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-black-set",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-black-set",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/silver-set",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/silver-set",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-set",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-set",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/trust-brown-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/trust-brown-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/doba-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/doba-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-brown-clock-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-brown-clock-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/green-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/green-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/silver-v2-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/silver-v2-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/lilac-clock-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/lilac-clock-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-brown-oval-set",
+      "overflow": false,
+      "cutouts": 15,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-brown-oval-set",
+      "overflow": false,
+      "cutouts": 15,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-brown-nameplate-set",
+      "overflow": false,
+      "cutouts": 15,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-brown-nameplate-set",
+      "overflow": false,
+      "cutouts": 15,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-set",
+      "overflow": false,
+      "cutouts": 15,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-set",
+      "overflow": false,
+      "cutouts": 15,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-black-set",
+      "overflow": false,
+      "cutouts": 15,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-black-set",
+      "overflow": false,
+      "cutouts": 15,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-black-crystal-set",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-black-crystal-set",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-brown-crystal-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-brown-crystal-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/cardian-bino-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/cardian-bino-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/quadrad-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/quadrad-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/refinado-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/refinado-set",
+      "overflow": false,
+      "cutouts": 14,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "light",
+      "route": "products/leyenda-brown-set",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    },
+    {
+      "theme": "dark",
+      "route": "products/leyenda-brown-set",
+      "overflow": false,
+      "cutouts": 13,
+      "opaque": [],
+      "broken": []
+    }
+  ],
+  "errors": [],
+  "notes": [
+    "Read-only live API. Unavailable remote photos served from identical local originals for QA only."
+  ]
+}

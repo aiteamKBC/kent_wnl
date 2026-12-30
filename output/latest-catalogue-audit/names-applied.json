@@ -1,0 +1,310 @@
+[
+  {
+    "model": "Product",
+    "id": 65,
+    "slug": "linora-set",
+    "page": 28,
+    "before": {
+      "name": "طقم مكتب لينورا - خشب زان",
+      "name_ar": "طقم مكتب لينورا - خشب زان",
+      "name_en": "Linora Office Set - Beech Wood",
+      "card_title": ""
+    },
+    "after": {
+      "name": "طقم لينورا",
+      "name_ar": "طقم لينورا",
+      "name_en": "Linora Desk Set",
+      "card_title": "Linora"
+    }
+  },
+  {
+    "model": "Product",
+    "id": 100,
+    "slug": "trust-black-set",
+    "page": 11,
+    "before": {
+      "name": "طقم مكتب تراست أسود",
+      "name_ar": "طقم مكتب تراست أسود",
+      "name_en": "Trust Black desk set"
+    },
+    "after": {
+      "name": "تراست أسود",
+      "name_ar": "تراست أسود",
+      "name_en": "Trust Black"
+    }
+  },
+  {
+    "model": "Product",
+    "id": 88,
+    "slug": "silver-set",
+    "page": 12,
+    "before": {
+      "name": "طقم مكتب تراست سيلفر",
+      "name_ar": "طقم مكتب تراست سيلفر",
+      "name_en": "Trust Silver desk set"
+    },
+    "after": {
+      "name": "تراست فضي",
+      "name_ar": "تراست فضي",
+      "name_en": "Trust Silver"
+    }
+  },
+  {
+    "model": "Product",
+    "id": 42,
+    "slug": "trust-set",
+    "page": 11,
+    "before": {
+      "name": "طقم مكتب تراست زيتي",
+      "name_ar": "طقم مكتب تراست زيتي",
+      "name_en": "Trust Olive desk set"
+    },
+    "after": {
+      "name": "تراست زيتي",
+      "name_ar": "تراست زيتي",
+      "name_en": "Trust Olive"
+    }
+  },
+  {
+    "model": "Product",
+    "id": 114,
+    "slug": "trust-brown-set",
+    "page": 12,
+    "before": {
+      "name": "طقم مكتب تراست بني",
+      "name_ar": "طقم مكتب تراست بني",
+      "name_en": "Trust Brown desk set",
+      "card_title": "Trust Brown"
+    },
+    "after": {
+      "name": "تراست بني محمر",
+      "name_ar": "تراست بني محمر",
+      "name_en": "Trust Reddish Brown",
+      "card_title": "Trust Reddish Brown"
+    }
+  },
+  {
+    "model": "Product",
+    "id": 152,
+    "slug": "doba-set",
+    "page": 14,
+    "before": {
+      "name": "طقم مكتب دوبا أسود",
+      "name_ar": "طقم مكتب دوبا أسود",
+      "name_en": "Doba Black desk set",
+      "card_title": "Doba Black"
+    },
+    "after": {
+      "name": "طقم كارديان",
+      "name_ar": "طقم كارديان",
+      "name_en": "Cardian Desk Set",
+      "card_title": "Cardian"
+    }
+  },
+  {
+    "model": "Product",
+    "id": 140,
+    "slug": "green-set",
+    "page": 17,
+    "before": {
+      "name": "طقم مكتب جرين",
+      "name_ar": "طقم مكتب جرين",
+      "name_en": "Green desk set",
+      "card_title": "Green"
+    },
+    "after": {
+      "name": "كارديان زيتي",
+      "name_ar": "كارديان زيتي",
+      "name_en": "Cardian Olive",
+      "card_title": "Cardian Olive"
+    }
+  },
+  {
+    "model": "Product",
+    "id": 165,
+    "slug": "silver-v2-set",
+    "page": 17,
+    "before": {
+      "name": "طقم مكتب سيلفر",
+      "name_ar": "طقم مكتب سيلفر",
+      "name_en": "Silver desk set",
+      "card_title": "Silver"
+    },
+    "after": {
+      "name": "كارديان سيلفر",
+      "name_ar": "كارديان سيلفر",
+      "name_en": "Cardian Silver",
+      "card_title": "Cardian Silver"
+    }
+  },
+  {
+    "model": "Product",
+    "id": 177,
+    "slug": "cardian-bino-set",
+    "page": 16,
+    "before": {
+      "name": "طقم مكتب كارديان بينو بني",
+      "name_ar": "طقم مكتب كارديان بينو بني",
+      "name_en": "Cardian Bino desk set",
+      "card_title": "Cardian Bino"
+    },
+    "after": {
+      "name": "كارديان بني محمر غامق- بينو",
+      "name_ar": "كارديان بني محمر غامق- بينو",
+      "name_en": "Cardian Dark Reddish Brown – Bino",
+      "card_title": "Cardian Dark Reddish Brown – Bino"
+    }
+  },
+  {
+    "model": "Product",
+    "id": 251,
+    "slug": "quadrad-set",
+    "page": 16,
+    "before": {
+      "name": "طقم مكتب كوادرادا خشبي",
+      "name_ar": "طقم مكتب كوادرادا خشبي",
+      "name_en": "Quadrada desk set",
+      "card_title": "Quadrada"
+    },
+    "after": {
+      "name": "كارديان بني فاتح خشبى «كوادراد»",
+      "name_ar": "كارديان بني فاتح خشبى «كوادراد»",
+      "name_en": "Cardian Light Wood Brown – Quadrad",
+      "card_title": "Cardian Light Wood Brown – Quadrad"
+    }
+  },
+  {
+    "model": "Product",
+    "id": 127,
+    "slug": "refinado-set",
+    "page": 34,
+    "before": {
+      "name": "طقم مكتب ريفينادو أسود",
+      "name_ar": "طقم مكتب ريفينادو أسود",
+      "name_en": "Refinado desk set"
+    },
+    "after": {
+      "name": "طقم ريفينادو",
+      "name_ar": "طقم ريفينادو",
+      "name_en": "Refinado Desk Set"
+    }
+  },
+  {
+    "model": "Collection",
+    "id": 21,
+    "slug": "velora",
+    "before": {
+      "name": "فيلورا بني",
+      "name_ar": "فيلورا بني",
+      "name_en": "Velora"
+    },
+    "after": {
+      "name": "فلورا",
+      "name_ar": "فلورا",
+      "name_en": "Filora"
+    }
+  },
+  {
+    "model": "Collection",
+    "id": 13,
+    "slug": "silver",
+    "before": {
+      "name": "تراست سيلفر",
+      "name_ar": "تراست سيلفر"
+    },
+    "after": {
+      "name": "تراست فضي",
+      "name_ar": "تراست فضي"
+    }
+  },
+  {
+    "model": "Collection",
+    "id": 15,
+    "slug": "trust-brown",
+    "before": {
+      "name": "تراست بني",
+      "name_ar": "تراست بني",
+      "name_en": "Trust Brown"
+    },
+    "after": {
+      "name": "تراست بني محمر",
+      "name_ar": "تراست بني محمر",
+      "name_en": "Trust Reddish Brown"
+    }
+  },
+  {
+    "model": "Collection",
+    "id": 18,
+    "slug": "doba",
+    "before": {
+      "name": "دوبا أسود",
+      "name_ar": "دوبا أسود",
+      "name_en": "Doba Black"
+    },
+    "after": {
+      "name": "كارديان",
+      "name_ar": "كارديان",
+      "name_en": "Cardian"
+    }
+  },
+  {
+    "model": "Collection",
+    "id": 17,
+    "slug": "green",
+    "before": {
+      "name": "جرين",
+      "name_ar": "جرين",
+      "name_en": "Green"
+    },
+    "after": {
+      "name": "كارديان زيتي",
+      "name_ar": "كارديان زيتي",
+      "name_en": "Cardian Olive"
+    }
+  },
+  {
+    "model": "Collection",
+    "id": 19,
+    "slug": "silver-v2",
+    "before": {
+      "name": "سيلفر",
+      "name_ar": "سيلفر",
+      "name_en": "Silver"
+    },
+    "after": {
+      "name": "كارديان سيلفر",
+      "name_ar": "كارديان سيلفر",
+      "name_en": "Cardian Silver"
+    }
+  },
+  {
+    "model": "Collection",
+    "id": 20,
+    "slug": "cardian-bino",
+    "before": {
+      "name": "كارديان بينو بني",
+      "name_ar": "كارديان بينو بني",
+      "name_en": "Cardian Bino"
+    },
+    "after": {
+      "name": "كارديان بني محمر غامق- بينو",
+      "name_ar": "كارديان بني محمر غامق- بينو",
+      "name_en": "Cardian Dark Reddish Brown – Bino"
+    }
+  },
+  {
+    "model": "Collection",
+    "id": 26,
+    "slug": "quadrad",
+    "before": {
+      "name": "كوادرادا خشبي",
+      "name_ar": "كوادرادا خشبي",
+      "name_en": "Quadrada"
+    },
+    "after": {
+      "name": "كارديان بني فاتح خشبى «كوادراد»",
+      "name_ar": "كارديان بني فاتح خشبى «كوادراد»",
+      "name_en": "Cardian Light Wood Brown – Quadrad"
+    }
+  }
+]

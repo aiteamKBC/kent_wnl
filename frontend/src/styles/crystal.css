@@ -219,10 +219,10 @@
 a.kc-card { display: flex; flex-direction: column; color: inherit; text-decoration: none; }
 .kc-card-media { margin: 12px 12px 0; border-radius: 8px; }
 .kc-card-media,
-[data-theme='dark'] .kc-card-media { background: #fff; }
+[data-theme='dark'] .kc-card-media { background: #E5D6C8; }
 .kc-card-body { flex: 1; display: flex; flex-direction: column; }
-.kc-grid .kc-card-body h3 { height: 4.5em; line-height: 1.5; }
-.kc-grid .kc-card-body p { height: 5.1em; overflow: hidden; }
+.kc-grid .kc-card-body h3 { min-height: 3em; line-height: 1.5; }
+.kc-grid .kc-card-body p { margin-block: 8px 14px; }
 .kc-card-meta { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: .8rem; margin-top: auto; }
 .kc-details-link { display: flex; align-items: center; justify-content: center; gap: 8px; border: 1px solid var(--line); border-radius: 5px; padding: 8px; margin-top: 14px; }
 .kc-empty-slot { visibility: hidden; pointer-events: none; }
@@ -244,10 +244,10 @@ a.kc-card { display: flex; flex-direction: column; color: inherit; text-decorati
 .kc-availability { margin-top: 18px; }
 .kc-price { display: flex; flex-direction: column; gap: 10px; border-block: 1px solid var(--line); margin: 24px 0; padding: 18px 0; }
 .kc-inquiry { display: block; text-align: center; padding: 12px; border-radius: 6px; background: var(--btn-primary-bg); color: var(--btn-primary-fg); }
-.kc-detail-image { aspect-ratio: 4 / 3; background: white; border-radius: 12px; overflow: hidden; }
+.kc-detail-image { aspect-ratio: 4 / 3; background: #E5D6C8; border-radius: 12px; overflow: hidden; }
 .kc-detail-image img { width: 100%; height: 100%; object-fit: contain; padding: 24px; }
 .kc-thumbnails { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
-.kc-thumbnails button { background: #fff; border: 2px solid transparent; border-radius: 8px; overflow: hidden; aspect-ratio: 4 / 3; }
+.kc-thumbnails button { background: #E5D6C8; border: 2px solid transparent; border-radius: 8px; overflow: hidden; aspect-ratio: 4 / 3; }
 .kc-thumbnails button[aria-pressed='true'] { border-color: var(--gold, #b59a6a); }
 .kc-thumbnails img { width: 100%; height: 100%; object-fit: contain; padding: 4px; }
 @media (max-width: 700px) {
@@ -286,3 +286,9 @@ html:root .kc-thumbnails button {
 /* Compact finish labels share the bottom baseline without resizing product cards. */
 .kc-color-tag { width: fit-content; flex: 0 0 auto; white-space: nowrap; }
 .kh-crystal-grid .kc-card-body > .kc-color-tag { align-self: flex-start; margin-top: auto; }
+
+@media (min-width: 701px) {
+ .kc-grid { gap: 22px; }
+ .kc-grid .kc-card-body { padding: 14px 16px 16px; gap: 4px; }
+ .kc-grid .kc-card-body h3 { font-size: 1rem; }
+}

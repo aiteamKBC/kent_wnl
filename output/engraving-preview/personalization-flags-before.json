@@ -1,0 +1,56 @@
+[
+  {
+    "id": 412,
+    "slug": "lilac-brown-clock-set",
+    "before": false,
+    "after": true
+  },
+  {
+    "id": 415,
+    "slug": "handmade-gold-nameplate",
+    "before": false,
+    "after": true
+  },
+  {
+    "id": 416,
+    "slug": "handmade-brown-nameplate",
+    "before": false,
+    "after": true
+  },
+  {
+    "id": 417,
+    "slug": "leyenda-oval-nameplate",
+    "before": false,
+    "after": true
+  },
+  {
+    "id": 418,
+    "slug": "lilac-clock-set",
+    "before": false,
+    "after": true
+  },
+  {
+    "id": 420,
+    "slug": "leyenda-brown-oval-set",
+    "before": false,
+    "after": true
+  },
+  {
+    "id": 421,
+    "slug": "leyenda-brown-oval-nameplate",
+    "before": false,
+    "after": true
+  },
+  {
+    "id": 423,
+    "slug": "leyenda-brown-nameplate-set",
+    "before": false,
+    "after": true
+  },
+  {
+    "id": 277,
+    "slug": "leyenda-brown-set",
+    "before": true,
+    "after": false
+  }
+]

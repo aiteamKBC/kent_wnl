@@ -13,7 +13,7 @@ from django.urls import reverse
 from django.utils import timezone
 from django.utils.module_loading import import_string
 
-from apps.catalog.models import Collection, Finish, Product, ProductType
+from apps.catalog.models import Collection, Finish, Product, ProductType, SetComponent
 from apps.core.models import SiteSettings
 from apps.core.roles import ADMIN_GROUP, SALES_GROUP
 
@@ -266,6 +266,9 @@ class OrderCreateTests(OrderFixtures, TestCase):
 
     def test_personalization_is_stored_cleaned(self):
         Product.objects.filter(pk=self.product.pk).update(is_personalizable=True, is_full_set=True)
+        plate_type = ProductType.objects.create(slug='nameplates', name_en='Nameplates')
+        Product.objects.filter(pk=self.pen.pk).update(product_type=plate_type)
+        SetComponent.objects.create(set=self.product, piece=self.pen)
         items = [
             {
                 "product": "filora-desk-pad",
@@ -275,7 +278,9 @@ class OrderCreateTests(OrderFixtures, TestCase):
         ]
         self.post(self.payload(items=items))
         item = OrderItem.objects.get()
-        self.assertEqual(item.personalization, {"line1": "Dr. Ahmed", "style": "classic"})
+        self.assertEqual(item.personalization['line1'], 'Dr. Ahmed')
+        self.assertEqual(item.personalization['style'], 'classic')
+        self.assertEqual(item.personalization['nameplate_product'], self.pen.slug)
         bad = [{"product": "filora-desk-pad", "qty": 1, "personalization": ["x"]}]
         self.assertEqual(self.post(self.payload(items=bad)).status_code, 400)
 

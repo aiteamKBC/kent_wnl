@@ -25,6 +25,10 @@ export function setImage(product: ProductTile): ImagePayload | null {
  * page's language (it has one value for both), otherwise the collection's name.
  */
 export function setTitle(product: ProductTile, lang: Lang): string {
+  // Colours and nameplate variants are selected separately from the design name.
+  const collection = product.collection.slug
+  if (/^leyenda(?:-|$)/.test(collection)) return lang === 'ar' ? 'ليندا' : 'Leyenda'
+  if (/^refinado(?:-|$)/.test(collection)) return lang === 'ar' ? 'ريفينادو' : 'Refinado'
   if (product.card_title && fitsLang(product.card_title, lang)) return product.card_title
   return collectionTitle(product.collection, lang)
 }
@@ -33,7 +37,7 @@ export function setTitle(product: ProductTile, lang: Lang): string {
 export function cartLineFor(
   product: ProductTile,
   finishSlug?: string | null,
-): Omit<CartLine, 'key' | 'qty'> | null {
+): (Omit<CartLine, 'key' | 'qty'> & { unitPrice: number }) | null {
   if (!product.is_purchasable || product.price === null) return null
   const slug = finishSlug ?? product.default_finish ?? product.finishes[0]?.slug
   const finish = product.finishes.find((f) => f.slug === slug)
@@ -45,5 +49,19 @@ export function cartLineFor(
     finish: finish ? { slug: finish.slug, name: finish.name, hex: finish.swatch_hex } : null,
     image: image?.renditions.thumb ?? image?.src ?? null,
     unitPrice: product.price,
+  }
+}
+
+/** Saving an item to the cart does not require a published price or direct checkout. */
+export function selectionCartLineFor(product: ProductTile, finishSlug?: string | null): Omit<CartLine, 'key' | 'qty'> {
+  const slug = finishSlug ?? product.default_finish ?? product.finishes[0]?.slug
+  const finish = product.finishes.find((f) => f.slug === slug)
+  const image = setImage(product)
+  return {
+    slug: product.slug, name: product.name, collection: product.collection.name,
+    finish: finish ? { slug: finish.slug, name: finish.name, hex: finish.swatch_hex } : null,
+    image: image?.renditions.thumb ?? image?.src ?? null,
+    unitPrice: product.price,
+    purchasable: product.is_purchasable && product.price !== null && product.in_stock !== false,
   }
 }

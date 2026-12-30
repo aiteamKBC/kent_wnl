@@ -1,0 +1,49 @@
+/* Equal card frames with source-specific subject measurements. */
+html:root:root #root
+  :is(.kh-set-media, .kset-media, .kh-piece-media, .piece-card-media, .catalog-product-card .tile):is([data-product-stage='set'], [data-product-stage='accessory']) {
+  position: relative;
+  aspect-ratio: 1;
+  height: auto;
+  min-height: 0;
+  overflow: hidden;
+  align-self: stretch;
+  --card-scale: 1;
+  --card-x: 0%;
+  --card-y: 0%;
+}
+
+/* Piece rows can contain taller text; keep their image frame square. */
+html:root:root #root .piece-card-media[data-product-stage='accessory'] {
+  width: 100%;
+  align-self: start;
+}
+
+/* A hover photo has its own measurements, independent of the primary photo. */
+html:root:root #root .catalog-product-card .tile > .tile {
+  --card-scale: 1;
+  --card-x: 0%;
+  --card-y: 0%;
+}
+
+html:root:root #root
+  :is(.kh-set-media, .kset-media, .kh-piece-media, .piece-card-media, .catalog-product-card .tile):is([data-product-stage='set'], [data-product-stage='accessory']) > img,
+html:root:root #root
+  .catalog-product-card .tile:is([data-product-stage='set'], [data-product-stage='accessory']) > .tile > img {
+  position: absolute;
+  display: block;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  padding: 0;
+  aspect-ratio: auto;
+  object-fit: contain;
+  object-position: center;
+  transform-origin: center;
+  transform: translate(var(--card-x, 0%), var(--card-y, 0%)) scale(var(--card-scale, 1));
+}
+
+/* Pagination placeholders match the actual set photographs. */
+html:root:root #root .kset-slot::before {
+  aspect-ratio: 1;
+}

@@ -1,0 +1,13 @@
+{
+  "light": {
+    "overflow": false,
+    "cards": 3,
+    "mobileOverflow": false
+  },
+  "dark": {
+    "overflow": false,
+    "cards": 3,
+    "mobileOverflow": false
+  },
+  "heroHeightPreserved": true
+}

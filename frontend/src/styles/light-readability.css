@@ -1,0 +1,46 @@
+/* Readable light-theme text; dark-theme colors and action fills stay unchanged. */
+html:root[data-theme='light'] {
+  --fg: #2b211b;
+  --fg-muted: #57483c;
+  --gold-text: #654518;
+}
+
+html:root[data-theme='light'] .kcat {
+  --kcat-muted: #57483c;
+}
+html:root[data-theme='light'] :is(
+  .kcat-preview-eyebrow,
+  .kcat-preview-hint,
+  .my-orders-eyebrow,
+  .not-found-code,
+  .kcat-foot-link:hover
+) {
+  color: #654518;
+}
+
+html:root[data-theme='light'] .signature-step-number {
+  color: #2b211b;
+}
+
+html:root:root[data-theme='light'] .kh-hero-hint {
+  background: #4b3527;
+  color: #fff6e9;
+}
+
+html:root[data-theme='light'] :is(input, textarea)::placeholder {
+  color: #57483c;
+  opacity: 1;
+}
+
+/* The home personalization panel remains dark in both themes. */
+html:root[data-theme='light'] .kh-signature input::placeholder,
+html:root[data-theme='light'] .ka-input::placeholder {
+  color: #d4c7b3;
+}
+
+/* This footer intentionally stays dark in light mode. An opaque base prevents
+   the pale wood underneath from washing out its light text and logo. */
+html:root:root[data-theme='light'] .kent-foot,
+html:root:root[data-theme='light'] .kent-foot::before {
+  background: #211c16;
+}

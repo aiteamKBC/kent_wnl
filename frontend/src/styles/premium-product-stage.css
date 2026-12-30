@@ -245,7 +245,7 @@ html:root {
 html:root:root :is([data-product-stage='set'], [data-product-stage='accessory'])[data-stage-ready='true'],
 html:root:root :is([data-product-backdrop='set'], [data-product-backdrop='accessory']),
 html:root:root .kent-home .kh-categories a {
-  background: #fff var(--product-studio-backdrop) center / cover no-repeat;
+  background: #E5D6C8 var(--product-studio-backdrop) center / cover no-repeat;
   /* Multiplication affects the background image only, never child products,
      contact shadows, text or controls. White preserves the exact source colors. */
   background-blend-mode: multiply;
@@ -263,7 +263,7 @@ html:root:root img[data-product-backdrop] {
   html:root:root :is([data-product-stage='set'], [data-product-stage='accessory'])[data-stage-ready='true']:hover,
   html:root:root :is([data-product-backdrop='set'], [data-product-backdrop='accessory']):hover,
   html:root:root .kent-home .kh-categories a:hover {
-    background-color: #e6e6e6;
+    background-color: #d4c4b6;
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -273,10 +273,9 @@ html:root:root img[data-product-backdrop] {
     transition: none;
   }
 }
-/* Category labels sit over the photograph in both themes. */
+/* Category captions now sit on their own panel, below the photograph. */
 html:root:root .kent-home .kh-categories span {
-  color: #fff4e6;
-  text-shadow: 0 1px 3px rgb(0 0 0 / 75%);
+  text-shadow: none;
 }
 
 /* The engraved photograph itself is the preview, with no separate sample strip. */
@@ -302,4 +301,10 @@ html:root:root .signature-preview-stage .nameplate-photo.is-engraving-preview > 
 html:root:root :is([data-product-stage='set'], [data-product-stage='accessory'])[data-stage-ready='true'] > img,
 html:root:root :is([data-product-backdrop='set'], [data-product-backdrop='accessory']) :is(img, canvas) {
   filter: url('#product-matte-edge');
+}
+
+/* Strengthen contact with the tabletop without moving photos or video frames. */
+html:root:root [data-product-stage='set'][data-stage-ready='true']::before {
+  opacity: 0.9;
+  background-color: #291a12;
 }

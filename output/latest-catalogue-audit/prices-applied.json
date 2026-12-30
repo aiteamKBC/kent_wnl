@@ -1,0 +1,106 @@
+[
+  {
+    "slug": "trust-brown-set",
+    "id": 114,
+    "name": "طقم مكتب تراست بني",
+    "before": "10000.00",
+    "after": "10500.00",
+    "page": 12
+  },
+  {
+    "slug": "leyenda-brown-set",
+    "id": 277,
+    "name": "طقم مكتب لييندا بني بالقلمين",
+    "before": "14500.00",
+    "after": "15500.00",
+    "page": 22
+  },
+  {
+    "slug": "leyenda-set",
+    "id": 226,
+    "name": "طقم مكتب لييندا خشبي بنيم تاج بيضاوي",
+    "before": "16000.00",
+    "after": "16500.00",
+    "page": 22
+  },
+  {
+    "slug": "leyenda-black-set",
+    "id": 265,
+    "name": "طقم مكتب لييندا أسود بنيم تاج",
+    "before": "16000.00",
+    "after": "16500.00",
+    "page": 22
+  },
+  {
+    "slug": "leyenda-brown-oval-set",
+    "id": 420,
+    "name": "طقم مكتب لييندا بني بنيم تاج بيضاوي",
+    "before": "16000.00",
+    "after": "16500.00",
+    "page": 22
+  },
+  {
+    "slug": "leyenda-brown-nameplate-set",
+    "id": 423,
+    "name": "طقم مكتب لييندا بني بحامل اسم",
+    "before": "16000.00",
+    "after": "16500.00",
+    "page": 22
+  },
+  {
+    "slug": "leyenda-black-crystal-set",
+    "id": 427,
+    "name": "طقم مكتب لييندا أسود بستاند كريستال",
+    "before": "16500.00",
+    "after": "17000.00",
+    "page": 22
+  },
+  {
+    "slug": "leyenda-brown-crystal-set",
+    "id": 428,
+    "name": "طقم مكتب لييندا بني بستاند كريستال",
+    "before": "16500.00",
+    "after": "17000.00",
+    "page": 22
+  },
+  {
+    "slug": "lilac-set",
+    "id": 215,
+    "name": "طقم مكتب ليلك أسود",
+    "before": "11500.00",
+    "after": "12000.00",
+    "page": 24
+  },
+  {
+    "slug": "lilac-brown-set",
+    "id": 239,
+    "name": "طقم مكتب ليلك بني",
+    "before": "11500.00",
+    "after": "12000.00",
+    "page": 24
+  },
+  {
+    "slug": "lilac-clock-set",
+    "id": 418,
+    "name": "طقم مكتب ليلك أسود بساعة",
+    "before": "12000.00",
+    "after": "12500.00",
+    "page": 26
+  },
+  {
+    "slug": "lilac-brown-clock-set",
+    "id": 412,
+    "name": "طقم مكتب ليلك بني بساعة",
+    "before": "12000.00",
+    "after": "12500.00",
+    "page": 26
+  },
+  {
+    "slug": "velora-set",
+    "id": 189,
+    "name": "طقم فلورا",
+    "before": "13500.00",
+    "after": "14000.00",
+    "page": 31
+  }
+]

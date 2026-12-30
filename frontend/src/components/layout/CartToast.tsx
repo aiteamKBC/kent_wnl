@@ -2,6 +2,7 @@ import { CircleCheck, Trash2 } from 'lucide-react'
 import { useEffect } from 'react'
 import { useLang } from '@/lib/useLang'
 import { useCart } from '@/stores/cart'
+import { cartLabel } from '@/lib/cartLabels'
 
 /** A short note under the header when something is added to or removed from the cart. */
 export function CartToast() {
@@ -31,7 +32,7 @@ export function CartToast() {
               : lang === 'ar'
                 ? 'أُزيلت من السلة'
                 : 'Removed from cart'}
-            : <strong>{notice.name}</strong>
+            : <strong>{cartLabel(notice.name, lang, lang === 'ar' ? 'المنتج المختار' : 'Selected product')}</strong>
           </span>
         </p>
       )}

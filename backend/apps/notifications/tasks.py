@@ -169,7 +169,7 @@ def _order(pk):
 
     return (
         Order.objects.select_related("governorate")
-        .prefetch_related("items__product", "items__finish")
+        .prefetch_related("items__product", "items__crystal", "items__finish")
         .get(pk=pk)
     )
 
@@ -217,7 +217,7 @@ def _order_context(order, lang, full=False):
         details += [str(v) for v in item.personalization.values() if v]
         lines.append(
             {
-                "name": item.product.name,
+                "name": item.catalog_item.name,
                 "details": " · ".join(details),
                 "qty": item.qty,
                 "line_total": money(item.line_total, lang),

@@ -6,7 +6,7 @@ recalculated on the server from the catalog (never trusted from the client).
 from decimal import Decimal
 
 from django.conf import settings
-from django.core.validators import MinValueValidator
+from django.core.validators import MinValueValidator, MaxValueValidator
 from django.db import models
 from django.utils.translation import gettext_lazy as _
 from django.utils.translation import pgettext_lazy
@@ -217,6 +217,11 @@ class OrderItem(TimeStampedModel):
         on_delete=models.PROTECT,
         related_name="order_items",
         verbose_name=_("product"),
+        null=True, blank=True,
+    )
+    crystal = models.ForeignKey(
+        "catalog.CrystalProduct", on_delete=models.PROTECT,
+        related_name="order_items", null=True, blank=True,
     )
     finish = models.ForeignKey(
         "catalog.Finish",
@@ -229,14 +234,25 @@ class OrderItem(TimeStampedModel):
     qty = models.PositiveSmallIntegerField(_("quantity"))
     unit_price = models.DecimalField(_("unit price"), max_digits=10, decimal_places=2)
     personalization = models.JSONField(_("personalization"), default=dict, blank=True)
+    engraving_width_mm = models.DecimalField("عرض مساحة الحفر بالملليمتر", max_digits=7, decimal_places=2, null=True, blank=True, validators=[MinValueValidator(1), MaxValueValidator(1000)])
+    engraving_height_mm = models.DecimalField("ارتفاع مساحة الحفر بالملليمتر", max_digits=7, decimal_places=2, null=True, blank=True, validators=[MinValueValidator(1), MaxValueValidator(1000)])
 
     class Meta:
         ordering = ["id"]
         verbose_name = _("Order item")
         verbose_name_plural = _("Order items")
+        constraints = [models.CheckConstraint(
+            condition=(models.Q(product__isnull=False, crystal__isnull=True)
+                       | models.Q(product__isnull=True, crystal__isnull=False)),
+            name="order_item_exactly_one_product",
+        )]
+
+    @property
+    def catalog_item(self):
+        return self.crystal if self.crystal_id else self.product
 
     def __str__(self):
-        return f"{self.product} × {self.qty}"
+        return f"{self.catalog_item} × {self.qty}"
 
     @property
     def line_total(self) -> Decimal:

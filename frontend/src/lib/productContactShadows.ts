@@ -17,8 +17,6 @@ import photo8 from '../assets/product-cutouts/leyenda-tissue-box-studio-v1.webp'
 import shadow8 from '../assets/product-contact-shadows/leyenda-tissue-box-studio-v1.webp'
 import photo9 from '../assets/product-cutouts/leyenda-phone-stand-studio-v1.webp'
 import shadow9 from '../assets/product-contact-shadows/leyenda-phone-stand-studio-v1.webp'
-import photo10 from '../assets/product-cutouts/linora-desk-pad-studio-v1.webp'
-import shadow10 from '../assets/product-contact-shadows/linora-desk-pad-studio-v1.webp'
 import photo11 from '../assets/product-cutouts/linora-nameplate-studio-v1.webp'
 import shadow11 from '../assets/product-contact-shadows/linora-nameplate-studio-v1.webp'
 import photo12 from '../assets/product-cutouts/brown-walnut-pen-holder-studio-v1.webp'
@@ -45,7 +43,6 @@ const shadows = new Map<string, string>([
   [photo7, shadow7],
   [photo8, shadow8],
   [photo9, shadow9],
-  [photo10, shadow10],
   [photo11, shadow11],
   [photo12, shadow12],
   [photo13, shadow13],

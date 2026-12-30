@@ -3,7 +3,34 @@
 import sys
 
 from .base import *  # noqa: F403
-from .base import INSTALLED_APPS, MIDDLEWARE, Q_CLUSTER, REST_FRAMEWORK, TEMPLATES, env
+from .base import DATABASES, INSTALLED_APPS, MIDDLEWARE, Q_CLUSTER, REST_FRAMEWORK, TEMPLATES, env
+
+# Opt in locally to Supabase transaction pooling when session slots are exhausted.
+# Keep session-dependent cursors and prepared statements disabled in this mode.
+if env.bool("DB_TRANSACTION_POOLER", default=False):
+    db = DATABASES["default"]
+    if db["ENGINE"] != "django.db.backends.postgresql" or not db.get("HOST", "").endswith(".pooler.supabase.com"):
+        raise ValueError("DB_TRANSACTION_POOLER requires a Supabase PostgreSQL pooler host")
+    db["PORT"] = "6543"
+    db["CONN_MAX_AGE"] = 0
+    db["CONN_HEALTH_CHECKS"] = True
+    db["DISABLE_SERVER_SIDE_CURSORS"] = True
+    db.setdefault("OPTIONS", {})["prepare_threshold"] = None
+
+# runserver uses short-lived request threads. Share a bounded connection pool so
+# navigating the storefront does not repeat a remote PostgreSQL TLS handshake.
+# Only connections are reused; query results, prices and inventory are not cached.
+if DATABASES['default']['ENGINE'] == 'django.db.backends.postgresql' and env.bool('DB_POOL_ENABLED', default=not env.bool('DB_TRANSACTION_POOLER', default=False)):
+    # Validate pooled connections before reuse: the remote pooler can close idle sockets.
+    DATABASES['default']['CONN_HEALTH_CHECKS'] = True
+    DATABASES['default']['CONN_MAX_AGE'] = 0
+    DATABASES['default'].setdefault('OPTIONS', {})['pool'] = {
+        'min_size': 0,
+        'max_size': 2,
+        'timeout': 30,
+        'max_idle': 60,
+        'max_lifetime': 300,
+    }
 
 DEBUG = env.bool("DEBUG", default=True)
 if DEBUG:

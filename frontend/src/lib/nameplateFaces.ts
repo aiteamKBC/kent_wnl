@@ -1,17 +1,20 @@
 /** Editable engraving surfaces in the reviewed catalogue photographs.
  * Coordinates are percentages of the uncropped source image. The live preview
- * and exported proof share these surfaces; catalogue photos are never changed.
+ * and catalogue previews share these surfaces; source files are never changed.
  */
+import referenceFaces from './referenceNameplateFaces.json'
+
 export type NameplateFace = {
   path: string
   panel: [number, number, number, number]
   tone: 'silver' | 'gold' | 'black' | 'wood'
   tilt?: number
   blank?: boolean
+  reference?: boolean
 }
 
 const silverArch: NameplateFace = {
-  path: 'M18 35 Q50 9 82 35 L82 68 L18 68 Z',
+  path: 'M17 34 Q50 8 83 34 L83 69 L17 69 Z',
   panel: [21, 35, 79, 62],
   tone: 'silver',
 }
@@ -21,16 +24,16 @@ const smallArch: NameplateFace = {
   tone: 'silver',
 }
 export const NAMEPLATE_FACES: Record<string, NameplateFace> = {
-  'trust-nameplate': { ...silverArch, path: 'M18 33 Q50 8 82 33 L82 66.5 L18 66.5 Z' },
+  'trust-nameplate': { ...silverArch, path: 'M17 32 Q50 7 83 32 L83 68 L17 68 Z' },
   'trust-black-nameplate': silverArch,
-  'silver-nameplate': { ...silverArch, path: 'M18 36 Q50 10 82 36 L82 66 L18 66 Z' },
+  'silver-nameplate': { ...silverArch, path: 'M17 35 Q50 9 83 35 L83 68 L17 68 Z' },
   'trust-brown-nameplate': {
     path: 'M20 28 Q51 6 84 28 L81 60 L22 61 Z',
     panel: [27, 29, 78, 55],
     tone: 'gold',
   },
   'brown-walnut-nameplate': {
-    path: 'M19 22 L79 22 Q81 22 81 27 L81 67 L19 67 Z',
+    path: 'M17.5 22 Q17.5 19 20 19 L80 19 Q82.5 19 82.5 24 L82.5 74 L17.5 74 Z',
     panel: [22, 27, 78, 61],
     tone: 'gold',
   },
@@ -114,6 +117,17 @@ export const NAMEPLATE_FACES: Record<string, NameplateFace> = {
 }
 
 export function nameplateFace(src: string): NameplateFace | undefined {
+  // Reviewed replacement photograph: same holder, newly cropped source canvas.
+  if (/\/products\/clean-20261229\/walnut-nameplate-4f0c2c15aeb7(?:\.|\/)/.test(src)) {
+    return {
+      path: 'M20 20 L79 20 Q82 20 82 25 L81.5 68 L18.5 68 L18.2 25 Q18 20 20 20 Z',
+      panel: [21, 25, 79, 60],
+      tone: 'gold',
+      reference: true,
+    }
+  }
+  const reference = src.match(/\/products\/reference-20261227\/([a-f0-9]{32})(?:\.|\/)/)?.[1]
+  if (reference) return (referenceFaces as unknown as Record<string, NameplateFace>)[reference]
   const slug = src.match(/\/products\/([^/]+)\//)?.[1]
   return slug ? NAMEPLATE_FACES[slug] : undefined
 }

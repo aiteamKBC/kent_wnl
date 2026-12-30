@@ -9,7 +9,7 @@ import frame6 from '../assets/set-frames/leyenda-brown-set.svg'
 import frame7 from '../assets/set-frames/leyenda-set.svg'
 import frame8 from '../assets/set-frames/lilac-brown-set.svg'
 import frame9 from '../assets/set-frames/lilac-set.svg'
-import frame10 from '../assets/set-frames/linora-set.svg'
+import frame10 from '../assets/set-frames/linora-set-20261224-final.svg'
 import frame11 from '../assets/set-frames/quadrad-set.svg'
 import frame12 from '../assets/set-frames/refinado-set.svg'
 import frame13 from '../assets/set-frames/silver-set.svg'
@@ -30,7 +30,7 @@ export const normalizedSetImages: Record<string, string> = {
   'products/leyenda-set/reviewed-309505': frame7,
   'products/lilac-brown-set/reviewed-257781': frame8,
   'products/lilac-set/reviewed-120655': frame9,
-  'products/linora-set/reviewed-391906': frame10,
+  'products/linora-set/approved-20261223-r2': frame10,
   'products/quadrad-set/reviewed-285465': frame11,
   'products/refinado-set/reviewed-175247': frame12,
   'products/silver-set/reviewed-241405': frame13,

@@ -38,7 +38,7 @@ def main(categories=False):
     sources = {}
     for filename in ("setStudioImages.ts", "studioImages.ts"):
         text = (LIB / filename).read_text(encoding="utf-8")
-        imports = dict(re.findall(r"import (\w+) from '(\.\./assets/[^']+\.webp)'", text))
+        imports = dict(re.findall(r"import (\w+) from '(\.\./assets/[^']+\.(?:webp|png))'", text))
         for key, variable in re.findall(r"'(products/[^']+)': (\w+)", text):
             if key in keys and variable in imports:
                 sources[key] = (LIB / imports[variable]).resolve()
@@ -51,6 +51,10 @@ def main(categories=False):
             alpha = image.convert("RGBA").getchannel("A")
             visible = alpha.getbbox()
             bounds = alpha.point(lambda value: 255 if value >= 16 else 0).getbbox()
+            # Extraction PNGs may contain nearly transparent background specks.
+            # Measure the actual set, not those specks, while keeping PNG bytes intact.
+            if source.suffix == '.png':
+                visible = bounds
         left, top, right, bottom = bounds
         bw, bh = right - left, bottom - top
         scale = min(math.sqrt(area / (bw * bh)), max_width / bw, max_height / bh)
@@ -75,10 +79,16 @@ def main(categories=False):
                   f'<g transform="translate({x:.8f} {y:.8f}) scale({scale:.8f})">']
         for layer in layers:
             data = base64.b64encode(layer.read_bytes()).decode("ascii")
-            markup.append(f'<image width="{width}" height="{height}" href="data:image/webp;base64,{data}"/>')
+            mime = 'png' if layer.suffix == '.png' else 'webp'
+            markup.append(f'<image width="{width}" height="{height}" href="data:image/{mime};base64,{data}"/>')
         markup += ["</g>", "</svg>"]
-        name = key.split("/")[1] + ".svg"
-        (output / name).write_text("\n".join(markup), encoding="utf-8")
+        name = (source.stem if source.suffix == '.png' else key.split("/")[1]) + ".svg"
+        target = output / name
+        content = "\n".join(markup)
+        if not target.exists() or target.read_text(encoding='utf-8') != content:
+            temporary = target.with_suffix('.svg.tmp')
+            temporary.write_text(content, encoding="utf-8")
+            temporary.replace(target)
         imports.append(f"import frame{index} from '../assets/{output.name}/{name}'")
         entries.append(f"  '{key}': frame{index},")
         manifest.append({"key": key, "asset": name, "source": source.relative_to(ROOT).as_posix(),

@@ -1,0 +1,52 @@
+/* One approved neutral background, scoped to light mode. */
+html:root:root[data-theme='light'] {
+  --kent-light-background: #E8D9C6;
+  --kent-page-base: var(--kent-light-background);
+  --kent-page-veil: none;
+  --bg: var(--kent-light-background);
+  --surface: var(--kent-light-background);
+  --surface-2: var(--kent-light-background);
+  --tile: var(--kent-light-background);
+  --k-card: var(--kent-light-background);
+  --kent-product-media-bg: var(--kent-light-background);
+  --kent-product-studio-color: var(--kent-light-background);
+  --kh-qa-bg: var(--kent-light-background);
+  --kh-qa-surface: var(--kent-light-background);
+  --kh-qa-input: var(--kent-light-background);
+}
+
+/* Home sections declare local surface tokens; align those as well. */
+html:root[data-theme='light'] #main .kent-home > section:not(.kh-hero):not(.kh-service-band) {
+  --surface: var(--kent-light-background);
+  --surface-2: var(--kent-light-background);
+}
+html:root[data-theme='light'] #main .kent-home :is(
+  #home-sets, .kh-category-editorial, #home-pieces, #home-crystal,
+  .kh-promos, .kh-contact-band, .kh-set-body, .kh-piece,
+  .kc-card-body, .kh-category-caption, .kh-help .faq-v2 li
+) {
+  background: var(--kent-light-background);
+}
+
+html:root:root[data-theme='light'] header.site-header {
+  --bg: var(--kent-light-background);
+}
+html:root:root[data-theme='light'] header.site-header::before {
+  background: var(--kent-light-background);
+}
+
+/* Blend the existing hero photo into the same neutral canvas. */
+html.kent-home-route[data-theme='light']:root:root .kh-hero:not(.is-introducing) {
+  background-color: var(--kent-light-background);
+}
+html.kent-home-route[data-theme='light']:root:root .kh-hero:not(.is-introducing)::after {
+  background: linear-gradient(270deg, #E8D9C6 0%, rgb(232 217 198 / 96%) 23%, rgb(232 217 198 / 60%) 44%, transparent 68%);
+}
+html.kent-home-route[data-theme='light'][dir='ltr']:root:root .kh-hero:not(.is-introducing)::after {
+  background: linear-gradient(90deg, #E8D9C6 0%, rgb(232 217 198 / 96%) 23%, rgb(232 217 198 / 60%) 44%, transparent 68%);
+}
+@media (max-width: 767px) {
+  html.kent-home-route[data-theme='light']:root:root .kh-hero:not(.is-introducing)::after {
+    background: linear-gradient(180deg, transparent 0, transparent 30vw, #E8D9C6 58vw);
+  }
+}

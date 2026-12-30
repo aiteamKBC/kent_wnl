@@ -4,6 +4,7 @@ active language (``?lang=``). Prices appear only when ``show_price`` is on.
 """
 
 from django.db.models import Prefetch
+from django.utils.translation import get_language
 from rest_framework import serializers
 
 from apps.core.imaging import image_payload
@@ -54,9 +55,17 @@ class CollectionRefSerializer(serializers.ModelSerializer):
 def product_image_payload(img: ProductImage, product: Product) -> dict | None:
     if not img.is_visible:
         return None
-    payload = image_payload(img, "image", img.alt or product.name)
+    # Imported alt text has no language field. Use the localized product name
+    # when its script belongs to the other storefront language.
+    import re
+
+    alt = img.alt or product.name
+    if (get_language() or "ar").startswith("en") and re.search(r"[\u0600-\u06ff]", alt):
+        alt = product.name_en or "Product image"
+    payload = image_payload(img, "image", alt)
     if payload is None and img.image_url:
-        payload = {"src": img.image_url, "alt": img.alt or product.name}
+        payload = {"src": img.image_url, "original": img.image_url, "alt": alt,
+                   "renditions": {}, "srcset": ""}
     if payload is None:
         return None
     return {
@@ -92,6 +101,7 @@ class ProductTileSerializer(serializers.ModelSerializer):
     """Grid tile: image → name → finish swatches."""
 
     collection = CollectionRefSerializer()
+    color_variants = serializers.SerializerMethodField()
     is_personalizable = serializers.BooleanField(source="can_personalize", read_only=True)
     product_type = serializers.SlugRelatedField(slug_field="slug", read_only=True)
     finishes = FinishSerializer(many=True)
@@ -113,6 +123,7 @@ class ProductTileSerializer(serializers.ModelSerializer):
     class Meta:
         model = Product
         fields = [
+            "color_variants",
             "has_3d",
             "slug",
             "name",
@@ -142,6 +153,9 @@ class ProductTileSerializer(serializers.ModelSerializer):
             cache[obj.pk] = pick_tile_images(obj)
         return cache[obj.pk]
 
+    def get_color_variants(self, obj):
+        return piece_color_variants(obj, self.context)
+
     def get_has_3d(self, obj):
         return bool(obj.model_3d)
 
@@ -170,8 +184,43 @@ class ProductTileSerializer(serializers.ModelSerializer):
         return product_image_payload(hover, obj) if hover else None
 
 
+def piece_color_variants(piece, context):
+    """Same active sibling colours in standalone details and set contents."""
+    from .color_families import COLOR_FAMILIES, family_of, piece_key
+
+    if piece.is_full_set or not piece.is_active or not piece.collection.is_active:
+        return []
+    family = family_of(piece.collection)
+    members = None if piece.collection.color_family else COLOR_FAMILIES.get(family)
+    key = piece_key(piece)
+    if not key or (not members and not piece.collection.color_family):
+        return [{"slug": piece.slug, "finish": FinishSerializer(f).data} for f in piece.finishes.all()]
+    cache = context.setdefault("piece_color_families", {})
+    if family not in cache:
+        siblings = (
+            Product.objects.active()
+            .filter(collection__is_active=True, is_full_set=False)
+            .select_related('collection')
+            .only('id', 'slug', 'product_type_id', 'collection__id', 'collection__slug', 'collection__color_family')
+            .prefetch_related('finishes')
+        )
+        siblings = siblings.filter(collection__slug__in=members) if members else siblings.filter(collection__color_family=family)
+        cache[family] = list(siblings)
+    return [
+        {"slug": sibling.slug, "finish": FinishSerializer(finish).data}
+        for sibling in cache[family]
+        if sibling.product_type_id == piece.product_type_id and piece_key(sibling) == key
+        for finish in sibling.finishes.all()
+    ]
+
+
 class SetComponentSerializer(serializers.Serializer):
     """One line of a full set: the piece, its finish in the set and how many the set holds."""
+
+    color_variants = serializers.SerializerMethodField()
+
+    def get_color_variants(self, obj):
+        return piece_color_variants(obj.piece, self.context)
 
     slug = serializers.CharField(source="piece.slug")
     name = serializers.CharField(source="piece.name")
@@ -220,6 +269,7 @@ class SetComponentSerializer(serializers.Serializer):
 
 
 class ProductDetailSerializer(ProductTileSerializer):
+    color_variants = serializers.SerializerMethodField()
     dimensions = serializers.SerializerMethodField()
     components = serializers.SerializerMethodField()
     images = serializers.SerializerMethodField()
@@ -250,6 +300,9 @@ class ProductDetailSerializer(ProductTileSerializer):
     def get_dimensions(self, obj):
         return obj.dimensions or obj.measurements_text()
 
+    def get_color_variants(self, obj):
+        return piece_color_variants(obj, self.context)
+
     def get_model_3d(self, obj):
         return obj.model_3d.url if obj.model_3d else None
 
@@ -277,6 +330,7 @@ class ProductDetailSerializer(ProductTileSerializer):
                 "piece__collection", "piece__product_type", "piece__default_finish", "finish"
             )
             .prefetch_related(
+                "piece__finishes",
                 Prefetch("piece__images", queryset=ProductImage.objects.select_related("finish"))
             )
             .order_by("order", "id")

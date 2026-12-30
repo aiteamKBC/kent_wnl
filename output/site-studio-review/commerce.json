@@ -1,0 +1,35 @@
+{
+  "phase": "before",
+  "asset_mode": "Existing local original photographs served in browser only for unavailable external assets",
+  "views": [
+    {
+      "route": "cart",
+      "theme": "light",
+      "background": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+      "width": 225,
+      "height": 161
+    },
+    {
+      "route": "checkout",
+      "theme": "light",
+      "background": "radial-gradient(at 48% 62%, rgb(250, 242, 232) 0%, rgb(242, 227, 210) 48%, rgb(229, 207, 185) 100%)",
+      "width": 90,
+      "height": 90
+    },
+    {
+      "route": "cart",
+      "theme": "dark",
+      "background": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+      "width": 225,
+      "height": 161
+    },
+    {
+      "route": "checkout",
+      "theme": "dark",
+      "background": "radial-gradient(at 48% 60%, rgb(171, 131, 103) 0%, rgb(121, 86, 65) 42%, rgb(74, 50, 39) 75%, rgb(53, 36, 29) 100%)",
+      "width": 90,
+      "height": 90
+    }
+  ],
+  "errors": []
+}

@@ -35,10 +35,11 @@ def health(request):
 
 
 class SettingsView(PublicReadMixin, APIView):
+    cache_seconds = 0
     """GET /api/settings/ — public site settings + trust stats + media slots."""
 
     def get(self, request):
-        return Response(
+        response = Response(
             {
                 "site": site_settings_payload(SiteSettings.get_solo()),
                 "trust_stats": TrustStatSerializer(TrustStat.objects.all(), many=True).data,
@@ -47,6 +48,8 @@ class SettingsView(PublicReadMixin, APIView):
                 "catalogue": catalogue_summary_payload(Catalogue.get_solo()),
             }
         )
+        add_never_cache_headers(response)
+        return response
 
 
 class CatalogueView(PublicReadMixin, APIView):

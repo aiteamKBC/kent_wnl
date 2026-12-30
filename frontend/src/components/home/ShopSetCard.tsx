@@ -1,5 +1,6 @@
 import { stageAttributes } from '@/lib/productPresentation'
 import { studioImage } from '@/lib/studioImages'
+import { CatalogImage } from '@/components/product/CatalogImage'
 import { Info, Palette } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { SwatchDot } from '@/components/ui/Swatch'
@@ -24,7 +25,7 @@ export function ShopSetCard({ product }: { product: ProductTile }) {
     <article className="shop-card">
       <Link to={to} className="shop-card-media" {...stageAttributes(product, setImage(product))} tabIndex={-1} aria-hidden="true">
         {image && (
-          <img
+          <CatalogImage
             src={image.renditions.card ?? image.src}
             srcSet={image.srcset || undefined}
             sizes="(min-width: 1024px) 46vw, 100vw"

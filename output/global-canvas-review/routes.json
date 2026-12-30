@@ -1,0 +1,4086 @@
+{
+  "routes": [
+    {
+      "url": "/ar",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/collections",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/collections",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/collections/velora",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/collections/velora",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/sets",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/sets",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/office-setup",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/office-setup",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/products",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/products",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/products/velora-set",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/products/velora-set",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/personalization",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/personalization",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/corporate",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgb(241, 234, 226)"
+        },
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "tag": "FORM",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/corporate",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgb(241, 234, 226)"
+        },
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "tag": "FORM",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/about",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/about",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/contact",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/contact",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/catalogue",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/catalogue",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/showroom",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/showroom",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/crystal",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/crystal",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/crystal/gold-crystal-watch",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/crystal/gold-crystal-watch",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/cart",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/cart",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/checkout",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/checkout",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/checkout/result",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/checkout/result",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/orders",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/orders",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/legal/privacy",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/legal/privacy",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/legal/shipping-returns",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/legal/shipping-returns",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/legal/terms",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/legal/terms",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/missing-page",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/missing-page",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/products?q=zzzz-no-such-product",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/products?q=zzzz-no-such-product",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/products?type=desk-pad",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/products?type=desk-pad",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/collections",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/collections",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/collections/velora",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/collections/velora",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/sets",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/sets",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/office-setup",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/office-setup",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/products",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/products",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/products/velora-set",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/products/velora-set",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/personalization",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/personalization",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/corporate",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgb(241, 234, 226)"
+        },
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "tag": "FORM",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/corporate",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgb(241, 234, 226)"
+        },
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "tag": "FORM",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/about",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/about",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/contact",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/contact",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/catalogue",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/catalogue",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/showroom",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/showroom",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/crystal",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/crystal",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/crystal/gold-crystal-watch",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/crystal/gold-crystal-watch",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/cart",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/cart",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/checkout",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/checkout",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/checkout/result",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/checkout/result",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/orders",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/orders",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/legal/privacy",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/legal/privacy",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/legal/shipping-returns",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/legal/shipping-returns",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/legal/terms",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/legal/terms",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/missing-page",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/missing-page",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/products?q=zzzz-no-such-product",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/products?q=zzzz-no-such-product",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/products?type=desk-pad",
+      "theme": "light",
+      "width": 1440,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/products?type=desk-pad",
+      "theme": "light",
+      "width": 390,
+      "base": "rgb(248, 242, 235)",
+      "image": "linear-gradient(90deg, rgba(248, 242, 235, 0.03) 10%, rgba(248, 242, 235, 0.69) 50%, rgba(248, 242, 235, 0.03) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/collections",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/collections",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/collections/velora",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/collections/velora",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/sets",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/sets",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/office-setup",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/office-setup",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/products",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/products",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/products/velora-set",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/products/velora-set",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/personalization",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/personalization",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/corporate",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgb(41, 34, 29)"
+        },
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "tag": "FORM",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/corporate",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgb(41, 34, 29)"
+        },
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "tag": "FORM",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/about",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/about",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/contact",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/contact",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/catalogue",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/catalogue",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/showroom",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/showroom",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/crystal",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/crystal",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/crystal/gold-crystal-watch",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/crystal/gold-crystal-watch",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/cart",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/cart",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/checkout",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/checkout",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/checkout/result",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/checkout/result",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/orders",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/orders",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/legal/privacy",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/legal/privacy",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/legal/shipping-returns",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/legal/shipping-returns",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/legal/terms",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/legal/terms",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/missing-page",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/missing-page",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/products?q=zzzz-no-such-product",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/products?q=zzzz-no-such-product",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/products?type=desk-pad",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/ar/products?type=desk-pad",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "rtl",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/collections",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/collections",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/collections/velora",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/collections/velora",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/sets",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/sets",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/office-setup",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/office-setup",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/products",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/products",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/products/velora-set",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/products/velora-set",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/personalization",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/personalization",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/corporate",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgb(41, 34, 29)"
+        },
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "tag": "FORM",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/corporate",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgb(41, 34, 29)"
+        },
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "tag": "FORM",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/about",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/about",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/contact",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/contact",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/catalogue",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/catalogue",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/showroom",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/showroom",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/crystal",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/crystal",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/crystal/gold-crystal-watch",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/crystal/gold-crystal-watch",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/cart",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/cart",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/checkout",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/checkout",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/checkout/result",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/checkout/result",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/orders",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/orders",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/legal/privacy",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/legal/privacy",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/legal/shipping-returns",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/legal/shipping-returns",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/legal/terms",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/legal/terms",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/missing-page",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/missing-page",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "SECTION",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/products?q=zzzz-no-such-product",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/products?q=zzzz-no-such-product",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/products?type=desk-pad",
+      "theme": "dark",
+      "width": 1440,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    },
+    {
+      "url": "/en/products?type=desk-pad",
+      "theme": "dark",
+      "width": 390,
+      "base": "rgb(30, 24, 22)",
+      "image": "linear-gradient(90deg, rgba(30, 24, 22, 0.58) 10%, rgba(30, 24, 22, 0.867) 50%, rgba(30, 24, 22, 0.58) 90%), none",
+      "repeat": "no-repeat",
+      "size": "100% 100%",
+      "attachment": "scroll",
+      "overflow": false,
+      "dir": "ltr",
+      "canvas": true,
+      "bodyBefore": "none",
+      "children": [
+        {
+          "tag": "DIV",
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "interactions": {
+    "light": {
+      "route_preserved": true,
+      "form_preserved": true,
+      "theme_restored": true,
+      "refresh_persistence": true
+    },
+    "dark": {
+      "route_preserved": true,
+      "form_preserved": true,
+      "theme_restored": true,
+      "refresh_persistence": true
+    }
+  },
+  "notes": [
+    "Remote original photos mapped to identical local originals in QA only. Non-GET API calls blocked."
+  ]
+}

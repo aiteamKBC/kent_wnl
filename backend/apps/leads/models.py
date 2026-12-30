@@ -1,4 +1,5 @@
 from django.conf import settings
+from django.core.validators import MinValueValidator, MaxValueValidator
 from django.core.files.storage import storages
 from django.db import models
 from django.utils.translation import gettext_lazy as _
@@ -76,6 +77,18 @@ class LeadBase(TimeStampedModel):
 class QuoteRequest(LeadBase):
     """A "Request a Quote" submission from any page (spec §9.4 QuoteModal)."""
 
+    status = models.CharField(
+        _("status"), max_length=20, default=LeadStatus.NEW, db_index=True,
+        choices=LeadStatus.choices + [
+            ("INQUIRY", _("Customer inquiry")),
+            ("NEEDS_AGREEMENT", _("Needs agreement")),
+            ("NEEDS_ORDER", _("Needs order creation")),
+            ("PROCESSING", _("In progress")),
+            ("AWAITING_DELIVERY", _("Awaiting delivery")),
+            ("DELIVERED", _("Delivered")),
+            ("CANCELLED", _("Cancelled")),
+        ],
+    )
     reference = models.CharField(_("reference"), max_length=20, unique=True, editable=False)
     name = models.CharField(_("name"), max_length=120)
     phone = models.CharField(_("phone"), max_length=30)
@@ -129,6 +142,8 @@ class QuoteRequest(LeadBase):
         ],
     )
     request_details = models.JSONField(_("request details"), default=dict, blank=True)
+    engraving_width_mm = models.DecimalField("عرض مساحة الحفر بالملليمتر", max_digits=7, decimal_places=2, null=True, blank=True, validators=[MinValueValidator(1), MaxValueValidator(1000)])
+    engraving_height_mm = models.DecimalField("ارتفاع مساحة الحفر بالملليمتر", max_digits=7, decimal_places=2, null=True, blank=True, validators=[MinValueValidator(1), MaxValueValidator(1000)])
     confidential = models.BooleanField(_("confidential request"), default=False)
 
     class Meta:

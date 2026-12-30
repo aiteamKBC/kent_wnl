@@ -1,0 +1,30 @@
+<div class="kent-overview-insights">
+  {% if kent_sales %}
+  <section class="kent-card kent-panel">
+    <div class="kent-overview-panel-head"><h2>{% if admin_language == 'ar' %}أداء المبيعات{% else %}Sales performance{% endif %}</h2></div>
+    <dl class="kent-insight-list">
+      <div><dt>{% if admin_language == 'ar' %}قيمة المبيعات{% else %}Sales value{% endif %}</dt><dd>{{ kent_sales.total }}</dd></div>
+      <div><dt>{% if admin_language == 'ar' %}طلبات محسوبة كمبيعات{% else %}Orders counted as sales{% endif %}</dt><dd>{{ kent_sales.count }}</dd></div>
+      <div><dt>{% if admin_language == 'ar' %}متوسط قيمة الطلب{% else %}Average sale value{% endif %}</dt><dd>{{ kent_sales.average }}</dd></div>
+    </dl>
+    <p class="kent-insight-note">{% if admin_language == 'ar' %}للفترة المختارة. تشمل الطلبات المدفوعة والدفع عند الاستلام، باستثناء الملغي. ليست كلها مبالغ محصّلة.{% else %}Selected period. Includes paid and cash-on-delivery orders, excluding cancellations. Sales value is not the same as collected payments.{% endif %}</p>
+  </section>
+  {% endif %}
+  {% if kent_requests != None %}
+  <section class="kent-card kent-panel">
+    <div class="kent-overview-panel-head"><h2>{% if admin_language == 'ar' %}أحدث طلبات التسعير{% else %}Latest quote requests{% endif %}</h2></div>
+    <ul class="kent-insight-links">
+      {% for item in kent_requests %}<li><a href="{{ item.url }}"><span><strong>{{ item.reference }}</strong><small>{{ item.kind }}</small></span><span class="kent-badge kent-badge-{{ item.tone }}">{{ item.status }}</span></a></li>
+      {% empty %}<li class="kent-insight-note">{% if admin_language == 'ar' %}لا توجد طلبات تسعير بعد.{% else %}No quote requests yet.{% endif %}</li>{% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+  {% if kent_content_status %}
+  <section class="kent-card kent-panel">
+    <div class="kent-overview-panel-head"><h2>{% if admin_language == 'ar' %}حالة محتوى الموقع{% else %}Website content status{% endif %}</h2></div>
+    <ul class="kent-insight-links">
+      {% for item in kent_content_status %}<li><a href="{{ item.url }}"><span class="material-symbols-outlined" aria-hidden="true">{{ item.icon }}</span><span>{{ item.label }}</span><strong>{{ item.text }}</strong></a></li>{% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+</div>

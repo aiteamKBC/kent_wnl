@@ -350,7 +350,7 @@
   gap: 16px;
   margin: 0 0 10px;
   min-height: 1.2em;
-  color: var(--kcat-gold);
+  color: #654518;
   font-size: 0.9375rem;
   letter-spacing: 0.08em;
 }
@@ -496,7 +496,7 @@
 }
 .kcat-preview-hint {
   margin: 14px 0 0;
-  color: var(--kcat-gold);
+  color: #654518;
   font-size: 0.9375rem;
 }
 

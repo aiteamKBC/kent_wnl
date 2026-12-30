@@ -38,7 +38,7 @@ export function HomeLayout({ children }: { children: ReactNode }) {
     const fallback = key === 'crystal'
       ? (block('catalogue')?.order ?? defaults.indexOf('catalogue') * 10) + 0.5
       : defaults.indexOf(orderKey) * 10
-    return block(orderKey)?.order ?? fallback
+    return block(key)?.order ?? fallback
   }
   return (
     <div className="kent-home">{Children.toArray(children).sort((a, b) => rank(a) - rank(b))}</div>

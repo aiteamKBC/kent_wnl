@@ -1,0 +1,2995 @@
+{
+  "phase": "after",
+  "asset_mode": "Existing local original photographs served in browser only for unavailable external assets",
+  "views": [
+    {
+      "width": 320,
+      "theme": "light",
+      "overflow": false,
+      "canvas": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "images": [
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/8b28eaa0fdb65686fd918aebd88522e6/8ed6ab9152ddbc2ceb8e05dcddbd07a6.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/640aee4bdb40f0e59a52f6d4ceb2f7b1/ce4ccb5ca2aac5e371102d8353dff9db.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3072dd51fb6c86f088e223ec7738f8a1/04b9f99a99abe4aa5f5fb9c7e2f61819.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        }
+      ],
+      "sections": [
+        {
+          "key": "hero",
+          "width": 320,
+          "height": 547,
+          "background": "rgb(245, 239, 229) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "services",
+          "width": 320,
+          "height": 57,
+          "background": "rgb(233, 224, 211) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "sets",
+          "width": 256,
+          "height": 793,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "promos",
+          "width": 288,
+          "height": 715,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "signature",
+          "width": 256,
+          "height": 688,
+          "background": "rgb(64, 61, 48) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "categories",
+          "width": 288,
+          "height": 520,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "pieces",
+          "width": 288,
+          "height": 616,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "catalogue",
+          "width": 288,
+          "height": 522,
+          "background": "rgba(0, 0, 0, 0) radial-gradient(120% 140% at 22% 58%, rgb(53, 38, 30) 0%, rgb(43, 32, 25) 46%, rgb(39, 29, 23) 100%) repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "crystal",
+          "width": 288,
+          "height": 682,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "story",
+          "width": 320,
+          "height": 402,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "materials",
+          "width": 256,
+          "height": 745,
+          "background": "linear-gradient(110deg, rgba(28, 25, 22, 0.85), rgba(28, 25, 22, 0.93)) repeat scroll 0% 0% / auto padding-box border-box, rgba(0, 0, 0, 0) url(\"https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-assets/images/ref/craft-wood.webp\") repeat scroll 50% 50% / cover padding-box border-box"
+        },
+        {
+          "key": "contact",
+          "width": 320,
+          "height": 594,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        }
+      ]
+    },
+    {
+      "width": 375,
+      "theme": "light",
+      "overflow": false,
+      "canvas": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "images": [
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/8b28eaa0fdb65686fd918aebd88522e6/8ed6ab9152ddbc2ceb8e05dcddbd07a6.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/640aee4bdb40f0e59a52f6d4ceb2f7b1/ce4ccb5ca2aac5e371102d8353dff9db.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3072dd51fb6c86f088e223ec7738f8a1/04b9f99a99abe4aa5f5fb9c7e2f61819.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        }
+      ],
+      "sections": [
+        {
+          "key": "hero",
+          "width": 375,
+          "height": 550,
+          "background": "rgb(245, 239, 229) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "services",
+          "width": 375,
+          "height": 57,
+          "background": "rgb(233, 224, 211) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "sets",
+          "width": 311,
+          "height": 711,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "promos",
+          "width": 343,
+          "height": 694,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "signature",
+          "width": 311,
+          "height": 725,
+          "background": "rgb(64, 61, 48) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "categories",
+          "width": 343,
+          "height": 571,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "pieces",
+          "width": 343,
+          "height": 604,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "catalogue",
+          "width": 343,
+          "height": 500,
+          "background": "rgba(0, 0, 0, 0) radial-gradient(120% 140% at 22% 58%, rgb(53, 38, 30) 0%, rgb(43, 32, 25) 46%, rgb(39, 29, 23) 100%) repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "crystal",
+          "width": 343,
+          "height": 672,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "story",
+          "width": 375,
+          "height": 439,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "materials",
+          "width": 311,
+          "height": 756,
+          "background": "linear-gradient(110deg, rgba(28, 25, 22, 0.85), rgba(28, 25, 22, 0.93)) repeat scroll 0% 0% / auto padding-box border-box, rgba(0, 0, 0, 0) url(\"https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-assets/images/ref/craft-wood.webp\") repeat scroll 50% 50% / cover padding-box border-box"
+        },
+        {
+          "key": "contact",
+          "width": 375,
+          "height": 568,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "overflow": false,
+      "canvas": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "images": [
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/8b28eaa0fdb65686fd918aebd88522e6/8ed6ab9152ddbc2ceb8e05dcddbd07a6.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/640aee4bdb40f0e59a52f6d4ceb2f7b1/ce4ccb5ca2aac5e371102d8353dff9db.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3072dd51fb6c86f088e223ec7738f8a1/04b9f99a99abe4aa5f5fb9c7e2f61819.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        }
+      ],
+      "sections": [
+        {
+          "key": "hero",
+          "width": 390,
+          "height": 564,
+          "background": "rgb(245, 239, 229) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "services",
+          "width": 390,
+          "height": 57,
+          "background": "rgb(233, 224, 211) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "sets",
+          "width": 326,
+          "height": 699,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "promos",
+          "width": 358,
+          "height": 702,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "signature",
+          "width": 326,
+          "height": 735,
+          "background": "rgb(64, 61, 48) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "categories",
+          "width": 358,
+          "height": 586,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "pieces",
+          "width": 358,
+          "height": 604,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "catalogue",
+          "width": 358,
+          "height": 510,
+          "background": "rgba(0, 0, 0, 0) radial-gradient(120% 140% at 22% 58%, rgb(53, 38, 30) 0%, rgb(43, 32, 25) 46%, rgb(39, 29, 23) 100%) repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "crystal",
+          "width": 358,
+          "height": 683,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "story",
+          "width": 390,
+          "height": 449,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "materials",
+          "width": 326,
+          "height": 773,
+          "background": "linear-gradient(110deg, rgba(28, 25, 22, 0.85), rgba(28, 25, 22, 0.93)) repeat scroll 0% 0% / auto padding-box border-box, rgba(0, 0, 0, 0) url(\"https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-assets/images/ref/craft-wood.webp\") repeat scroll 50% 50% / cover padding-box border-box"
+        },
+        {
+          "key": "contact",
+          "width": 390,
+          "height": 568,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        }
+      ]
+    },
+    {
+      "width": 430,
+      "theme": "light",
+      "overflow": false,
+      "canvas": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "images": [
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/8b28eaa0fdb65686fd918aebd88522e6/8ed6ab9152ddbc2ceb8e05dcddbd07a6.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/640aee4bdb40f0e59a52f6d4ceb2f7b1/ce4ccb5ca2aac5e371102d8353dff9db.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3072dd51fb6c86f088e223ec7738f8a1/04b9f99a99abe4aa5f5fb9c7e2f61819.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/5d87488c2ace193e066b57b0c0e196fb/51893b2115d052a3ddf2b5c7fbc02c82.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/5d87488c2ace193e066b57b0c0e196fb/51893b2115d052a3ddf2b5c7fbc02c82.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        }
+      ],
+      "sections": [
+        {
+          "key": "hero",
+          "width": 430,
+          "height": 600,
+          "background": "rgb(245, 239, 229) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "services",
+          "width": 430,
+          "height": 57,
+          "background": "rgb(233, 224, 211) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "sets",
+          "width": 366,
+          "height": 700,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "promos",
+          "width": 398,
+          "height": 725,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "signature",
+          "width": 366,
+          "height": 761,
+          "background": "rgb(64, 61, 48) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "categories",
+          "width": 398,
+          "height": 629,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "pieces",
+          "width": 398,
+          "height": 605,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "catalogue",
+          "width": 398,
+          "height": 534,
+          "background": "rgba(0, 0, 0, 0) radial-gradient(120% 140% at 22% 58%, rgb(53, 38, 30) 0%, rgb(43, 32, 25) 46%, rgb(39, 29, 23) 100%) repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "crystal",
+          "width": 398,
+          "height": 714,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "story",
+          "width": 430,
+          "height": 476,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "materials",
+          "width": 366,
+          "height": 793,
+          "background": "linear-gradient(110deg, rgba(28, 25, 22, 0.85), rgba(28, 25, 22, 0.93)) repeat scroll 0% 0% / auto padding-box border-box, rgba(0, 0, 0, 0) url(\"https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-assets/images/ref/craft-wood.webp\") repeat scroll 50% 50% / cover padding-box border-box"
+        },
+        {
+          "key": "contact",
+          "width": 430,
+          "height": 568,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "overflow": false,
+      "canvas": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "images": [
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/8b28eaa0fdb65686fd918aebd88522e6/8ed6ab9152ddbc2ceb8e05dcddbd07a6.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/640aee4bdb40f0e59a52f6d4ceb2f7b1/ce4ccb5ca2aac5e371102d8353dff9db.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3072dd51fb6c86f088e223ec7738f8a1/04b9f99a99abe4aa5f5fb9c7e2f61819.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448178074",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448185185",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "",
+          "loaded": false,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448178074",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448185185",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        }
+      ],
+      "sections": [
+        {
+          "key": "hero",
+          "width": 768,
+          "height": 780,
+          "background": "rgb(245, 239, 229) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "services",
+          "width": 768,
+          "height": 67,
+          "background": "rgb(233, 224, 211) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "sets",
+          "width": 704,
+          "height": 1171,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "promos",
+          "width": 720,
+          "height": 774,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "signature",
+          "width": 704,
+          "height": 467,
+          "background": "rgb(64, 61, 48) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "categories",
+          "width": 720,
+          "height": 621,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "pieces",
+          "width": 720,
+          "height": 1238,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "catalogue",
+          "width": 720,
+          "height": 826,
+          "background": "rgba(0, 0, 0, 0) radial-gradient(120% 140% at 22% 58%, rgb(53, 38, 30) 0%, rgb(43, 32, 25) 46%, rgb(39, 29, 23) 100%) repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "crystal",
+          "width": 720,
+          "height": 992,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "story",
+          "width": 768,
+          "height": 261,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "materials",
+          "width": 704,
+          "height": 338,
+          "background": "linear-gradient(110deg, rgba(28, 25, 22, 0.85), rgba(28, 25, 22, 0.93)) repeat scroll 0% 0% / auto padding-box border-box, rgba(0, 0, 0, 0) url(\"https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-assets/images/ref/craft-wood.webp\") repeat scroll 50% 50% / cover padding-box border-box"
+        },
+        {
+          "key": "contact",
+          "width": 768,
+          "height": 745,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "theme": "light",
+      "overflow": false,
+      "canvas": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "images": [
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/8b28eaa0fdb65686fd918aebd88522e6/8ed6ab9152ddbc2ceb8e05dcddbd07a6.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/640aee4bdb40f0e59a52f6d4ceb2f7b1/ce4ccb5ca2aac5e371102d8353dff9db.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3072dd51fb6c86f088e223ec7738f8a1/04b9f99a99abe4aa5f5fb9c7e2f61819.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448178074",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448185185",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448192781",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3d110f43dc2d2a9cf88d84b6a304b59e/27e89792b4adcbd8cfe8c991b33e0f9b.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448178074",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448185185",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3d110f43dc2d2a9cf88d84b6a304b59e/27e89792b4adcbd8cfe8c991b33e0f9b.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        }
+      ],
+      "sections": [
+        {
+          "key": "hero",
+          "width": 1024,
+          "height": 780,
+          "background": "rgb(245, 239, 229) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "services",
+          "width": 1024,
+          "height": 67,
+          "background": "rgb(233, 224, 211) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "sets",
+          "width": 960,
+          "height": 1436,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "promos",
+          "width": 976,
+          "height": 896,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "signature",
+          "width": 960,
+          "height": 468,
+          "background": "rgb(64, 61, 48) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "categories",
+          "width": 976,
+          "height": 270,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "pieces",
+          "width": 976,
+          "height": 1501,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "catalogue",
+          "width": 976,
+          "height": 437,
+          "background": "rgba(0, 0, 0, 0) radial-gradient(120% 140% at 22% 58%, rgb(53, 38, 30) 0%, rgb(43, 32, 25) 46%, rgb(39, 29, 23) 100%) repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "crystal",
+          "width": 976,
+          "height": 1189,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "story",
+          "width": 1024,
+          "height": 357,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "materials",
+          "width": 960,
+          "height": 371,
+          "background": "linear-gradient(110deg, rgba(28, 25, 22, 0.85), rgba(28, 25, 22, 0.93)) repeat scroll 0% 0% / auto padding-box border-box, rgba(0, 0, 0, 0) url(\"https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-assets/images/ref/craft-wood.webp\") repeat scroll 50% 50% / cover padding-box border-box"
+        },
+        {
+          "key": "contact",
+          "width": 1024,
+          "height": 564,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "overflow": false,
+      "canvas": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "images": [
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/8b28eaa0fdb65686fd918aebd88522e6/8ed6ab9152ddbc2ceb8e05dcddbd07a6.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/640aee4bdb40f0e59a52f6d4ceb2f7b1/ce4ccb5ca2aac5e371102d8353dff9db.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3072dd51fb6c86f088e223ec7738f8a1/04b9f99a99abe4aa5f5fb9c7e2f61819.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448178074",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448185185",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448192781",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448202094",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/da78609842e3408d064ee967aa136399/e8b646557777f6e7e1054cfc279030f9.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448178074",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448185185",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448202094",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        }
+      ],
+      "sections": [
+        {
+          "key": "hero",
+          "width": 1280,
+          "height": 780,
+          "background": "rgb(245, 239, 229) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "services",
+          "width": 1280,
+          "height": 67,
+          "background": "rgb(233, 224, 211) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "sets",
+          "width": 1216,
+          "height": 728,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "promos",
+          "width": 1216,
+          "height": 357,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "signature",
+          "width": 1216,
+          "height": 444,
+          "background": "rgb(64, 61, 48) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "categories",
+          "width": 1216,
+          "height": 309,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "pieces",
+          "width": 1216,
+          "height": 406,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "catalogue",
+          "width": 1216,
+          "height": 544,
+          "background": "rgba(0, 0, 0, 0) radial-gradient(120% 140% at 22% 58%, rgb(53, 38, 30) 0%, rgb(43, 32, 25) 46%, rgb(39, 29, 23) 100%) repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "crystal",
+          "width": 1216,
+          "height": 541,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "story",
+          "width": 1280,
+          "height": 175,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "materials",
+          "width": 1216,
+          "height": 262,
+          "background": "linear-gradient(110deg, rgba(28, 25, 22, 0.85), rgba(28, 25, 22, 0.93)) repeat scroll 0% 0% / auto padding-box border-box, rgba(0, 0, 0, 0) url(\"https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-assets/images/ref/craft-wood.webp\") repeat scroll 50% 50% / cover padding-box border-box"
+        },
+        {
+          "key": "contact",
+          "width": 1280,
+          "height": 578,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "overflow": false,
+      "canvas": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "images": [
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/8b28eaa0fdb65686fd918aebd88522e6/8ed6ab9152ddbc2ceb8e05dcddbd07a6.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/640aee4bdb40f0e59a52f6d4ceb2f7b1/ce4ccb5ca2aac5e371102d8353dff9db.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3072dd51fb6c86f088e223ec7738f8a1/04b9f99a99abe4aa5f5fb9c7e2f61819.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448178074",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448185185",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448192781",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448202094",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp?t=1798448210958",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp?t=1798448218680",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448178074",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448185185",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448202094",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        }
+      ],
+      "sections": [
+        {
+          "key": "hero",
+          "width": 1440,
+          "height": 780,
+          "background": "rgb(245, 239, 229) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "services",
+          "width": 1440,
+          "height": 67,
+          "background": "rgb(233, 224, 211) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "sets",
+          "width": 1376,
+          "height": 790,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "promos",
+          "width": 1376,
+          "height": 399,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "signature",
+          "width": 1376,
+          "height": 450,
+          "background": "rgb(64, 61, 48) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "categories",
+          "width": 1376,
+          "height": 341,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "pieces",
+          "width": 1376,
+          "height": 439,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "catalogue",
+          "width": 1376,
+          "height": 615,
+          "background": "rgba(0, 0, 0, 0) radial-gradient(120% 140% at 22% 58%, rgb(53, 38, 30) 0%, rgb(43, 32, 25) 46%, rgb(39, 29, 23) 100%) repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "crystal",
+          "width": 1376,
+          "height": 582,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "story",
+          "width": 1440,
+          "height": 190,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "materials",
+          "width": 1376,
+          "height": 278,
+          "background": "linear-gradient(110deg, rgba(28, 25, 22, 0.85), rgba(28, 25, 22, 0.93)) repeat scroll 0% 0% / auto padding-box border-box, rgba(0, 0, 0, 0) url(\"https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-assets/images/ref/craft-wood.webp\") repeat scroll 50% 50% / cover padding-box border-box"
+        },
+        {
+          "key": "contact",
+          "width": 1440,
+          "height": 578,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "theme": "light",
+      "overflow": false,
+      "canvas": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "images": [
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/8b28eaa0fdb65686fd918aebd88522e6/8ed6ab9152ddbc2ceb8e05dcddbd07a6.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/640aee4bdb40f0e59a52f6d4ceb2f7b1/ce4ccb5ca2aac5e371102d8353dff9db.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3072dd51fb6c86f088e223ec7738f8a1/04b9f99a99abe4aa5f5fb9c7e2f61819.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448178074",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448185185",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448192781",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448202094",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp?t=1798448210958",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp?t=1798448218680",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448178074",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448185185",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448202094",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        }
+      ],
+      "sections": [
+        {
+          "key": "hero",
+          "width": 1920,
+          "height": 780,
+          "background": "rgb(245, 239, 229) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "services",
+          "width": 1920,
+          "height": 67,
+          "background": "rgb(233, 224, 211) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "sets",
+          "width": 1480,
+          "height": 738,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "promos",
+          "width": 1480,
+          "height": 411,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "signature",
+          "width": 1480,
+          "height": 453,
+          "background": "rgb(64, 61, 48) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "categories",
+          "width": 1480,
+          "height": 382,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "pieces",
+          "width": 1480,
+          "height": 414,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "catalogue",
+          "width": 1480,
+          "height": 661,
+          "background": "rgba(0, 0, 0, 0) radial-gradient(120% 140% at 22% 58%, rgb(53, 38, 30) 0%, rgb(43, 32, 25) 46%, rgb(39, 29, 23) 100%) repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "crystal",
+          "width": 1480,
+          "height": 607,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "story",
+          "width": 1920,
+          "height": 205,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "materials",
+          "width": 1480,
+          "height": 289,
+          "background": "linear-gradient(110deg, rgba(28, 25, 22, 0.85), rgba(28, 25, 22, 0.93)) repeat scroll 0% 0% / auto padding-box border-box, rgba(0, 0, 0, 0) url(\"https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-assets/images/ref/craft-wood.webp\") repeat scroll 50% 50% / cover padding-box border-box"
+        },
+        {
+          "key": "contact",
+          "width": 1920,
+          "height": 578,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "overflow": false,
+      "canvas": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "images": [
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/8b28eaa0fdb65686fd918aebd88522e6/8ed6ab9152ddbc2ceb8e05dcddbd07a6.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/640aee4bdb40f0e59a52f6d4ceb2f7b1/ce4ccb5ca2aac5e371102d8353dff9db.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3072dd51fb6c86f088e223ec7738f8a1/04b9f99a99abe4aa5f5fb9c7e2f61819.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448178074",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448185185",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448192781",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448202094",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp?t=1798448210958",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp?t=1798448218680",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448178074",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448185185",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448202094",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        }
+      ],
+      "sections": [
+        {
+          "key": "hero",
+          "width": 320,
+          "height": 547,
+          "background": "rgb(41, 28, 21) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "services",
+          "width": 320,
+          "height": 57,
+          "background": "rgb(45, 37, 31) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "sets",
+          "width": 256,
+          "height": 793,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "promos",
+          "width": 288,
+          "height": 715,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "signature",
+          "width": 256,
+          "height": 688,
+          "background": "rgb(64, 61, 48) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "categories",
+          "width": 288,
+          "height": 520,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "pieces",
+          "width": 288,
+          "height": 616,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "catalogue",
+          "width": 288,
+          "height": 522,
+          "background": "rgba(0, 0, 0, 0) radial-gradient(120% 140% at 22% 58%, rgb(53, 38, 30) 0%, rgb(43, 32, 25) 46%, rgb(39, 29, 23) 100%) repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "crystal",
+          "width": 288,
+          "height": 682,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "story",
+          "width": 320,
+          "height": 402,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "materials",
+          "width": 256,
+          "height": 737,
+          "background": "linear-gradient(110deg, rgba(28, 25, 22, 0.85), rgba(28, 25, 22, 0.93)) repeat scroll 0% 0% / auto padding-box border-box, rgba(0, 0, 0, 0) url(\"https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-assets/images/ref/craft-wood.webp\") repeat scroll 50% 50% / cover padding-box border-box"
+        },
+        {
+          "key": "contact",
+          "width": 320,
+          "height": 594,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        }
+      ]
+    },
+    {
+      "width": 375,
+      "theme": "dark",
+      "overflow": false,
+      "canvas": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "images": [
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/8b28eaa0fdb65686fd918aebd88522e6/8ed6ab9152ddbc2ceb8e05dcddbd07a6.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/640aee4bdb40f0e59a52f6d4ceb2f7b1/ce4ccb5ca2aac5e371102d8353dff9db.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3072dd51fb6c86f088e223ec7738f8a1/04b9f99a99abe4aa5f5fb9c7e2f61819.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448178074",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448185185",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448192781",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448202094",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp?t=1798448210958",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp?t=1798448218680",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448178074",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448185185",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448202094",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        }
+      ],
+      "sections": [
+        {
+          "key": "hero",
+          "width": 375,
+          "height": 550,
+          "background": "rgb(41, 28, 21) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "services",
+          "width": 375,
+          "height": 57,
+          "background": "rgb(45, 37, 31) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "sets",
+          "width": 311,
+          "height": 711,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "promos",
+          "width": 343,
+          "height": 694,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "signature",
+          "width": 311,
+          "height": 725,
+          "background": "rgb(64, 61, 48) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "categories",
+          "width": 343,
+          "height": 571,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "pieces",
+          "width": 343,
+          "height": 604,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "catalogue",
+          "width": 343,
+          "height": 500,
+          "background": "rgba(0, 0, 0, 0) radial-gradient(120% 140% at 22% 58%, rgb(53, 38, 30) 0%, rgb(43, 32, 25) 46%, rgb(39, 29, 23) 100%) repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "crystal",
+          "width": 343,
+          "height": 672,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "story",
+          "width": 375,
+          "height": 439,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "materials",
+          "width": 311,
+          "height": 748,
+          "background": "linear-gradient(110deg, rgba(28, 25, 22, 0.85), rgba(28, 25, 22, 0.93)) repeat scroll 0% 0% / auto padding-box border-box, rgba(0, 0, 0, 0) url(\"https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-assets/images/ref/craft-wood.webp\") repeat scroll 50% 50% / cover padding-box border-box"
+        },
+        {
+          "key": "contact",
+          "width": 375,
+          "height": 568,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "overflow": false,
+      "canvas": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "images": [
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/8b28eaa0fdb65686fd918aebd88522e6/8ed6ab9152ddbc2ceb8e05dcddbd07a6.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/640aee4bdb40f0e59a52f6d4ceb2f7b1/ce4ccb5ca2aac5e371102d8353dff9db.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3072dd51fb6c86f088e223ec7738f8a1/04b9f99a99abe4aa5f5fb9c7e2f61819.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448178074",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448185185",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448192781",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448202094",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp?t=1798448210958",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp?t=1798448218680",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448178074",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448185185",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448202094",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        }
+      ],
+      "sections": [
+        {
+          "key": "hero",
+          "width": 390,
+          "height": 564,
+          "background": "rgb(41, 28, 21) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "services",
+          "width": 390,
+          "height": 57,
+          "background": "rgb(45, 37, 31) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "sets",
+          "width": 326,
+          "height": 699,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "promos",
+          "width": 358,
+          "height": 702,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "signature",
+          "width": 326,
+          "height": 735,
+          "background": "rgb(64, 61, 48) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "categories",
+          "width": 358,
+          "height": 586,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "pieces",
+          "width": 358,
+          "height": 604,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "catalogue",
+          "width": 358,
+          "height": 510,
+          "background": "rgba(0, 0, 0, 0) radial-gradient(120% 140% at 22% 58%, rgb(53, 38, 30) 0%, rgb(43, 32, 25) 46%, rgb(39, 29, 23) 100%) repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "crystal",
+          "width": 358,
+          "height": 683,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "story",
+          "width": 390,
+          "height": 449,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "materials",
+          "width": 326,
+          "height": 765,
+          "background": "linear-gradient(110deg, rgba(28, 25, 22, 0.85), rgba(28, 25, 22, 0.93)) repeat scroll 0% 0% / auto padding-box border-box, rgba(0, 0, 0, 0) url(\"https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-assets/images/ref/craft-wood.webp\") repeat scroll 50% 50% / cover padding-box border-box"
+        },
+        {
+          "key": "contact",
+          "width": 390,
+          "height": 568,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        }
+      ]
+    },
+    {
+      "width": 430,
+      "theme": "dark",
+      "overflow": false,
+      "canvas": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "images": [
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/8b28eaa0fdb65686fd918aebd88522e6/8ed6ab9152ddbc2ceb8e05dcddbd07a6.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/640aee4bdb40f0e59a52f6d4ceb2f7b1/ce4ccb5ca2aac5e371102d8353dff9db.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3072dd51fb6c86f088e223ec7738f8a1/04b9f99a99abe4aa5f5fb9c7e2f61819.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448178074",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448185185",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448192781",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448202094",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp?t=1798448210958",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp?t=1798448218680",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448178074",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448185185",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448202094",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        }
+      ],
+      "sections": [
+        {
+          "key": "hero",
+          "width": 430,
+          "height": 600,
+          "background": "rgb(41, 28, 21) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "services",
+          "width": 430,
+          "height": 57,
+          "background": "rgb(45, 37, 31) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "sets",
+          "width": 366,
+          "height": 700,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "promos",
+          "width": 398,
+          "height": 725,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "signature",
+          "width": 366,
+          "height": 761,
+          "background": "rgb(64, 61, 48) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "categories",
+          "width": 398,
+          "height": 629,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "pieces",
+          "width": 398,
+          "height": 605,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "catalogue",
+          "width": 398,
+          "height": 534,
+          "background": "rgba(0, 0, 0, 0) radial-gradient(120% 140% at 22% 58%, rgb(53, 38, 30) 0%, rgb(43, 32, 25) 46%, rgb(39, 29, 23) 100%) repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "crystal",
+          "width": 398,
+          "height": 714,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "story",
+          "width": 430,
+          "height": 476,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "materials",
+          "width": 366,
+          "height": 785,
+          "background": "linear-gradient(110deg, rgba(28, 25, 22, 0.85), rgba(28, 25, 22, 0.93)) repeat scroll 0% 0% / auto padding-box border-box, rgba(0, 0, 0, 0) url(\"https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-assets/images/ref/craft-wood.webp\") repeat scroll 50% 50% / cover padding-box border-box"
+        },
+        {
+          "key": "contact",
+          "width": 430,
+          "height": 568,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "overflow": false,
+      "canvas": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "images": [
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/8b28eaa0fdb65686fd918aebd88522e6/8ed6ab9152ddbc2ceb8e05dcddbd07a6.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/640aee4bdb40f0e59a52f6d4ceb2f7b1/ce4ccb5ca2aac5e371102d8353dff9db.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3072dd51fb6c86f088e223ec7738f8a1/04b9f99a99abe4aa5f5fb9c7e2f61819.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448178074",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448185185",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448192781",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448202094",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp?t=1798448210958",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp?t=1798448218680",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448178074",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448185185",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448202094",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        }
+      ],
+      "sections": [
+        {
+          "key": "hero",
+          "width": 768,
+          "height": 780,
+          "background": "rgb(41, 28, 21) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "services",
+          "width": 768,
+          "height": 67,
+          "background": "rgb(45, 37, 31) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "sets",
+          "width": 704,
+          "height": 1171,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "promos",
+          "width": 720,
+          "height": 774,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "signature",
+          "width": 704,
+          "height": 467,
+          "background": "rgb(64, 61, 48) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "categories",
+          "width": 720,
+          "height": 621,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "pieces",
+          "width": 720,
+          "height": 1238,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "catalogue",
+          "width": 720,
+          "height": 826,
+          "background": "rgba(0, 0, 0, 0) radial-gradient(120% 140% at 22% 58%, rgb(53, 38, 30) 0%, rgb(43, 32, 25) 46%, rgb(39, 29, 23) 100%) repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "crystal",
+          "width": 720,
+          "height": 992,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "story",
+          "width": 768,
+          "height": 261,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "materials",
+          "width": 704,
+          "height": 339,
+          "background": "linear-gradient(110deg, rgba(28, 25, 22, 0.85), rgba(28, 25, 22, 0.93)) repeat scroll 0% 0% / auto padding-box border-box, rgba(0, 0, 0, 0) url(\"https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-assets/images/ref/craft-wood.webp\") repeat scroll 50% 50% / cover padding-box border-box"
+        },
+        {
+          "key": "contact",
+          "width": 768,
+          "height": 745,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "theme": "dark",
+      "overflow": false,
+      "canvas": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "images": [
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/8b28eaa0fdb65686fd918aebd88522e6/8ed6ab9152ddbc2ceb8e05dcddbd07a6.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/640aee4bdb40f0e59a52f6d4ceb2f7b1/ce4ccb5ca2aac5e371102d8353dff9db.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3072dd51fb6c86f088e223ec7738f8a1/04b9f99a99abe4aa5f5fb9c7e2f61819.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448178074",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448185185",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448192781",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448202094",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp?t=1798448210958",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp?t=1798448218680",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448178074",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448185185",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448202094",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        }
+      ],
+      "sections": [
+        {
+          "key": "hero",
+          "width": 1024,
+          "height": 780,
+          "background": "rgb(41, 28, 21) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "services",
+          "width": 1024,
+          "height": 67,
+          "background": "rgb(45, 37, 31) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "sets",
+          "width": 960,
+          "height": 1436,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "promos",
+          "width": 976,
+          "height": 896,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "signature",
+          "width": 960,
+          "height": 468,
+          "background": "rgb(64, 61, 48) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "categories",
+          "width": 976,
+          "height": 270,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "pieces",
+          "width": 976,
+          "height": 1501,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "catalogue",
+          "width": 976,
+          "height": 437,
+          "background": "rgba(0, 0, 0, 0) radial-gradient(120% 140% at 22% 58%, rgb(53, 38, 30) 0%, rgb(43, 32, 25) 46%, rgb(39, 29, 23) 100%) repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "crystal",
+          "width": 976,
+          "height": 1189,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "story",
+          "width": 1024,
+          "height": 357,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "materials",
+          "width": 960,
+          "height": 372,
+          "background": "linear-gradient(110deg, rgba(28, 25, 22, 0.85), rgba(28, 25, 22, 0.93)) repeat scroll 0% 0% / auto padding-box border-box, rgba(0, 0, 0, 0) url(\"https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-assets/images/ref/craft-wood.webp\") repeat scroll 50% 50% / cover padding-box border-box"
+        },
+        {
+          "key": "contact",
+          "width": 1024,
+          "height": 564,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        }
+      ]
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "overflow": false,
+      "canvas": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "images": [
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/8b28eaa0fdb65686fd918aebd88522e6/8ed6ab9152ddbc2ceb8e05dcddbd07a6.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/640aee4bdb40f0e59a52f6d4ceb2f7b1/ce4ccb5ca2aac5e371102d8353dff9db.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3072dd51fb6c86f088e223ec7738f8a1/04b9f99a99abe4aa5f5fb9c7e2f61819.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448178074",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448185185",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448192781",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448202094",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp?t=1798448210958",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp?t=1798448218680",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448178074",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448185185",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448202094",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        }
+      ],
+      "sections": [
+        {
+          "key": "hero",
+          "width": 1280,
+          "height": 780,
+          "background": "rgb(41, 28, 21) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "services",
+          "width": 1280,
+          "height": 67,
+          "background": "rgb(45, 37, 31) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "sets",
+          "width": 1216,
+          "height": 725,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "promos",
+          "width": 1216,
+          "height": 357,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "signature",
+          "width": 1216,
+          "height": 444,
+          "background": "rgb(64, 61, 48) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "categories",
+          "width": 1216,
+          "height": 309,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "pieces",
+          "width": 1216,
+          "height": 404,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "catalogue",
+          "width": 1216,
+          "height": 544,
+          "background": "rgba(0, 0, 0, 0) radial-gradient(120% 140% at 22% 58%, rgb(53, 38, 30) 0%, rgb(43, 32, 25) 46%, rgb(39, 29, 23) 100%) repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "crystal",
+          "width": 1216,
+          "height": 541,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "story",
+          "width": 1280,
+          "height": 175,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "materials",
+          "width": 1216,
+          "height": 262,
+          "background": "linear-gradient(110deg, rgba(28, 25, 22, 0.85), rgba(28, 25, 22, 0.93)) repeat scroll 0% 0% / auto padding-box border-box, rgba(0, 0, 0, 0) url(\"https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-assets/images/ref/craft-wood.webp\") repeat scroll 50% 50% / cover padding-box border-box"
+        },
+        {
+          "key": "contact",
+          "width": 1280,
+          "height": 578,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false,
+      "canvas": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "images": [
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/8b28eaa0fdb65686fd918aebd88522e6/8ed6ab9152ddbc2ceb8e05dcddbd07a6.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/640aee4bdb40f0e59a52f6d4ceb2f7b1/ce4ccb5ca2aac5e371102d8353dff9db.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3072dd51fb6c86f088e223ec7738f8a1/04b9f99a99abe4aa5f5fb9c7e2f61819.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448178074",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448185185",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448192781",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448202094",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp?t=1798448210958",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp?t=1798448218680",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448178074",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448185185",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448202094",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        }
+      ],
+      "sections": [
+        {
+          "key": "hero",
+          "width": 1440,
+          "height": 780,
+          "background": "rgb(41, 28, 21) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "services",
+          "width": 1440,
+          "height": 67,
+          "background": "rgb(45, 37, 31) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "sets",
+          "width": 1376,
+          "height": 734,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "promos",
+          "width": 1376,
+          "height": 399,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "signature",
+          "width": 1376,
+          "height": 450,
+          "background": "rgb(64, 61, 48) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "categories",
+          "width": 1376,
+          "height": 341,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "pieces",
+          "width": 1376,
+          "height": 411,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "catalogue",
+          "width": 1376,
+          "height": 615,
+          "background": "rgba(0, 0, 0, 0) radial-gradient(120% 140% at 22% 58%, rgb(53, 38, 30) 0%, rgb(43, 32, 25) 46%, rgb(39, 29, 23) 100%) repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "crystal",
+          "width": 1376,
+          "height": 582,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "story",
+          "width": 1440,
+          "height": 190,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "materials",
+          "width": 1376,
+          "height": 278,
+          "background": "linear-gradient(110deg, rgba(28, 25, 22, 0.85), rgba(28, 25, 22, 0.93)) repeat scroll 0% 0% / auto padding-box border-box, rgba(0, 0, 0, 0) url(\"https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-assets/images/ref/craft-wood.webp\") repeat scroll 50% 50% / cover padding-box border-box"
+        },
+        {
+          "key": "contact",
+          "width": 1440,
+          "height": 578,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "theme": "dark",
+      "overflow": false,
+      "canvas": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "images": [
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/8b28eaa0fdb65686fd918aebd88522e6/8ed6ab9152ddbc2ceb8e05dcddbd07a6.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/640aee4bdb40f0e59a52f6d4ceb2f7b1/ce4ccb5ca2aac5e371102d8353dff9db.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/reference-20261227/3072dd51fb6c86f088e223ec7738f8a1/04b9f99a99abe4aa5f5fb9c7e2f61819.webp",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448178074",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448185185",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp?t=1798448192781",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448202094",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp?t=1798448210958",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp?t=1798448218680",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp?t=1798448178074",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp?t=1798448185185",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        },
+        {
+          "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp?t=1798448202094",
+          "loaded": true,
+          "visibility": "visible",
+          "filter": "none",
+          "blend": "normal"
+        }
+      ],
+      "sections": [
+        {
+          "key": "hero",
+          "width": 1920,
+          "height": 780,
+          "background": "rgb(41, 28, 21) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "services",
+          "width": 1920,
+          "height": 67,
+          "background": "rgb(45, 37, 31) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "sets",
+          "width": 1480,
+          "height": 738,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "promos",
+          "width": 1480,
+          "height": 411,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "signature",
+          "width": 1480,
+          "height": 453,
+          "background": "rgb(64, 61, 48) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "categories",
+          "width": 1480,
+          "height": 382,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "pieces",
+          "width": 1480,
+          "height": 414,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "catalogue",
+          "width": 1480,
+          "height": 661,
+          "background": "rgba(0, 0, 0, 0) radial-gradient(120% 140% at 22% 58%, rgb(53, 38, 30) 0%, rgb(43, 32, 25) 46%, rgb(39, 29, 23) 100%) repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "crystal",
+          "width": 1480,
+          "height": 607,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "story",
+          "width": 1920,
+          "height": 205,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        },
+        {
+          "key": "materials",
+          "width": 1480,
+          "height": 289,
+          "background": "linear-gradient(110deg, rgba(28, 25, 22, 0.85), rgba(28, 25, 22, 0.93)) repeat scroll 0% 0% / auto padding-box border-box, rgba(0, 0, 0, 0) url(\"https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-assets/images/ref/craft-wood.webp\") repeat scroll 50% 50% / cover padding-box border-box"
+        },
+        {
+          "key": "contact",
+          "width": 1920,
+          "height": 578,
+          "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

@@ -10,6 +10,8 @@ const context = {
   require: (name) =>
     name === './sets'
       ? { SETS_TYPE: 'full-sets' }
+      : name === './cardFraming'
+        ? { cardFraming: () => undefined }
       : name === './productContactShadows'
         ? { contactShadow: () => undefined }
         : { studioImageUrl: (src) => (src === '/reviewed.png' ? '/reviewed.webp' : src) },

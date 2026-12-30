@@ -1,3 +1,5 @@
+import { CatalogImage } from '@/components/product/CatalogImage'
+import { CommerceCrystalMedia } from '@/components/product/CommerceCrystalMedia'
 import { backdropAttributes } from '@/lib/productPresentation'
 import { studioImageUrl } from '@/lib/studioImages'
 import { assetUrl } from '@/lib/assets'
@@ -52,6 +54,7 @@ export type OrderStatus = {
   created_at: string
   items: {
     product_slug: string
+    kind?: 'product' | 'crystal'
     name: string
     collection_name: string
     finish_name: string | null
@@ -194,7 +197,7 @@ export default function OrderResultPage() {
     <div className="order-v2">
       <Helmet><meta name="robots" content="noindex, nofollow" /></Helmet>
       <div className="order-v2-banner" aria-hidden="true">
-        <img
+        <CatalogImage
           src={hero?.renditions.large ?? hero?.src ?? assetUrl(`/images/ref/hero-${theme}.webp`)}
           alt=""
           decoding="async"
@@ -394,10 +397,10 @@ export default function OrderResultPage() {
                       {order.items.map((item, i) => (
                         <tr key={`${item.product_slug}-${i}`}>
                           <th scope="row">
-                            <Link to={lp(lang, `/products/${item.product_slug}`)}>
-                              <span className="order-v2-thumb" {...backdropAttributes(item.image)}>
-                                {item.image && <img src={studioImageUrl(item.image)} alt="" loading="lazy" />}
-                              </span>
+                            <Link to={lp(lang, `/${item.kind === 'crystal' ? 'crystal' : 'products'}/${item.product_slug}`)}>
+                              <div className="order-v2-thumb" {...backdropAttributes(item.image)}>
+                                {item.image && (item.kind === 'crystal' ? <CommerceCrystalMedia source={item.image} /> : <CatalogImage src={studioImageUrl(item.image)} alt="" loading="lazy" />)}
+                              </div>
                               <span>
                                 {item.name}
                                 {item.personalization?.line1 && (

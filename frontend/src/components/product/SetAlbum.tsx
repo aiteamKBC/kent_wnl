@@ -1,3 +1,4 @@
+import { CatalogImage } from '@/components/product/CatalogImage'
 import { backdropAttributes } from '@/lib/productPresentation'
 import { studioImageUrl } from '@/lib/studioImages'
 import { ChevronLeft, ChevronRight } from 'lucide-react'
@@ -90,7 +91,7 @@ export function SetAlbum({
               <Prev size={26} strokeWidth={1.4} />
             </button>
           )}
-          <img
+          <CatalogImage
             key={current.key}
             src={
               studioImageUrl(current.image.renditions.zoom ?? current.image.renditions.large ?? current.image.src)
@@ -124,7 +125,7 @@ export function SetAlbum({
                   onClick={() => setIndex(i)}
                   {...backdropAttributes(photo.image)}
                 >
-                  <img
+                  <CatalogImage
                     src={
                       studioImageUrl(photo.image.renditions.thumb ?? photo.image.renditions.card ?? photo.image.src)
                     }

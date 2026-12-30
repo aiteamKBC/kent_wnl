@@ -31,7 +31,7 @@ class SettingsApiTests(TempMediaMixin, TestCase):
     def test_settings_payload(self):
         response = self.client.get(reverse("core:settings"), {"lang": "en"})
         self.assertEqual(response.status_code, 200)
-        self.assertEqual(response["Cache-Control"], "public, max-age=300")
+        self.assertIn("no-store", response["Cache-Control"])
         data = response.json()
         self.assertEqual(data["site"]["company_name"], "Kent Fine Touch")
         self.assertEqual(data["site"]["whatsapp"], "201001234567")

@@ -1,0 +1,37 @@
+{
+  "phase": "interaction",
+  "asset_mode": "Existing local original photographs served in browser only for unavailable external assets",
+  "views": [
+    {
+      "width": 1440,
+      "theme": "light",
+      "all_target_images_loaded": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "all_target_images_loaded": true
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "all_target_images_loaded": true
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "all_target_images_loaded": true
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "all_target_images_loaded": true
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "all_target_images_loaded": true
+    }
+  ],
+  "errors": []
+}

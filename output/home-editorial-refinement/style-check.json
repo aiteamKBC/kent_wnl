@@ -1,0 +1,7 @@
+{
+  "views": [],
+  "errors": [],
+  "notes": [
+    "Read-only API requests. Unavailable remote images served from their identical local files in QA only."
+  ]
+}

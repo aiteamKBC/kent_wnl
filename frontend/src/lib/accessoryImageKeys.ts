@@ -173,7 +173,7 @@ export const accessoryImageKeys = new Set([
   'products/velora-card-box/Kent-Velora-09-card-box',
   'products/velora-coaster-set/Kent-Velora-10-coaster-set',
   'products/velora-letter-opener/Kent-Velora-11-letter-opener',
-  'products/linora-desk-pad/Kent-Linora-01-desk-pad-bg',
+  'products/linora-desk-pad/approved-20261223-r2',
   'products/linora-nameplate/Kent-Linora-02-nameplate-bg',
   'products/linora-document-tray/Kent-Linora-03-document-tray-bg',
   'products/linora-pen-holder/Kent-Linora-04-pen-holder-bg',

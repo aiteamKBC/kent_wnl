@@ -1,0 +1,192 @@
+/* Product merchandising only. Media, page canvases and commerce panels stay owned
+   by their existing styles. Shadow strokes preserve every card's measured box. */
+#main :is(.kh-set, .shop-card, .set-card, .kset-card:not(.kset-slot),
+  .catalog-product-card, .piece-card, .kh-piece, a.kc-card,
+  .kh-categories > li > a, .piece-types a, .office-set-card) {
+  --pc-border: #97622c;
+  --pc-border-soft: #bc9972;
+  --pc-panel: linear-gradient(180deg, #fffdf7 0%, #fff6e8 100%);
+  --pc-text: #302117;
+  --pc-muted: #654a35;
+  --pc-divider: #dac09c;
+  --pc-shadow: 0 6px 16px rgb(56 30 11 / 20%);
+  --pc-shadow-hover: 0 8px 18px rgb(56 30 11 / 23%);
+  --pc-shadow-small: 0 3px 9px rgb(56 30 11 / 13%);
+  --pc-shadow-small-hover: 0 4px 11px rgb(56 30 11 / 17%);
+  --pc-primary: linear-gradient(180deg, #5b3924, #332015);
+  --pc-primary-hover: linear-gradient(180deg, #70472e, #442b1c);
+  --pc-primary-text: #fff7e4;
+  --pc-primary-border: #70472c;
+  --pc-highlight: inset 0 1px 0 rgb(255 255 255 / 12%);
+  --pc-secondary-border: #906337;
+  --pc-secondary-hover: #f6e6cd;
+  --pc-focus: #754414;
+  --pc-stroke: var(--pc-border);
+  --pc-elevation: var(--pc-shadow);
+  --pc-hover-elevation: var(--pc-shadow-hover);
+  border-color: transparent;
+  box-shadow: 0 0 0 1px var(--pc-stroke), var(--pc-elevation);
+  transition: outline-color 180ms ease-out, box-shadow 180ms ease-out;
+}
+
+html[data-theme='dark'] #main :is(.kh-set, .shop-card, .set-card,
+  .kset-card:not(.kset-slot), .catalog-product-card, .piece-card, .kh-piece,
+  a.kc-card, .kh-categories > li > a, .piece-types a, .office-set-card) {
+  --pc-border: #dfb572;
+  --pc-border-soft: #947047;
+  --pc-panel: linear-gradient(180deg, #4a3627 0%, #2c1f19 100%);
+  --pc-text: #fff6e8;
+  --pc-muted: #ddcbb4;
+  --pc-divider: #805f39;
+  --pc-shadow: 0 6px 16px rgb(0 0 0 / 52%);
+  --pc-shadow-hover: 0 8px 18px rgb(0 0 0 / 56%);
+  --pc-shadow-small: 0 3px 9px rgb(0 0 0 / 32%);
+  --pc-shadow-small-hover: 0 4px 11px rgb(0 0 0 / 38%);
+  --pc-primary: linear-gradient(180deg, #ffe2a3, #d7a14f);
+  --pc-primary-hover: linear-gradient(180deg, #ffe9b7, #e2b164);
+  --pc-primary-text: #291908;
+  --pc-primary-border: #a87936;
+  --pc-highlight: inset 0 1px 0 rgb(255 255 255 / 35%);
+  --pc-secondary-border: #d4ae73;
+  --pc-secondary-hover: #4a3424;
+  --pc-focus: #ffe1a5;
+}
+
+#main :is(.kh-categories > li > a, .piece-types a, .kh-piece, .piece-card,
+  .set-card-compact) {
+  --pc-stroke: var(--pc-border-soft);
+  --pc-elevation: var(--pc-shadow-small);
+  --pc-hover-elevation: var(--pc-shadow-small-hover);
+}
+
+/* These padded cards have opaque, separately styled photo wrappers. Their
+   surface also fills the existing gaps around the scattered information rows. */
+#main :is(.kset-card:not(.kset-slot), .catalog-product-card, .kh-piece,
+  .piece-types a) {
+  background: var(--pc-panel);
+  color: var(--pc-text);
+}
+
+#main :is(.kh-set-body, .shop-card-body, .set-body, .kset-body,
+  .product-card-body, .piece-card-body, .kc-card-body, .office-set-card > div,
+  .kh-categories .kh-category-caption) {
+  background: var(--pc-panel);
+  color: var(--pc-text);
+}
+
+/* A divider adds no pixels to layout and does not touch any photo layer. */
+#main :is(.kh-set-body, .shop-card-body, .set-card-card .set-body,
+  .kset-body, .product-card-body, .kc-card-body, .office-set-card > div) {
+  box-shadow: inset 0 1px 0 var(--pc-divider);
+}
+
+#main :is(.kh-set, .shop-card, .set-card, .kset-card, .catalog-product-card,
+  .piece-card, .kh-piece, a.kc-card, .office-set-card) :is(
+  .kh-set-title, .shop-card-title, .set-title, .kset-title, .product-card-name,
+  .k-price, .kset-price, .set-price, h3) {
+  color: var(--pc-text);
+}
+
+#main :is(.kh-set, .shop-card, .set-card, .kset-card, .catalog-product-card,
+  .piece-card, a.kc-card) :is(.product-collection-label, .product-card-finishes,
+  .set-subtitle, .kset-subtitle, .kc-card-body > p, .piece-card-body dt) {
+  color: var(--pc-muted);
+}
+
+#main .catalog-product-card .product-card-price {
+  background: transparent;
+  color: var(--pc-text);
+  border-color: var(--pc-divider);
+}
+
+/* Roles follow component variants, never translated labels. The piece cart
+   action is primary only when adding; its existing remove/selected state stays. */
+#main :is(.kh-set .kh-champagne, .shop-card .k-btn-primary,
+  .set-card .btn-primary, .kset-card .kset-btn,
+  .piece-card .set-detail-cart:not(.is-in-cart), .office-set-card .k-btn):not(:disabled):not([aria-disabled='true']) {
+  background: var(--pc-primary);
+  color: var(--pc-primary-text);
+  border-color: var(--pc-primary-border);
+  border-radius: 7px;
+  box-shadow: var(--pc-highlight);
+  font-weight: 600;
+  transition: background-color 180ms ease-out, color 180ms ease-out, box-shadow 180ms ease-out;
+}
+
+#main :is(.kh-set .kh-outline, .shop-card .k-btn-outline,
+  .piece-card .k-btn-outline:not(.set-detail-cart), .piece-card .set-detail-cart.is-in-cart,
+  .kh-piece > .kh-text-link, .set-card .set-link, .kc-card .kc-details-link) {
+  background: transparent;
+  color: var(--pc-text);
+  border-color: var(--pc-secondary-border);
+  border-radius: 7px;
+  transition: background-color 180ms ease-out, color 180ms ease-out, box-shadow 180ms ease-out;
+}
+
+/* Text-sized details actions retain their exact padding, dimensions and hit area. */
+#main :is(.kh-piece > .kh-text-link, .set-card .set-link) {
+  box-shadow: inset 0 0 0 1px var(--pc-secondary-border);
+  text-decoration: none;
+}
+
+#main .piece-card.is-shown {
+  outline-color: var(--pc-focus);
+  outline-width: 2px;
+  outline-offset: -2px;
+}
+
+/* Retain the crystal card's existing movement, including its transition. */
+#main a.kc-card {
+  transition: box-shadow 180ms ease-out, transform 180ms ease-out;
+}
+
+#main :is(.kh-set, .shop-card, .set-card, .kset-card, .catalog-product-card,
+  .piece-card, .kh-piece, .office-set-card) :is(a, button):focus-visible,
+#main :is(a.kc-card, .kh-categories > li > a, .piece-types a, .office-set-card):focus-visible {
+  outline: 2px solid var(--pc-focus);
+  outline-offset: 2px;
+}
+
+/* A media link is flush to the clipped card edge; keep its focus ring inside. */
+#main :is(.kh-set-media, .shop-card-media, .set-media):focus-visible {
+  outline-offset: -3px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  #main :is(.kh-set, .shop-card, .set-card, .kset-card:not(.kset-slot),
+    .catalog-product-card, .piece-card, .kh-piece, a.kc-card,
+    .kh-categories > li > a, .piece-types a, .office-set-card):hover {
+    box-shadow: 0 0 0 1px var(--pc-focus), var(--pc-hover-elevation);
+  }
+
+  #main :is(.kh-set .kh-champagne, .shop-card .k-btn-primary,
+    .set-card .btn-primary, .kset-card .kset-btn,
+    .piece-card .set-detail-cart:not(.is-in-cart), .office-set-card .k-btn):hover:not(:disabled):not([aria-disabled='true']) {
+    background: var(--pc-primary-hover);
+  }
+
+  #main :is(.kh-set .kh-outline, .shop-card .k-btn-outline,
+    .piece-card .k-btn-outline:not(.set-detail-cart), .piece-card .set-detail-cart.is-in-cart,
+    .kh-piece > .kh-text-link, .set-card .set-link, .kc-card .kc-details-link):hover:not(:disabled):not([aria-disabled='true']) {
+    background: var(--pc-secondary-hover);
+  }
+}
+
+@media (max-width: 767px) {
+  #main :is(.kh-set, .shop-card, .set-card, .kset-card:not(.kset-slot),
+    .catalog-product-card, .piece-card, .kh-piece, a.kc-card,
+    .kh-categories > li > a, .piece-types a, .office-set-card) {
+    --pc-elevation: var(--pc-shadow-small);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #main :is(.kh-set, .shop-card, .set-card, .kset-card:not(.kset-slot),
+    .catalog-product-card, .piece-card, .kh-piece, a.kc-card,
+    .kh-categories > li > a, .piece-types a, .office-set-card),
+  #main :is(.kh-set .kh-button, .shop-card .k-btn, .set-card .btn,
+    .kset-card .kset-btn, .piece-card .k-btn, .kh-piece > .kh-text-link,
+    .set-card .set-link, .kc-card .kc-details-link, .office-set-card .k-btn) {
+    transition: none;
+  }
+}

@@ -1,0 +1,789 @@
+{
+  "phase": "before",
+  "asset_mode": "Existing local original photographs served in browser only for unavailable external assets",
+  "views": [
+    {
+      "route": "sets",
+      "theme": "light",
+      "width": 1440,
+      "overflow": false,
+      "media": [
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(229, 214, 200)",
+          "width": 383,
+          "height": 383
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(229, 214, 200)",
+          "width": 383,
+          "height": 383
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(229, 214, 200)",
+          "width": 383,
+          "height": 383
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(229, 214, 200)",
+          "width": 383,
+          "height": 383
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(229, 214, 200)",
+          "width": 383,
+          "height": 383
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(229, 214, 200)",
+          "width": 383,
+          "height": 383
+        }
+      ]
+    },
+    {
+      "route": "products",
+      "theme": "light",
+      "width": 1440,
+      "overflow": false,
+      "media": [
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        }
+      ]
+    },
+    {
+      "route": "detail",
+      "theme": "light",
+      "width": 1440,
+      "overflow": false,
+      "media": [
+        {
+          "class": "tile aspect-square",
+          "stage": null,
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 648,
+          "height": 405
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 255,
+          "height": 259
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 255,
+          "height": 259
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 255,
+          "height": 259
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 255,
+          "height": 259
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 255,
+          "height": 259
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 255,
+          "height": 259
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 255,
+          "height": 259
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 255,
+          "height": 259
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 255,
+          "height": 259
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 255,
+          "height": 259
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 255,
+          "height": 259
+        }
+      ]
+    },
+    {
+      "route": "catalogue",
+      "theme": "light",
+      "width": 1440,
+      "overflow": false,
+      "media": []
+    },
+    {
+      "route": "crystal",
+      "theme": "light",
+      "width": 1440,
+      "overflow": false,
+      "media": [
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 387,
+          "height": 290
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 387,
+          "height": 290
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 387,
+          "height": 291
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 387,
+          "height": 290
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 387,
+          "height": 290
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 387,
+          "height": 291
+        }
+      ]
+    },
+    {
+      "route": "personalization",
+      "theme": "light",
+      "width": 1440,
+      "overflow": false,
+      "media": [
+        {
+          "class": "nameplate-photo",
+          "stage": null,
+          "bg": "none",
+          "color": "rgba(0, 0, 0, 0)",
+          "width": 718,
+          "height": 530
+        }
+      ]
+    },
+    {
+      "route": "sets",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": false,
+      "media": [
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(229, 214, 200)",
+          "width": 383,
+          "height": 383
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(229, 214, 200)",
+          "width": 383,
+          "height": 383
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(229, 214, 200)",
+          "width": 383,
+          "height": 383
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(229, 214, 200)",
+          "width": 383,
+          "height": 383
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(229, 214, 200)",
+          "width": 383,
+          "height": 383
+        },
+        {
+          "class": "kset-media",
+          "stage": "set",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(229, 214, 200)",
+          "width": 383,
+          "height": 383
+        }
+      ]
+    },
+    {
+      "route": "products",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": false,
+      "media": [
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile aspect-square group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2 group-focus-visible:outline-gold",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        },
+        {
+          "class": "tile !absolute inset-0 opacity-0 transition-opacity duration-900 ease-lux group-hover:opacity-100",
+          "stage": null,
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 412,
+          "height": 412
+        }
+      ]
+    },
+    {
+      "route": "detail",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": false,
+      "media": [
+        {
+          "class": "tile aspect-square",
+          "stage": null,
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 648,
+          "height": 405
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 255,
+          "height": 259
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 255,
+          "height": 259
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 255,
+          "height": 259
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 255,
+          "height": 259
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 255,
+          "height": 259
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 255,
+          "height": 259
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 255,
+          "height": 259
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 255,
+          "height": 259
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 255,
+          "height": 259
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 255,
+          "height": 259
+        },
+        {
+          "class": "piece-card-media is-button",
+          "stage": "accessory",
+          "bg": "url(\"http://localhost:5173/images/kent-product-stage-sunlit.jpg\")",
+          "color": "rgb(237, 228, 216)",
+          "width": 255,
+          "height": 259
+        }
+      ]
+    },
+    {
+      "route": "catalogue",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": false,
+      "media": []
+    },
+    {
+      "route": "crystal",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": false,
+      "media": [
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 387,
+          "height": 290
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 387,
+          "height": 290
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 387,
+          "height": 291
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 387,
+          "height": 290
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 387,
+          "height": 290
+        },
+        {
+          "class": "kc-card-media",
+          "stage": "crystal",
+          "bg": "none",
+          "color": "rgb(33, 25, 17)",
+          "width": 387,
+          "height": 291
+        }
+      ]
+    },
+    {
+      "route": "personalization",
+      "theme": "dark",
+      "width": 1440,
+      "overflow": false,
+      "media": [
+        {
+          "class": "nameplate-photo",
+          "stage": null,
+          "bg": "none",
+          "color": "rgba(0, 0, 0, 0)",
+          "width": 718,
+          "height": 530
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

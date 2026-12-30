@@ -34,7 +34,7 @@ export function useHashScroll() {
 
     // ScrollRestoration runs in a layout effect and may restore a previous home visit.
     // Override it after restoration; section links clicked inside the site still work.
-    if (home && (firstLoad || !hasTarget)) {
+    if (home && !hasTarget) {
       window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
       return
     }
@@ -65,10 +65,11 @@ export function useHashScroll() {
     let userScrolled = false
     const timers: number[] = []
     let crystalResize: ResizeObserver | undefined
-    const stop = () => (userScrolled = true)
+    const stop = () => { userScrolled = true; crystalResize?.disconnect() }
     window.addEventListener('wheel', stop, { passive: true })
     window.addEventListener('touchmove', stop, { passive: true })
     window.addEventListener('keydown', stop)
+    window.addEventListener('pointerdown', stop, { passive: true })
 
     const scroll = (target: HTMLElement) => {
       if (cancelled || userScrolled) return
@@ -91,7 +92,7 @@ export function useHashScroll() {
         }
         timers.push(window.setTimeout(() => scroll(target), 450))
         timers.push(window.setTimeout(() => scroll(target), 1200))
-      } else if (Date.now() - started < 4000) {
+      } else if (Date.now() - started < 15000 && !userScrolled) {
         timers.push(window.setTimeout(find, 60))
       }
     }
@@ -104,6 +105,7 @@ export function useHashScroll() {
       window.removeEventListener('wheel', stop)
       window.removeEventListener('touchmove', stop)
       window.removeEventListener('keydown', stop)
+      window.removeEventListener('pointerdown', stop)
     }
     // Runs once per navigation (location.key); the other values belong to that location.
     // eslint-disable-next-line react-hooks/exhaustive-deps

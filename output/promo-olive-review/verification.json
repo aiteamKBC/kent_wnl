@@ -1,0 +1,10 @@
+{
+  "views_passed": 18,
+  "matched_baselines": 10,
+  "card_geometry_and_background_unchanged": true,
+  "links_unchanged": true,
+  "transparent_corners": true,
+  "subject_not_touching_canvas_edges": true,
+  "original_hash_unchanged": true,
+  "errors": []
+}

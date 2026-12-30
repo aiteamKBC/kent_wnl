@@ -1,0 +1,17 @@
+[
+  {
+    "desktop_animation": true,
+    "all_42_pages_reachable": true,
+    "zoom": true,
+    "reduced_motion": true
+  },
+  {
+    "mobile_page_click": true,
+    "keyboard": true,
+    "no_horizontal_overflow": true
+  },
+  {
+    "home_catalogue_link": true,
+    "javascript_errors": []
+  }
+]

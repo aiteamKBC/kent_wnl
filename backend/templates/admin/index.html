@@ -2,7 +2,7 @@
 {% load i18n static %}
 {% block title %}{% translate "Overview" %} | {{ site_title }}{% endblock %}
 {% block header %}{% endblock %}
-{% block extrastyle %}{{ block.super }}<link rel="stylesheet" href="{% static 'admin/kent/kent-overview-layout.css' %}?v=20261219-reference">{% endblock %}
+{% block extrastyle %}{{ block.super }}<link rel="stylesheet" href="{% static 'admin/kent/kent-overview-layout.css' %}?v=20261222-insights">{% endblock %}
 {% block content %}
 {% get_current_language as admin_language %}
 <div class="kent-dash kent-overview kent-overview-ref">
@@ -110,6 +110,7 @@
             {% endif %}
         </div>
     </div>
+    {% include "admin/kent/overview_details.html" %}
     {% if kent_tasks %}<details class="kent-card kent-overview-details"><summary><span class="material-symbols-outlined" aria-hidden="true">checklist</span> {% translate "Tasks to finish" %}</summary><div class="kent-overview-task-list">{% for task in kent_tasks %}<a href="{{ task.url }}"><strong>{{ task.title }}</strong><span>{{ task.text }}</span><b>{{ task.count }}</b></a>{% endfor %}</div></details>{% endif %}
 </div>
 {% endblock %}

@@ -1,4 +1,4 @@
-import { keepPreviousData, useQueries, useQuery } from '@tanstack/react-query'
+import { useQueries, useQuery } from '@tanstack/react-query'
 import { apiGet } from './api'
 import type { Lang } from './i18n-config'
 import type {
@@ -23,6 +23,8 @@ export function useSettings() {
     queryFn: () => apiGet<SettingsPayload>('settings/', lang, { cache: 'no-cache' }),
     staleTime: 30_000,
     refetchOnWindowFocus: 'always',
+    // Apply saved admin visibility changes to storefront tabs that stay open.
+    refetchInterval: 5_000,
   })
 }
 
@@ -33,8 +35,7 @@ export function useCatalogue() {
     queryFn: () => apiGet<CataloguePayload>('catalogue/', lang, { cache: 'no-cache' }),
     staleTime: 30_000,
     refetchOnWindowFocus: 'always',
-    refetchOnMount: 'always',
-    refetchInterval: 3_000,
+    refetchInterval: 60_000,
   })
 }
 
@@ -75,6 +76,7 @@ export function useFinishes() {
 
 export type ProductFilters = {
   piecesOnly?: boolean
+  groupColors?: boolean
   q?: string
   finish?: string
   personalizable?: boolean
@@ -90,6 +92,7 @@ export type ProductFilters = {
 
 export function productsPath(f: ProductFilters): string {
   const params = new URLSearchParams()
+  if (f.groupColors) params.set('group_colors', '1')
   if (f.piecesOnly) params.set('pieces_only', '1')
   if (f.type) params.set('type', f.type)
   if (f.collection) params.set('collection', f.collection)
@@ -112,7 +115,9 @@ export function useProducts(filters: ProductFilters) {
     queryFn: () =>
       apiGet<Paginated<ProductTile>>(productsPath(filters), lang, { cache: 'no-cache' }),
     refetchOnWindowFocus: 'always',
-    placeholderData: keepPreviousData,
+    // Keep results while changing filters, but never carry Arabic cards into English (or vice versa).
+    placeholderData: (previousData, previousQuery) =>
+      previousQuery?.queryKey[2] === lang ? previousData : undefined,
   })
 }
 

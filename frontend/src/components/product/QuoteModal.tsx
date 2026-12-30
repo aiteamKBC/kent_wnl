@@ -76,8 +76,10 @@ export default function QuoteModal() {
   const { open, context, closeQuote } = useQuote()
   const { t } = useTranslation()
   const lang = useLang()
+  const purchase = context.purchaseIntent === true
+  const tr = (ar: string, en: string) => lang === 'ar' ? ar : en
   const formId = useId()
-  const schema = useSchema(Boolean(context.requestKind))
+  const schema = useSchema(Boolean(context.requestKind || context.purchaseItems))
   const { data: settings } = useSettings()
 
   const form = useForm<Values>({
@@ -99,8 +101,8 @@ export default function QuoteModal() {
 
   const mutation = useMutation({
     mutationFn: (values: Values) =>
-      apiPost<{ reference: string }>(
-        'quotes/',
+      apiPost<{ reference: string; references?: string[] }>(
+        context.purchaseItems ? 'purchase-requests/' : 'quotes/',
         requestPayload(
           {
             ...values,
@@ -113,8 +115,10 @@ export default function QuoteModal() {
             utm: getUtm(),
             request_kind: context.requestKind ?? 'quote',
             request_details: context.requestDetails ?? {},
+            ...(context.purchaseItems ? { items: context.purchaseItems } : {}),
           },
           context.files,
+          context.personalizationPreview,
         ),
         lang,
       ),
@@ -145,7 +149,7 @@ export default function QuoteModal() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [open])
 
-  const subject = [context.product?.name ?? context.collection?.name, context.finish?.name]
+  const subject = [context.subject ?? context.product?.name ?? context.collection?.name, context.finish?.name]
     .filter(Boolean)
     .join(' · ')
   const reference = mutation.data?.reference
@@ -161,8 +165,8 @@ export default function QuoteModal() {
     <Modal
       open={open}
       onClose={closeQuote}
-      title={reference ? t('success.title') : t('quote.title')}
-      description={reference ? undefined : t('quote.intro')}
+      title={purchase ? (reference ? tr('تم استلام طلب الشراء', 'Purchase request received') : tr('تأكيد طلب الشراء', 'Confirm purchase request')) : reference ? t('success.title') : t('quote.title')}
+      description={reference ? undefined : purchase ? tr('أكمل بيانات التواصل لإرسال طلبك. نؤكد معك الأسعار والتوصيل قبل التنفيذ، ولا يتم تحصيل أي مبلغ الآن. تخصيص الطقم مجاني.', 'Add your contact details to submit your request. We will confirm prices and delivery before production; no payment is collected now. Set personalization is free.') : t('quote.intro')}
       footer={
         reference ? (
           <div className="kent-modal-actions">
@@ -188,6 +192,7 @@ export default function QuoteModal() {
                 <Send size={20} strokeWidth={1.5} aria-hidden="true" />
                 {mutation.isPending
                   ? t('cta.sending')
+                  : purchase ? tr('تأكيد طلب الشراء', 'Confirm purchase request')
                   : lang === 'ar'
                     ? 'إرسال طلب عرض السعر'
                     : 'Send quote request'}
@@ -215,9 +220,9 @@ export default function QuoteModal() {
         <div aria-live="polite" className="pt-2">
           <CheckCircle2 size={40} strokeWidth={1} className="mb-5 text-gold" aria-hidden="true" />
           <p className="num t-h2 text-gold-text">
-            <bdi dir="ltr">{reference}</bdi>
+            <bdi dir="ltr">{mutation.data?.references?.join(' · ') || reference}</bdi>
           </p>
-          <p className="mt-4 text-fg-muted">{t('success.next')}</p>
+          <p className="mt-4 text-fg-muted">{purchase ? context.purchaseItems ? tr('تم استلام اختياراتك وكمياتها. سنتواصل معك لتأكيد الأسعار والتوصيل قبل التنفيذ.', 'Your selections and quantities have been received. We will contact you to confirm prices and delivery before production.') : tr('تم حفظ تفاصيل التخصيص والمرفقات مع طلبك. سنتواصل معك لتأكيد سعر الطقم والتوصيل واعتماد التصميم.', 'Your personalization details and attachments have been saved. We will contact you to confirm the set price, delivery and artwork.') : t('success.next')}</p>
         </div>
       ) : (
         <form id={formId} noValidate onSubmit={handleSubmit((v) => mutation.mutate(v))}>
@@ -226,6 +231,13 @@ export default function QuoteModal() {
               <span className="text-fg-muted">{t('quote.about')}: </span>
               {subject}
             </p>
+          )}
+          {purchase && context.requestDetails && (
+            <div className="mb-6 text-sm">
+              <p>{String(context.requestDetails.line1 ?? '')} — {String(context.requestDetails.line2 ?? '')}</p>
+              <p>{String(context.requestDetails.style_name ?? '')} · {({ gold: tr('ذهبي', 'Gold'), silver: tr('فضي', 'Silver'), black: tr('أسود', 'Black') })[String(context.requestDetails.engraving) as 'gold' | 'silver' | 'black']}</p>
+              {context.files?.map((file, index) => <p key={index} dir="auto">{file.name}</p>)}
+            </div>
           )}
           <div className="grid gap-x-10 gap-y-5 sm:grid-cols-2">
             <TextField
@@ -269,14 +281,14 @@ export default function QuoteModal() {
               options={COUNTRIES.map((c) => ({ value: c, label: t(`countries.${c}`) }))}
               {...register('country')}
             />
-            <TextField
+            {!context.purchaseItems && <TextField
               label={t('quote.quantity')}
               inputMode="numeric"
               optional
               error={err('quantity')}
               className="num"
               {...register('quantity')}
-            />
+            />}
             <div className="sm:col-span-2">
               <TextArea
                 label={t('quote.message')}
@@ -287,7 +299,7 @@ export default function QuoteModal() {
             </div>
           </div>
           {/* Honeypot: hidden from people and assistive tech, tempting to bots. */}
-          {context.requestKind && (
+          {(context.requestKind || context.purchaseItems) && (
             <div className="mt-5">
               <label className="check-row">
                 <input type="checkbox" {...register('privacy_consent')} />

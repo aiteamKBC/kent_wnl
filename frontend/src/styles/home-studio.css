@@ -1,0 +1,63 @@
+/* Match the legacy stage specificity without changing dimensions or framing.
+   Category captions remain on their existing opaque information panel. */
+html.kent-home-route:root:root .kent-home [data-home-section='sets'] .kh-set-media,
+html.kent-home-route:root:root .kent-home [data-home-section='pieces'] .kh-piece-media,
+html.kent-home-route:root:root .kent-home [data-home-section='categories'] .kh-categories a {
+  background-color: var(--kent-product-studio-color);
+  background-image: var(--kent-product-studio-image);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-blend-mode: normal;
+}
+html.kent-home-route:root:root .kent-home [data-home-section='sets'] .kh-set-media > img,
+html.kent-home-route:root:root .kent-home [data-home-section='pieces'] .kh-piece-media > img,
+html.kent-home-route:root:root .kent-home [data-home-section='categories'] .kh-categories img {
+  background: transparent;
+  mix-blend-mode: normal;
+  filter: none;
+  object-fit: contain;
+}
+
+/* Reviewed assets are trimmed to the full subject, so a single contain frame
+   centers every shape. Do not reuse the old full-photo zoom/translation. */
+html.kent-home-route:root:root #root .kent-home
+  :is([data-home-section='sets'], [data-home-section='pieces'], [data-home-section='categories']) img[data-home-cutout='true'] {
+  object-fit: contain;
+  object-position: center;
+  transform: none;
+  max-height: none;
+  padding: 7%;
+}
+
+/* Medium cards; keep existing responsive column counts and text/actions. */
+html.kent-home-route:root:root #root .kent-home [data-home-section='categories'] .kh-categories {
+  max-width: 1200px;
+  margin-inline: auto;
+}
+html.kent-home-route:root:root #root .kent-home [data-home-section='sets'] .kh-set-media {
+  aspect-ratio: 4 / 3;
+  height: auto;
+}
+html.kent-home-route:root:root #root .kent-home [data-home-section='pieces'] .kh-piece-media {
+  align-self: center;
+  aspect-ratio: 1;
+  height: auto;
+}
+@media (min-width: 768px) {
+  html.kent-home-route:root:root #root .kent-home [data-home-section='pieces'] .kh-piece {
+    grid-template-columns: minmax(0, 1fr) clamp(110px, 10vw, 144px);
+  }
+}
+@media (max-width: 767px) {
+  html.kent-home-route:root:root #root .kent-home [data-home-section='sets'] .kh-set,
+  html.kent-home-route:root:root #root .kent-home [data-home-section='pieces'] .kh-piece {
+    grid-template-columns: clamp(110px, 32vw, 132px) minmax(0, 1fr);
+  }
+  html.kent-home-route:root:root #root .kent-home [data-home-section='sets'] .kh-set-media,
+  html.kent-home-route:root:root #root .kent-home [data-home-section='pieces'] .kh-piece-media {
+    width: 100%;
+    aspect-ratio: 1;
+    align-self: center;
+  }
+}

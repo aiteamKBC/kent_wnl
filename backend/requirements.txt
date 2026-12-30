@@ -9,6 +9,11 @@ anthropic==2.17.0  # “Ask Kent” chat assistant (apps/assistant)
 django-q2==1.11.1
 django-solo==2.8.0
 Pillow==13.0.0
+fonttools==4.69.1
+brotli==1.2.1
+uharfbuzz==0.57.0
+ezdxf==1.4.5
+python-bidi==0.6.12
 defusedxml==0.7.1
 django-imagekit==6.1.1
 django-cors-headers==4.9.0
@@ -16,4 +21,5 @@ django-ratelimit==4.1.0
 django-environ==0.14.0
 django-axes==9.1.0
 psycopg[binary]==3.3.9
+psycopg_pool==3.3.4
 gunicorn==27.0.1

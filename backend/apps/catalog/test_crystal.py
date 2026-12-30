@@ -48,7 +48,7 @@ class CrystalAdminTests(TestCase):
         self.assertEqual(listing.status_code, 200)
         edit = self.client.get(f"/admin/catalog/crystalproduct/{self.piece.pk}/change/")
         self.assertEqual(edit.status_code, 200)
-        for name in ["price", "cover", "is_active", "is_featured", "description_ar", "images-TOTAL_FORMS"]:
+        for name in ["price", "cover", "is_purchasable", "model_3d", "is_active", "is_featured", "description_ar", "images-TOTAL_FORMS"]:
             self.assertContains(edit, f'name="{name}"')
         request = RequestFactory().get("/")
         request.user = get_user_model().objects.create_user(username="viewer", is_staff=True)

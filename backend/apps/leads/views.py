@@ -43,12 +43,16 @@ def personalization_preview_download(request, pk):
         quote.confidential and not is_admin_user(request.user)
     ):
         raise PermissionDenied
-    if not quote.personalization_preview:
-        raise Http404
+    preview = quote.personalization_preview
+    if not preview:
+        attachment = quote.attachments.filter(original_name='nameplate-preview.png').order_by('-pk').first()
+        if attachment is None:
+            raise Http404
+        preview = attachment.file
     response = FileResponse(
-        quote.personalization_preview.open("rb"),
+        preview.open("rb"),
         as_attachment=True,
-        filename=f"{quote.reference}-preview.png",
+        filename=f"{quote.reference}-full-nameplate.png",
         content_type="image/png",
     )
     response["X-Content-Type-Options"] = "nosniff"

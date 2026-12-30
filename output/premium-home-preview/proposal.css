@@ -1,0 +1,77 @@
+/* Review-only stylesheet: injected into an isolated browser, never imported by the app. */
+html:root:root[data-theme] #root #main .kent-home :is(#home-sets,.kh-category-editorial,#home-pieces,#home-crystal,.kh-materials,.kh-story,.kh-contact-band) { background:transparent!important; }
+html:root:root[data-theme] #root #main .kent-home :is(.kh-set-body,.kc-card-body,.kh-category-caption,.kh-piece,.kh-help .faq-v2 li) { background:var(--pv-card)!important; }
+html:root:root[data-theme] #root #main .kent-home :is(#home-sets,#home-pieces,#home-crystal)>.kh-heading { align-items:center; text-align:center; margin:0 auto 24px; }
+html:root:root[data-theme] #root #main .kent-home .kh-materials :is(h2,h3) { color:var(--pv-ink); }
+html:root:root[data-theme] #root #main .kent-home .kh-materials p { color:var(--pv-muted); }
+html:root:root[data-theme] #root #main .kent-home .kh-signature [role='radio'][aria-checked='true'] { color:#261608; }
+html[data-theme] #main .kent-home {
+  --pv-page:#efddca; --pv-card:#fcf0e2; --pv-ink:#382014; --pv-muted:#593a29;
+  --pv-edge:rgba(139,84,43,.18); --pv-accent:#aa7447;
+  --pv-shadow:0 12px 26px rgba(93,51,25,.14),0 3px 7px rgba(93,51,25,.08);
+  --pv-stage:radial-gradient(ellipse at 48% 42%,#fff5e7 0%,#f5e4d2 55%,#e8d0b8 100%);
+  background:radial-gradient(ellipse at 5% 20%,#f7e9d8,transparent 55%),linear-gradient(120deg,#efddca,#e8d2bc 75%,#f2e2d0);
+}
+html[data-theme='dark'] #main .kent-home {
+  --pv-page:#160f0c; --pv-card:#251810; --pv-ink:#f5e6cf; --pv-muted:#d8c3a8;
+  --pv-edge:rgba(214,166,103,.2); --pv-accent:#d9ab68;
+  --pv-shadow:0 14px 30px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,232,193,.05);
+  --pv-stage:radial-gradient(ellipse at 50% 45%,#956044 0%,#583522 52%,#291810 100%);
+  background:radial-gradient(ellipse at 0% 24%,#2c1c13,transparent 48%),linear-gradient(125deg,#1b110d,#160f0c 50%,#21150f);
+}
+html[data-theme] #main .kent-home > section:not(.kh-hero):not(.kh-service-band) {
+  --fg:var(--pv-ink); --fg-muted:var(--pv-muted); --surface:var(--pv-card); --line:var(--pv-edge);
+  color:var(--pv-ink);
+}
+html[data-theme] #main .kent-home :is(#home-sets,.kh-category-editorial,#home-pieces,#home-crystal,.kh-materials,.kh-story,.kh-contact-band) {
+  display:block; width:min(90%,1280px); max-width:1280px; margin:0 auto;
+  padding:28px 0; background:transparent; border:0;
+}
+html[data-theme] #main .kent-home .kh-heading { align-items:center; text-align:center; margin:0 auto 24px; }
+html[data-theme] #main .kent-home .kh-heading h2 { max-width:none; font-size:32px; color:var(--pv-ink); display:flex; align-items:center; justify-content:center; gap:22px; }
+html[data-theme] #main .kent-home .kh-heading h2::before,
+html[data-theme] #main .kent-home .kh-heading h2::after { content:''; display:block; position:static; width:70px; height:1px; background:linear-gradient(90deg,transparent,var(--pv-accent)); }
+html[data-theme] #main .kent-home .kh-heading h2::after { transform:rotate(180deg); }
+html[data-theme] #main .kent-home .kh-heading p { color:var(--pv-muted); }
+html[data-theme] #main .kent-home :is(.kh-set,.kh-piece,a.kc-card,.kh-categories>li>a) {
+  background:var(--pv-card); border:1px solid var(--pv-edge); border-radius:14px; box-shadow:var(--pv-shadow); overflow:hidden;
+}
+html[data-theme] #main .kent-home :is(.kh-set-body,.kc-card-body,.kh-category-caption) { background:var(--pv-card); color:var(--pv-ink); }
+html[data-theme] #main .kent-home :is(.kh-set-title,.kh-piece h3,.kc-card h3,.kh-category-caption strong) { color:var(--pv-ink); }
+html:root:root[data-theme] #root #main .kent-home :is(.kh-set-media,.kh-piece-media,.kh-categories>li>a) { background-image:var(--pv-stage)!important; background-color:var(--pv-card); }
+html[data-theme] #main .kent-home .kh-section-cta { margin:22px auto 0; text-align:center; }
+html[data-theme] #main .kent-home .kh-category-editorial .kh-categories { grid-template-columns:repeat(6,minmax(0,1fr)); gap:16px; }
+html[data-theme] #main .kent-home .kh-category-editorial .kh-heading { margin:0 auto 24px; }
+html[data-theme] #main .kent-home .kh-categories img { aspect-ratio:1.35; }
+html[data-theme] #root #main .kent-home > section:not(.kh-hero):not(.kh-promos) .kh-button { border-radius:9px!important; min-height:44px; }
+html[data-theme] #root #main .kent-home > section:not(.kh-hero):not(.kh-promos):not(.kh-signature):not(.kh-catalogue) .kh-champagne {
+  background:linear-gradient(#60371f,#4b2816); color:#fff1de; border:1px solid #704327;
+}
+html[data-theme='dark'] #root #main .kent-home > section:not(.kh-hero):not(.kh-promos):not(.kh-signature):not(.kh-catalogue) .kh-champagne {
+  background:linear-gradient(#f0d09a,#d9ab68); color:#261608; border:1px solid #d9ab68;
+}
+html[data-theme] #main .kent-home .kh-outline { color:var(--pv-ink); border:1px solid var(--pv-accent); background:transparent; }
+html[data-theme] #main .kent-home .kh-service-band { background:linear-gradient(105deg,#301a10,#492a19,#301b11); color:#f5e6cf; }
+html[data-theme] #main .kent-home .kh-service-band a { color:#f5e6cf; }
+html[data-theme] #main .kent-home .kh-service-band svg { color:#d9ab68; }
+html[data-theme] #main .kent-home .kh-signature {
+  width:min(90%,1280px); margin:26px auto; padding:28px; border:1px solid #aa9167; border-radius:16px;
+  background:linear-gradient(120deg,#514934,#403b29,#302b1e); --fg:#f5e6cf; --fg-muted:#d8c3a8; color:#f5e6cf; box-shadow:var(--pv-shadow);
+}
+html[data-theme='dark'] #main .kent-home .kh-signature { background:linear-gradient(120deg,#31281c,#242017,#1d1912); }
+html[data-theme] #main .kent-home .kh-signature :is(h2,p,label,.kh-eyebrow,.kh-logo-link) { color:#f5e6cf; }
+html[data-theme] #main .kent-home .kh-signature input { background:rgba(0,0,0,.15); color:#f5e6cf; border:1px solid #b8a27e; }
+html[data-theme] #main .kent-home .kh-signature .kh-signature-inner { width:100%; padding:0; }
+html[data-theme] #main .kent-home .kh-catalogue { width:min(90%,1280px); margin:28px auto; padding:28px; border-radius:16px; border:1px solid #9c774d; background:linear-gradient(110deg,#21120c,#42281b,#27150f); color:#f5e6cf; }
+html[data-theme] #main .kent-home .kh-catalogue :is(h2,p,.kh-eyebrow) { color:#f5e6cf; }
+html[data-theme] #main .kent-home .kh-story :is(h2,p,a) { color:var(--pv-ink); }
+html[data-theme] #main .kent-home .kh-help .faq-v2 li { background:var(--pv-card); border:1px solid var(--pv-edge); border-radius:8px; color:var(--pv-ink); }
+@media(max-width:1023px) {
+ html[data-theme] #main .kent-home .kh-category-editorial .kh-categories { grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
+@media(max-width:767px) {
+ html[data-theme] #main .kent-home .kh-heading h2 { font-size:26px; gap:12px; }
+ html[data-theme] #main .kent-home .kh-heading h2::before,html[data-theme] #main .kent-home .kh-heading h2::after { width:26px; }
+ html[data-theme] #main .kent-home .kh-category-editorial .kh-categories { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ html[data-theme] #main .kent-home .kh-signature { padding:18px; }
+}

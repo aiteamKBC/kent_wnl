@@ -1,12 +1,13 @@
 /** Keep structured data intact when a request includes private file uploads. */
-export function requestPayload(data: Record<string, unknown>, files: File[] = []) {
-  if (!files.length) return data
+export function requestPayload(data: Record<string, unknown>, files: File[] = [], preview?: File) {
+  if (!files.length && !preview) return data
   const body = new FormData()
   for (const [key, value] of Object.entries(data)) {
     if (value == null) continue
     body.append(key, typeof value === 'object' ? JSON.stringify(value) : String(value))
   }
   for (const file of files) body.append('files', file)
+  if (preview) body.append('personalization_preview', preview)
   return body
 }
 

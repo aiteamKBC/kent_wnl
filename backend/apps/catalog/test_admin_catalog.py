@@ -163,6 +163,7 @@ class CatalogAdminTests(CatalogFixture):
         self.assertEqual(response.context["kent_quick_actions"], [])
         self.assertEqual(response.context["kent_updates"], [])
         self.assertEqual(response.context["kent_catalog_overview"], [])
+        self.assertEqual(response.context["kent_content_status"], [])
 
     def test_overview_catalog_counts_and_crystal_add_follow_permissions(self):
         from django.contrib.auth.models import Permission
@@ -335,6 +336,15 @@ class ShopAdminTests(CatalogFixture):
         self.assertIn("1,000", sales["total"])
         self.assertEqual(len(sales["orders"]), 3)
         self.assertEqual(sales["order_count"], 3)
+        self.assertIn("900", sales["paid_total"])
+        overview = self.client.get(reverse("admin:index"))
+        paid = next(item for item in overview.context["kent_overview_stats"] if item["icon"] == "account_balance_wallet")
+        self.assertEqual(self.client.get(paid["url"]).status_code, 200)
+        pending = next(item for item in overview.context["kent_attention"] if item["icon"] == "credit_card")
+        self.assertEqual(pending["value"], 2)
+        pending_page = self.client.get(pending["url"])
+        self.assertEqual(pending_page.status_code, 200)
+        self.assertEqual(pending_page.context["cl"].result_count, 2)
         filtered = self.client.get(reverse("admin:index"), {"q": "Unpaid", "period": "all"})
         self.assertEqual(len(filtered.context["kent_sales"]["orders"]), 1)
         self.assertEqual(filtered.context["kent_sales"]["orders"][0]["customer"], "Unpaid")

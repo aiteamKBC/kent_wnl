@@ -1,4 +1,5 @@
 import { Box } from 'lucide-react'
+import { BackButton } from '@/components/layout/BackButton'
 import { useEffect, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { FinishPicker } from '@/components/product/FinishPicker'
@@ -50,6 +51,7 @@ export default function ShowroomPage() {
 
   return (
     <div className="container-k pb-24 pt-28 lg:pt-32">
+      <BackButton sticky fallback={slug ? `/products/${slug}` : '/products'} label={tr('رجوع للمنتج', 'Back to product')} />
       <header className="max-w-2xl">
         <h1 className="t-h1">{tr('المعرض ثلاثي الأبعاد', '3D showroom')}</h1>
         <p className="mt-4 text-fg-muted">

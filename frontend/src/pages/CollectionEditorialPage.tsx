@@ -1,3 +1,4 @@
+import { CatalogImage } from '@/components/product/CatalogImage'
 import { backdropAttributes } from '@/lib/productPresentation'
 import { studioImageUrl } from '@/lib/studioImages'
 import { BackButton } from '@/components/layout/BackButton'
@@ -59,7 +60,7 @@ export default function CollectionEditorialPage() {
           </Button>
         </div>
         <div className="collection-detail-photo" {...backdropAttributes(hero)}>
-          {hero && <img src={studioImageUrl(hero.renditions.large ?? hero.src)} alt={data.name} />}
+          {hero && <CatalogImage src={studioImageUrl(hero.renditions.large ?? hero.src)} alt={data.name} />}
         </div>
       </section>
       <section className="collection-piece-section">
@@ -96,7 +97,7 @@ export default function CollectionEditorialPage() {
           </p>
         </div>
         {detail && (
-          <img
+          <CatalogImage
             {...backdropAttributes(detail)}
             src={studioImageUrl(detail.renditions.large ?? detail.src)}
             alt={tr('تفاصيل المجموعة', 'Collection details')}

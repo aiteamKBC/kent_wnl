@@ -5,7 +5,7 @@ from xml.etree import ElementTree
 
 from django.test import TestCase, override_settings
 
-from apps.catalog.models import Collection, Product, ProductType
+from apps.catalog.models import Collection, Product, ProductImage, ProductType
 
 from .seo import metadata
 
@@ -38,6 +38,26 @@ class SeoTests(TestCase):
         self.assertIn("Desk pad", en["title"])
         self.assertEqual(ar["alternates"], en["alternates"])
         self.assertEqual(en["canonical"], "https://kent.example/en/products/desk-pad")
+
+    def test_external_product_photo_does_not_break_metadata(self):
+        ProductImage.objects.create(product=self.product, is_primary=True, image_url='https://example.com/plate.png')
+        response = self.client.get('/api/seo/', {'path': '/ar/products/desk-pad'})
+        self.assertEqual(response.status_code, 200)
+        self.assertIn('https://example.com/plate.png', response.content.decode())
+        product = self.client.get('/api/products/desk-pad/').json()
+        self.assertEqual(product['images'][0]['renditions'], {})
+        self.assertEqual(product['images'][0]['src'], 'https://example.com/plate.png')
+        self.assertEqual(product['image']['original'], 'https://example.com/plate.png')
+
+    def test_nameplate_metadata_includes_all_engraving_colors(self):
+        plate_type = ProductType.objects.create(slug="nameplates", name="Nameplates")
+        self.product.product_type = plate_type
+        self.product.is_personalizable = True
+        self.product.save()
+        result = metadata("/en/products/desk-pad")
+        for color in ("gold", "silver", "black"):
+            self.assertIn(color, result["description"])
+            self.assertIn(color, result["schema"][0]["description"])
 
     def test_filters_noindex_but_tracking_preserves_indexability(self):
         result = metadata("/en/products?finish=black&utm_source=test")

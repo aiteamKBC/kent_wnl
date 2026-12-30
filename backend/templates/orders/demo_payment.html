@@ -46,7 +46,7 @@
     <section>
         <ul>
             {% for item in items %}
-                <li><span>{{ item.product.name }}{% if item.finish %} — {{ item.finish.name }}{% endif %} × <span class="num">{{ item.qty }}</span></span><span class="num">{{ item.line_total }} {% translate "EGP" %}</span></li>
+                <li><span>{{ item.catalog_item.name }}{% if item.finish %} — {{ item.finish.name }}{% endif %} × <span class="num">{{ item.qty }}</span></span><span class="num">{{ item.line_total }} {% translate "EGP" %}</span></li>
             {% endfor %}
             <li><span>{% translate "shipping fee" %}</span><span class="num">{{ order.shipping_fee }} {% translate "EGP" %}</span></li>
             <li class="total"><span>{% translate "total" %}</span><span class="num">{{ order.total }} {% translate "EGP" %}</span></li>

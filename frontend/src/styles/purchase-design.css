@@ -2,6 +2,23 @@
 .signature-page {
   padding-block: 104px 40px;
 }
+.signature-desk-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-block: 14px 20px;
+  min-width: 0;
+}
+.signature-desk-preview .k-btn {
+  width: 100%;
+  min-height: 44px;
+  white-space: normal;
+  justify-content: center;
+}
+.signature-desk-preview small {
+  color: var(--fg-muted);
+  line-height: 1.7;
+}
 .signature-crumb {
   margin-bottom: 6px;
 }
@@ -87,6 +104,46 @@ fieldset.signature-row legend {
 .signature-hint {
   color: var(--fg-muted);
   font-size: 0.8125rem;
+}
+.signature-engraving-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.signature-engraving-option {
+  display: flex;
+  flex: 1 1 145px;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 9px 12px;
+  border: 1px solid var(--k-outline);
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
+.signature-engraving-option:has(input:checked) {
+  border-color: var(--gold);
+  background: var(--k-btn-bg);
+  color: var(--k-btn-fg);
+}
+.signature-engraving-option:focus-within {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+.signature-engraving-option input {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+  accent-color: #73502d;
+}
+.signature-engraving-option i {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  border: 1px solid var(--k-outline);
+  border-radius: 50%;
 }
 .signature-choices {
   display: flex;
