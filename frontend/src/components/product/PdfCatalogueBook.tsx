@@ -116,10 +116,7 @@ export default function PdfCatalogueBook() {
             '--left-stack': `${10 + 16 * (1 - anchor / Math.max(1, pages.length - 1))}px`,
             '--right-stack': `${10 + 16 * anchor / Math.max(1, pages.length - 1)}px`,
           } as CSSProperties}>
-            <div className="pdf-book-cover" aria-hidden="true">
-              <i className="book-corner top-left" /><i className="book-corner top-right" />
-              <i className="book-corner bottom-left" /><i className="book-corner bottom-right" />
-            </div>
+            <div className="pdf-book-cover" aria-hidden="true" />
             <div className="pdf-paper-stack stack-left" aria-hidden="true" />
             <div className="pdf-paper-stack stack-right" aria-hidden="true" />
           <div className={`pdf-book ${turn ? 'is-turning' : ''}`} dir="ltr" tabIndex={0} role="group" aria-label={tr('صفحات الكتالوج؛ السهم الأيسر للتقدم والأيمن للرجوع', 'Catalogue pages; left arrow for next, right arrow for previous')} aria-busy={loading || Boolean(turn)} onKeyDown={e => {

@@ -25,6 +25,10 @@ export function setImage(product: ProductTile): ImagePayload | null {
  * page's language (it has one value for both), otherwise the collection's name.
  */
 export function setTitle(product: ProductTile, lang: Lang): string {
+  // Colours and nameplate variants are selected separately from the design name.
+  const collection = product.collection.slug
+  if (/^leyenda(?:-|$)/.test(collection)) return lang === 'ar' ? 'ليندا' : 'Leyenda'
+  if (/^refinado(?:-|$)/.test(collection)) return lang === 'ar' ? 'ريفينادو' : 'Refinado'
   if (product.card_title && fitsLang(product.card_title, lang)) return product.card_title
   return collectionTitle(product.collection, lang)
 }
