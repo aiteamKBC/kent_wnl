@@ -182,6 +182,8 @@ class Order(TimeStampedModel):
         _("language"), max_length=2, choices=Language.choices, default=Language.AR
     )
     utm = models.JSONField(_("UTM parameters"), default=dict, blank=True)
+    # An empty snapshot does not assert consent. Preserve any existing policy data.
+    consumer_policy = models.JSONField(default=dict, db_default={}, editable=False, blank=True)
 
     class Meta:
         ordering = ["-created_at"]

@@ -19,8 +19,11 @@ CSRF_COOKIE_SECURE = True
 SESSION_COOKIE_HTTPONLY = True
 X_FRAME_OPTIONS = "DENY"
 
-# Real client IP for rate limiting, set by Nginx (proxy_set_header X-Real-IP $remote_addr).
-RATELIMIT_IP_META_KEY = env("RATELIMIT_IP_META_KEY", default="HTTP_X_REAL_IP")
+# kent-wnl uses one local LiteSpeed proxy. Other deployments can explicitly
+# select HTTP_X_REAL_IP when their trusted proxy overwrites that header.
+RATELIMIT_IP_META_KEY = env(
+    "RATELIMIT_IP_META_KEY", default="apps.core.client_ip.litespeed_client_ip"
+)
 
 # Shared cache across Gunicorn workers (used by django-ratelimit) without Redis.
 # Created by `python manage.py createcachetable` (run on deploy).

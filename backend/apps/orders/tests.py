@@ -153,8 +153,9 @@ class OrderFixtures:
     PAYMOB=PAYMOB_OFF,
 )
 class OrderCreateTests(OrderFixtures, TestCase):
+    @override_settings(RATELIMIT_IP_META_KEY="apps.core.client_ip.litespeed_client_ip")
     def test_cod_order_created_with_server_prices_and_emails(self):
-        response = self.post(self.payload())
+        response = self.post(self.payload(), HTTP_X_FORWARDED_FOR="203.0.113.25")
 
         self.assertEqual(response.status_code, 201, response.content)
         body = response.json()
@@ -172,6 +173,7 @@ class OrderCreateTests(OrderFixtures, TestCase):
         self.assertIsNone(body["checkout_url"])
 
         order = Order.objects.get(reference=body["reference"])
+        self.assertEqual(order.consumer_policy, {})
         self.assertEqual(order.subtotal, Decimal("2800.00"))  # 2×1250 + 300
         self.assertEqual(order.shipping_fee, Decimal("45.00"))
         self.assertEqual(order.total, Decimal("2845.00"))

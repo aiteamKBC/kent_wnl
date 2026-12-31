@@ -1,0 +1,46 @@
+name: Checkout regression
+on:
+  push:
+    paths: ['backend/**', '.github/workflows/checkout.yml']
+  pull_request:
+    paths: ['backend/**', '.github/workflows/checkout.yml']
+permissions:
+  contents: read
+jobs:
+  checkout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: backend
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_PASSWORD: ci-only
+          POSTGRES_DB: checkout
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      DATABASE_URL: postgres://postgres:ci-only@127.0.0.1:5432/checkout
+      DJANGO_SECRET_KEY: isolated-checkout-test-only
+      DB_POOL_ENABLED: 'False'
+      DEBUG: 'False'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python manage.py makemigrations orders --check --dry-run
+      - name: Fresh database and order creation
+        run: python manage.py test apps.core.test_client_ip apps.orders.tests.OrderCreateTests --noinput
+      - name: Upgrade a database with the legacy required column
+        run: |
+          python manage.py migrate orders 0007 --noinput
+          psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -c "ALTER TABLE orders_order ADD COLUMN consumer_policy jsonb NOT NULL"
+          python manage.py migrate --noinput
+          python manage.py createcachetable --settings=config.settings.prod
+          python manage.py check_checkout --settings=config.settings.prod
