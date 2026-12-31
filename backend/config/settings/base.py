@@ -540,10 +540,7 @@ UNFOLD = {
     "SITE_TITLE": "Kent Fine Touch",
     "SITE_HEADER": "Kent Fine Touch",
     "SITE_SUBHEADER": _("Admin panel"),
-    "SITE_LOGO": {
-        "light": lambda request: static("brand/kent-approved-on-dark-v1.svg"),
-        "dark": lambda request: static("brand/kent-approved-on-light-v1.svg"),
-    },
+    "SITE_LOGO": lambda request: static("brand/kent-home-sidebar-beige-v2.svg"),
     "SITE_ICON": lambda request: static("brand/kent-approved-icon-v1.svg"),
     "SITE_FAVICONS": [
         {"rel": "icon", "type": "image/svg+xml", "href": lambda request: static("brand/kent-approved-icon-v1.svg")},

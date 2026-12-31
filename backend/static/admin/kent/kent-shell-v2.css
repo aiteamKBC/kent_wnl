@@ -1,0 +1,42 @@
+﻿/* Shared admin shell: explicit colours and geometry, independent of utility builds. */
+html:root #nav-sidebar {
+  --admin-sidebar-background: #201b17;
+  --admin-sidebar-text: #f4eee4;
+  --admin-sidebar-text-muted: #c2b6a7;
+  --admin-sidebar-border: #685645;
+  --admin-sidebar-hover-background: #3a2d23;
+  --admin-sidebar-hover-text: #fff7e9;
+  --admin-sidebar-active-background: #dfc9a5;
+  --admin-sidebar-active-text: #241c16;
+  --kent-nav-bg: #201b17;
+  --kent-nav-ink: #f4eee4;
+  --kent-nav-muted: #c2b6a7;
+  background: #201b17;
+  color: #f4eee4;
+}
+html:root #nav-sidebar #nav-sidebar-inner { background: #201b17; color: #f4eee4; }
+html:root #nav-sidebar .kent-sidebar-tools { width: 100%; box-sizing: border-box; }
+html:root #nav-sidebar .kent-sidebar-tools :is(button, a, .material-symbols-outlined) { color: #f4eee4; opacity: 1; }
+html:root #nav-sidebar .kent-sidebar-tools :is(.kent-header-search, .kent-header-preview, .kent-header-icon) {
+  background: #30251e; border: 1px solid #685645; min-height: 40px;
+}
+html:root #nav-sidebar .kent-language-switch button[aria-pressed='true'] { background: #dfc9a5; color: #241c16; }
+html:root #nav-sidebar .kent-sidebar-tools :focus-visible { outline: 2px solid #dfc9a5; outline-offset: 2px; }
+html:root #nav-sidebar img[src*='kent-home-sidebar-beige-v2'] {
+  display: block; width: 77px; height: 52px; max-width: 100%; object-fit: contain; margin: 0;
+}
+html:root .kent-admin-page-heading {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 12px;
+  min-height: 64px; box-sizing: border-box; padding: 12px clamp(16px, 2vw, 48px);
+  background: var(--admin-surface, #fffaf4); color: var(--admin-text, #2b241f);
+  border-bottom: 1px solid var(--admin-border-subtle, #dfd3c3);
+}
+html:root .kent-admin-page-heading .kent-page-title-main { min-width: 0; flex: 1 1 160px; }
+html:root .kent-admin-page-heading h1 { margin: 0; font-size: 1.35rem; line-height: 1.5; overflow-wrap: anywhere; }
+html:root .kent-page-toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; min-width: 0; }
+html:root .kent-mobile-sidebar-toggle { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; }
+@media (min-width: 1280px) { html:root .kent-mobile-sidebar-toggle { display: none; } }
+@media (max-width: 640px) {
+  html:root .kent-admin-page-heading { gap: 8px; padding: 10px 16px; }
+  html:root .kent-page-toolbar { max-width: 100%; }
+}
