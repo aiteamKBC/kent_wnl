@@ -6,7 +6,7 @@ import { useSetCardSelection } from "@/lib/useSetCardSelection";
 import { setTitle } from "@/lib/shop";
 import type { ProductTile } from "@/lib/types";
 import { lp, useLang } from "@/lib/useLang";
-import { Availability, Price } from "./ShopBits";
+import { CatalogCardInfo } from '@/components/product/CatalogCardInfo'
 
 /**
  * A set in the home grid (home reference): a wide photo, then the Latin name and price,
@@ -27,7 +27,7 @@ export function HomeSetCard({ product }: { product: ProductTile }) {
   const inStock = active.in_stock !== false;
 
   return (
-    <article className="kh-set">
+    <article className="kh-set catalog-reference-card">
       <Link
         to={to}
         className="kh-set-media"
@@ -54,18 +54,7 @@ export function HomeSetCard({ product }: { product: ProductTile }) {
         )}
       </Link>
 
-      <div className="kh-set-body">
-        <div className="kh-set-row">
-          <h3 className="kh-set-title">
-            <Link to={to} className="kh-latin">
-              {title}
-            </Link>
-            <span className="sr-only"> — {active.name}</span>
-          </h3>
-          <Price value={active.price} note={false} />
-        </div>
-        <div className="kh-set-row">
-          <Availability inStock={inStock} stockLeft={active.stock_left} />
+      <CatalogCardInfo product={active} title={title} to={to}>
           {colors.length > 0 && (
             <div
               className="kh-swatches"
@@ -75,7 +64,7 @@ export function HomeSetCard({ product }: { product: ProductTile }) {
                 `${title}: available colours`,
               )}
             >
-              {colors.slice(0, 5).map((c) => {
+              {colors.map((c) => {
                 const background = c.finish.swatch_image
                   ? `center / cover url(${c.finish.swatch_image})`
                   : c.finish.swatch_hex;
@@ -94,13 +83,7 @@ export function HomeSetCard({ product }: { product: ProductTile }) {
               })}
             </div>
           )}
-        </div>
-        <div className="kh-set-actions">
-          <Link to={to} className="kh-button kh-champagne">
-            {tr("تفاصيل الطقم", "Set details")}
-          </Link>
-        </div>
-      </div>
+      </CatalogCardInfo>
     </article>
   );
 }

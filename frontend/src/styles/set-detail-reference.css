@@ -1,0 +1,353 @@
+/* Shared set-detail template only: preserve catalog grids and all commerce handlers. */
+#main .set-reference {
+  max-width: 1240px;
+  padding-bottom: 60px;
+}
+#main .set-reference .set-detail-hero {
+  grid-template-columns: minmax(0, 0.93fr) minmax(0, 1.07fr);
+  gap: 22px;
+  align-items: start;
+}
+#main .set-reference .set-detail-info {
+  padding: 26px;
+  border-radius: 9px;
+  display: flex;
+  flex-direction: column;
+}
+#main .set-reference .set-detail-info h1 {
+  font-size: clamp(28px, 3.3vw, 44px);
+  line-height: 1.3;
+}
+.set-reference-count {
+  margin-top: 4px;
+  font-size: 15px;
+}
+.set-reference-intro {
+  margin-top: 14px;
+  line-height: 1.85;
+  font-size: 15px;
+  display: block;
+}
+#main .set-reference .set-detail-price {
+  order: 0;
+  margin-top: 12px;
+  padding: 12px 0;
+  border: 0;
+  gap: 24px;
+}
+#main .set-reference .set-detail-field {
+  margin-top: 16px;
+}
+#main .set-reference .set-detail-label {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+#main .set-reference .finish-tiles {
+  gap: 10px;
+}
+#main .set-reference .finish-tile-swatch {
+  width: 64px;
+  height: 32px;
+}
+#main .set-reference .finish-tile-name {
+  font-size: 11px;
+}
+#main .set-reference .set-detail-actions {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 20px;
+}
+#main .set-reference .set-detail-actions > .k-btn {
+  font-size: 16px;
+  min-height: 46px;
+}
+#main .set-reference .set-detail-extras {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 10px;
+}
+#main .set-reference .set-detail-extras > .k-btn {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 12px;
+  gap: 8px;
+  border: 1px solid var(--gold);
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--gold) 14%, var(--k-card));
+  color: var(--fg);
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+}
+#main .set-reference .set-detail-extras > .k-btn:not(:disabled):hover {
+  background: color-mix(in srgb, var(--gold) 25%, var(--k-card));
+}
+#main .set-reference .set-detail-extras > .k-btn:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+#main .set-reference .set-detail-extras > .k-btn:disabled {
+  opacity: .7;
+}
+#main .set-reference .set-detail-desk-preview {
+  margin-top: 12px;
+}
+@media (max-width: 479px) {
+  #main .set-reference .set-detail-actions .k-btn {
+    min-height: 46px;
+    padding: 10px 8px;
+    gap: 6px;
+    font-size: 14px;
+  }
+}
+.set-configuration-options {
+  border-block: 1px solid var(--line);
+  padding: 10px 0;
+}
+.set-configuration-options summary {
+  cursor: pointer;
+  font-size: 14px;
+}
+.set-configuration-options[open] summary {
+  margin-bottom: 12px;
+}
+#main .set-reference .set-detail-buy-note {
+  font-size: 12px;
+  line-height: 1.7;
+}
+#main .set-reference .consumer-protection.is-compact {
+  align-items: center;
+  margin: 18px 0 0;
+  padding: 10px 12px;
+  font-size: 12px;
+  border-radius: 6px;
+}
+#main .set-reference .consumer-protection.is-compact a {
+  text-decoration: none;
+}
+#main .set-reference .set-detail-gallery {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+#main .set-reference .set-detail-showing {
+  order: 3;
+  margin: 8px 0 0;
+  font-size: 12px;
+}
+#main .set-reference .set-detail-showing button {
+  font-size: 12px;
+}
+#main .set-reference .set-detail-gallery .tile.aspect-square {
+  aspect-ratio: 1;
+}
+.set-reference-thumbnails {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+.set-reference-thumbnails > button {
+  position: relative;
+  aspect-ratio: 1.12;
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  overflow: hidden;
+  background: var(--kent-product-studio-color);
+}
+.set-reference-thumbnails > button[aria-pressed='true'] {
+  border-color: var(--gold);
+  box-shadow: inset 0 0 0 1px var(--gold);
+}
+html:root:root #root .set-reference-thumbnails img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 12%;
+  transform: none;
+}
+#main .set-reference .set-detail-section {
+  margin-top: 40px;
+}
+.set-reference-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+.set-reference-heading::before,
+.set-reference-heading::after {
+  content: '';
+  height: 1px;
+  flex: 1;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+.set-reference-heading h2 {
+  font-size: clamp(23px, 2.6vw, 32px);
+  font-weight: 700;
+}
+.set-reference-heading > span {
+  border: 1px solid var(--line);
+  padding: 2px 10px;
+  border-radius: 5px;
+  font-size: 13px;
+  color: var(--gold-text);
+  white-space: nowrap;
+}
+#main .set-reference .piece-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+#main .set-reference .piece-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.75fr);
+  gap: 16px;
+  padding: 9px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  align-items: stretch;
+}
+#main .set-reference .piece-card-body {
+  padding: 6px 4px;
+  gap: 5px;
+  position: relative;
+}
+#main .set-reference .piece-card-body h3 {
+  font-size: clamp(16px, 1.7vw, 21px);
+  line-height: 1.4;
+  padding-inline-end: 0;
+}
+#main .set-reference .piece-card-body .k-avail {
+  font-size: 12px;
+}
+#main .set-reference .piece-card-body dl {
+  border: 0;
+  margin: 0;
+}
+#main .set-reference .piece-card-body dl div {
+  border: 0;
+  padding: 1px 0;
+  font-size: 12px;
+  line-height: 1.65;
+  gap: 4px;
+}
+#main .set-reference .piece-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  padding-top: 8px;
+}
+#main .set-reference .piece-card-actions .k-btn {
+  min-height: 34px;
+  padding: 5px 11px;
+  font-size: 12px;
+}
+#main .set-reference .piece-card-actions a.k-btn {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  padding-inline: 0;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+html:root:root #root .set-reference .piece-card-media[data-product-stage='accessory'] {
+  aspect-ratio: auto;
+  align-self: stretch;
+  min-height: 175px;
+  height: 100%;
+}
+html:root:root #root .set-reference .piece-card-media img[data-studio-cutout='true'] {
+  padding: 13%;
+}
+#main .set-reference .piece-card-zoom {
+  width: 24px;
+  height: 24px;
+  bottom: 6px;
+  inset-inline-end: 6px;
+  opacity: 0;
+}
+#main .set-reference .piece-card-media:is(:hover, :focus-visible) .piece-card-zoom {
+  opacity: 1;
+}
+.piece-color-options {
+  font-size: 12px;
+  order: 4;
+  width: 100%;
+}
+.piece-color-options summary {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.piece-color-options[open] .shop-swatches {
+  margin-top: 8px;
+}
+#main .set-reference .set-accordions {
+  margin-top: 28px;
+  gap: 10px;
+}
+#main .set-reference .set-accordions h3 > button {
+  min-height: 48px;
+}
+@media (max-width: 900px) {
+  #main .set-reference .set-detail-hero {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  #main .set-reference .set-detail-gallery {
+    grid-row: 1;
+  }
+  #main .set-reference .set-detail-info {
+    padding: 20px;
+  }
+  #main .set-reference .piece-grid {
+    grid-template-columns: 1fr;
+  }
+  #main .set-reference .piece-card {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.7fr);
+  }
+  #main .set-reference .piece-card-media {
+    order: 0;
+  }
+}
+@media (max-width: 480px) {
+  #main .set-reference .piece-card {
+    gap: 10px;
+    padding: 7px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.65fr);
+  }
+  html:root:root #root .set-reference .piece-card-media[data-product-stage='accessory'] {
+    min-height: 150px;
+  }
+  #main .set-reference .piece-card-actions {
+    gap: 5px 10px;
+  }
+  #main .set-reference .piece-card-actions .k-btn {
+    min-height: 36px;
+    font-size: 11px;
+    padding-inline: 8px;
+  }
+  .set-reference-heading {
+    gap: 8px;
+  }
+  .set-reference-heading h2 {
+    font-size: 23px;
+  }
+  .set-reference-heading > span {
+    font-size: 11px;
+    padding-inline: 6px;
+  }
+}
+/* End of scoped set layout. */
+/* Keep the reference cards distinct from the site's flat light surfaces. */
+html:root[data-theme='light'] #main .set-reference .piece-card {
+  border: 1px solid var(--line) !important;
+  background: var(--surface) !important;
+}

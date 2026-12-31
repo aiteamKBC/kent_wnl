@@ -3,6 +3,7 @@ import { CommerceCrystalMedia } from '@/components/product/CommerceCrystalMedia'
 import { backdropAttributes } from '@/lib/productPresentation'
 import { studioImageUrl } from '@/lib/studioImages'
 import { BackButton } from '@/components/layout/BackButton'
+import { ConsumerProtection } from '@/components/order/ConsumerProtection'
 import { Info, ShoppingBag, Trash2 } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { ButtonLink } from '@/components/ui/Button'
@@ -139,6 +140,7 @@ export default function CartPage() {
               </div>
             )}
             {!cartCanCheckout(lines) && <p className="cart-note" role="status">{tr('أرسلي اختياراتك كطلب شراء؛ سنؤكد الأسعار والتوصيل معك قبل التنفيذ. لا يتم تحصيل مبلغ الآن.', 'Submit your selections as a purchase request. We will confirm prices and delivery before production; no payment is collected now.')}</p>}
+            <ConsumerProtection />
             <ButtonLink to={lp(lang, '/checkout')} className="w-full">
               {tr('إتمام الشراء', 'Checkout')}
             </ButtonLink>

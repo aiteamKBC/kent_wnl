@@ -50,6 +50,7 @@ export type ProductTile = {
   compare_at_price: number | null
   currency: 'EGP' | null
   is_purchasable: boolean
+  sold_individually?: boolean
   is_personalizable: boolean
   is_full_set: boolean
   piece_count: number | null
@@ -86,6 +87,7 @@ export type SetComponent = {
   finish: Finish | null
   dimensions: string
   price: number | null
+  sold_individually?: boolean
   is_purchasable: boolean
   in_stock: boolean
   /** False when the piece is hidden on the site (no link to it). */

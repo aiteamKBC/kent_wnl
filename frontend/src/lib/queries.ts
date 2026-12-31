@@ -75,6 +75,7 @@ export function useFinishes() {
 }
 
 export type ProductFilters = {
+  standaloneOnly?: boolean
   piecesOnly?: boolean
   groupColors?: boolean
   q?: string
@@ -92,6 +93,7 @@ export type ProductFilters = {
 
 export function productsPath(f: ProductFilters): string {
   const params = new URLSearchParams()
+  if (f.standaloneOnly) params.set('standalone_only', '1')
   if (f.groupColors) params.set('group_colors', '1')
   if (f.piecesOnly) params.set('pieces_only', '1')
   if (f.type) params.set('type', f.type)

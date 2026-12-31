@@ -1,0 +1,1466 @@
+[
+  {
+    "slug": "joooz-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/product-cutouts/brown-walnut-set-studio-v1.webp"
+  },
+  {
+    "slug": "joooz-nameplate",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "none",
+    "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/clean-20261229/walnut-nameplate-4f0c2c15aeb7/41c9b5328f721fc9357428f47952c788.webp?v=2"
+  },
+  {
+    "slug": "joooz-desk-pad",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "none",
+    "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/clean-20261229/walnut-desk-pad-58e97b213736/0db7fe0e2d7fab4c80bd6c2f6f2d04dc.webp?v=2"
+  },
+  {
+    "slug": "joooz-pen-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "none",
+    "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/clean-20261229/walnut-pen-stand-2ab09cbd1e0a/2821c14de2f75eddb610343f3552bed2.webp?v=2"
+  },
+  {
+    "slug": "joooz-tissue-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "none",
+    "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/clean-20261229/walnut-tissue-box-cf344c7d4901/eb0de176a0bee44a1febfde0d2080091.webp?v=2"
+  },
+  {
+    "slug": "joooz-document-tray",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "none",
+    "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/clean-20261229/walnut-document-tray-20c6407da3b6/7dc0592faa7fbb6b7fe3464bc47abf3d.webp?v=2"
+  },
+  {
+    "slug": "joooz-memo-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "none",
+    "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/clean-20261229/walnut-memo-holder-62c076f22f30/5656a5cb179e4eb538e6cf358bf52ada.webp?v=2"
+  },
+  {
+    "slug": "joooz-coaster-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "none",
+    "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/clean-20261229/walnut-coaster-set-23a6ade094db/be76c3ffa69e7dafe30c70f81fd4b3ea.webp?v=2"
+  },
+  {
+    "slug": "joooz-phone-stand",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "none",
+    "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/clean-20261229/walnut-phone-stand-2bb760b19d61/5d1d2d8abaef2e322e968afbc26bde4b.webp?v=2"
+  },
+  {
+    "slug": "joooz-card-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "none",
+    "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/clean-20261229/walnut-card-c7f39381a533/f756f0a1a2741fa02aff24016d356a18.webp?v=2"
+  },
+  {
+    "slug": "joooz-clock",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "none",
+    "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/clean-20261229/walnut-desk-clock-ca23a1a06c74/7bbaa1a3b314a33fe0a29842f246aa8f.webp?v=2"
+  },
+  {
+    "slug": "joooz-letter-opener",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "none",
+    "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/catalogue-source/walnut-letter-opener-page07-v2/a43e4159220dcd70e3ac29660b0e0d59.webp?v=2"
+  },
+  {
+    "slug": "velora-desk-pad",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/home-studio/5d87488c2ace193e066b57b0c0e196fb.webp"
+  },
+  {
+    "slug": "velora-nameplate",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/home-studio/0d7ba3cd28da1e4d402d7c1e67a35517.webp"
+  },
+  {
+    "slug": "velora-document-tray",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/home-studio/3d110f43dc2d2a9cf88d84b6a304b59e.webp"
+  },
+  {
+    "slug": "velora-pen-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/home-studio/c61678f63b3de5f49e66c9c8e0022482.webp"
+  },
+  {
+    "slug": "velora-tissue-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/home-studio/da78609842e3408d064ee967aa136399.webp"
+  },
+  {
+    "slug": "velora-phone-stand",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.webp"
+  },
+  {
+    "slug": "velora-letter-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/cc8cb3e3e5bd505e221c8b4d2e11ced2.webp"
+  },
+  {
+    "slug": "velora-memo-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/b84c45f11f0ce4d152687722b81f9288.webp"
+  },
+  {
+    "slug": "velora-card-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/16a0e3b7182540e97841c13861129b37.webp"
+  },
+  {
+    "slug": "velora-coaster-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/fdb44e6caf6e14beb423b847bf33cdea.webp"
+  },
+  {
+    "slug": "velora-letter-opener",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/e8daeceb849eb23f4c571f48e00d384a.webp"
+  },
+  {
+    "slug": "velora-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/home-studio/8b28eaa0fdb65686fd918aebd88522e6.webp"
+  },
+  {
+    "slug": "lilac-brown-desk-pad",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/92f55a581a55b7a7519a3b2b8bf948d0.webp"
+  },
+  {
+    "slug": "lilac-brown-nameplate",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/4fafaf5be742cc8d77a126971b9b2a2d.webp"
+  },
+  {
+    "slug": "lilac-brown-document-tray",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/f6fccc6a0533e0dada41b93e644161f0.webp"
+  },
+  {
+    "slug": "lilac-brown-note-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/ccaca0ee9a8763fe20051c9e43b72a86.webp"
+  },
+  {
+    "slug": "lilac-brown-pen-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/297b309af2774ac8d2b69ee139938498.webp"
+  },
+  {
+    "slug": "lilac-brown-tissue-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/25aa7283243c5dd552abe737017032d9.webp"
+  },
+  {
+    "slug": "lilac-brown-pen-stand",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/15c5601e6fcff48194106fe152490fc9.webp"
+  },
+  {
+    "slug": "lilac-brown-phone-stand",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/0855bc1b264b9fb864c9a26a9b5ead52.webp"
+  },
+  {
+    "slug": "lilac-brown-coaster-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/ec17977b8d769eec2720f4e330c2c423.webp"
+  },
+  {
+    "slug": "lilac-brown-card-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/b54def64d870bb9aa5dfb9bb9a1f7780.webp"
+  },
+  {
+    "slug": "lilac-brown-stamp-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/07a5b0fd66f157a17c93f288f2b4ba8c.webp"
+  },
+  {
+    "slug": "lilac-brown-letter-opener",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/c384fe1113782b685037851b8c4e4441.webp"
+  },
+  {
+    "slug": "lilac-brown-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/home-studio/640aee4bdb40f0e59a52f6d4ceb2f7b1.webp"
+  },
+  {
+    "slug": "lilac-brown-letter-holder-clock",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "none",
+    "src": "https://uuniclrpratbkahetgtm.supabase.co/storage/v1/object/public/kent-public/renditions/products/clean-20261229/lilac-clock-eebcaf7e5057/4befa915cc10030b076613fbb839545b.webp?v=2"
+  },
+  {
+    "slug": "lilac-desk-pad",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/39fa1d5e120899f7b73900b1698a5671.webp"
+  },
+  {
+    "slug": "lilac-nameplate",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/d43df68e3892c7eac1fc563db900f177.webp"
+  },
+  {
+    "slug": "lilac-document-tray",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/2ce267ae6f589fee2a0dfcc1a43f727a.webp"
+  },
+  {
+    "slug": "lilac-note-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/17f5075bacea9572cd37df04a3dda3ab.webp"
+  },
+  {
+    "slug": "lilac-pen-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/4868609a88224db93b34389a8949a07a.webp"
+  },
+  {
+    "slug": "lilac-tissue-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/7e45c351754fe102c50ff50c8581ac36.webp"
+  },
+  {
+    "slug": "lilac-pen-stand",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/a8c9716908dd00940c9264c913268e93.webp"
+  },
+  {
+    "slug": "lilac-phone-stand",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/b1d924f0afd9afd9abd2f5dd7d681a16.webp"
+  },
+  {
+    "slug": "lilac-coaster-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/a0855aec49a8beb71144f7c1cda92ae0.webp"
+  },
+  {
+    "slug": "lilac-card-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/fc8ead1257942f26d6b920eec970adbd.webp"
+  },
+  {
+    "slug": "lilac-stamp-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/aa2e26822d9ffd2d2a150a8e9994177f.webp"
+  },
+  {
+    "slug": "lilac-letter-opener",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/253b95f388bc0926cba1703865dd68f8.webp"
+  },
+  {
+    "slug": "lilac-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/eb5e5dd9b99e47fc7c242cc826d57d85.webp"
+  },
+  {
+    "slug": "lilac-letter-holder-clock",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/292c6fdd73ce1d62898a409c9a327d1e.webp"
+  },
+  {
+    "slug": "trust-black-desk-pad",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/e092d4d60fab52424ee9237527d88ced.webp"
+  },
+  {
+    "slug": "trust-black-nameplate",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/79f1c4a5215649a7d4ea9c97057fc092.webp"
+  },
+  {
+    "slug": "trust-black-document-tray",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/927bc8a7ab917b80119677f3a87b8e25.webp"
+  },
+  {
+    "slug": "trust-black-pen-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/dd220eaa8a7953412f4ba01edb276d05.webp"
+  },
+  {
+    "slug": "trust-black-tissue-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/dbbebb927de9c7e4424538c1680fe915.webp"
+  },
+  {
+    "slug": "trust-black-phone-stand",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/2122a21a280e8d9d9f5f13ff0a0ec2a9.webp"
+  },
+  {
+    "slug": "trust-black-letter-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/8fed28710e2047774db8d5a5e30ce51e.webp"
+  },
+  {
+    "slug": "trust-black-memo-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/ecc94994b29e0a9f3944fb5aa558a802.webp"
+  },
+  {
+    "slug": "trust-black-note-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/650445c4af47d79b74a1ca10a9fb439f.webp"
+  },
+  {
+    "slug": "trust-black-coaster-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/03f09a282c1431c3afe88dd43a4be4e4.webp"
+  },
+  {
+    "slug": "trust-black-stamp-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/9e3b1e2f69ff9b625b4d692bd631dd04.webp"
+  },
+  {
+    "slug": "trust-black-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/a93995071e27588c1f387c0c394e9ce2.webp"
+  },
+  {
+    "slug": "silver-desk-pad",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/bde9bb81e9b6d148c488b713ab358360.webp"
+  },
+  {
+    "slug": "silver-nameplate",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/39adc61b04fd79f37518ccf4a00f1c4a.webp"
+  },
+  {
+    "slug": "silver-document-tray",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/921e69d6ce2fa63eb2919573187bd87a.webp"
+  },
+  {
+    "slug": "silver-pen-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/ab81ef6d3f21ccbc04d2a17a703ce93f.webp"
+  },
+  {
+    "slug": "silver-tissue-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/a4be4c9fabe391384ac84d08b8e94f70.webp"
+  },
+  {
+    "slug": "silver-phone-stand",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/64e0bbbe486b267728e575c1375f48f0.webp"
+  },
+  {
+    "slug": "silver-letter-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/a50368eeb06d7a0dde88262bdd55a438.webp"
+  },
+  {
+    "slug": "silver-memo-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/814a642db4aaed82249ebc1c7c0d4069.webp"
+  },
+  {
+    "slug": "silver-note-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/67fda558e7c21a57d027f2af5a2ab64b.webp"
+  },
+  {
+    "slug": "silver-coaster-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/4b270caee1c49d44a84258ad7460eeae.webp"
+  },
+  {
+    "slug": "silver-stamp-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/f63a63e82be5d812f1ecf8bddfb6fff3.webp"
+  },
+  {
+    "slug": "silver-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/935590dad803628cf18a5f940d6b0454.webp"
+  },
+  {
+    "slug": "trust-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/4834ae7ac36238db589954530c056ccd.webp"
+  },
+  {
+    "slug": "trust-desk-pad",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/f0a304550a120e3076f044c78ccdd1e2.webp"
+  },
+  {
+    "slug": "trust-nameplate",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/256cc63ba1f44808d8542b5a7520171d.webp"
+  },
+  {
+    "slug": "trust-document-tray",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/c35c8d58f91de5d9839ffb3d11ce1e02.webp"
+  },
+  {
+    "slug": "trust-pen-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/d0d74f4475d0283e7edc3e0f190dd1f0.webp"
+  },
+  {
+    "slug": "trust-tissue-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/7cb9887f486731f78faeb38f9dacc5e4.webp"
+  },
+  {
+    "slug": "trust-phone-stand",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/948c9443020529fc11bd9e056df27711.webp"
+  },
+  {
+    "slug": "trust-letter-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/01f003b33f44eb655eb43799f0e7bcce.webp"
+  },
+  {
+    "slug": "trust-memo-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/bc52c4a022e92f75ad7b38d2710ae296.webp"
+  },
+  {
+    "slug": "trust-note-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/1169dda529381c79093bad70d6f78843.webp"
+  },
+  {
+    "slug": "trust-coaster-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/d903b24aacde5aec1a9063b5ea3a2cc2.webp"
+  },
+  {
+    "slug": "trust-stamp-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/bd69cb59d960cdf812d2676488c8234d.webp"
+  },
+  {
+    "slug": "trust-brown-desk-clock",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/trust-brown-desk-clock.webp"
+  },
+  {
+    "slug": "trust-brown-desk-pad",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/trust-brown-desk-pad.webp"
+  },
+  {
+    "slug": "trust-brown-nameplate",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "blob:http://localhost:5173/a1f9788f-4bd5-49e8-b1c1-bba7f5c742bd"
+  },
+  {
+    "slug": "trust-brown-document-tray",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/trust-brown-document-tray.webp"
+  },
+  {
+    "slug": "trust-brown-tissue-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/trust-brown-tissue-box.webp"
+  },
+  {
+    "slug": "trust-brown-card-tray",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/trust-brown-card-tray.webp"
+  },
+  {
+    "slug": "trust-brown-pen-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/trust-brown-pen-holder.webp"
+  },
+  {
+    "slug": "trust-brown-letter-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/trust-brown-letter-holder.webp"
+  },
+  {
+    "slug": "trust-brown-memo-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/trust-brown-memo-holder.webp"
+  },
+  {
+    "slug": "trust-brown-coaster-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/trust-brown-coaster-set.webp"
+  },
+  {
+    "slug": "trust-brown-stamp-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/trust-brown-stamp-box.webp"
+  },
+  {
+    "slug": "trust-brown-phone-stand",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/trust-brown-phone-stand.webp"
+  },
+  {
+    "slug": "trust-brown-letter-opener",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/trust-brown-letter-opener.webp"
+  },
+  {
+    "slug": "trust-brown-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/432562f881bb8877b727892888ec3c46.webp"
+  },
+  {
+    "slug": "doba-note-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/36fdae2a01a7428ca8c41fe46210acfe.webp"
+  },
+  {
+    "slug": "doba-desk-pad",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/doba-desk-pad.webp"
+  },
+  {
+    "slug": "doba-nameplate",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/3827b5060a7d15930a1914689b2be245.webp"
+  },
+  {
+    "slug": "doba-document-tray",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/doba-document-tray.webp"
+  },
+  {
+    "slug": "doba-pen-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/doba-pen-holder.webp"
+  },
+  {
+    "slug": "doba-tissue-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/d8b1be523b1275299f84bcf2eedbb43a.webp"
+  },
+  {
+    "slug": "doba-phone-stand",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/doba-phone-stand.webp"
+  },
+  {
+    "slug": "doba-letter-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/doba-letter-holder.webp"
+  },
+  {
+    "slug": "doba-memo-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/doba-memo-holder.webp"
+  },
+  {
+    "slug": "doba-coaster-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/doba-coaster-set.webp"
+  },
+  {
+    "slug": "doba-stamp-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/doba-stamp-box.webp"
+  },
+  {
+    "slug": "doba-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/home-studio/3072dd51fb6c86f088e223ec7738f8a1.webp"
+  },
+  {
+    "slug": "doba-letter-opener",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/doba-letter-opener.webp"
+  },
+  {
+    "slug": "lilac-brown-clock-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/134b6909357922e9b1a47bc24247dae9.webp"
+  },
+  {
+    "slug": "marron-serving-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/754df4c45601d8d26141aa43f380cbdf.webp"
+  },
+  {
+    "slug": "handmade-gold-nameplate",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/e62c150e06a78b11cf221382190ea0f8.webp"
+  },
+  {
+    "slug": "handmade-brown-nameplate",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/24e62856229c72c51d76da61f2c089ad.webp"
+  },
+  {
+    "slug": "green-desk-pad",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/b698545f8739eda8dbd92bc19f8afcb6.webp"
+  },
+  {
+    "slug": "green-nameplate",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/a261ba533da0c88b810a51cfa4e3e174.webp"
+  },
+  {
+    "slug": "green-document-tray",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/a65c0ec529020f810b81b2d40657d9e3.webp"
+  },
+  {
+    "slug": "green-pen-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/b704302a56b7f78d36f9c69944234407.webp"
+  },
+  {
+    "slug": "green-tissue-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/1595e3c2258012df075a35e68d72de6b.webp"
+  },
+  {
+    "slug": "green-phone-stand",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/46f724bda86ba72bb76a6735a5afdd72.webp"
+  },
+  {
+    "slug": "green-letter-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/06bd4535fbd00c85277ebb2ee372751f.webp"
+  },
+  {
+    "slug": "green-memo-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/b14e67cfe5a463d1d75cca4e52588b47.webp"
+  },
+  {
+    "slug": "green-note-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/19c4e8a177c80880c871d51e5602b3ab.webp"
+  },
+  {
+    "slug": "green-coaster-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/8da77ffd5a876666edb60110c527fb76.webp"
+  },
+  {
+    "slug": "green-card-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/34b9e34f225e9a6b3c7f1862a79ffd12.webp"
+  },
+  {
+    "slug": "green-letter-opener",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/2ee2106b3dda654a54bc25d7028265e2.webp"
+  },
+  {
+    "slug": "green-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/252b99e91aa0cbaf2ff322f25248fc21.webp"
+  },
+  {
+    "slug": "silver-v2-desk-pad",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/87e5871b8fcb26ff90752020c9a66810.webp"
+  },
+  {
+    "slug": "silver-v2-nameplate",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/837f1108122a75d574d2bfa93b46d569.webp"
+  },
+  {
+    "slug": "silver-v2-document-tray",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/073a5ee6014063f79aea233807fec717.webp"
+  },
+  {
+    "slug": "silver-v2-pen-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/74aba79ca0d25f3d8e5a104be82905a9.webp"
+  },
+  {
+    "slug": "silver-v2-tissue-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/0bc1335cd0324844e028c85b515dc4a5.webp"
+  },
+  {
+    "slug": "silver-v2-phone-stand",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/55c1a8f640f73e5e3f81321d7c4d9673.webp"
+  },
+  {
+    "slug": "silver-v2-letter-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/7433b49874fe6cf570eea54a035ecba5.webp"
+  },
+  {
+    "slug": "silver-v2-memo-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/c0e749070f499942a299df8c8a07a785.webp"
+  },
+  {
+    "slug": "silver-v2-note-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/0c7b3211c440d67ba8673805a5d99adb.webp"
+  },
+  {
+    "slug": "silver-v2-coaster-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/326fe6a8889a631058b2f67fa9b4b789.webp"
+  },
+  {
+    "slug": "silver-v2-card-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/e1a0a1dae76767d08ae0caeae84e3447.webp"
+  },
+  {
+    "slug": "silver-v2-letter-opener",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/bbd65fceda8d786650329f991a3a7494.webp"
+  },
+  {
+    "slug": "silver-v2-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/9c96edff01ef683fcee7ed92c384b0b7.webp"
+  },
+  {
+    "slug": "linora-desk-pad",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/product-cutouts/linora-desk-pad-20261223.webp"
+  },
+  {
+    "slug": "linora-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/set-frames/linora-set-20261224-final.svg"
+  },
+  {
+    "slug": "linora-nameplate",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "blob:http://localhost:5173/47c835fc-5527-4283-9f1f-519fe3c2a69f"
+  },
+  {
+    "slug": "linora-document-tray",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/linora-document-tray.webp"
+  },
+  {
+    "slug": "linora-pen-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/linora-pen-holder.webp"
+  },
+  {
+    "slug": "linora-tissue-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/linora-tissue-box.webp"
+  },
+  {
+    "slug": "linora-phone-stand",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/linora-phone-stand.webp"
+  },
+  {
+    "slug": "linora-letter-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/linora-letter-holder.webp"
+  },
+  {
+    "slug": "linora-memo-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/linora-memo-holder.webp"
+  },
+  {
+    "slug": "linora-coaster-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/linora-coaster-set.webp"
+  },
+  {
+    "slug": "linora-letter-opener",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/linora-letter-opener.webp"
+  },
+  {
+    "slug": "lilac-clock-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/7ce473ef4a993d0cd8bde8734c3f3621.webp"
+  },
+  {
+    "slug": "leyenda-brown-oval-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/5f0138255df177c1cc680af193a11535.webp"
+  },
+  {
+    "slug": "leyenda-brown-nameplate-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/fc6566a844612555d17fc0f573814cd8.webp"
+  },
+  {
+    "slug": "leyenda-oval-nameplate",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/d4c9fe62e0ca4ceb8f0a1d53a85895c9.webp"
+  },
+  {
+    "slug": "leyenda-desk-pad",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/2e0658f7f5f2ec59f9bcc6ca0284ffc2.webp"
+  },
+  {
+    "slug": "leyenda-tissue-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/ff851f8d8a7863899a60e348d1ede4bf.webp"
+  },
+  {
+    "slug": "leyenda-document-tray",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/c0d717ee24ca1b4a78f77abed0e54c65.webp"
+  },
+  {
+    "slug": "leyenda-pen-stand",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/834948cebea8ddc0b2d21f0b2298fa4f.webp"
+  },
+  {
+    "slug": "leyenda-pen-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/f198313850a1196df7d1c3ea4f5dbc59.webp"
+  },
+  {
+    "slug": "leyenda-phone-stand",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/432dd6774674d242b1b7710d15d4e887.webp"
+  },
+  {
+    "slug": "leyenda-memo-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/143c30249e90cf5a07c7419286bd8f06.webp"
+  },
+  {
+    "slug": "leyenda-note-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/5077e52d72ba8327a4f3878d90cc2dcb.webp"
+  },
+  {
+    "slug": "leyenda-letter-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/d0326d9f9ae62c944904115ef169a370.webp"
+  },
+  {
+    "slug": "leyenda-stamp-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/ae00c546424658c6f811818ade10724f.webp"
+  },
+  {
+    "slug": "leyenda-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/7932bc88132862e6fb7e2696b04b1eb3.webp"
+  },
+  {
+    "slug": "leyenda-pens",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/3d7c343239ddcd6696af254287eb94ef.webp"
+  },
+  {
+    "slug": "leyenda-letter-opener",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/f125cf5c62e20d58680b36d8c9cbe007.webp"
+  },
+  {
+    "slug": "leyenda-black-crystal-stand",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/accessory-cutouts/leyenda-black-crystal-stand.webp"
+  },
+  {
+    "slug": "leyenda-black-nameplate",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/5656b012f1ade92526d63e538d54000d.webp"
+  },
+  {
+    "slug": "leyenda-black-desk-pad",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/b103333613af46cd11d7b22ba5065ca7.webp"
+  },
+  {
+    "slug": "leyenda-black-document-tray",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/bc95810db0cf8a325e55bd9fe735314b.webp"
+  },
+  {
+    "slug": "leyenda-black-tissue-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/e26c74ddbfecd40c12f6d39b0935749b.webp"
+  },
+  {
+    "slug": "leyenda-black-pen-stand",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/83afd8ab409d52ea6c0994d74c484243.webp"
+  },
+  {
+    "slug": "leyenda-black-pen-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/fa771642dbc3a17b431a77d9112f7604.webp"
+  },
+  {
+    "slug": "leyenda-black-phone-stand",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/e287f5e9d5e3e4aa3ef2e07581032df6.webp"
+  },
+  {
+    "slug": "leyenda-black-memo-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/ee1af88e1a9dfa6a01e70f08c4b4ee65.webp"
+  },
+  {
+    "slug": "leyenda-black-note-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/57f126a3a6b08d5cc4023c7cb6553ec1.webp"
+  },
+  {
+    "slug": "leyenda-black-letter-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/59b3f3806616a7948f825357a16b5e89.webp"
+  },
+  {
+    "slug": "leyenda-black-stamp-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/59cb30e0ed3296c1da2ca54e6d6dc3b4.webp"
+  },
+  {
+    "slug": "leyenda-black-letter-opener",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/604ea7bf71f6edb8774c7c563e3dd527.webp"
+  },
+  {
+    "slug": "leyenda-black-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/5ad090ac4d286308b2163916dd0ae819.webp"
+  },
+  {
+    "slug": "leyenda-black-pens",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/d19eaca31855063f29b6f7910ceace85.webp"
+  },
+  {
+    "slug": "leyenda-black-crystal-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/92aa2a093fc80709321822b14585894f.webp"
+  },
+  {
+    "slug": "leyenda-brown-crystal-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/9026fa4ab9e74146516701adcf6c83e3.webp"
+  },
+  {
+    "slug": "cardian-bino-note-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/59d72db919d0aecc2b925544be9cbbc6.webp"
+  },
+  {
+    "slug": "cardian-bino-tissue-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/f8fb3a7bf6e85ff766ac1abfde99d848.webp"
+  },
+  {
+    "slug": "cardian-bino-nameplate",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/2acafc8ac6aca5458919fce7d2c04deb.webp"
+  },
+  {
+    "slug": "cardian-bino-desk-pad",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/0584a549df6f25114643bb3f2d79da38.webp"
+  },
+  {
+    "slug": "cardian-bino-document-tray",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/2f82e4a523c7b61286763977a54b3b97.webp"
+  },
+  {
+    "slug": "cardian-bino-pen-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/39c97834b4a14d19218e534f278b1b03.webp"
+  },
+  {
+    "slug": "cardian-bino-phone-stand",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/0873e81c1e4908f94a986f0bd7fb5e5f.webp"
+  },
+  {
+    "slug": "cardian-bino-letter-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/28392c99857f306d3ad111dee2236f0a.webp"
+  },
+  {
+    "slug": "cardian-bino-memo-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/b8bbc706d6c87562349dc66034bbce94.webp"
+  },
+  {
+    "slug": "cardian-bino-coaster-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/10fd800956c53352dc4773bfab828dba.webp"
+  },
+  {
+    "slug": "cardian-bino-stamp-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/fffb276351c24cf9f39f550afc0cf173.webp"
+  },
+  {
+    "slug": "cardian-bino-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/9f59b6a4f469935571038035e2c7fcec.webp"
+  },
+  {
+    "slug": "cardian-bino-letter-opener",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/1a9dedf0bd7e228398a60cfc27dfdc58.webp"
+  },
+  {
+    "slug": "quadrad-tissue-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/72af49d153adf178dc35fadbf2a93f58.webp"
+  },
+  {
+    "slug": "quadrad-nameplate",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/f40670339c62ccd1574e89faad85acfb.webp"
+  },
+  {
+    "slug": "quadrad-desk-pad",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/a32a03a3e943fcf77f2c62538258b391.webp"
+  },
+  {
+    "slug": "quadrad-double-tray",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/79bca4c65bb8dd692de0c9c7789e2e07.webp"
+  },
+  {
+    "slug": "quadrad-document-tray",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/577f416e3cdc1ec6adac30dbf252cf1c.webp"
+  },
+  {
+    "slug": "quadrad-pen-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/d95471f9bd231cff907ea858bff5386d.webp"
+  },
+  {
+    "slug": "quadrad-letter-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/13b247bae9429ae38f8e61e7c9dcb39d.webp"
+  },
+  {
+    "slug": "quadrad-memo-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/f713f9fb7fd6c8da35c0cfbb9a4f1844.webp"
+  },
+  {
+    "slug": "quadrad-coaster-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/c36571f977d21b6abf94e0e87e47472f.webp"
+  },
+  {
+    "slug": "quadrad-card-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/770aabd99fbf5020a824d4b1ef980b9c.webp"
+  },
+  {
+    "slug": "quadrad-phone-stand",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/2482a90f9f8e87c2797001181cfb0ade.webp"
+  },
+  {
+    "slug": "quadrad-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/5e2aca1fea302827f5da95e65c6165f7.webp"
+  },
+  {
+    "slug": "quadrad-letter-opener",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/0db50d148ca54f03abf2a9ed847891fc.webp"
+  },
+  {
+    "slug": "refinado-desk-pad",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/3a7e278a46002c22c7fbae23ec73e34c.webp"
+  },
+  {
+    "slug": "refinado-nameplate",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/c118fed5cf3f870fc60731d0d1e63175.webp"
+  },
+  {
+    "slug": "refinado-document-tray",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/5e23b16a837915e32bc82869a69250d1.webp"
+  },
+  {
+    "slug": "refinado-desk-organizer",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/88370714f293d1409725d4deb0920498.webp"
+  },
+  {
+    "slug": "refinado-card-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/b46905a14306fee05b92ff97efb9a7a4.webp"
+  },
+  {
+    "slug": "refinado-pen-stand",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/af17694c5800839ece7e2b4ec220b516.webp"
+  },
+  {
+    "slug": "refinado-pen-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/f323816ecb45bfb9c192f92383d2e8f1.webp"
+  },
+  {
+    "slug": "refinado-tissue-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/3c0f1e2ba391c8215da23ff6c64df241.webp"
+  },
+  {
+    "slug": "refinado-phone-stand",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/a7b4ea043d26da86ebf543102d45108a.webp"
+  },
+  {
+    "slug": "refinado-coaster-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/5aa68adaeb9362266927692b46f86420.webp"
+  },
+  {
+    "slug": "refinado-memo-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/d33721b3d8c2ead8a7836903c95432e7.webp"
+  },
+  {
+    "slug": "refinado-letter-opener",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/e076828a400bc0450449a50e74d8bf54.webp"
+  },
+  {
+    "slug": "refinado-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/7c2a9dba4a23087034e981b42e699faf.webp"
+  },
+  {
+    "slug": "leyenda-brown-desk-pad",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/7cd797ad7350ee546d5c852b1d76c29d.webp"
+  },
+  {
+    "slug": "leyenda-brown-tissue-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/097aee9c429a2121cd1ae397e30a0640.webp"
+  },
+  {
+    "slug": "leyenda-brown-document-tray",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/de60400c474ed31c31847278a88dafbe.webp"
+  },
+  {
+    "slug": "leyenda-brown-pen-stand",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/81e411ae190a544bfbb27dd964c93788.webp"
+  },
+  {
+    "slug": "leyenda-brown-pen-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/5f8c038c3ed10bf885cae054887f0e80.webp"
+  },
+  {
+    "slug": "leyenda-brown-phone-stand",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/50ea4c254be3a65b3caa41648d8901ad.webp"
+  },
+  {
+    "slug": "leyenda-brown-memo-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/db116e40f21adc6798eb3fcc04e1239b.webp"
+  },
+  {
+    "slug": "leyenda-brown-note-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/3d97c33c72b9b2e5a832d505c3cb927b.webp"
+  },
+  {
+    "slug": "leyenda-brown-stamp-box",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/52c557964a3364d5fad6211fa4c7c43d.webp"
+  },
+  {
+    "slug": "leyenda-brown-letter-opener",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/06216ee61b2c906004b05d818d4b058f.webp"
+  },
+  {
+    "slug": "leyenda-brown-letter-holder",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/b3e8bbaebb0001967ad4b9da24189250.webp"
+  },
+  {
+    "slug": "leyenda-brown-oval-nameplate",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/9b6fa2e34bcaa9cb8880eea42a8ec658.webp"
+  },
+  {
+    "slug": "leyenda-brown-pens",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/3d7c343239ddcd6696af254287eb94ef.webp"
+  },
+  {
+    "slug": "leyenda-brown-nameplate",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/60ddc0b30ccd8a0d49b71066426481de.webp"
+  },
+  {
+    "slug": "leyenda-brown-set",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/catalog-cutouts/c886b17a7796932003caf73696ca64d9.webp"
+  }
+]

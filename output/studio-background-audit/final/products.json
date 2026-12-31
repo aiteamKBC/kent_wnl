@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "linora-nameplate",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "blob:http://localhost:5173/79334e0d-2b33-4345-9005-31c9734a489c"
+  },
+  {
+    "slug": "lilac-brown-letter-holder-clock",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/studio-reviewed-20261231/lilac-clock.webp"
+  },
+  {
+    "slug": "leyenda-pens",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/studio-reviewed-20261231/gold-pens.webp"
+  },
+  {
+    "slug": "leyenda-black-pens",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/studio-reviewed-20261231/silver-pens.webp"
+  },
+  {
+    "slug": "leyenda-brown-pens",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/studio-reviewed-20261231/gold-pens.webp"
+  },
+  {
+    "slug": "quadrad-letter-opener",
+    "bg": "radial-gradient(at 50% 58%, rgb(199, 166, 134) 0%, rgb(161, 125, 95) 45%, rgb(121, 91, 69) 75%, rgb(88, 64, 47) 100%)",
+    "filter": "url(\"#product-matte-edge\")",
+    "src": "http://localhost:5173/src/assets/studio-reviewed-20261231/quadrad-opener.webp"
+  }
+]

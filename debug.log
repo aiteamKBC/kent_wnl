@@ -29,3 +29,38 @@
 [1228/110456.553:WARNING:services\audio\sync_reader.cc:168] ASR: No room in socket buffer.: The pipe is being closed. (0xE8)
 [1229/125350.219:WARNING:net\extras\sqlite\sqlite_persistent_store_backend_base.cc:182] Failed to post task from operator()@net\extras\sqlite\sqlite_persistent_shared_dictionary_store.cc:265 to client_task_runner_.
 [1229/172845.282:WARNING:net\extras\sqlite\sqlite_persistent_store_backend_base.cc:182] Failed to post task from operator()@net\extras\sqlite\sqlite_persistent_shared_dictionary_store.cc:265 to client_task_runner_.
+[1231/113413.536:WARNING:net\spdy\spdy_session.cc:3328] Received HEADERS for invalid stream 11
+[1231/113413.541:WARNING:net\spdy\spdy_session.cc:3328] Received HEADERS for invalid stream 5
+[1231/113413.541:WARNING:net\spdy\spdy_session.cc:3328] Received HEADERS for invalid stream 7
+[1231/113413.541:WARNING:net\spdy\spdy_session.cc:3328] Received HEADERS for invalid stream 3
+[1231/113413.612:WARNING:net\spdy\spdy_session.cc:3328] Received HEADERS for invalid stream 9
+[1231/113421.836:WARNING:net\spdy\spdy_session.cc:3328] Received HEADERS for invalid stream 21
+[1231/113422.084:WARNING:net\spdy\spdy_session.cc:3328] Received HEADERS for invalid stream 29
+[1231/113422.084:WARNING:net\spdy\spdy_session.cc:3328] Received HEADERS for invalid stream 23
+[1231/113422.084:WARNING:net\spdy\spdy_session.cc:3328] Received HEADERS for invalid stream 15
+[1231/115543.829:WARNING:net\spdy\spdy_session.cc:3328] Received HEADERS for invalid stream 7
+[1231/120631.097:WARNING:net\spdy\spdy_session.cc:3328] Received HEADERS for invalid stream 3
+[1231/120631.098:WARNING:net\spdy\spdy_session.cc:3328] Received HEADERS for invalid stream 11
+[1231/120631.098:WARNING:net\spdy\spdy_session.cc:3328] Received HEADERS for invalid stream 5
+[1231/120631.195:WARNING:net\spdy\spdy_session.cc:3328] Received HEADERS for invalid stream 7
+[1231/121645.043:WARNING:net\spdy\spdy_session.cc:3328] Received HEADERS for invalid stream 11
+[1231/121645.044:WARNING:net\spdy\spdy_session.cc:3328] Received HEADERS for invalid stream 9
+[1231/121645.044:WARNING:net\spdy\spdy_session.cc:3328] Received HEADERS for invalid stream 7
+[1231/121645.044:WARNING:net\spdy\spdy_session.cc:3328] Received HEADERS for invalid stream 1
+[1231/121645.044:WARNING:net\spdy\spdy_session.cc:3328] Received HEADERS for invalid stream 3
+[1231/130805.760:ERROR:gpu\command_buffer\service\shared_image\shared_image_manager.cc:446] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1231/130829.277:ERROR:gpu\command_buffer\service\shared_image\shared_image_manager.cc:446] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1231/130829.277:ERROR:gpu\command_buffer\service\shared_image\shared_image_manager.cc:446] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1231/130829.277:ERROR:gpu\command_buffer\service\shared_image\shared_image_manager.cc:446] SharedImageManager::ProduceMemory: Trying to Produce a Memory representation from a non-existent mailbox.
+[1231/134243.505:ERROR:gpu\command_buffer\service\gl_utils.cc:488] [.WebGL-0x2c405441000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1231/134246.881:ERROR:gpu\command_buffer\service\gl_utils.cc:488] [.WebGL-0x2c405441000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1231/134247.358:ERROR:gpu\command_buffer\service\gl_utils.cc:488] [.WebGL-0x2c405441000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1231/134247.773:ERROR:gpu\command_buffer\service\gl_utils.cc:488] [.WebGL-0x2c405441000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[1231/134813.569:ERROR:gpu\command_buffer\service\gl_utils.cc:488] [.WebGL-0x526404528a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1231/134816.123:ERROR:gpu\command_buffer\service\gl_utils.cc:488] [.WebGL-0x526404528a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1231/134816.524:ERROR:gpu\command_buffer\service\gl_utils.cc:488] [.WebGL-0x526404528a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1231/134816.911:ERROR:gpu\command_buffer\service\gl_utils.cc:488] [.WebGL-0x526404528a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+[1231/135221.492:ERROR:gpu\command_buffer\service\gl_utils.cc:488] [.WebGL-0x6efc0221d000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1231/135224.442:ERROR:gpu\command_buffer\service\gl_utils.cc:488] [.WebGL-0x6efc0221d000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1231/135224.873:ERROR:gpu\command_buffer\service\gl_utils.cc:488] [.WebGL-0x6efc0221d000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+[1231/135225.203:ERROR:gpu\command_buffer\service\gl_utils.cc:488] [.WebGL-0x6efc0221d000]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)

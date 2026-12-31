@@ -1,0 +1,230 @@
+{
+  "results": [
+    {
+      "slug": "linora-set",
+      "width": 1440,
+      "theme": "dark",
+      "buttons": [
+        {
+          "text": "اشترِ الآن",
+          "disabled": false,
+          "rect": {
+            "x": 1036.140625,
+            "y": 675.34375,
+            "width": 228.859375,
+            "height": 47.59375,
+            "top": 675.34375,
+            "right": 1265,
+            "bottom": 722.9375,
+            "left": 1036.140625
+          },
+          "border": "1px",
+          "bg": "rgb(213, 190, 152)",
+          "details": false
+        },
+        {
+          "text": "أضف إلى السلة",
+          "disabled": false,
+          "rect": {
+            "x": 797.28125,
+            "y": 675.34375,
+            "width": 228.859375,
+            "height": 47.59375,
+            "top": 675.34375,
+            "right": 1026.140625,
+            "bottom": 722.9375,
+            "left": 797.28125
+          },
+          "border": "1px",
+          "bg": "rgba(0, 0, 0, 0)",
+          "details": false
+        },
+        {
+          "text": "خصص طقمك",
+          "disabled": false,
+          "rect": {
+            "x": 1036.140625,
+            "y": 732.9375,
+            "width": 228.859375,
+            "height": 47.59375,
+            "top": 732.9375,
+            "right": 1265,
+            "bottom": 780.53125,
+            "left": 1036.140625
+          },
+          "border": "1px",
+          "bg": "color(srgb 0.23851 0.196784 0.150196)",
+          "details": false
+        },
+        {
+          "text": "مشاهدة 3D",
+          "disabled": false,
+          "rect": {
+            "x": 797.28125,
+            "y": 732.9375,
+            "width": 228.859375,
+            "height": 47.59375,
+            "top": 732.9375,
+            "right": 1026.140625,
+            "bottom": 780.53125,
+            "left": 797.28125
+          },
+          "border": "1px",
+          "bg": "color(srgb 0.23851 0.196784 0.150196)",
+          "details": false
+        }
+      ]
+    },
+    {
+      "slug": "linora-set",
+      "width": 390,
+      "theme": "dark",
+      "buttons": [
+        {
+          "text": "اشترِ الآن",
+          "disabled": false,
+          "rect": {
+            "x": 200,
+            "y": 475.796875,
+            "width": 153,
+            "height": 46,
+            "top": 475.796875,
+            "right": 353,
+            "bottom": 521.796875,
+            "left": 200
+          },
+          "border": "1px",
+          "bg": "rgb(213, 190, 152)",
+          "details": false
+        },
+        {
+          "text": "أضف إلى السلة",
+          "disabled": false,
+          "rect": {
+            "x": 37,
+            "y": 475.796875,
+            "width": 153,
+            "height": 46,
+            "top": 475.796875,
+            "right": 190,
+            "bottom": 521.796875,
+            "left": 37
+          },
+          "border": "1px",
+          "bg": "rgba(0, 0, 0, 0)",
+          "details": false
+        },
+        {
+          "text": "خصص طقمك",
+          "disabled": false,
+          "rect": {
+            "x": 200,
+            "y": 531.796875,
+            "width": 153,
+            "height": 46,
+            "top": 531.796875,
+            "right": 353,
+            "bottom": 577.796875,
+            "left": 200
+          },
+          "border": "1px",
+          "bg": "color(srgb 0.23851 0.196784 0.150196)",
+          "details": false
+        },
+        {
+          "text": "مشاهدة 3D",
+          "disabled": false,
+          "rect": {
+            "x": 37,
+            "y": 531.796875,
+            "width": 153,
+            "height": 46,
+            "top": 531.796875,
+            "right": 190,
+            "bottom": 577.796875,
+            "left": 37
+          },
+          "border": "1px",
+          "bg": "color(srgb 0.23851 0.196784 0.150196)",
+          "details": false
+        }
+      ]
+    },
+    {
+      "slug": "linora-set",
+      "width": 390,
+      "theme": "light",
+      "buttons": [
+        {
+          "text": "اشترِ الآن",
+          "disabled": false,
+          "rect": {
+            "x": 200,
+            "y": 475.796875,
+            "width": 153,
+            "height": 46,
+            "top": 475.796875,
+            "right": 353,
+            "bottom": 521.796875,
+            "left": 200
+          },
+          "border": "1px",
+          "bg": "rgb(213, 190, 152)",
+          "details": false
+        },
+        {
+          "text": "أضف إلى السلة",
+          "disabled": false,
+          "rect": {
+            "x": 37,
+            "y": 475.796875,
+            "width": 153,
+            "height": 46,
+            "top": 475.796875,
+            "right": 190,
+            "bottom": 521.796875,
+            "left": 37
+          },
+          "border": "1px",
+          "bg": "rgba(0, 0, 0, 0)",
+          "details": false
+        },
+        {
+          "text": "خصص طقمك",
+          "disabled": false,
+          "rect": {
+            "x": 200,
+            "y": 531.796875,
+            "width": 153,
+            "height": 46,
+            "top": 531.796875,
+            "right": 353,
+            "bottom": 577.796875,
+            "left": 200
+          },
+          "border": "1px",
+          "bg": "color(srgb 0.887294 0.818588 0.725961)",
+          "details": false
+        },
+        {
+          "text": "مشاهدة 3D",
+          "disabled": false,
+          "rect": {
+            "x": 37,
+            "y": 531.796875,
+            "width": 153,
+            "height": 46,
+            "top": 531.796875,
+            "right": 190,
+            "bottom": 577.796875,
+            "left": 37
+          },
+          "border": "1px",
+          "bg": "color(srgb 0.887294 0.818588 0.725961)",
+          "details": false
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

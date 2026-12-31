@@ -3,6 +3,7 @@ import { CommerceCrystalMedia } from '@/components/product/CommerceCrystalMedia'
 import { backdropAttributes } from '@/lib/productPresentation'
 import { studioImageUrl } from '@/lib/studioImages'
 import { BackButton } from '@/components/layout/BackButton'
+import { ConsumerProtection } from '@/components/order/ConsumerProtection'
 import { CancelPolicy } from '@/components/order/CancelPolicy'
 import { Select } from '@/components/ui/Select'
 import { useMutation, useQuery } from '@tanstack/react-query'
@@ -479,6 +480,7 @@ export default function CheckoutPage() {
               </div>
             )}
             <CancelPolicy className="checkout-cancel-policy" />
+            <ConsumerProtection />
             <label className="checkout-consent">
               <input type="checkbox" required name="terms" />
               <span>

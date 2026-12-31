@@ -1,4 +1,5 @@
-.pdf-catalogue { padding-top: 110px; padding-bottom: 72px; }
+/* Catalogue controls retain their existing layout and theme. */
+.pdf-catalogue { padding-top:110px; padding-bottom:72px; }
 .pdf-book-heading { display:flex; align-items:center; justify-content:space-between; gap:24px; margin:20px 0 28px; }
 .pdf-book-heading h1 { font-size:clamp(28px,3.3vw,48px); margin:8px 0; }
 .pdf-book-heading p { color:var(--fg-muted); }
@@ -6,102 +7,137 @@
 .pdf-book-heading a { white-space:nowrap; border-bottom:1px solid currentColor; }
 .pdf-book-toolbar { display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; margin:20px auto; max-width:1100px; }
 .pdf-book-toolbar label,.pdf-book-zoom { display:flex; align-items:center; gap:10px; }
-.pdf-book-toolbar select { max-width:min(330px,50vw); background:var(--surface); border:1px solid var(--line); border-radius:6px; padding:9px; color:var(--fg); }
+.pdf-book-toolbar select {
+  max-width:min(330px,50vw); background:var(--surface); border:1px solid var(--line);
+  border-radius:6px; padding:9px 32px 9px 12px; color:var(--fg);
+  appearance:none; -webkit-appearance:none; -moz-appearance:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='7' viewBox='0 0 12 7'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23a09080' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat; background-position:right 10px center; background-size:12px;
+  cursor:pointer; font-size:14px;
+}
+[dir='rtl'] .pdf-book-toolbar select,.pdf-book-toolbar select:dir(rtl) { padding:9px 12px 9px 32px; background-position:left 10px center; }
 .pdf-book-zoom { padding:10px 14px; border:1px solid var(--line); border-radius:6px; }
-.pdf-book-desk { padding:32px 22px; border-radius:14px; background:radial-gradient(ellipse at center,#75614933,#241c1433); overflow:hidden; }
-.pdf-book { position:relative; display:flex; width:100%; max-width:1100px; margin:auto; perspective:2400px; isolation:isolate; filter:drop-shadow(0 18px 18px #0005); }
-.pdf-book::after { content:''; position:absolute; z-index:-1; inset:5px -4px -6px; border-radius:2px; background:repeating-linear-gradient(#d3c8b7 0 1px,#f6f0e5 1px 3px); }
-.pdf-book-page { position:relative; display:block; width:50%; aspect-ratio:2021 / 2858; border:0; padding:0; background:#eee6d9; overflow:hidden; cursor:pointer; }
-.pdf-book-page img,.pdf-book-face img { width:100%; height:100%; object-fit:contain; display:block; user-select:none; }
-.pdf-book-page.is-left::after,.pdf-book-page.is-right::after { content:''; position:absolute; inset:0; pointer-events:none; }
-.pdf-book-page.is-left::after { background:linear-gradient(90deg,transparent 88%,#24180625); }
-.pdf-book-page.is-right::after { background:linear-gradient(90deg,#24180630,transparent 12%); }
+
+/* The masks shape paper only, never the printed page. Its complete rectangle
+   sits below the highest point of the gutter, with its own original ratio. */
+.pdf-book-desk {
+  --paper-top:#fffdf7;
+  --paper-ivory:#faf4e9;
+  --paper-middle:#ebdfcd;
+  --paper-left:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath fill='white' d='M0 1.5 C30 1 76 -1 94 1 Q98 1.2 100 2.4 L100 99.6 Q96 99.2 90 99.3 C60 99.8 25 99.7 0 99.5Z'/%3E%3C/svg%3E");
+  --paper-right:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath fill='white' d='M0 2.4 Q2 1.2 6 1 C24 -1 70 1 100 1.5 L100 99.5 C75 99.7 40 99.8 10 99.3 Q4 99.2 0 99.6Z'/%3E%3C/svg%3E");
+  position:relative;
+  padding:clamp(26px,3vw,48px) clamp(24px,3vw,50px) 38px;
+  border-radius:6px;
+  background:radial-gradient(ellipse at 50% 40%,#39251a 0%,#20120c 65%,#130a06 100%);
+  overflow:hidden;
+}
+.pdf-book-desk::after {
+  content:''; position:absolute; inset:auto 10% 14px; height:20px;
+  border-radius:50%; background:#09050365; filter:blur(14px); pointer-events:none;
+}
+.pdf-book-binding {
+  position:relative;
+  width:min(100%,1500px,calc(max(360px,82svh) * var(--book-page-ratio) * 1.94));
+  margin:auto; padding:0;
+  isolation:isolate;
+}
+.pdf-book-cover {
+  position:absolute; inset:1.5% calc(-1 * var(--right-stack) - 5px) -6px calc(-1 * var(--left-stack) - 5px);
+  z-index:-3; border-radius:5px;
+  background:linear-gradient(135deg,#493124,#382318 45%,#281911);
+  box-shadow:0 28px 50px #0004,0 10px 20px #0003,0 2px 5px #0003;
+  pointer-events:none;
+}
+/* Eight separate offset sheets form an ivory fan, rather than striped borders. */
+.pdf-paper-stack { position:absolute; top:0; bottom:0; width:50%; z-index:-1; pointer-events:none; }
+.stack-left { left:0; --paper-mask:var(--paper-left); --stack-offset:calc(-1 * var(--left-stack)); }
+.stack-right { right:0; --paper-mask:var(--paper-right); --stack-offset:var(--right-stack); }
+.pdf-paper-stack i {
+  position:absolute; inset:0;
+  transform:translate(calc(var(--stack-offset) * var(--sheet) / 8),calc(var(--sheet) * .55px));
+  pointer-events:none;
+}
+.pdf-paper-stack i::before,.pdf-paper-stack i::after {
+  content:''; position:absolute; inset:0;
+  mask:var(--paper-mask) center / 100% 100% no-repeat;
+  background:#cdb99e;
+}
+.pdf-paper-stack i::after { inset:0 0 1px; background:var(--paper-ivory); }
+.pdf-paper-stack i:nth-child(3n)::after { background:#f4ebdd; }
+.pdf-paper-stack i:nth-child(3n + 1)::after { background:#ebdfcd; }
+
+.pdf-book { position:relative; display:flex; width:100%; margin:auto; perspective:2000px; isolation:isolate; touch-action:pan-y pinch-zoom; }
+.pdf-book-page {
+  position:relative; display:block; flex:0 0 50%; width:50%;
+  aspect-ratio:calc(var(--book-page-ratio) * .97);
+  border:0; padding:0; background:transparent; cursor:pointer;
+  box-sizing:border-box; overflow:visible;
+}
+.pdf-book-page::before,.pdf-book-face-content::before {
+  content:''; position:absolute; inset:0; pointer-events:none;
+  background:var(--paper-top);
+  mask:var(--paper-mask) center / 100% 100% no-repeat;
+}
+.pdf-book-page.is-left { --paper-mask:var(--paper-left); }
+.pdf-book-page.is-right { --paper-mask:var(--paper-right); }
+.pdf-book-page > img,.pdf-book-page > .pdf-book-endpaper,
+.pdf-book-face-content > img,.pdf-book-face-content > .pdf-book-endpaper {
+  position:absolute; left:0; top:2.4%; width:100%; height:97%;
+  display:block; object-fit:contain; user-select:none;
+}
+/* Recessed gutter: narrow translucent shading, no spine element or dividing bar. */
+.pdf-book-page.is-left::after,.pdf-book-page.is-right::after {
+  content:''; position:absolute; top:2.4%; bottom:.4%;
+  width:clamp(16px,3vw,48px); pointer-events:none;
+}
+.pdf-book-page.is-left::after { right:0; background:linear-gradient(to left,#23140a3d,#301d0f21 18%,#442c1a0e 45%,transparent); }
+.pdf-book-page.is-right::after { left:0; background:linear-gradient(to right,#23140a33,#301d0f1c 18%,#442c1a0b 45%,transparent); }
 .pdf-book-page:disabled { cursor:default; opacity:1; }
-.pdf-book-page:not(:disabled):hover { filter:brightness(1.025); }
-.pdf-book-endpaper { display:block; width:100%; height:100%; background:linear-gradient(100deg,#c8b89d,#e8ddca 40%,#d5c7ae); }
-.pdf-book-leaf { position:absolute; top:0; bottom:0; width:50%; transform-style:preserve-3d; z-index:4; pointer-events:none; }
-.pdf-book-face { position:absolute; inset:0; backface-visibility:hidden; background:#eee6d9; overflow:hidden; }
-.pdf-book-face::after { content:''; position:absolute; inset:0; background:linear-gradient(90deg,#0001,transparent 35%,#0002); }
-.pdf-book-face.back { transform:rotateY(180deg); }
-.pdf-book-leaf.turn-forward { left:0; transform-origin:100% 50%; animation:pdf-turn-forward 760ms cubic-bezier(.3,.05,.25,1) both; }
-.pdf-book-leaf.turn-backward { right:0; transform-origin:0 50%; animation:pdf-turn-backward 760ms cubic-bezier(.3,.05,.25,1) both; }
-@keyframes pdf-turn-forward { from { transform:rotateY(0); } to { transform:rotateY(180deg); } }
-@keyframes pdf-turn-backward { from { transform:rotateY(0); } to { transform:rotateY(-180deg); } }
+.pdf-book-page > .pdf-book-surface { position:absolute; inset:0; width:100%; height:100%; opacity:0; pointer-events:none; }
+.pdf-book-endpaper { background:var(--paper-ivory); }
+
+/* A single transparent canvas contains the curved moving sheet and its shadow.
+   Extra bounds leave room for the raised paper without clipping its upper edge. */
+.pdf-book-leaf {
+  position:absolute; top:-12%; left:-6%; width:112%; height:124%; z-index:6;
+  display:block; pointer-events:none; contain:layout paint;
+}
+
 .pdf-book:focus-visible,.pdf-book-page:focus-visible,.pdf-book-touch:focus-visible { outline:3px solid #bd995e; outline-offset:4px; }
 .pdf-book-note { text-align:center; margin:16px 0; font-size:14px; color:var(--fg-muted); }
 .pdf-book-transcript { max-width:1000px; margin:24px auto; border-top:1px solid var(--line); padding-top:16px; }
 .pdf-book-transcript summary { cursor:pointer; }
 .pdf-book-transcript p { white-space:pre-line; line-height:1.9; }
 .pdf-book-transcript h2 { margin:20px 0 10px; font-size:18px; }
-.pdf-book-dialog { border:0; padding:0; width:min(94vw,1400px); max-height:94dvh; overflow:auto; background:#f5f0e7; color:#241c14; }
+.pdf-book-dialog { border:0; padding:0; width:min(94vw,1400px); max-height:94dvh; overflow:auto; background:#f5f0e7; color:#241c14; border-radius:6px; }
 .pdf-book-dialog::backdrop { background:#100c09db; }
 .pdf-book-dialog>img { width:100%; height:auto; display:block; }
 .pdf-book-dialog-tools { position:sticky; top:0; z-index:1; display:flex; justify-content:space-between; align-items:center; padding:12px 20px; background:#f5f0e7f5; }
 .pdf-book-dialog-tools select { background:#fff; color:#241c14; padding:6px 12px; border:1px solid #b9ac97; margin-inline:8px; }
 .pdf-book-dialog-tools button { padding:8px; }
-.is-single .pdf-book { max-width:540px; }
-.is-single .pdf-book-page,.is-single .pdf-book-leaf { width:100%; }
-.pdf-book-touch { position:absolute; top:0; bottom:0; width:50%; background:transparent; border:0; cursor:pointer; }
-.pdf-book-touch.is-left { left:0; }.pdf-book-touch.is-right { right:0; }
-@media(max-width:759px) { .pdf-catalogue { padding-top:90px; }.pdf-book-heading { align-items:flex-start; gap:12px; }.pdf-book-heading a { font-size:12px; }.pdf-book-heading p { font-size:13px; }.pdf-book-desk { padding:15px 9px; }.pdf-book-toolbar { gap:10px; font-size:12px; }.pdf-book-toolbar label { flex:1; }.pdf-book-toolbar select { max-width:180px; }.pdf-book-zoom { padding:8px; } }
-@media(prefers-reduced-motion:reduce) { .pdf-book-leaf { animation:none!important; } }
 
-/* A softly bound open book. Original pages remain complete and readable. */
-.pdf-book-desk {
-  position:relative;
-  padding:48px 46px 62px;
-  border-radius:28px;
-  perspective:2200px;
-  background:radial-gradient(ellipse at 50% 35%,#715640,#35271e 65%,#241b15);
-  box-shadow:inset 0 0 80px #08030140;
-}
-.pdf-book-desk::after {
-  content:''; position:absolute; inset:auto 8% 18px; height:26px;
-  border-radius:50%; background:#130c0870; filter:blur(14px);
-  pointer-events:none;
-}
-.pdf-book-binding {
-  position:relative; max-width:1160px; margin:auto; padding:10px 18px 18px;
-  isolation:isolate; filter:drop-shadow(0 22px 18px #0007);
-  transform:rotateX(7deg); transform-origin:center;
-}
-.pdf-book-cover {
-  position:absolute; inset:4px 3px 0; z-index:-3;
-  border-radius:22px 22px 28px 28px;
-  background:linear-gradient(90deg,#503d2c,#6e543a 46%,#2c2017 50%,#6e543a 54%,#503d2c);
-  border:1px solid #806448; box-shadow:0 4px 0 #24180f,0 8px 12px #160a0640;
-}
-.pdf-book-cover::after {
-  content:none;
-}
-.pdf-paper-stack {
-  position:absolute; top:23px; bottom:20px; z-index:-1;
-  background:repeating-linear-gradient(90deg,#9b7951 0 1px,#e7d6b9 1px 3px,#fff3dc 3px 4px,#c4aa82 4px 5px);
-  box-shadow:0 3px 3px #130a08b0,inset 0 0 3px #fff6e4;
-  transition:width 760ms ease;
-}
-.stack-left { left:10px; width:var(--left-stack); border-radius:60% 0 0 7px / 3% 0 0 1%; transform:skewY(2deg); transform-origin:right center; }
-.stack-right { right:10px; width:var(--right-stack); border-radius:0 60% 7px 0 / 0 3% 1% 0; transform:skewY(-2deg); transform-origin:left center; }
-.pdf-book { max-width:none; filter:none; perspective:2800px; }
-.pdf-book::after { inset:auto 0 -6px; height:9px; border-radius:0 0 45% 45% / 0 0 80% 80%; box-shadow:0 3px 4px #24130870; }
-.pdf-book-page,.pdf-book-face { box-sizing:border-box; border:0; padding:12px; background:#f4e9d6; }
-.pdf-book-page.is-left { border-radius:18px 8% 5% 22px / 14px 3% 2% 18px; transform:skewY(-1deg); transform-origin:right center; }
-.pdf-book-page.is-right { border-radius:8% 18px 22px 5% / 3% 14px 18px 2%; transform:skewY(1deg); transform-origin:left center; }
-.pdf-book-page.is-left::after { background:linear-gradient(90deg,#73513315,transparent 6%,#fff9e31c 65%,#311c091a 93%,#1f100b50); }
-.pdf-book-page.is-right::after { background:linear-gradient(90deg,#1f100b50,#311c091a 7%,#fff9e31c 35%,transparent 94%,#73513315); }
-.pdf-book-endpaper { background:radial-gradient(ellipse at 50% 45%,#fff9ed70,transparent 75%),repeating-linear-gradient(12deg,#c5ae8220 0 1px,transparent 1px 4px),linear-gradient(90deg,#ddc9a6,#efe0c4 20%,#e9d7b8); }
-.pdf-book-page:not(:disabled):hover { filter:none; }
-.pdf-book-leaf { filter:drop-shadow(8px 5px 12px #1c0d0640); }
-.pdf-book-face.front { border-radius:18px 24px 20px 18px; }
-.pdf-book-face.back { border-radius:24px 18px 18px 20px; }
-.is-single .pdf-book-binding { max-width:570px; padding:10px 14px 17px; transform:none; }
-.is-single .pdf-paper-stack { top:16px; bottom:14px; max-width:15px; }
-.is-single .stack-left { left:5px; }.is-single .stack-right { right:5px; }
-.is-single .pdf-book-page { border:0; padding:10px; border-radius:18px; }
-.single-page::after { content:''; position:absolute; inset:0; border-radius:inherit; background:linear-gradient(90deg,#53361d24,transparent 7%,transparent 90%,#53361d18); pointer-events:none; }
-.pdf-book-dialog { border-radius:18px; }
+/* Mobile retains one readable page, with a returning leaf landing onto it. */
+.is-single .pdf-book-binding { width:min(100%,540px); --left-stack:7px!important; --right-stack:8px!important; }
+.is-single .pdf-paper-stack { width:100%; }
+.is-single .pdf-book-page { width:100%; flex-basis:100%; }
+.single-page { --paper-mask:var(--paper-right); }
+.single-page::after { content:''; position:absolute; top:2.4%; bottom:.6%; left:0; width:16px; background:linear-gradient(to right,#53361d20,transparent); pointer-events:none; }
+.pdf-book-touch { position:absolute; top:0; bottom:0; width:50%; background:transparent; border:0; cursor:pointer; }
+.pdf-book-touch.is-left { left:0; }
+.pdf-book-touch.is-right { right:0; }
 @media(max-width:759px) {
-  .pdf-book-desk { padding:24px 10px 38px; margin-inline:-8px; }
-  .pdf-book-desk::after { height:15px; bottom:8px; }
+  .pdf-catalogue { padding-top:90px; }
+  .pdf-book-heading { align-items:flex-start; gap:12px; }
+  .pdf-book-heading a { font-size:12px; }
+  .pdf-book-heading p { font-size:13px; }
+  .pdf-book-desk { padding:24px 18px 30px; margin-inline:-8px; }
+  .pdf-book-desk::after { height:12px; bottom:8px; }
+  .pdf-book-toolbar { gap:10px; font-size:12px; }
+  .pdf-book-toolbar label { flex:1; }
+  .pdf-book-toolbar select { max-width:180px; }
+  .pdf-book-zoom { padding:8px; }
 }
-@media(prefers-reduced-motion:reduce) { .pdf-paper-stack { transition:none; } }
+@media(prefers-reduced-motion:reduce) {
+  .pdf-book-desk * { scroll-behavior:auto; }
+}

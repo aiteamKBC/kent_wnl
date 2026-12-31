@@ -9,8 +9,14 @@ import phoneHolder from '../assets/home-studio/b8afd86e1509a8b39b17a27c3d76f13c.
 import velora from '../assets/home-studio/8b28eaa0fdb65686fd918aebd88522e6.webp'
 import lilac from '../assets/home-studio/640aee4bdb40f0e59a52f6d4ceb2f7b1.webp'
 import dopa from '../assets/home-studio/3072dd51fb6c86f088e223ec7738f8a1.webp'
+import goldPens from '../assets/studio-reviewed-20261231/gold-pens.webp'
+import silverPens from '../assets/studio-reviewed-20261231/silver-pens.webp'
+import quadradOpener from '../assets/studio-reviewed-20261231/quadrad-opener.webp'
 
 const reviewed: Record<string, string> = {
+  '3d7c343239ddcd6696af254287eb94ef': goldPens,
+  'd19eaca31855063f29b6f7910ceace85': silverPens,
+  '0db50d148ca54f03abf2a9ed847891fc': quadradOpener,
   '8b28eaa0fdb65686fd918aebd88522e6': velora,
   '640aee4bdb40f0e59a52f6d4ceb2f7b1': lilac,
   '3072dd51fb6c86f088e223ec7738f8a1': dopa,

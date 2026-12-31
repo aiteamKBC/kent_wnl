@@ -55,20 +55,21 @@
 @media (max-width: 767px) {
   /* Featured sets use the same horizontal photo-and-details layout as home pieces. */
   html:root #home-sets .kh-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
-  html:root #home-sets .kh-set {
+  html:root:root:root #root #main #home-sets .kh-set {
     display: grid;
     grid-template-columns: 110px minmax(0, 1fr);
-    align-items: center;
-    gap: 12px;
+    align-items: start;
+    gap: 10px;
     padding: 8px;
-    border: 1px solid var(--line);
+    border: 1px solid color-mix(in srgb, var(--gold) 48%, transparent);
+    border-radius: 10px;
   }
-  html:root #home-sets .kh-set-media {
+  html:root:root:root #root #main #home-sets .kh-set-media {
     width: 110px;
     height: 148px;
     min-height: 0;
     aspect-ratio: auto;
-    border-radius: 8px;
+    border-radius: 6px;
   }
   html:root #home-sets .kh-set-media img { width: 100%; height: 100%; object-fit: contain; }
   html:root #home-sets .kh-set-body { min-width: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
@@ -82,6 +83,18 @@
   html:root #home-sets .kh-set-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; margin: 0; }
   html:root:root #home-sets .kh-set-actions .kh-button { min-width: 0; min-height: 44px; padding: 5px; gap: 4px; font-size: 0.75rem; white-space: normal; line-height: 1.5; text-align: center; }
   html:root #home-sets .kh-set-actions svg { display: none; }
+  /* CatalogCardInfo inside the horizontal mobile set card */
+  html:root #home-sets .catalog-info { padding: 4px 0 0; gap: 4px; }
+  html:root #home-sets .catalog-info-top { display: flex; flex-direction: column; gap: 2px; }
+  html:root:root:root #root #main #home-sets .catalog-info h3 { font-size: 0.9375rem; line-height: 1.4; }
+  html:root:root:root #root #main #home-sets .catalog-info .k-price { font-size: 0.875rem; }
+  html:root #home-sets .catalog-info-bottom { padding-bottom: 0; }
+  html:root:root:root #root #main #home-sets .catalog-info .k-avail { font-size: 0.6875rem; }
+  html:root #home-sets .catalog-info-detail { font-size: 0.6875rem; }
+  html:root #home-sets .catalog-info-link { font-size: 0.8125rem; padding: 6px 0 2px; min-height: 32px; gap: 6px; }
+  html:root #home-sets .catalog-info-colors { margin-inline-start: 0; align-self: center; }
+  html:root:root:root #root #main #home-sets .catalog-info :is(.kh-swatches, .kset-colors, .catalog-info-swatches) { justify-content: flex-start; gap: 5px; }
+  html:root:root:root #root #main #home-sets .catalog-info :is(.kh-swatch, .kset-color) { width: 18px; height: 18px; }
   /* Compact chat with a scrolling conversation, leaving the underlying page visible. */
   html:root .ka-panel {
     inset-inline: auto;
@@ -612,10 +625,11 @@
     min-height: 48px;
   }
 
-  /* Secondary tools remain available in the menu; primary targets stay 44px. */
+  /* Secondary tools remain available in the menu; primary targets stay 44px.
+     Theme toggle stays visible outside the menu so visitors see it immediately. */
   html:root:root:root
     .site-header-actions
-    > :is(.site-search-icon, .site-theme-toggle, .site-view-switch) {
+    > :is(.site-search-icon, .site-view-switch) {
     display: none;
   }
 

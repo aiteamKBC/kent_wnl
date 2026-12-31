@@ -1,0 +1,44 @@
+/* One approved studio backdrop for sets and their pieces, including the home cards. */
+html:root {
+  --catalog-studio-fill: #fcf0e2;
+  --catalog-studio-gradient: radial-gradient(ellipse at 50% 42%, #fff5e7, #f5e4d2 60%, #e8d0b8);
+}
+html:root[data-theme='dark'] {
+  --catalog-studio-fill: #795b45;
+  --catalog-studio-gradient: radial-gradient(ellipse at 50% 58%, #c7a686 0%, #a17d5f 45%, #795b45 75%, #58402f 100%);
+}
+
+/* Explicit set/piece surfaces only: the crystal gallery and cards keep their styling.
+   The important flag overrides the legacy clean-product-photos image reset. */
+html:root:root:root :is(#root, .kent-modal-layer) :is(
+  [data-product-stage='set'],
+  [data-product-stage='accessory'],
+  [data-product-backdrop='set'],
+  [data-product-backdrop='accessory'],
+  .kh-set-media, .kh-piece-media, .kset-media, .set-media,
+  .piece-card-media, .piece-types-img,
+  .set-album-stage, .set-album-strip button,
+  .set-reference-thumbnails > button,
+  .set-detail-gallery .tile,
+  .collection-cover-image, .collection-detail-photo,
+  .collection-column-image, .collection-feature-image,
+  .kcat-hero, .kcat-piece-media,
+  .nameplate-photo.is-product-photo,
+  .nameplate-photo[data-catalog-cutout='true']
+):not([data-product-stage='crystal']):not(:has([data-product-stage='crystal'])) {
+  background-color: var(--catalog-studio-fill);
+  background-image: var(--catalog-studio-gradient) !important;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-blend-mode: normal;
+}
+
+/* The personalization layout used a more specific, flat brown background.
+   Share the same surface even for reviewed legacy nameplate photographs. */
+html:root:root #root #main .signature-preview-stage .nameplate-photo.is-engraving-preview,
+html:root:root #root #main .set-detail-signature.is-engraving-preview {
+  background: var(--catalog-studio-gradient) center / cover no-repeat var(--catalog-studio-fill) !important;
+  background-blend-mode: normal;
+}
+

@@ -103,6 +103,7 @@ class ProductTileSerializer(serializers.ModelSerializer):
     collection = CollectionRefSerializer()
     color_variants = serializers.SerializerMethodField()
     is_personalizable = serializers.BooleanField(source="can_personalize", read_only=True)
+    is_purchasable = serializers.BooleanField(source="can_buy_separately", read_only=True)
     product_type = serializers.SlugRelatedField(slug_field="slug", read_only=True)
     finishes = FinishSerializer(many=True)
     default_finish = serializers.SlugRelatedField(slug_field="slug", read_only=True)
@@ -140,6 +141,7 @@ class ProductTileSerializer(serializers.ModelSerializer):
             "compare_at_price",
             "currency",
             "is_purchasable",
+            "sold_individually",
             "is_personalizable",
             "is_full_set",
             "piece_count",
@@ -190,6 +192,21 @@ def piece_color_variants(piece, context):
 
     if piece.is_full_set or not piece.is_active or not piece.collection.is_active:
         return []
+    if piece.variant_group:
+        cache = context.setdefault('explicit_piece_variants', {})
+        identity = (piece.variant_group, piece.product_type_id, piece.sold_individually)
+        if identity not in cache:
+            siblings = Product.objects.active().filter(
+                collection__is_active=True, is_full_set=False,
+                variant_group=piece.variant_group, product_type_id=piece.product_type_id,
+            ).prefetch_related('finishes')
+            if piece.sold_individually:
+                siblings = siblings.filter(sold_individually=True)
+            cache[identity] = list(siblings)
+        return [
+            {'slug': sibling.slug, 'finish': FinishSerializer(finish).data}
+            for sibling in cache[identity] for finish in sibling.finishes.all()
+        ]
     family = family_of(piece.collection)
     members = None if piece.collection.color_family else COLOR_FAMILIES.get(family)
     key = piece_key(piece)
@@ -232,7 +249,8 @@ class SetComponentSerializer(serializers.Serializer):
     price = serializers.DecimalField(
         source="piece.public_price", max_digits=10, decimal_places=2, coerce_to_string=False
     )
-    is_purchasable = serializers.BooleanField(source="piece.is_purchasable")
+    is_purchasable = serializers.BooleanField(source="piece.can_buy_separately")
+    sold_individually = serializers.BooleanField(source="piece.sold_individually")
     in_stock = serializers.BooleanField(source="piece.in_stock")
     is_available = serializers.SerializerMethodField()
     image = serializers.SerializerMethodField()

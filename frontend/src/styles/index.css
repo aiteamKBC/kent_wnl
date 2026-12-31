@@ -148,7 +148,7 @@
     align-items: center;
     justify-content: center;
     gap: 10px;
-    border-radius: 2px;
+    border-radius: 6px;
     padding: 10px 22px;
     font-size: 0.875rem;
     font-weight: 500;
@@ -195,7 +195,7 @@
   .field {
     width: 100%;
     min-height: 48px;
-    border-radius: 2px;
+    border-radius: 6px;
     border: 1px solid var(--line);
     background: var(--surface-2);
     padding: 12px 14px;

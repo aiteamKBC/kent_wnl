@@ -29,6 +29,8 @@ export function setTitle(product: ProductTile, lang: Lang): string {
   const collection = product.collection.slug
   if (/^leyenda(?:-|$)/.test(collection)) return lang === 'ar' ? 'ليندا' : 'Leyenda'
   if (/^refinado(?:-|$)/.test(collection)) return lang === 'ar' ? 'ريفينادو' : 'Refinado'
+  if (/^trust(?:-|$)/.test(collection) || collection === 'silver') return lang === 'ar' ? 'تراست' : 'Trust'
+  if (/^lilac(?:-|$)/.test(collection)) return lang === 'ar' ? 'ليلك' : 'Lilac'
   if (product.card_title && fitsLang(product.card_title, lang)) return product.card_title
   return collectionTitle(product.collection, lang)
 }

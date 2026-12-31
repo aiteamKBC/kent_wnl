@@ -28,6 +28,7 @@ function page(product) {
     'react-i18next': { useTranslation: () => ({ t: key => key }) },
     'react-router-dom': { Link: 'Link', useNavigate: () => () => {}, useSearchParams: () => [new URLSearchParams()] },
     '@/lib/useLang': { useLang: () => 'en', lp: (_lang, path) => path },
+    '@/lib/studioImages': { studioImageUrl: source => source, studioImage: image => image },
     '@/lib/homeContent': { useHomeContent: () => ({ block: () => null }) },
     '@/lib/setColors': { useSetColors: () => [], useAllSets: () => ({}), viewerColors: (colors) => colors ?? [] },
     '@/lib/setConfigurations': { configurationOptions: () => [] },

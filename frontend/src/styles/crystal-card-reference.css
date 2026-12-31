@@ -1,0 +1,56 @@
+/* Card shell and text only. Crystal photography and its backgrounds stay intact. */
+html:root:root:root #root #main a.kc-reference-card {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  min-width: 0;
+  border-radius: 20px;
+  border: 1px solid color-mix(in srgb, var(--gold) 30%, transparent);
+  overflow: hidden;
+}
+html:root:root:root #root #main .kc-reference-card .kc-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex: 1;
+  padding: 18px 20px 14px;
+  text-align: start;
+}
+html:root:root:root #root #main .kc-reference-card h3 {
+  font-family: inherit;
+  font-size: clamp(18px, 1.6vw, 25px);
+  line-height: 1.6;
+  margin: 0;
+  min-height: 0;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.kc-reference-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+}
+.kc-reference-color { display: inline-flex; align-items: center; gap: 8px; font-size: 15px; }
+.kc-reference-color i { width: 16px; height: 16px; border-radius: 50%; border: 1px solid rgb(255 255 255 / 30%); background: #d5a83e; }
+.kc-reference-silver i { background: #c2c4c6; }
+html:root:root:root #root #main .kc-reference-card .k-price { font-size: clamp(17px, 1.7vw, 24px); }
+.kc-reference-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--gold);
+  color: var(--gold-text);
+  font-size: 15px;
+}
+@media (max-width: 600px) {
+  html:root:root:root #root #main .kc-reference-card .kc-card-body { padding: 12px 10px; gap: 12px; }
+  html:root:root:root #root #main .kc-reference-card h3 { font-size: 16px; }
+  .kc-reference-color, .kc-reference-link { font-size: 13px; }
+}

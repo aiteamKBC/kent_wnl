@@ -62,6 +62,7 @@ def build_job(tryon: TryOn, image: Image.Image, workdir: Path) -> dict:
         "width": w,
         "height": h,
         "samples": settings.TRYON_SAMPLES,
+        "threads": getattr(settings, "TRYON_THREADS", 2),
         "camera": camera,
         "model": str(model_path),
         "finish": (
@@ -101,6 +102,8 @@ def render_try_on(tryon_id) -> None:
                 [blender, "--background", "--factory-startup", "--python", str(SCRIPT), "--", str(workdir / "job.json")],
                 capture_output=True,
                 text=True,
+                encoding="utf-8",
+                errors="replace",
                 timeout=settings.TRYON_TIMEOUT,
             )
             output = workdir / "set.png"

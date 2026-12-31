@@ -38,7 +38,7 @@ export const NAMEPLATE_FACES: Record<string, NameplateFace> = {
     tone: 'gold',
   },
   'linora-nameplate': {
-    path: 'M18.5 18 L73 34 L72.5 63 L18.5 47 Z',
+    path: 'M18 17.5 L73.5 33.5 L73 65.5 L18 48 Z',
     panel: [22, 31, 69, 49],
     tone: 'gold',
     tilt: 10,

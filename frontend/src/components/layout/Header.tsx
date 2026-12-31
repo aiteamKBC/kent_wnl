@@ -277,7 +277,6 @@ export function Header({ home = false }: { home?: boolean }) {
                 <Search size={22} strokeWidth={1.4} aria-hidden="true" />
                 {t('nav.search')}
               </Link>
-              <ThemeToggle />
               <ViewSwitch />
             </div>
             <ReadingToggle />

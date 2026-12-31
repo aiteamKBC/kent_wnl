@@ -57,12 +57,14 @@ def grouped_pieces(queryset):
     Names alone are not identities: unrelated pieces may share a PDF caption.
     """
     seen, ids = set(), []
-    for pk, slug, collection, custom_family, kind in queryset.values_list(
-        'pk', 'slug', 'collection__slug', 'collection__color_family', 'product_type_id'
+    for pk, slug, collection, custom_family, kind, variant_group in queryset.values_list(
+        'pk', 'slug', 'collection__slug', 'collection__color_family', 'product_type_id', 'variant_group'
     ):
         family = custom_family or next((k for k, members in COLOR_FAMILIES.items() if collection in members), None)
         prefix = collection + '-'
         key = (family, kind, slug[len(prefix):]) if family and slug.startswith(prefix) else ('product', pk)
+        if variant_group:
+            key = ('variant', kind, variant_group)
         if key not in seen:
             seen.add(key)
             ids.append(pk)

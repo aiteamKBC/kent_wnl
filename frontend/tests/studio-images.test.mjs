@@ -21,19 +21,29 @@ const manifest = JSON.parse(
   readFileSync(new URL('../src/assets/product-cutouts/manifest.json', import.meta.url), 'utf8'),
 )
 
-test('every reviewed source and its renditions select the same lossless cutout', () => {
+test('every reviewed source and its renditions select the same approved cutout', () => {
   for (const row of manifest) {
+    const asset = row.key === 'products/linora-nameplate/Kent-Linora-02-nameplate-bg' ? 'linora-nameplate.webp' : row.asset
     assert.equal(
       studioImageUrl(`https://cdn.test/media/public/${row.key}.png?version=1`),
-      `/assets/${row.asset}`,
+      `/assets/${asset}`,
     )
     if (row.key.startsWith('products/')) {
       assert.equal(
         studioImageUrl(`https://cdn.test/storage/kent-public/renditions/${row.key}/card.webp`),
-        `/assets/${row.asset}`,
+        `/assets/${asset}`,
       )
     }
   }
+})
+
+test('the cleaned Lilac clock resolves on original and rendition URLs only for that exact photo', () => {
+  for (const source of [
+    '/products/clean-20261229/lilac-clock-eebcaf7e5057.png',
+    '/renditions/products/clean-20261229/lilac-clock-eebcaf7e5057/card.webp?v=2',
+  ]) assert.equal(studioImageUrl(source), '/assets/lilac-clock.webp')
+  const other = '/products/clean-20261229/lilac-clock-other.png'
+  assert.equal(studioImageUrl(other), other)
 })
 
 test('unreviewed uploads, unrelated assets and missing images are unchanged', () => {

@@ -115,9 +115,9 @@ html #root :is(.k-btn, .kh-button, .btn, .kset-btn, .kh-help-button,
   .kh-promo-card-request, .site-quote-btn, .ka-launcher:not(.whatsapp-fab),
   .modal-actions button),
 html .kent-modal-layer :is(.k-btn, .btn, .choice) {
-  border-radius: 2px !important;
+  border-radius: 6px !important;
 }
-html #root .kh-signature button:not([role='radio']) { border-radius: 2px; }
+html #root .kh-signature button:not([role='radio']) { border-radius: 6px; }
 html:not([data-theme='dark']) #main .kent-home :is(.kh-promos, .kh-signature, .kh-catalogue, .kh-materials) {
   width: 100%;
   max-width: none;

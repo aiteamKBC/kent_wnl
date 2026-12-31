@@ -982,11 +982,14 @@ class PieceAdmin(Model3DAdminMixin, BaseProductAdmin):
         "price_display",
         "stock_badge",
         "status_badge",
+        "sold_individually",
         "edit_button",
     ]
+    list_editable = ["sold_individually"]
     list_display_links = ["primary_image"]
     list_filter = [
         *LIST_FILTERS,
+        "sold_individually",
         ("product_type", RelatedDropdownFilter),
         StockFilter,
         CopyReviewFilter,
@@ -1029,7 +1032,7 @@ class PieceAdmin(Model3DAdminMixin, BaseProductAdmin):
         (_("Finish"), {"fields": ["finishes", "default_finish"]}),
         (
             _("Visibility"),
-            {"fields": [("is_active", "is_featured")]},
+            {"fields": [("is_active", "is_featured"), "sold_individually", "variant_group"]},
         ),
         ("تفاصيل المنتج", {"classes": ["collapse"], "fields": [
             ("description_ar", "description_en"),

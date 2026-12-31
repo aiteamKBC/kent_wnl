@@ -35,6 +35,8 @@ import '@/styles/home-warm-reference.css'
 import '@/styles/clean-product-photos.css'
 import '@/styles/light-background.css'
 import '@/styles/home-card-elevation.css'
+import '@/styles/catalog-studio-background.css'
+import '@/styles/catalog-card-info.css'
 import '@/styles/light-wood-grain.css'
 
 captureUtm()

@@ -35,3 +35,4 @@ Thumbs.db
 
 # Deployment artefacts
 backups/
+/.tools/

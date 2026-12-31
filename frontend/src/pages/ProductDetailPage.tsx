@@ -13,6 +13,7 @@ import { ProductMedia, type MediaView } from '@/components/product/ProductMedia'
 import { TryOnDeskButton } from '@/components/product/TryOnDesk'
 import { ProductGrid } from '@/components/product/ProductGrid'
 import { SetDetail } from '@/components/product/SetDetail'
+import { ConsumerProtection } from '@/components/order/ConsumerProtection'
 import { AccordionItem } from '@/components/ui/Accordion'
 import { ErrorState } from '@/components/ui/States'
 import { ApiError } from '@/lib/api'
@@ -187,7 +188,7 @@ export default function ProductDetailPage() {
               </div>
 
               {/* ── Action buttons (matches the set-detail layout) ── */}
-              {product.in_stock !== false && (
+              {product.sold_individually && product.in_stock !== false && (
                 <div className="mt-8 flex items-center gap-3">
                   <span className="text-sm text-fg-muted">
                     {tr('الكمية', 'Quantity')}
@@ -195,8 +196,9 @@ export default function ProductDetailPage() {
                   <QtyStepper value={qty} onChange={setQty} max={product.stock_left ?? 20} />
                 </div>
               )}
+              <ConsumerProtection />
               <div className="set-detail-actions mt-6">
-                <ActionGate group="pieces" action="buy"><button
+                {product.sold_individually && <ActionGate group="pieces" action="buy"><button
                   type="button"
                   className="k-btn k-btn-primary set-detail-buy"
                   disabled={product.in_stock === false || color.busy}
@@ -208,8 +210,8 @@ export default function ProductDetailPage() {
                 >
                   <CreditCard size={18} strokeWidth={1.5} aria-hidden="true" />
                   {tr('اشترِ الآن', 'Buy now')}
-                </button></ActionGate>
-                <ActionGate group="pieces" action="cart"><button
+                </button></ActionGate>}
+                {product.sold_individually && <ActionGate group="pieces" action="cart"><button
                   type="button"
                   className="k-btn k-btn-outline set-detail-cart"
                   disabled={color.busy}
@@ -223,7 +225,7 @@ export default function ProductDetailPage() {
                   {cart.inCart
                     ? tr('إزالة من السلة', 'Remove from cart')
                     : tr('أضف إلى السلة', 'Add to cart')}
-                </button></ActionGate>
+                </button></ActionGate>}
                 <div className="set-detail-extras">
                   {product.is_personalizable && product.product_type === 'nameplates' ? (
                     <ActionGate group="pieces" action="personalize"><Link
@@ -265,7 +267,7 @@ export default function ProductDetailPage() {
                 </div>
               </div>
 
-              {!line && product.in_stock !== false && (
+              {product.sold_individually && !line && product.in_stock !== false && (
                 <p className="mt-3 text-sm text-fg-muted">
                   {tr('أرسلي طلب الشراء الآن؛ نؤكد السعر والتوصيل قبل التنفيذ، بدون تحصيل مبلغ الآن.', 'Submit a purchase request now; we will confirm price and delivery before production. No payment is collected now.')}
                 </p>
