@@ -11,6 +11,18 @@ from apps.orders.nameplate_ornaments import ORNAMENTS
 # Engraving lettering offered on the personalization page (frontend lib/nameplate.ts).
 # Arabic scripts, then the Latin typefaces (for a name written in English).
 ENGRAVING_STYLES = [
+    "af-jeddah",
+    "aga-abasan",
+    "aga-sindibad",
+    "al-homam",
+    "al-hor",
+    "alahram",
+    "arial-unicode",
+    "b-zar",
+    "bassam-ostorah",
+    "diwani-letter",
+    "mcs-topaz",
+    "tahoma",
     "classic",
     "naskh",
     "ruqaa",
@@ -62,6 +74,13 @@ class PersonalizationDetails(serializers.Serializer):
             raise serializers.ValidationError(
                 {"line1": "Please enter the name / يرجى كتابة الاسم"}
             )
+        if attrs.get("line1") or attrs.get("line2"):
+            from apps.orders.engraving import UnsupportedText, validate_letters
+
+            try:
+                validate_letters(attrs["style"], attrs.get("line1", ""), attrs.get("line2", ""))
+            except UnsupportedText as exc:
+                raise serializers.ValidationError({"style": str(exc)}) from exc
         return attrs
 
 

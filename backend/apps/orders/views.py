@@ -49,6 +49,40 @@ from .services import (
 logger = logging.getLogger(__name__)
 
 
+class EngravingFontsView(APIView):
+    authentication_classes = []
+    permission_classes = [AllowAny]
+    parser_classes = [JSONParser]
+
+    def post(self, request):
+        from .engraving import STYLES, UnsupportedText, validate_letters
+
+        if refusal := guard_form_post(request, "engraving-fonts", rate="120/m"):
+            return refusal
+        data = request.data
+        if not isinstance(data, dict):
+            return Response(status=400)
+        name, title = data.get("line1", ""), data.get("line2", "")
+        styles = data.get("styles")
+        if not (
+            isinstance(name, str) and len(name) <= 60
+            and isinstance(title, str) and len(title) <= 80
+            and isinstance(styles, list) and 1 <= len(styles) <= len(STYLES)
+            and all(isinstance(s, str) and s in STYLES for s in styles)
+        ):
+            return Response(status=400)
+        compatible = []
+        for style in dict.fromkeys(styles):
+            try:
+                validate_letters(style, name.strip(), title.strip())
+            except UnsupportedText:
+                continue
+            compatible.append(style)
+        response = Response({"styles": compatible})
+        add_never_cache_headers(response)
+        return response
+
+
 class ShippingZoneListView(PublicReadMixin, generics.ListAPIView):
     """GET /api/shipping-zones/ → active governorates and their fees (spec §11)."""
 

@@ -25,6 +25,9 @@ function page(query = '', products = {}, candidates = [], fee = null, snapshotFa
     setState: (data) => Object.assign(cart, data),
   })
   const mocks = {
+    '@/lib/useEngravingFonts': {
+      useEngravingFonts: (_, title) => ({ styles: title === 'unsupported-for-naskh' ? ['ruqaa'] : ['naskh', 'ruqaa'] }),
+    },
     'react/jsx-runtime': { jsx, jsxs: jsx },
     react: {
       useId: () => 'font',
@@ -102,6 +105,22 @@ function page(query = '', products = {}, candidates = [], fee = null, snapshotFa
     nodes: () => nodes,
   }
 }
+test('changing the title blocks submission until an explicit compatible choice', async () => {
+  const app = page('name=Ahmed')
+  app.nodes().find(n => n.props?.name === 'engravingTitle').props.onChange({ target: { value: 'unsupported-for-naskh' } })
+  app.render()
+  assert.equal(app.find('FontPicker').props.value, 'naskh')
+  assert.equal(app.custom().props.disabled, true)
+  app.find('form').props.onSubmit({ preventDefault() {} })
+  assert.equal(app.quotes.length, 0)
+  app.find('FontPicker').props.onChange('ruqaa')
+  app.render()
+  assert.equal(app.custom().props.disabled, false)
+  app.find('form').props.onSubmit({ preventDefault() {} })
+  await new Promise(setImmediate)
+  assert.equal(app.quotes[0].requestDetails.style, 'ruqaa')
+})
+
 function product(slug, plate = false) {
   return {
     slug,

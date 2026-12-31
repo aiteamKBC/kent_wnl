@@ -5,14 +5,11 @@ import {
   ENGRAVING_FONTS,
   engravingFont,
   fontFor,
-  isArabic,
   type EngravingStyle,
 } from '@/lib/nameplate'
 import { useLang } from '@/lib/useLang'
 
 const OFFERED = ENGRAVING_FONTS.filter((f) => !('hidden' in f && f.hidden))
-const ARABIC = OFFERED.filter((f) => f.group === 'ar')
-const LATIN = OFFERED.filter((f) => f.group === 'en')
 
 /**
  * The lettering picker: a closed field showing the chosen script and its typeface, opening
@@ -24,12 +21,17 @@ export function FontPicker({
   onChange,
   sample,
   labelId,
+  styles,
 }: {
   value: EngravingStyle
   onChange: (style: EngravingStyle) => void
   sample: string
   labelId: string
+  styles: readonly EngravingStyle[]
 }) {
+  const options = OFFERED.filter((font) => styles.includes(font.id))
+  const arabic = options.filter((f) => f.group === 'ar')
+  const latinFonts = options.filter((f) => f.group === 'en')
   const lang = useLang()
   const tr = (ar: string, en: string) => (lang === 'ar' ? ar : en)
   const id = useId()
@@ -58,18 +60,20 @@ export function FontPicker({
 
   /** Opening starts on the chosen lettering. */
   function openList() {
-    setActive(value)
+    if (!options.length) return
+    setActive(styles.includes(value) ? value : options[0].id)
     setOpen(true)
   }
 
   function choose(style: EngravingStyle) {
+    if (!styles.includes(style)) return
     onChange(style)
     setOpen(false)
     trigger.current?.focus()
   }
 
   function onListKey(event: KeyboardEvent) {
-    const order = OFFERED.map((f) => f.id as EngravingStyle)
+    const order = options.map((f) => f.id as EngravingStyle)
     const at = order.indexOf(active)
     const move = (to: number) => {
       event.preventDefault()
@@ -92,7 +96,7 @@ export function FontPicker({
   const option = (font: (typeof OFFERED)[number], latin: boolean) => {
     const style = font.id as EngravingStyle
     const selected = style === value
-    const text = latin ? font.font : isArabic(sample) ? sample : 'الاسم الكريم'
+    const text = sample || (latin ? font.font : 'الاسم الكريم')
     const set = fontFor(style, text)
     return (
       <div
@@ -107,10 +111,10 @@ export function FontPicker({
         {latin ? (
           <span
             className="font-picker-sample"
-            dir="ltr"
+            dir="auto"
             style={{ fontFamily: set.family, fontWeight: set.weight }}
           >
-            {font.font}
+            {text}
           </span>
         ) : (
           <>
@@ -138,6 +142,7 @@ export function FontPicker({
       <button
         ref={trigger}
         type="button"
+        disabled={!options.length}
         className="field font-picker-trigger"
         aria-haspopup="listbox"
         aria-expanded={open}
@@ -172,18 +177,18 @@ export function FontPicker({
           aria-activedescendant={optionId(active)}
           onKeyDown={onListKey}
         >
-          <div role="group" aria-labelledby={`${id}-ar`}>
+          {arabic.length > 0 && <div role="group" aria-labelledby={`${id}-ar`}>
             <p id={`${id}-ar`} className="font-picker-group">
               {tr('الخطوط العربية', 'Arabic scripts')}
             </p>
-            {ARABIC.map((font) => option(font, false))}
-          </div>
-          <div role="group" aria-labelledby={`${id}-en`} className="font-picker-latin">
+            {arabic.map((font) => option(font, false))}
+          </div>}
+          {latinFonts.length > 0 && <div role="group" aria-labelledby={`${id}-en`} className="font-picker-latin">
             <p id={`${id}-en`} className="font-picker-group" lang="en">
               English
             </p>
-            <div>{LATIN.map((font) => option(font, true))}</div>
-          </div>
+            <div>{latinFonts.map((font) => option(font, true))}</div>
+          </div>}
         </div>
       )}
     </div>

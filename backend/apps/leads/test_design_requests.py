@@ -185,10 +185,17 @@ class DesignRequestTests(TestCase):
         self.assertEqual(self.post(data).status_code, 400)
         self.assertFalse(QuoteRequest.objects.exists())
 
-    def test_all_engraving_fonts_are_accepted(self):
+    def test_engraving_styles_only_accept_supported_text(self):
+        from apps.orders.engraving import STYLES
+        self.assertEqual(set(ENGRAVING_STYLES), set(STYLES))
         for style in ENGRAVING_STYLES:
             with self.subTest(style=style):
                 details = PersonalizationDetails(data={"line1": "Ahmed", "style": style})
+                if style in {"af-jeddah", "diwani-letter", "b-zar", "mcs-topaz", "alahram",
+                             "al-hor", "al-homam", "aga-sindibad", "aga-abasan"}:
+                    self.assertFalse(details.is_valid())
+                    self.assertIn("style", details.errors)
+                    continue
                 self.assertTrue(details.is_valid(), details.errors)
                 self.assertEqual(details.validated_data["style"], style)
 

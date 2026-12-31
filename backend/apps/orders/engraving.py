@@ -62,14 +62,30 @@ def load_font(filename):
     return tt, font
 
 
-def shaped_line(text, style, line='name'):
+class UnsupportedText(ValueError):
+    def __init__(self):
+        super().__init__("الخط لا يدعم النص. اختر خطًا آخر. / Choose a font that supports this text.")
+
+
+def validate_letters(style, name, title=""):
+    shaped_line(name, style, "name", check_only=True)
+    shaped_line(title, style, "title", check_only=True)
+
+
+def shaped_line(text, style, line='name', *, check_only=False):
     if not text.strip(): return []
     script = 'ar' if ARABIC.search(text) else 'en'
     tt, font = load_font(STYLES[style][f'{script}_{line}'])
-    visual = get_display(text)
+    try:
+        visual = get_display(text)
+    except AssertionError as exc:
+        raise UnsupportedText() from exc
     # Bidi establishes visual run order; HarfBuzz joins Arabic in logical run order.
     runs = re.split(f'({ARABIC.pattern})', visual)
-    glyphs = tt.getGlyphSet(); order = tt.getGlyphOrder()
+    if not check_only:
+        glyphs = tt.getGlyphSet()
+        order = tt.getGlyphOrder()
+    visible = False
     output = []; cursor = 0
     for run in runs:
         if not run: continue
@@ -79,10 +95,17 @@ def shaped_line(text, style, line='name'):
         hb.shape(font, buffer)
         for info, position in zip(buffer.glyph_infos, buffer.glyph_positions):
             if info.codepoint == 0:
-                raise ValueError('الخط المختار لا يدعم أحد الأحرف. اختاري خطًا آخر أو راجعي النص.')
+                raise UnsupportedText()
+            extents = font.get_glyph_extents(info.codepoint)
+            if extents and extents.width and extents.height:
+                visible = True
+            if check_only:
+                continue
             pen = OutlinePen(glyphs); glyphs[order[info.codepoint]].draw(pen)
             output.append([[(x+cursor+position.x_offset, y+position.y_offset) for x, y in contour] for contour in pen.contours])
             cursor += position.x_advance
+    if not visible:
+        raise UnsupportedText()
     return output
 
 

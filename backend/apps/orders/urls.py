@@ -5,6 +5,7 @@ from . import views
 app_name = "orders"
 
 urlpatterns = [
+    path("engraving-fonts/", views.EngravingFontsView.as_view(), name="engraving-fonts"),
     path("checkout-options/", views.CheckoutOptionsView.as_view(), name="checkout-options"),
     path("shipping-zones/", views.ShippingZoneListView.as_view(), name="shipping-zone-list"),
     path("orders/", views.OrderCreateView.as_view(), name="order-create"),

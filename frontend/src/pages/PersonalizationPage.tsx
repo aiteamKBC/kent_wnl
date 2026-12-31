@@ -7,6 +7,7 @@ import { Check, CheckCheck, Package, ShoppingCart, SlidersHorizontal } from 'luc
 import { useId, useState } from 'react'
 import { Link, Navigate, useNavigate, useSearchParams } from 'react-router-dom'
 import { FontPicker } from '@/components/product/FontPicker'
+import { useEngravingFonts } from '@/lib/useEngravingFonts'
 import { NameplatePhoto } from '@/components/product/NameplatePhoto'
 import { RequestFiles } from '@/components/ui/RequestFiles'
 import { RuleTitle } from '@/components/home/ShopBits'
@@ -61,6 +62,8 @@ export default function PersonalizationPage() {
     ['logo', 'signature'].includes(params.get('mode') ?? '') ? params.get('mode')! : 'name',
   )
   const [style, setStyle] = useState<EngravingStyle>(DEFAULT_ENGRAVING)
+  const fonts = useEngravingFonts(name.trim(), title.trim())
+  const blocked = !fonts.styles.includes(style)
   // From the set page: its finish and quantity come along.
   const [pickedFinish, setFinish] = useState(() => params.get('finish') ?? '')
   const [files, setFiles] = useState<File[]>([])
@@ -251,6 +254,7 @@ export default function PersonalizationPage() {
           className="signature-controls"
           onSubmit={(event) => {
             event.preventDefault()
+            if (blocked || busy) return
             if (canBuy && !isSet) finishDesign()
             else void requestDesign()
           }}
@@ -340,14 +344,21 @@ export default function PersonalizationPage() {
               <div className="signature-row">
                 <span id={fontLabel}>{tr('خط الكتابة', 'Lettering')}</span>
                 <FontPicker
+                  key={fonts.styles.join(',')}
+                  styles={fonts.styles}
                   value={style}
                   onChange={setStyle}
-                  sample={name.trim() || tr('الاسم الكريم', 'Your name')}
+                  sample={name.trim() || title.trim()}
                   labelId={fontLabel}
                 />
-                <small className="signature-hint">
-                  {tr('اختر الخط وشاهد المعاينة', 'Pick a lettering and see the preview')}
+                <small className="signature-hint" role="status">
+                  {fonts.loading ? tr('بنفحص الخطوط…', 'Checking fonts…')
+                    : fonts.failed ? tr('تعذّر فحص الخطوط.', 'Could not check fonts.')
+                    : !fonts.styles.length ? tr('مفيش خط يدعم كل الحروف. راجع الاسم والمسمّى والرموز.', 'No font supports all characters. Check the name, title and symbols.')
+                    : blocked ? tr('الخط المختار مش بيدعم النص. اختار خط تاني من القائمة.', 'This font cannot display your text. Choose another font.')
+                    : tr('اختر الخط وشاهد المعاينة', 'Pick a lettering and see the preview')}
                 </small>
+                {fonts.failed && <button type="button" onClick={fonts.retry}>{tr('إعادة المحاولة', 'Retry')}</button>}
               </div>
             </>
           )}
@@ -468,7 +479,7 @@ export default function PersonalizationPage() {
           )}
           {(
             <>
-              <button type="submit" className="k-btn k-btn-primary signature-buy" disabled={busy || Boolean(productSlug && (!selected.data || !plateSource || !plateSlug || product?.in_stock === false))}>
+              <button type="submit" className="k-btn k-btn-primary signature-buy" disabled={blocked || busy || Boolean(productSlug && (!selected.data || !plateSource || !plateSlug || product?.in_stock === false))}>
                 <ShoppingCart size={23} />
                 {busy ? tr('جاري تجهيز الطلب...', 'Preparing request...') : product ? tr('شراء', 'Buy') : tr('إرسال طلب التخصيص', 'Submit personalization request')}
               </button>
@@ -493,8 +504,8 @@ export default function PersonalizationPage() {
                 src={plateSource}
                 productPhoto
                 alt={plate?.name ?? componentPlate?.name ?? ''}
-                name={name.trim()}
-                title={title.trim()}
+                name={blocked ? '' : name.trim()}
+                title={blocked ? '' : title.trim()}
                 style={style}
                 engraving={engraving}
                 logos={files}
@@ -550,7 +561,7 @@ export default function PersonalizationPage() {
           type="submit"
           form={formId}
           className="k-btn k-btn-primary signature-custom-submit"
-          disabled={busy || Boolean(productSlug && !selected.data)}
+          disabled={blocked || busy || Boolean(productSlug && !selected.data)}
         >
           {product ? tr('شراء بالتخصيص', 'Buy with personalization') : tr('إرسال طلب التخصيص', 'Submit personalization request')}
         </button>

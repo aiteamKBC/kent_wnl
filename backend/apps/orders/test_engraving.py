@@ -7,7 +7,7 @@ from django.test import TestCase
 from django.contrib.auth.models import User
 from django.urls import reverse
 
-from .engraving import STYLES, dxf_artwork, layout, png_proof
+from .engraving import STYLES, UnsupportedText, dxf_artwork, layout, png_proof
 from .tests import OrderFixtures
 from .models import Order, OrderItem
 from apps.leads.models import QuoteRequest
@@ -99,14 +99,41 @@ class EngravingAdminTests(OrderFixtures, TestCase):
 
 
 class EngravingArtworkTests(SimpleTestCase):
-    def test_every_font_shapes_arabic_and_english_inside_work_area(self):
+    def test_compatible_fonts_fit_work_area_and_unsupported_exports_fail(self):
+        arabic_only = {'af-jeddah', 'diwani-letter', 'b-zar', 'alahram', 'al-hor',
+                       'al-homam', 'aga-sindibad', 'aga-abasan'}
         for style in STYLES:
             for name in ['أحمد محمد', 'Ahmed Mohamed', 'د. Ahmed 123']:
                 with self.subTest(style=style, name=name):
-                    glyphs = layout({'line1': name, 'line2': 'المدير التنفيذي', 'style': style}, 180, 50)
+                    details = {'line1': name, 'line2': 'المدير التنفيذي', 'style': style}
+                    if style == 'mcs-topaz' or (style in arabic_only and 'Ahmed' in name):
+                        with self.assertRaises(UnsupportedText):
+                            layout(details, 180, 50)
+                        continue
+                    glyphs = layout(details, 180, 50)
                     points = [p for g in glyphs for c in g for p in c]
                     self.assertTrue(points)
                     self.assertTrue(all(0 <= x <= 180 and 0 <= y <= 50 for x, y in points))
+
+
+    def test_picker_uses_name_and_title_without_switching_fonts(self):
+        url = reverse('orders:engraving-fonts')
+        styles = ['af-jeddah', 'tahoma', 'arial-unicode', 'mcs-topaz']
+        for name, title, expected in [
+            ('أحمد محمد', '', styles[:3]),
+            ('Ahmed Mohamed', '', styles[1:3]),
+            ('أحمد محمد', 'CEO', styles[1:3]),
+            ('د. Ahmed 123', '', styles[1:3]),
+            ('😀', '', []),
+        ]:
+            with self.subTest(name=name, title=title):
+                response = self.client.post(url, {'line1': name, 'line2': title, 'styles': styles},
+                                            content_type='application/json')
+                self.assertEqual(response.status_code, 200)
+                self.assertEqual(response.json()['styles'], expected)
+                self.assertIn('no-store', response['Cache-Control'])
+        for bad in (['unknown'], [{}], []):
+            self.assertEqual(self.client.post(url, {'styles': bad}, content_type='application/json').status_code, 400)
 
     def test_dxf_is_closed_millimetre_geometry_and_png_is_transparent(self):
         details = {'line1': 'أحمد محمد', 'line2': 'CEO', 'style': 'classic', 'engraving': 'silver'}

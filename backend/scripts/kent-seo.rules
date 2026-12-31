@@ -1,0 +1,1 @@
+RewriteRule ^/?(robots[.]txt|sitemap[.]xml)$ http://kent-wnl/$1 [P,L]

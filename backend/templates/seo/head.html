@@ -5,7 +5,7 @@
 {% for code, href in alternates.items %}<link data-rh="true" rel="alternate" hreflang="{{ code }}" href="{{ href }}">{% endfor %}
 {% if alternates %}<link data-rh="true" rel="alternate" hreflang="x-default" href="{{ alternates.ar }}">{% endif %}
 <meta data-rh="true" property="og:type" content="website">
-<meta data-rh="true" property="og:site_name" content="Kent Fine Touch">
+<meta data-rh="true" property="og:site_name" content="{% if lang == 'ar' %}كنت فاين تاتش{% else %}Kent Fine Touch{% endif %}">
 <meta data-rh="true" property="og:title" content="{{ title }}">
 <meta data-rh="true" property="og:description" content="{{ description }}">
 <meta data-rh="true" property="og:url" content="{{ canonical }}">

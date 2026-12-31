@@ -13,6 +13,7 @@ from django.utils.translation import override
 from django.views.decorators.http import require_safe
 
 from apps.catalog.models import Collection, Product
+from apps.catalog.serializers import pick_tile_images
 
 from .models import Page, SiteSettings
 
@@ -28,14 +29,14 @@ PAGES = {
         ),
     ),
     "": (
-        ("أطقم وإكسسوارات مكاتب تنفيذية", "Executive desk sets and accessories"),
+        ("أطقم مكاتب تنفيذية وإكسسوارات مكتبية في مصر", "Executive desk sets and accessories in Egypt"),
         (
             "اكتشف أطقم وإكسسوارات المكاتب من كنت، وخصص لوحة اسمك بنقش ذهبي أو فضي أو أسود، مع طلبات الشركات في مصر.",
             "Explore Kent desk sets and accessories, nameplates with gold, silver or black engraving, and corporate orders in Egypt.",
         ),
     ),
     "sets": (
-        ("أطقم المكاتب", "Desk sets"),
+        ("أطقم مكاتب من الخشب والجلد", "Wood and leather desk sets"),
         (
             "تصفح أطقم المكاتب الخشبية والجلدية من كنت، وقارن القطع والتشطيبات لاختيار الطقم المناسب لمساحة عملك.",
             "Browse Kent wood and leather desk sets. Compare pieces and finishes to find the right set for your workspace.",
@@ -116,6 +117,33 @@ def clean(text):
     return " ".join(strip_tags(text or "").split())
 
 
+def product_copy(product, lang):
+    title = clean(getattr(product, f"seo_title_{lang}") or "")
+    if not title:
+        title = product.name
+        if product.is_full_set and (product.piece_count or 0) > 2:
+            count = product.piece_count
+            units = "قطع" if 3 <= count <= 10 else "قطعة"
+            title += f" — {count} {units}" if lang == "ar" else f" — {count} pieces"
+    custom = clean(getattr(product, f"seo_description_{lang}") or "")
+    if custom:
+        return title, custom
+    details = clean(product.short_description or "") or clean(product.description or "")
+    if not details:
+        group = product.collection.name
+        details = (
+            f"تعرّف على {product.name} ضمن مجموعة {group} من كنت."
+            if lang == "ar" else f"Explore {product.name} in the {group} collection from Kent."
+        )
+    if product.can_personalize:
+        engraving = (
+            "خصّص لوحة الاسم بنقش ذهبي أو فضي أو أسود."
+            if lang == "ar" else "Personalize the nameplate with gold, silver or black engraving."
+        )
+        details = f"{engraving} {details}"
+    return title, details
+
+
 def metadata(path):
     parts = urlsplit(path)
     match = re.fullmatch(r"/(ar|en)(?:/(.*?))?/?", parts.path)
@@ -130,6 +158,8 @@ def metadata(path):
     indexable = route in PAGES
     image = ""
     schema = []
+    parent = None
+    product_name = None
     with override(lang):
         site = SiteSettings.objects.first()
         if site and site.default_og_image:
@@ -137,31 +167,27 @@ def metadata(path):
         if route.startswith("products/"):
             product = (
                 Product.objects.filter(slug=route[9:], is_active=True, collection__is_active=True)
+                .select_related("collection", "product_type")
                 .prefetch_related("images")
                 .first()
             )
             if product:
                 indexable = True
-                title = getattr(product, f"seo_title_{lang}") or product.name
-                description = (
-                    getattr(product, f"seo_description_{lang}")
-                    or product.short_description
-                    or product.description
-                    or product.name
-                )
-                if product.can_personalize:
-                    engraving_description = (
-                        'تخصيص لوحة الاسم بنقش ذهبي أو فضي أو أسود.'
-                        if lang == 'ar' else 'Nameplate personalization with gold, silver or black engraving.'
-                    )
-                    description = f'{engraving_description} {description}'
-                photo = next((p for p in product.images.all() if p.is_primary), None) or next(
-                    iter(product.images.all()), None
-                )
+                title, description = product_copy(product, lang)
+                product_name = product.name
+                parent = {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": product.collection.name,
+                    "item": absolute(f"/{lang}/collections/{product.collection.slug}"),
+                }
+                photo, _ = pick_tile_images(product)
+                product_image = ""
                 if photo and photo.get_url():
-                    image = absolute(photo.get_url())
+                    product_image = absolute(photo.get_url())
                 elif product.card_image:
-                    image = absolute(product.card_image.url)
+                    product_image = absolute(product.card_image.url)
+                image = product_image or image
                 item = {
                     "@context": "https://schema.org",
                     "@type": "Product",
@@ -170,8 +196,8 @@ def metadata(path):
                     "url": canonical,
                     "brand": {"@type": "Brand", "name": BRAND},
                 }
-                if image:
-                    item["image"] = [image]
+                if product_image:
+                    item["image"] = [product_image]
                 if product.code:
                     item["sku"] = product.code
                 if (
@@ -283,13 +309,22 @@ def metadata(path):
                         "name": "الرئيسية" if lang == "ar" else "Home",
                         "item": absolute(f"/{lang}"),
                     },
-                    {"@type": "ListItem", "position": 2, "name": clean(title), "item": canonical},
+                    *([parent] if parent else []),
+                    {
+                        "@type": "ListItem",
+                        "position": 3 if parent else 2,
+                        "name": product_name or clean(title),
+                        "item": canonical,
+                    },
                 ],
             }
         )
+    summary = clean(description)
+    if len(summary) > 170:
+        summary = summary[:169].rsplit(" ", 1)[0].rstrip("،,;:") + "…"
     return {
         "title": clean(title) + " | " + BRAND_TITLE[lang],
-        "description": clean(description)[:170],
+        "description": summary,
         "canonical": canonical,
         "lang": lang,
         "image": image,

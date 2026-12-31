@@ -1,0 +1,1 @@
+RewriteRule ^/?((?:ar|en)(?:/products/[-A-Za-z0-9_]+)?/?)$ http://kent-wnl/$1 [P,L]
