@@ -1,9 +1,8 @@
 import { stageAttributes } from '@/lib/productPresentation'
 import { studioImage } from '@/lib/studioImages'
 import { CatalogImage } from './CatalogImage'
-import { ArrowLeft, ArrowRight } from 'lucide-react'
+import { CatalogCardInfo } from './CatalogCardInfo'
 import { Link } from 'react-router-dom'
-import { formatPrice } from '@/lib/format'
 import { useSetCardSelection } from '@/lib/useSetCardSelection'
 import { setTitle } from '@/lib/shop'
 import type { ProductTile } from '@/lib/types'
@@ -13,7 +12,6 @@ import { lp, useLang } from '@/lib/useLang'
 export function SetRowCard({ product }: { product: ProductTile }) {
   const lang = useLang()
   const tr = (ar: string, en: string) => (lang === 'ar' ? ar : en)
-  const Arrow = lang === 'ar' ? ArrowLeft : ArrowRight
   const selection = useSetCardSelection(product, true)
   const { active, source, colors } = selection
   const to = lp(lang, selection.to)
@@ -21,7 +19,7 @@ export function SetRowCard({ product }: { product: ProductTile }) {
   const title = setTitle(active, lang)
 
   return (
-    <article className="kset-card">
+    <article className="kset-card catalog-reference-card">
       <Link to={to} className="kset-media" {...stageAttributes(active, source)} tabIndex={-1} aria-hidden="true">
         {image && (
           <CatalogImage
@@ -33,15 +31,7 @@ export function SetRowCard({ product }: { product: ProductTile }) {
           />
         )}
       </Link>
-      <div className="kset-body">
-        <div className="kset-text">
-          <h2 className="kset-title">
-            <Link to={to}>
-              {title}
-              <span className="sr-only"> — {active.name}</span>
-            </Link>
-          </h2>
-          <p className="kset-subtitle">{active.subtitle || active.name}</p>
+      <CatalogCardInfo product={active} title={title} to={to}>
           {colors.length > 0 && (
             <ul
               className="kset-colors"
@@ -69,19 +59,7 @@ export function SetRowCard({ product }: { product: ProductTile }) {
               })}
             </ul>
           )}
-        </div>
-        <p className="kset-price">
-          {active.price !== null ? (
-            <span className="num">{formatPrice(active.price, lang)}</span>
-          ) : (
-            tr('السعر عند الطلب', 'Price on request')
-          )}
-        </p>
-        <Link to={to} className="kset-btn">
-          {tr('اكتشف الطقم', 'Discover the set')}
-          <Arrow size={18} strokeWidth={1.5} aria-hidden="true" />
-        </Link>
-      </div>
+      </CatalogCardInfo>
     </article>
   )
 }

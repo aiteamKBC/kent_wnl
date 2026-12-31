@@ -1,0 +1,190 @@
+﻿/* Catalogue controls retain their existing layout and theme. */
+.pdf-catalogue { padding-top:110px; padding-bottom:72px; }
+.pdf-book-heading { display:flex; align-items:center; justify-content:space-between; gap:24px; margin:20px 0 28px; }
+.pdf-book-heading h1 { font-size:clamp(28px,3.3vw,48px); margin:8px 0; }
+.pdf-book-heading p { color:var(--fg-muted); }
+.pdf-book-eyebrow { font-size:11px; letter-spacing:.28em; }
+.pdf-book-heading a { white-space:nowrap; border-bottom:1px solid currentColor; }
+.pdf-book-toolbar { display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; margin:20px auto; max-width:1100px; }
+.pdf-book-toolbar label,.pdf-book-zoom { display:flex; align-items:center; gap:10px; }
+.pdf-book-toolbar select {
+  max-width:min(330px,50vw); background:var(--surface); border:1px solid var(--line);
+  border-radius:6px; padding:9px 32px 9px 12px; color:var(--fg);
+  appearance:none; -webkit-appearance:none; -moz-appearance:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='7' viewBox='0 0 12 7'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23a09080' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat; background-position:right 10px center; background-size:12px;
+  cursor:pointer; font-size:14px;
+}
+[dir='rtl'] .pdf-book-toolbar select,.pdf-book-toolbar select:dir(rtl) { padding:9px 12px 9px 32px; background-position:left 10px center; }
+.pdf-book-zoom { padding:10px 14px; border:1px solid var(--line); border-radius:6px; }
+
+/* The masks shape paper only, never the printed page. Its complete rectangle
+   sits below the highest point of the gutter, with its own original ratio. */
+.pdf-book-desk {
+  --paper-top:#fffdf7;
+  --paper-ivory:#faf4e9;
+  --paper-middle:#ebdfcd;
+  --paper-left:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath fill='white' d='M0 1.5 C30 1 76 -1 94 1 Q98 1.2 100 2.4 L100 99.6 Q96 99.2 90 99.3 C60 99.8 25 99.7 0 99.5Z'/%3E%3C/svg%3E");
+  --paper-right:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath fill='white' d='M0 2.4 Q2 1.2 6 1 C24 -1 70 1 100 1.5 L100 99.5 C75 99.7 40 99.8 10 99.3 Q4 99.2 0 99.6Z'/%3E%3C/svg%3E");
+  position:relative;
+  padding:clamp(26px,3vw,48px) clamp(24px,3vw,50px) 38px;
+  border-radius:6px;
+  background:radial-gradient(ellipse at 50% 40%,#39251a 0%,#20120c 65%,#130a06 100%);
+  overflow:hidden;
+}
+.pdf-book-desk::after {
+  content:''; position:absolute; inset:auto 10% 14px; height:20px;
+  border-radius:50%; background:#09050365; filter:blur(14px); pointer-events:none;
+}
+.pdf-book-binding {
+  position:relative;
+  width:min(100%,1500px,calc(max(360px,100svh - 240px) * var(--book-page-ratio) * 1.94));
+  margin:auto; padding:0;
+  isolation:isolate;
+}
+.pdf-book-cover {
+  position:absolute; inset:1.5% calc(-1 * var(--right-stack) - 5px) -4px calc(-1 * var(--left-stack) - 5px);
+  z-index:-3; border-radius:5px;
+  background:linear-gradient(135deg,#493124,#382318 45%,#281911);
+  box-shadow:0 28px 50px #0004,0 10px 20px #0003,0 2px 5px #0003;
+  pointer-events:none;
+}
+/* Eight separate offset sheets form an ivory fan, rather than striped borders. */
+.pdf-paper-stack { position:absolute; top:0; bottom:0; width:50%; z-index:-1; pointer-events:none; }
+.stack-left { left:0; --paper-mask:var(--paper-left); --stack-offset:calc(-1 * var(--left-stack)); }
+.stack-right { right:0; --paper-mask:var(--paper-right); --stack-offset:var(--right-stack); }
+.pdf-paper-stack i {
+  position:absolute; inset:0;
+  transform:translate(calc(var(--stack-offset) * var(--sheet) / 8),calc(var(--sheet) * .55px));
+  pointer-events:none;
+}
+.pdf-paper-stack i::before,.pdf-paper-stack i::after {
+  content:''; position:absolute; inset:0;
+  mask:var(--paper-mask) center / 100% 100% no-repeat;
+  background:#cdb99e;
+}
+.pdf-paper-stack i::after { inset:0 0 1px; background:var(--paper-ivory); }
+.pdf-paper-stack i:nth-child(3n)::after { background:#f4ebdd; }
+.pdf-paper-stack i:nth-child(3n + 1)::after { background:#ebdfcd; }
+
+.pdf-book { position:relative; display:flex; width:100%; margin:auto; perspective:2000px; isolation:isolate; touch-action:pan-y pinch-zoom; }
+.pdf-book-page {
+  position:relative; display:block; flex:0 0 50%; width:50%;
+  aspect-ratio:calc(var(--book-page-ratio) * .97);
+  border:0; padding:0; background:transparent; cursor:pointer;
+  box-sizing:border-box; overflow:visible;
+}
+.pdf-book-page::before,.pdf-book-face-content::before {
+  content:''; position:absolute; inset:0; pointer-events:none;
+  background:var(--paper-top);
+  mask:var(--paper-mask) center / 100% 100% no-repeat;
+}
+.pdf-book-page.is-left { --paper-mask:var(--paper-left); }
+.pdf-book-page.is-right { --paper-mask:var(--paper-right); }
+.pdf-book-page > img,.pdf-book-page > .pdf-book-endpaper,
+.pdf-book-face-content > img,.pdf-book-face-content > .pdf-book-endpaper {
+  position:absolute; left:0; top:2.4%; width:100%; height:97%;
+  display:block; object-fit:contain; user-select:none;
+}
+/* Recessed gutter: narrow translucent shading, no spine element or dividing bar. */
+.pdf-book-page.is-left::after,.pdf-book-page.is-right::after {
+  content:''; position:absolute; top:2.4%; bottom:.4%;
+  width:clamp(16px,3vw,48px); pointer-events:none;
+}
+.pdf-book-page.is-left::after { right:0; background:linear-gradient(to left,#23140a3d,#301d0f21 18%,#442c1a0e 45%,transparent); }
+.pdf-book-page.is-right::after { left:0; background:linear-gradient(to right,#23140a33,#301d0f1c 18%,#442c1a0b 45%,transparent); }
+.pdf-book-page:disabled { cursor:default; opacity:1; }
+.pdf-book-endpaper { background:var(--paper-ivory); }
+
+/* Only the moving leaf has a 3D layer. Nested hinges bend eight strips of the
+   original page; each reverse face uses the opposite crop and normal text. */
+.pdf-book-leaf {
+  position:absolute; top:0; bottom:0; width:50%; z-index:6;
+  transform-style:preserve-3d; pointer-events:none; will-change:transform;
+  animation-duration:var(--book-turn-duration);
+  animation-timing-function:cubic-bezier(.22,.65,.28,1);
+  animation-fill-mode:both;
+}
+.pdf-book-leaf.turn-forward { left:0; transform-origin:right center; animation-name:pdf-turn-forward; --bend:-5deg; }
+.pdf-book-leaf.turn-backward { right:0; transform-origin:left center; animation-name:pdf-turn-backward; --bend:5deg; }
+.pdf-book-segment {
+  position:absolute; top:0; bottom:0; width:calc(100% / var(--leaf-segments));
+  transform-style:preserve-3d; will-change:transform;
+  animation:pdf-leaf-bend var(--book-turn-duration) cubic-bezier(.22,.65,.28,1) both;
+}
+.pdf-book-segment > .pdf-book-segment { width:100%; }
+.turn-forward .pdf-book-segment { right:0; transform-origin:right center; }
+.turn-forward .pdf-book-segment > .pdf-book-segment { right:100%; }
+.turn-backward .pdf-book-segment { left:0; transform-origin:left center; }
+.turn-backward .pdf-book-segment > .pdf-book-segment { left:100%; }
+.pdf-book-segment-face {
+  position:absolute; inset:0; overflow:hidden;
+  backface-visibility:hidden; -webkit-backface-visibility:hidden;
+}
+.pdf-book-segment-face.front { transform:translateZ(.15px); }
+.pdf-book-segment-face.back { transform:rotateY(180deg) translateZ(.15px); }
+.pdf-book-face-content { position:absolute; top:0; bottom:0; width:calc(100% * var(--leaf-segments)); }
+.turn-forward .front .pdf-book-face-content,.turn-backward .back .pdf-book-face-content { right:calc(var(--segment) * -100%); --paper-mask:var(--paper-left); }
+.turn-forward .back .pdf-book-face-content,.turn-backward .front .pdf-book-face-content { left:calc(var(--segment) * -100%); --paper-mask:var(--paper-right); }
+.pdf-book-segment-face::after {
+  content:''; position:absolute; inset:2.4% 0 .6%; pointer-events:none;
+  background:linear-gradient(90deg,#28180c0a,#fffdf710,#28180c16);
+  animation:pdf-leaf-light var(--book-turn-duration) ease-in-out both;
+}
+.pdf-book-turn-shadow {
+  position:absolute; top:2.4%; bottom:.6%; width:50%; z-index:3;
+  pointer-events:none; transform-origin:center;
+  animation:pdf-turn-shadow var(--book-turn-duration) ease-in-out both;
+}
+.pdf-book-turn-shadow.is-forward { right:0; background:linear-gradient(to right,#1f130b42,transparent 65%); }
+.pdf-book-turn-shadow.is-backward { left:0; background:linear-gradient(to left,#1f130b42,transparent 65%); }
+@keyframes pdf-turn-forward { from { transform:rotateY(0); } to { transform:rotateY(180deg); } }
+@keyframes pdf-turn-backward { from { transform:rotateY(0); } to { transform:rotateY(-180deg); } }
+@keyframes pdf-leaf-bend { 0%,100% { transform:rotateY(0); } 45% { transform:rotateY(var(--bend)); } }
+@keyframes pdf-leaf-light { 0%,100% { opacity:0; } 45%,65% { opacity:1; } }
+@keyframes pdf-turn-shadow { 0%,100% { opacity:0; transform:scaleX(.2); } 50% { opacity:1; transform:scaleX(1); } }
+
+.pdf-book:focus-visible,.pdf-book-page:focus-visible,.pdf-book-touch:focus-visible { outline:3px solid #bd995e; outline-offset:4px; }
+.pdf-book-note { text-align:center; margin:16px 0; font-size:14px; color:var(--fg-muted); }
+.pdf-book-transcript { max-width:1000px; margin:24px auto; border-top:1px solid var(--line); padding-top:16px; }
+.pdf-book-transcript summary { cursor:pointer; }
+.pdf-book-transcript p { white-space:pre-line; line-height:1.9; }
+.pdf-book-transcript h2 { margin:20px 0 10px; font-size:18px; }
+.pdf-book-dialog { border:0; padding:0; width:min(94vw,1400px); max-height:94dvh; overflow:auto; background:#f5f0e7; color:#241c14; border-radius:6px; }
+.pdf-book-dialog::backdrop { background:#100c09db; }
+.pdf-book-dialog>img { width:100%; height:auto; display:block; }
+.pdf-book-dialog-tools { position:sticky; top:0; z-index:1; display:flex; justify-content:space-between; align-items:center; padding:12px 20px; background:#f5f0e7f5; }
+.pdf-book-dialog-tools select { background:#fff; color:#241c14; padding:6px 12px; border:1px solid #b9ac97; margin-inline:8px; }
+.pdf-book-dialog-tools button { padding:8px; }
+
+/* Mobile retains one readable page, with a returning leaf landing onto it. */
+.is-single .pdf-book-binding { width:min(100%,540px); --left-stack:7px!important; --right-stack:8px!important; }
+.is-single .pdf-paper-stack { width:100%; }
+.is-single .pdf-book-page,.is-single .pdf-book-leaf { width:100%; flex-basis:100%; }
+.single-page { --paper-mask:var(--paper-right); }
+.single-page::after { content:''; position:absolute; top:2.4%; bottom:.6%; left:0; width:16px; background:linear-gradient(to right,#53361d20,transparent); pointer-events:none; }
+.is-single .pdf-book-leaf.turn-backward { left:0; right:auto; transform-origin:right center; animation-name:pdf-single-backward; --bend:5deg; }
+.is-single .turn-backward .pdf-book-segment { left:auto; right:0; transform-origin:right center; }
+.is-single .turn-backward .pdf-book-segment > .pdf-book-segment { left:auto; right:100%; }
+.is-single .turn-backward .front .pdf-book-face-content { left:auto; right:calc(var(--segment) * -100%); }
+.is-single .turn-backward .back .pdf-book-face-content { right:auto; left:calc(var(--segment) * -100%); }
+.is-single .pdf-book-face-content { --paper-mask:var(--paper-right); }
+@keyframes pdf-single-backward { from { transform:rotateY(180deg); } to { transform:rotateY(0); } }
+.pdf-book-touch { position:absolute; top:0; bottom:0; width:50%; background:transparent; border:0; cursor:pointer; }
+.pdf-book-touch.is-left { left:0; }
+.pdf-book-touch.is-right { right:0; }
+@media(max-width:759px) {
+  .pdf-catalogue { padding-top:90px; }
+  .pdf-book-heading { align-items:flex-start; gap:12px; }
+  .pdf-book-heading a { font-size:12px; }
+  .pdf-book-heading p { font-size:13px; }
+  .pdf-book-desk { padding:24px 18px 30px; margin-inline:-8px; }
+  .pdf-book-desk::after { height:12px; bottom:8px; }
+  .pdf-book-toolbar { gap:10px; font-size:12px; }
+  .pdf-book-toolbar label { flex:1; }
+  .pdf-book-toolbar select { max-width:180px; }
+  .pdf-book-zoom { padding:8px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .pdf-book-leaf,.pdf-book-segment,.pdf-book-segment-face::after,.pdf-book-turn-shadow { animation:none!important; }
+}

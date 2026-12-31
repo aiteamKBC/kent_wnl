@@ -100,6 +100,8 @@ class ProductListView(PublicReadMixin, generics.ListAPIView):
     def get_queryset(self):
         qs = product_queryset()
         params = self.request.query_params
+        if params.get("standalone_only", "").lower() in TRUTHY:
+            qs = qs.filter(is_full_set=False, sold_individually=True)
         if params.get("pieces_only", "").lower() in TRUTHY:
             qs = qs.filter(is_full_set=False).exclude(product_type__slug="full-sets").exclude(
                 Q(product_type__slug__icontains="crystal")
@@ -134,7 +136,7 @@ class ProductListView(PublicReadMixin, generics.ListAPIView):
         if params.get("has_3d", "").lower() in TRUTHY:
             qs = qs.exclude(model_3d="")
         if params.get("group_colors", "").lower() in TRUTHY:
-            qs = grouped_pieces(qs) if params.get('pieces_only', '').lower() in TRUTHY else grouped_sets(qs)
+            qs = grouped_pieces(qs) if any(params.get(key, '').lower() in TRUTHY for key in ('pieces_only', 'standalone_only')) else grouped_sets(qs)
         return qs
 
 
@@ -166,12 +168,13 @@ class ProductDetailView(PublicReadMixin, generics.RetrieveAPIView):
         """Manual "completes the set" relation, falling back to the same collection."""
         product = self.get_object()
         manual = list(
-            product_queryset().filter(pk__in=product.related_products.values("pk"))[:RELATED_LIMIT]
+            product_queryset().filter(Q(is_full_set=True) | Q(sold_individually=True)).filter(pk__in=product.related_products.values("pk"))[:RELATED_LIMIT]
         )
         if manual:
             return manual
         return list(
             product_queryset()
+            .filter(Q(is_full_set=True) | Q(sold_individually=True))
             .filter(collection_id=product.collection_id)
             .exclude(pk=product.pk)
             .order_by("is_full_set", "order", "id")[:RELATED_LIMIT]

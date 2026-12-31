@@ -110,6 +110,8 @@ class OrderItemInputSerializer(serializers.Serializer):
         )
         if product is None:
             raise serializers.ValidationError({"product": msg("product_unavailable")})
+        if isinstance(product, Product) and not (product.is_full_set or product.sold_individually):
+            raise serializers.ValidationError({"product": msg("not_purchasable")})
         if not (product.is_purchasable and product.show_price and product.price_egp is not None):
             raise serializers.ValidationError({"product": msg("not_purchasable")})
         if product.track_stock and product.stock_quantity < attrs["qty"]:
@@ -207,6 +209,7 @@ def item_image_url(item) -> str | None:
 
 
 class OrderItemStatusSerializer(serializers.Serializer):
+    id = serializers.IntegerField()
     product_slug = serializers.CharField(source="catalog_item.slug")
     name = serializers.CharField(source="catalog_item.name")
     kind = serializers.SerializerMethodField()

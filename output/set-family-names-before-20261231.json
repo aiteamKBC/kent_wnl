@@ -1,0 +1,42 @@
+[
+  {
+    "id": 25,
+    "slug": "lilac-brown",
+    "name_ar": "ليلك بني"
+  },
+  {
+    "id": 23,
+    "slug": "lilac",
+    "name_ar": "ليلك أسود"
+  },
+  {
+    "id": 14,
+    "slug": "trust-black",
+    "name_ar": "تراست أسود"
+  },
+  {
+    "id": 13,
+    "slug": "silver",
+    "name_ar": "تراست فضي"
+  },
+  {
+    "id": 10,
+    "slug": "trust",
+    "name_ar": "تراست زيتي"
+  },
+  {
+    "id": 15,
+    "slug": "trust-brown",
+    "name_ar": "تراست بني محمر"
+  },
+  {
+    "id": 54,
+    "slug": "lilac-brown-clock",
+    "name_ar": "ليلك بني بساعة"
+  },
+  {
+    "id": 55,
+    "slug": "lilac-clock",
+    "name_ar": "ليلك أسود بساعة"
+  }
+]

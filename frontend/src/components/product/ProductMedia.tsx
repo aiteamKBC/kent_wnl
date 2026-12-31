@@ -21,6 +21,7 @@ export function ProductMedia({
   gallery,
   view: controlled,
   onViewChange,
+  showViewSwitch = true,
 }: {
   actionGroup?: ProductActionGroup
   product: Viewer3DProduct
@@ -30,6 +31,7 @@ export function ProductMedia({
   /** Optional: let the page switch the view (e.g. a "View in 3D" button in the side panel). */
   view?: MediaView
   onViewChange?: (view: MediaView) => void
+  showViewSwitch?: boolean
 }) {
   const lang = useLang()
   const tr = (ar: string, en: string) => (lang === 'ar' ? ar : en)
@@ -65,7 +67,7 @@ export function ProductMedia({
 
   return (
     <div>
-      <div className="media-switch" role="group" aria-label={tr('طريقة العرض', 'View')}>
+      {showViewSwitch && <div className="media-switch" role="group" aria-label={tr('طريقة العرض', 'View')}>
         <button type="button" aria-pressed={view === '3d'} onClick={() => setView('3d')}>
           <Box size={16} strokeWidth={1.5} aria-hidden="true" />
           {tr('ثلاثي الأبعاد', '3D')}
@@ -79,7 +81,7 @@ export function ProductMedia({
           <Images size={16} strokeWidth={1.5} aria-hidden="true" />
           {tr('الصور', 'Photos')}
         </button>
-      </div>
+      </div>}
       {view === '3d' ? (
         <ModelViewer3D
           key={product.model_3d}

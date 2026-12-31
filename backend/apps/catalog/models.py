@@ -263,6 +263,19 @@ class Product(TimeStampedModel):
     )
     stock_quantity = models.PositiveIntegerField(_("in stock"), default=0)
     is_full_set = models.BooleanField(_("full set"), default=False)
+    variant_group = models.SlugField(
+        "مجموعة ألوان القطعة", max_length=120, blank=True, db_index=True,
+        help_text="استخدمي نفس الكود لألوان نفس القطعة لتظهر في كارد واحد. اتركيه فارغًا للقطع المختلفة.",
+    )
+    sold_individually = models.BooleanField(
+        "عرض وبيع كقطعة منفردة", default=False,
+        help_text="يُظهر القطعة في قسم القطع المستقلة. إغلاقه لا يحذفها من الأطقم. الشراء يحتاج سعرًا ظاهرًا وتفعيل قابلية الشراء.",
+    )
+
+    @property
+    def can_buy_separately(self):
+        return self.is_purchasable and (self.is_full_set or self.sold_individually)
+
     piece_count = models.PositiveSmallIntegerField(_("piece count"), null=True, blank=True)
     related_products = models.ManyToManyField(
         "self",

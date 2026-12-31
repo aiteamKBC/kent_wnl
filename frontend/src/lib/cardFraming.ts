@@ -4,7 +4,7 @@ import subjectBounds from './cardSubjectBounds.json'
 const bounds: Record<string, number[]> = subjectBounds
 
 /** Exact source identity survives CDN hosts, query strings and responsive renditions. */
-export function cardFraming(source: string | undefined): CSSProperties | undefined {
+export function cardFraming(source: string | undefined, fill = .88): CSSProperties | undefined {
   if (!source) return undefined
   let path: string
   try { path = new URL(source, 'https://kent.invalid').pathname } catch { return undefined }
@@ -12,8 +12,8 @@ export function cardFraming(source: string | undefined): CSSProperties | undefin
   const box = key ? bounds[key] : undefined
   if (!box) return undefined
   const [left, top, right, bottom] = box
-  // Fit the measured subject inside a common square, with 6% breathing room per side.
-  const scale = Math.min(2.5, .88 / Math.max(right-left, bottom-top))
+  // Fit the measured subject, including its offset, inside the requested frame.
+  const scale = Math.min(2.5, fill / Math.max(right-left, bottom-top))
   return {
     '--card-scale': scale,
     '--card-x': `${(0.5-(left+right)/2)*scale*100}%`,

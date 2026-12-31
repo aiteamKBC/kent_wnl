@@ -1,5 +1,31 @@
 /* Homepage card surfaces only. No inherited page/hero/media playback changes.
    Loaded after the neutral canvas and flat-card presentation layers. */
+@media (min-width: 1100px) {
+  html:root:root #root #main #home-pieces > .kh-grid:has(> .catalog-reference-card:nth-child(2):last-child) {
+    grid-template-columns: repeat(2, minmax(0, calc((100% - 48px) / 3)));
+    justify-content: center;
+    gap: 24px;
+  }
+}
+/* Compact homepage cards: preserve full names in the DOM and detail pages. */
+html:root:root:root #root #main .kent-home :is(.catalog-info h3, .kc-reference-card h3) {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-height: 0;
+  min-width: 0;
+}
+html:root:root:root #root #main .kent-home .kc-reference-card .kc-card-body {
+  gap: 12px;
+  padding-block: 12px;
+}
+html:root:root:root #root #main .kent-home :is(.kc-reference-meta, .kc-reference-link, .catalog-info-link) {
+  flex-wrap: nowrap;
+  white-space: nowrap;
+}
+html:root:root:root #root #main .kent-home .kc-reference-meta .k-price {
+  white-space: nowrap;
+}
 html[data-theme] #main .kent-home {
   --home-card-paper: #fcf0e2;
   --home-card-fill: linear-gradient(155deg, #fff5e7, #fcf0e2 58%, #f7e7d6);
@@ -7,7 +33,7 @@ html[data-theme] #main .kent-home {
   --home-card-shadow: 0 14px 28px rgba(93, 51, 25, .16), 0 4px 9px rgba(93, 51, 25, .09), inset 0 1px 0 rgba(255, 255, 255, .65);
   --home-card-ink: #382014;
   --home-card-muted: #593a29;
-  --home-card-studio: radial-gradient(ellipse at 50% 42%, #fff5e7, #f5e4d2 60%, #e8d0b8);
+  --home-card-studio: var(--catalog-studio-gradient);
 }
 html[data-theme='dark'] #main .kent-home {
   --home-card-paper: #795b45;
@@ -16,7 +42,7 @@ html[data-theme='dark'] #main .kent-home {
   --home-card-shadow: 0 14px 30px rgba(0, 0, 0, .32), 0 4px 10px rgba(0, 0, 0, .18), inset 0 1px 0 rgba(245, 230, 207, .08);
   --home-card-ink: #fff2df;
   --home-card-muted: #dcc7aa;
-  --home-card-studio: radial-gradient(ellipse at 50% 58%, #c7a686 0%, #a17d5f 45%, #795b45 75%, #58402f 100%);
+  --home-card-studio: var(--catalog-studio-gradient);
 }
 html:root:root[data-theme] #root #main .kent-home :is(.kh-set, .kh-piece, a.kc-card, .kh-categories > li > a) {
   --fg: var(--home-card-ink);

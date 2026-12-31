@@ -1,9 +1,8 @@
+import { ProductTile } from '@/components/product/ProductTile'
 import { materialPhotos } from '@/lib/materialPhotos'
 import { EngravingPicker } from '@/components/product/EngravingPicker'
 import { CatalogImage } from '@/components/product/CatalogImage'
-import { stageAttributes } from '@/lib/productPresentation'
-import { CrystalCardMedia } from '@/components/product/CrystalCardMedia'
-import { studioImageUrl } from '@/lib/studioImages'
+import { CrystalCard } from '@/components/product/CrystalCard'
 import { categoryImageUrl } from '@/lib/categoryImageUrl'
 import { assetUrl } from '@/lib/assets'
 import { HomeBlock, HomeLayout } from '@/components/home/HomeBlock'
@@ -23,19 +22,18 @@ import {
   VolumeX,
   SkipForward,
 } from 'lucide-react'
-import { useCallback, useEffect, useId, useRef, useState } from 'react'
+import { lazy, Suspense, useCallback, useEffect, useId, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { Availability, Price } from '@/components/home/ShopBits'
 import { HomeSetCard } from '@/components/home/HomeSetCard'
 import { HomeFaq } from '@/components/home/HomeFaq'
 import { HomePromoCard } from '@/components/home/HomePromoCard'
 import { HeroSlides } from '@/components/home/HeroSlides'
-import { NameplatePhoto } from '@/components/product/NameplatePhoto'
+import { DeferredPreview } from '@/components/home/DeferredPreview'
+const NameplatePhoto = lazy(() => import('@/components/product/NameplatePhoto').then(module => ({ default: module.NameplatePhoto })))
 import { useProducts, useProductTypes, useSettings } from '@/lib/queries'
-import { uniqueSetFamilies, isCrystalPiece } from '@/lib/setColors'
+import { uniqueSetFamilies } from '@/lib/setColors'
 import { useCrystalProducts } from '@/lib/crystal'
 import { SETS_TYPE } from '@/lib/sets'
-import { setImage } from '@/lib/shop'
 import { useAssistant } from '@/stores/assistant'
 import { finishHomeVideo, hasFinishedHomeVideo } from '@/lib/homeVideoPlayback'
 import { lp, useLang } from '@/lib/useLang'
@@ -63,7 +61,7 @@ export default function KentHomePage() {
   const { data: types } = typeQuery
   const sets = useProducts({ type: SETS_TYPE, groupColors: true, sort: 'position', pageSize: 12 })
   const featured = useProducts({ featured: true, sort: 'position', pageSize: 30 })
-  const catalog = useProducts({ sort: 'position', pageSize: 60 })
+  const standalone = useProducts({ standaloneOnly: true, groupColors: true, sort: 'position', pageSize: 60 })
   const lead = block('sets')?.products_selected
     ? block('sets')!.products.find((product) => product.is_full_set)
     : featured.data?.results.find((product) => product.is_full_set) ?? sets.data?.results[0]
@@ -77,32 +75,12 @@ export default function KentHomePage() {
         all.findIndex((x) => x.collection.slug === p.collection.slug) === i,
     )
     .slice(0, 3)
-  const autoPieces = [...(featured.data?.results ?? []), ...(catalog.data?.results ?? [])]
-    .filter(
-      (p, i, all) =>
-        !p.is_full_set && !isCrystalPiece(p) &&
-        all.findIndex((x) => !x.is_full_set && x.product_type === p.product_type) === i,
-    )
-    .sort((a, b) => {
-      const order = [
-        'desk-pads',
-        'nameplates',
-        'pen-holders',
-        'trays-files',
-        'boxes',
-        'accessories',
-      ]
-      return order.indexOf(a.product_type) - order.indexOf(b.product_type)
-    })
-    .slice(0, 3)
   const setsPending = !block('sets')?.products_selected && (sets.isPending || featured.isPending)
-  const piecesPending = !block('pieces')?.products_selected && (featured.isPending || catalog.isPending)
+  const piecesPending = standalone.isPending
   const grid = uniqueSetFamilies(block('sets')?.products_selected
     ? block('sets')!.products.filter((p) => p.is_full_set)
     : setsPending ? [] : autoGrid)
-  const pieces = block('pieces')?.products_selected
-    ? block('pieces')!.products.filter((p) => !p.is_full_set && !isCrystalPiece(p))
-    : piecesPending ? [] : autoPieces
+  const pieces = standalone.data?.results ?? []
   const categories = (types ?? []).filter((t) => t.slug !== SETS_TYPE).slice(0, 6)
   const slot = (key: string, fallback: string) =>
     settings?.media_slots[key]?.renditions.large ?? settings?.media_slots[key]?.src ?? fallback
@@ -129,7 +107,14 @@ export default function KentHomePage() {
       const obs = new IntersectionObserver(
         ([entry]) => {
           if (entry.isIntersecting && videoRef.current === node) {
-            obs.disconnect()
+            if (node.getAttribute('src')) {
+              void node.play().catch(() => {})
+              return
+            }
+            if (!node.getAttribute('src')) {
+              node.src = assetUrl('/images/promo-video-v1.mp4')
+              node.load()
+            }
             node.muted = false
             node.play().catch(() => {
               if (videoRef.current !== node) return
@@ -140,6 +125,8 @@ export default function KentHomePage() {
               })
             })
             setVideoMuted(false)
+          } else {
+            node.pause()
           }
         },
         { threshold: 0.3 },
@@ -210,7 +197,7 @@ export default function KentHomePage() {
         <HeroSlides
           onIntroChange={setHeroIntro}
           items={block('hero')?.items ?? []}
-          video={heroFromAdmin ? hero?.video : assetUrl('/images/hero-kent.webm')}
+          video={heroFromAdmin ? hero?.video : assetUrl(window.matchMedia('(max-width: 767px)').matches ? '/images/hero-mobile-v1.mp4' : '/images/hero-desktop-v1.mp4')}
           fallback={block('hero')?.image || slot('HERO_MAIN', assetUrl('/images/ref/hero-dark.webp'))}
         />
         <div className="kh-wrap kh-hero-inner">
@@ -303,10 +290,9 @@ export default function KentHomePage() {
             <video
               ref={videoContainerRef}
               className="kh-promo-video"
-              src={assetUrl('/images/kent-home-video.mp4')}
               muted
               playsInline
-              preload="auto"
+              preload="none"
               onEnded={finishPromoVideo}
               onError={finishPromoVideo}
             />
@@ -374,11 +360,11 @@ export default function KentHomePage() {
               </Link>
             </div>
           </form>
-          <NameplatePhoto
+          <DeferredPreview><Suspense fallback={null}><NameplatePhoto
             src={block('signature')?.image || undefined}
             name={name.trim()}
             engraving={engraving}
-          />
+          /></Suspense></DeferredPreview>
         </div>
       </HomeBlock>
       <HomeBlock
@@ -421,29 +407,7 @@ export default function KentHomePage() {
         </div>
         <div className="kh-grid" aria-busy={piecesPending}>
           {piecesPending && <HomeCardPlaceholders />}
-          {pieces.map((p) => (
-            <article className="kh-piece" key={p.slug}>
-              <Link to={lp(lang, `/products/${p.slug}`)}>
-                {setImage(p) && (
-                  <span className="kh-piece-media" {...stageAttributes(p, setImage(p))}>
-                    <HomeStudioImage
-                      source={setImage(p)?.renditions.card ?? setImage(p)?.src}
-                      src={studioImageUrl(setImage(p)?.renditions.card ?? setImage(p)?.src)}
-                      alt={p.name}
-                      loading="lazy"
-                    />
-                  </span>
-                )}
-                <h3>{p.name}</h3>
-              </Link>
-              <div className="kh-piece-meta">
-                <Availability inStock={p.in_stock !== false} stockLeft={p.stock_left} />
-              </div>
-              <Link className="kh-text-link" to={lp(lang, `/products/${p.slug}`)}>
-                {tr('عرض التفاصيل', 'View details')} <Arrow size={17} />
-              </Link>
-            </article>
-          ))}
+          {pieces.map((p) => <ProductTile key={p.slug} product={p} />)}
         </div>
         <div className="kh-section-cta">
           <Link className="kh-button kh-outline" to={lp(lang, '/products')}>
@@ -463,22 +427,7 @@ export default function KentHomePage() {
         </div>
         <div className="kh-crystal-grid" aria-busy={crystalQuery.isPending}>
           {crystalQuery.isPending && <HomeCardPlaceholders />}
-          {crystalProducts.filter((p) => p.featured).map((p) => (
-            <Link
-              key={p.slug}
-              to={lp(lang, `/crystal/${p.slug}`)}
-              className="kc-card"
-            >
-              <CrystalCardMedia source={p.cover} alt={lang === 'ar' ? p.name.ar : p.name.en} />
-              <div className="kc-card-body">
-                <h3>{lang === 'ar' ? p.name.ar : p.name.en}</h3>
-                {p.price !== null && p.show_price !== false && <Price value={p.price} note={false} />}
-                <span className={`kc-color-tag kc-${p.color}`}>
-                  {p.color === 'gold' ? tr('ذهبي', 'Gold') : tr('فضي', 'Silver')}
-                </span>
-              </div>
-            </Link>
-          ))}
+          {crystalProducts.filter((p) => p.featured).map((p) => <CrystalCard key={p.slug} product={p} />)}
         </div>
         <div className="kh-section-cta">
           <Link className="kh-button kh-outline" to={lp(lang, '/crystal')}>

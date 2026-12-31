@@ -27,6 +27,8 @@ function mount(source, playback, exportName, props = {}, queryMocks = {}) {
   const jsx = (type, props) => ({ type, props })
   const mocks = {
     react: {
+      lazy: () => "LazyPreview",
+      Suspense: "Suspense",
       useState(initial) {
         const index = cursor++
         if (!(index in state)) state[index] = typeof initial === 'function' ? initial() : initial
@@ -118,7 +120,7 @@ test('StrictMode cleanup cannot turn an old play rejection into a paused hero', 
     pause: () => {},
     currentTime: 0,
   })
-  const playbackEffect = render.effects[2]
+  const playbackEffect = render.effects[3]
   const cleanup = playbackEffect()
   cleanup()
   const cleanupCurrent = playbackEffect()
@@ -133,7 +135,7 @@ test('a genuine autoplay rejection shows the hero image instead of a frozen fram
   const render = mount(heroSource, visit(), 'HeroSlides', heroProps)
   const video = render().find((node) => node.type === 'video')
   video.props.ref({ play: () => Promise.reject(new Error('Autoplay blocked')), pause() {} })
-  render.effects[2]()
+  render.effects[3]()
   await Promise.resolve()
   const nodes = render()
   assert.ok(!nodes.some((node) => node.type === 'video'))
@@ -223,3 +225,20 @@ for (const action of ['ended', 'skip', 'error']) {
     assert.equal(memory.hasFinishedHomeVideo('hero:/hero.webm'), false)
   })
 }
+
+
+test('offscreen promo has no source and requests no preload', () => {
+  const nodes = mount(homeSource, visit(), 'default')()
+  const video = nodes.find(node => node.props?.className === 'kh-promo-video')
+  assert.equal(video.props.src, undefined)
+  assert.equal(video.props.preload, 'none')
+})
+
+test('only the active hero video receives a source', () => {
+  const items = [1, 2].map(id => ({ id, visible: true, video: `/clip-${id}.mp4`, image: '/poster.jpg' }))
+  const nodes = mount(heroSource, visit(), 'HeroSlides', { ...heroProps, items })()
+  const videos = nodes.filter(node => node.type === 'video')
+  assert.equal(videos[0].props.src, '/clip-1.mp4')
+  assert.equal(videos[1].props.src, undefined)
+  assert.equal(videos[1].props.preload, 'none')
+})

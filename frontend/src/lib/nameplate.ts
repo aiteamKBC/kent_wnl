@@ -341,11 +341,16 @@ export function paintNameplateText(
       }
   if (options.plate_color === 'gold' || options.plate_color === 'silver') {
     ctx.save()
-    const surface = ctx.createLinearGradient(0, panel.y, 0, panel.y + panel.h)
+    // Build the gradient in the same coordinate system as the face outline.
+    // Scaling after creating a pixel gradient pushed every stop below the plate.
+    if (face?.path) ctx.scale(w / 100, h / 100)
+    const surface = face?.path
+      ? ctx.createLinearGradient(0, face.panel[1], 0, face.panel[3])
+      : ctx.createLinearGradient(0, panel.y, 0, panel.y + panel.h)
     const colors = options.plate_color === 'gold' ? ['#ead88a', '#c9ad48', '#e1c76c'] : ['#e0e2e4', '#b8bdc2', '#d9dde0']
     colors.forEach((color, i) => surface.addColorStop(i / 2, color))
     ctx.fillStyle = surface
-    if (face?.path) { ctx.scale(w / 100, h / 100); ctx.fill(new Path2D(face.path)) }
+    if (face?.path) ctx.fill(new Path2D(face.path))
     else ctx.fillRect(panel.x, panel.y, panel.w, panel.h)
     ctx.restore()
   }

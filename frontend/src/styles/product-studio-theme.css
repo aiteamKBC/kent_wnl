@@ -82,3 +82,10 @@ html:root:root :is(#root, .kent-modal-layer) :is(
   filter: none;
 }
 
+/* Piece thumbnails need breathing room even when a trimmed derivative replaces
+   the original photograph and intentionally bypasses its measured transform. */
+html:root:root #root :is(.catalog-product-card .tile, .piece-card-media, .kh-piece-media)[data-product-stage='accessory'] img[data-studio-cutout='true'] {
+  padding: 21%;
+  transform: none;
+}
+

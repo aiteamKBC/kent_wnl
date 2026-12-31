@@ -781,11 +781,57 @@ html:root:root .signature-controls input:is([name='engravingName'], [name='engra
     grid-template-columns: 1fr;
   }
   .signature-preview {
+    position: sticky;
+    top: 56px;
+    z-index: 10;
     grid-row: 1;
+    border-radius: 0 0 13px 13px;
   }
+  .signature-preview > h2 { display: none; }
   .signature-preview-stage {
     min-height: 0;
-    aspect-ratio: 796 / 587;
+    aspect-ratio: 796 / 480;
+  }
+  .signature-preview-note {
+    padding: 4px 12px;
+    font-size: 0.75rem;
+  }
+  /* Step tabs */
+  .sig-step-tabs {
+    display: flex;
+    border: 1px solid var(--k-outline);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 4px;
+  }
+  .sig-step-tabs button {
+    flex: 1;
+    padding: 10px 4px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    background: transparent;
+    border: none;
+    color: var(--fg-muted);
+    cursor: pointer;
+    transition: background 200ms, color 200ms;
+  }
+  .sig-step-tabs button[aria-selected='true'] {
+    background: var(--gold);
+    color: var(--gold-fg, #1e1915);
+  }
+  .sig-step-hidden { display: none !important; }
+  .sig-step-panel { display: flex; flex-direction: column; gap: 14px; }
+  .sig-step-nav {
+    position: sticky;
+    bottom: 0;
+    z-index: 10;
+    padding: 10px 0;
+    background: var(--surface);
+  }
+  .sig-step-nav .k-btn {
+    width: 100%;
+    font-size: 1.125rem;
+    gap: 8px;
   }
   .signature-process ol {
     grid-template-columns: 1fr;

@@ -11,6 +11,7 @@ import {
   HandHeart,
   Images,
   Layers,
+  Pencil,
   ShoppingCart,
   Trash2,
   X,
@@ -19,7 +20,7 @@ import {
 import { useMemo, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { Link, useSearchParams, useNavigate } from "react-router-dom";
-import { Availability, Price, RuleTitle } from "@/components/home/ShopBits";
+import { Availability, Price } from "@/components/home/ShopBits";
 import { AccordionItem } from "@/components/ui/Accordion";
 import { QtyStepper } from "@/components/ui/QtyStepper";
 import { SwatchDot } from "@/components/ui/Swatch";
@@ -29,6 +30,7 @@ import { useSetColors, useAllSets, viewerColors } from "@/lib/setColors";
 import { configurationOptions, configurationLabels, SET_CONFIGURATIONS } from '@/lib/setConfigurations';
 import { useInlineColor } from "@/lib/useInlineColor";
 import { cartLineFor, selectionCartLineFor, setTitle } from "@/lib/shop";
+import { ConsumerProtection } from '@/components/order/ConsumerProtection'
 import { useCartToggle } from "@/lib/useCartToggle";
 import type {
   Finish,
@@ -43,6 +45,7 @@ import { ProductGallery } from "./ProductGallery";
 import { ProductMedia, type MediaView } from "./ProductMedia";
 import { TryOnDeskButton } from "./TryOnDesk";
 import { SetAlbum, type AlbumPhoto } from "./SetAlbum";
+import '@/styles/set-detail-reference.css'
 
 /** Arabic counted nouns: 1 طقم, 2 طقمان, 3–10 أطقم, 11+ طقمًا. */
 function counted(
@@ -184,7 +187,9 @@ function PieceCard({
     <article className={cx("piece-card", shown && "is-shown")}>
       <div className="piece-card-body">
         <h3>{piece.name}</h3>
-        {piece.is_available && colors.length > 0 && (
+        {piece.is_available && colors.length > 1 && (
+          <details className="piece-color-options">
+          <summary>{tr('الألوان', 'Colors')} <SwatchDot finish={piece.finish ?? colors[0].finish} size={13} /></summary>
           <ul
             className="shop-swatches"
             aria-label={tr("الألوان المتاحة", "Available finishes")}
@@ -202,29 +207,30 @@ function PieceCard({
               </li>
             ))}
           </ul>
+          </details>
         )}
-        <Availability inStock={piece.in_stock} className="is-plain" />
+        <Availability inStock={piece.is_available && piece.in_stock} className="is-plain" />
         <dl>
-          <div>
+          {piece.price !== null && <div>
             <dt>{tr("السعر:", "Price:")}</dt>
             <dd>{piece.price === null ? tr("السعر عند الطلب", "Price on request") : `${formatNumber(piece.price, lang)} ${tr("ج.م", "EGP")}`}</dd>
-          </div>
-          <div>
+          </div>}
+          {piece.dimensions && <div>
             <dt>{tr("المقاس:", "Size:")}</dt>
             <dd className="num">{piece.dimensions || "—"}</dd>
-          </div>
-          <div>
+          </div>}
+          {piece.quantity > 1 && <div>
             <dt>{tr("داخل الطقم:", "In the set:")}</dt>
             <dd className="num">{formatNumber(piece.quantity, lang)}</dd>
-          </div>
+          </div>}
         </dl>
         <div className="piece-card-actions">
-          <ActionGate group="pieces" action="cart"><CartToggleButton
+          {piece.sold_individually && <ActionGate group="pieces" action="cart"><CartToggleButton
             inCart={cart.inCart}
             disabled={!piece.is_available || busy}
             onClick={() => cart.toggle()}
             label={piece.name}
-          /></ActionGate>
+          /></ActionGate>}
           {piece.is_available ? (
             <Link to={to} className="k-btn k-btn-outline">
               {tr("تفاصيل القطعة", "Piece details")}
@@ -330,7 +336,7 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
     const item = choice.product;
     const selected = item.finishes.find((f) => f.slug === choice.finish) ?? item.finishes[0] ?? null;
     const photos = item.images_by_finish[choice.finish]?.length ? item.images_by_finish[choice.finish] : item.images;
-    return { ...base, collection: item.collection, slug: item.slug, name: item.name, finish: selected, finishes: item.finishes, image: photos[0] ?? item.image, price: item.price, dimensions: item.dimensions, in_stock: item.in_stock !== false, is_purchasable: item.is_purchasable, model_3d: item.model_3d, color_variants: item.color_variants };
+    return { ...base, collection: item.collection, slug: item.slug, name: item.name, finish: selected, finishes: item.finishes, image: photos[0] ?? item.image, price: item.price, dimensions: item.dimensions, in_stock: item.in_stock !== false, is_purchasable: item.is_purchasable, sold_individually: item.sold_individually, model_3d: item.model_3d, color_variants: item.color_variants };
   });
   const baseShown = shownPiece !== null ? components[shownPiece] : undefined;
   const selectedChoice = shownPiece !== null ? choices[shownPiece] : undefined;
@@ -405,13 +411,13 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
   const unitsText = counted(
     units,
     lang,
-    ["وحدة", "وحدتان", "وحدات", "وحدة"],
-    ["unit", "units"],
+    ["قطعة", "قطعتان", "قطع", "قطعة"],
+    ["piece", "pieces"],
   );
   const careImage = product.images.find((i) => i.id !== images[0]?.id) ?? null;
 
   return (
-    <div className="set-detail container-k">
+    <div className="set-detail set-reference container-k">
       <BackButton sticky fallback="/sets" label={tr("رجوع لكل الأطقم", "Back to all sets")} />
       <div className="set-detail-top">
         <nav
@@ -445,9 +451,7 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
               </>
             )}
           </h1>
-          {(product.materials || product.short_description || product.description) && (
-            <CatalogueSpecifications materials={product.materials} description={product.description || product.short_description} lang={lang} />
-          )}
+          <p className="set-reference-count">{unitsText}</p>
           <div className="set-detail-price">
             <div>
               <span>{tr("سعر الطقم فقط", "Set price")}</span>
@@ -469,6 +473,7 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
             </div>
           </div>
 
+          {(product.short_description || product.description) && <div className="set-reference-intro"><CatalogueSpecifications materials="" description={product.short_description || product.description} lang={lang} /></div>}
           {displayedColors.length > 0 && (
             <div className="set-detail-field" id="finish">
               <span className="set-detail-label">
@@ -496,8 +501,8 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
           )}
 
           {configurations.length > 1 && (
-            <div className="set-detail-field" aria-busy={setColor.busy}>
-              <span className="set-detail-label">{tr('تجهيز الطقم', 'Set configuration')}</span>
+            <details className="set-detail-field set-configuration-options" aria-busy={setColor.busy}>
+              <summary>{tr('تجهيز الطقم', 'Set configuration')} · {unitsText}</summary>
               <div className="flex flex-wrap gap-2" role="group" aria-label={tr('تجهيز الطقم', 'Set configuration')}>
                 {configurations.map(option => (
                   <button key={option.kind} type="button" className="k-btn k-btn-outline"
@@ -524,7 +529,7 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
                   ))}
                 </div>
               )}
-            </div>
+            </details>
           )}
 
           {!configurations.length && product.related?.some((item) => item.is_full_set) && (
@@ -582,6 +587,7 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
               {/* Opens the design page for this set, with the chosen finish and quantity. */}
               {product.is_personalizable ? (
                 <ActionGate group="sets" action="personalize"><Link className="k-btn k-btn-outline set-detail-personalize" to={personalizationUrl}>
+                  <Pencil size={18} strokeWidth={1.5} aria-hidden="true" />
                   {tr("خصص طقمك", "Personalize your set")}
                 </Link></ActionGate>
               ) : (
@@ -591,6 +597,7 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
                   disabled
                   title={tr("التخصيص غير متاح لهذا الطقم حاليًا", "Personalization is currently unavailable for this set")}
                 >
+                  <Pencil size={18} strokeWidth={1.5} aria-hidden="true" />
                   {tr("خصص طقمك", "Personalize your set")}
                 </button></ActionGate>
               )}
@@ -599,6 +606,7 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
                 type="button"
                 className="k-btn k-btn-outline set-detail-3d"
                 onClick={show3d}
+                aria-pressed={mediaView === "3d" && !signature}
                 disabled={!displayedProduct.model_3d}
                 title={
                   displayedProduct.model_3d
@@ -610,13 +618,9 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
                 }
               >
                 <Box size={18} strokeWidth={1.5} aria-hidden="true" />
-                {tr("شاهد الطقم ثلاثي الأبعاد", "View the set in 3D")}
+                {tr("مشاهدة 3D", "View in 3D")}
               </button></ActionGate>
-              <ActionGate group="sets" action="model_3d"><TryOnDeskButton
-                product={product}
-                finish={product.finishes.find((f) => f.slug === finish) ?? null}
-                className="k-btn k-btn-outline set-detail-3d"
-              /></ActionGate>
+
             </div>
             {!line && (
               <p id="set-buy-note" className="set-detail-buy-note">
@@ -626,6 +630,7 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
               </p>
             )}
           </div>
+          <ConsumerProtection compact />
         </div>
         <div className="set-detail-gallery" ref={galleryRef}>
           {(album.length > 0 || shown || signature) && (
@@ -696,6 +701,7 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
             />
           ) : (
             <ProductMedia actionGroup="sets"
+              showViewSwitch={false}
               key={mediaAttempt}
               product={displayedProduct}
               finish={shown ? shown.finish : product.finishes.find((f) => f.slug === finish) ?? null}
@@ -712,6 +718,22 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
               }
             />
           )}
+          <div hidden={mediaView !== '3d' || signature}>
+            <ActionGate group="sets" action="model_3d"><TryOnDeskButton
+              product={product}
+              showUnavailable
+              finish={product.finishes.find((f) => f.slug === finish) ?? null}
+              className="k-btn k-btn-outline set-detail-desk-preview"
+            /></ActionGate>
+          </div>
+          <div className="set-reference-thumbnails" aria-label={tr('صور الطقم وقطعه', 'Set and piece photos')}>
+            {images[0] && <button type="button" aria-label={tr('عرض الطقم كاملًا', 'Show the full set')} aria-pressed={!shown && !signature} onClick={() => { pieceColor.reset(); setShownPiece(null); setSignature(false); setMediaView('photos'); }}>
+              <CatalogImage src={studioImageUrl(images[0].renditions.card ?? images[0].src)} alt={product.name} />
+            </button>}
+            {components.map((piece, index) => ({ piece, index })).filter(({piece}) => piece.image).slice(0, 3).map(({piece,index}) => <button type="button" key={`${piece.slug}-${index}`} aria-label={tr(`عرض ${piece.name}`, `Show ${piece.name}`)} aria-pressed={shownPiece === index} onClick={() => showPiece(index)}>
+              <CatalogImage src={studioImageUrl(piece.image!.renditions.card ?? piece.image!.src)} alt={piece.name} />
+            </button>)}
+          </div>
           {shown && <section className="mt-4 rounded-lg border border-line bg-surface p-4" aria-label={tr('القطعة المختارة', 'Selected piece')} aria-busy={pieceColor.busy}>
             <h3>{shown.name}</h3>
             <div className="my-3 flex flex-wrap gap-2" role="group" aria-label={tr('ألوان القطعة', 'Piece colors')}>
@@ -732,31 +754,13 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
       {components.length > 0 && (
         <>
           <section
-            className="set-contents"
-            aria-label={tr("محتويات الطقم", "Set contents")}
-          >
-            <h2>{tr("محتويات الطقم", "Set contents")}</h2>
-            <i aria-hidden="true" />
-            <div>
-              <p className="set-contents-count">
-                {unitsText}
-              </p>
-            </div>
-          </section>
-
-          <section
             className="set-detail-section"
             aria-labelledby="set-pieces-title"
           >
-            <RuleTitle
-              id="set-pieces-title"
-              sub={tr(
-                `تعرفوا على وحدات طقم ${title} ومقاساتها وتفاصيلها`,
-                `Meet the pieces of the ${title} set, their sizes and details`,
-              )}
-            >
-              {tr("قطع الطقم وتفاصيلها", "The pieces and their details")}
-            </RuleTitle>
+            <div className="set-reference-heading">
+              <h2 id="set-pieces-title">{tr('محتويات الطقم', 'Set contents')}</h2>
+              <span>{unitsText}</span>
+            </div>
             <div className="piece-grid">
               {components.map((c, i) => (
                 <PieceCard
@@ -777,6 +781,9 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
       )}
 
       <div className="set-accordions">
+        {(product.materials || product.short_description || product.description) && <AccordionItem title={tr('وصف الطقم وتفاصيله', 'Set description and details')}>
+          <CatalogueSpecifications materials={product.materials} description={product.description || product.short_description} lang={lang} />
+        </AccordionItem>}
         <AccordionItem title={tr("الألوان", "Colors")}>
           <ul className="set-accordion-list">
             {colors.map((c) => (
@@ -800,7 +807,6 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
         </AccordionItem>
         {(product.materials || product.care) && <AccordionItem
           title={tr("الخامات", "Materials")}
-          defaultOpen
         >
           <div className="set-care">
             {careImage && (
@@ -817,7 +823,7 @@ export function SetDetail({ product: originalProduct }: { product: ProductDetail
                 <Layers size={22} strokeWidth={1.3} aria-hidden="true" />
                 <span>
                   <strong>{tr("الخامات:", "Materials:")}</strong>{" "}
-                  {product.materials}
+                  <span style={{ whiteSpace: "pre-line" }}>{product.materials.split(/\r?\n/).filter(Boolean).map(line => `\u2022 ${line}`).join("\n")}</span>
                 </span>
               </p>}
               {product.care && <p>

@@ -1,0 +1,82 @@
+.consumer-protection {
+  display: flex;
+  gap: 12px;
+  padding: 16px;
+  margin-block: 18px;
+  border: 1px solid #b39a6c66;
+  border-radius: 12px;
+  background: rgba(176, 145, 90, 0.07);
+  font-size: 13px;
+  line-height: 1.8;
+  text-align: start;
+}
+.consumer-protection > svg {
+  flex-shrink: 0;
+  color: #ae8b51;
+  margin-top: 4px;
+}
+.consumer-protection p {
+  margin: 6px 0;
+}
+.consumer-protection a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.protection-page {
+  max-width: 900px;
+  padding-block: 90px 70px;
+  line-height: 2;
+}
+.protection-page h1 {
+  font-size: clamp(24px, 4vw, 36px);
+  margin-block: 20px;
+}
+.protection-page h2 {
+  font-size: 20px;
+  margin-block: 20px;
+}
+.protection-page p {
+  margin-block: 18px;
+  white-space: pre-line;
+}
+.protection-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.return-request {
+  margin-block: 20px;
+  padding: 20px;
+  border: 1px solid #b39a6c66;
+  border-radius: 12px;
+}
+.return-request summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+.return-request form {
+  display: grid;
+  gap: 14px;
+  margin-top: 18px;
+}
+.return-request label {
+  display: grid;
+  gap: 6px;
+}
+.return-request :is(select, input, textarea) {
+  width: 100%;
+  min-width: 0;
+  padding: 10px;
+  color: inherit;
+  background: var(--color-bg, transparent);
+  border: 1px solid #b39a6c88;
+  border-radius: 6px;
+}
+.return-request option {
+  background: #f7f1e8;
+  color: #292019;
+}
+.return-request li {
+  padding-block: 10px;
+  border-bottom: 1px solid #b39a6c33;
+}

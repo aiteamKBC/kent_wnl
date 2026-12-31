@@ -16,7 +16,7 @@ import { useLang } from './useLang'
 
 const hour = 60 * 60 * 1000
 
-export function useSettings() {
+export function useSettings(poll = false) {
   const lang = useLang()
   return useQuery({
     queryKey: ['settings', lang],
@@ -24,7 +24,8 @@ export function useSettings() {
     staleTime: 30_000,
     refetchOnWindowFocus: 'always',
     // Apply saved admin visibility changes to storefront tabs that stay open.
-    refetchInterval: 5_000,
+    refetchInterval: poll ? 5_000 : false,
+    refetchIntervalInBackground: false,
   })
 }
 
@@ -75,6 +76,7 @@ export function useFinishes() {
 }
 
 export type ProductFilters = {
+  standaloneOnly?: boolean
   piecesOnly?: boolean
   groupColors?: boolean
   q?: string
@@ -92,6 +94,7 @@ export type ProductFilters = {
 
 export function productsPath(f: ProductFilters): string {
   const params = new URLSearchParams()
+  if (f.standaloneOnly) params.set('standalone_only', '1')
   if (f.groupColors) params.set('group_colors', '1')
   if (f.piecesOnly) params.set('pieces_only', '1')
   if (f.type) params.set('type', f.type)

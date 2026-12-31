@@ -9,7 +9,8 @@ import cutout7 from '../assets/product-cutouts/leyenda-document-tray-studio-v1.w
 import cutout8 from '../assets/product-cutouts/leyenda-tissue-box-studio-v1.webp'
 import cutout9 from '../assets/product-cutouts/leyenda-phone-stand-studio-v1.webp'
 import cutout10 from '../assets/product-cutouts/linora-desk-pad-20261223.webp'
-import cutout11 from '../assets/product-cutouts/linora-nameplate-studio-v1.webp'
+import cutout11 from '../assets/studio-reviewed-20261231/linora-nameplate.webp'
+import lilacClock from '../assets/studio-reviewed-20261231/lilac-clock.webp'
 import cutout12 from '../assets/product-cutouts/brown-walnut-pen-holder-studio-v1.webp'
 import cutout13 from '../assets/product-cutouts/gold-crystal-watch-1-studio-v1.webp'
 import cutout14 from '../assets/product-cutouts/gold-watch-cards-thick-pen-3-studio-v1.webp'
@@ -86,6 +87,7 @@ export function studioImageUrl(src: string | undefined): string | undefined {
   } catch {
     return src
   }
+  if (/\/products\/clean-20261229\/lilac-clock-eebcaf7e5057(?:\.|\/)/.test(path)) return lilacClock
   const rendition = path.match(/\/renditions\/(products\/[^/]+\/[^/]+)\/[^/]+$/)
   const original = path.match(/\/((?:products\/[^/]+|crystal\/covers)\/[^/]+)\.[^/.]+$/)
   const key = rendition?.[1] ?? original?.[1]

@@ -265,6 +265,8 @@ class OrderAdmin(ModelAdmin):
                 "fields": [
                     "reference",
                     "fulfillment_status",
+                    "delivered_at",
+                    "consumer_policy",
                     "assigned_to",
                     "internal_notes",
                     "created_at",
@@ -317,6 +319,7 @@ class OrderAdmin(ModelAdmin):
     all_fields = [f for _, opts in fieldsets for f in opts["fields"]]
     # Money, payment method and Paymob data are never edited by hand.
     admin_readonly_fields = [
+        "consumer_policy",
         "reference",
         "created_at",
         "payment_method",
@@ -478,3 +481,32 @@ class ShippingZoneAdmin(ModelAdmin):
     search_fields = ["governorate_ar", "governorate_en"]
     list_filter = ["is_active"]
     fields = ["governorate_ar", "governorate_en", "fee_egp", "is_active"]
+
+
+from .models import ConsumerPolicy, ReturnRequest
+
+@admin.register(ConsumerPolicy)
+class ConsumerPolicyAdmin(ModelAdmin):
+    fields = ['days', 'inspection', 'body_ar', 'body_en']
+    def has_add_permission(self, request):
+        return super().has_add_permission(request) and not ConsumerPolicy.objects.exists()
+    def has_delete_permission(self, request, obj=None):
+        return False
+
+@admin.register(ReturnRequest)
+class ReturnRequestAdmin(ModelAdmin):
+    list_display = ['id', 'order', 'kind', 'reason', 'status', 'created_at']
+    list_filter = ['status', 'kind', 'reason']
+    search_fields = ['order__reference', 'order__phone', 'order__name']
+    readonly_fields = ['order', 'item', 'quantity', 'kind', 'reason', 'description', 'photo_preview', 'created_at', 'updated_at']
+    fields = [*readonly_fields, 'status', 'customer_message', 'internal_notes']
+    def has_add_permission(self, request):
+        return False
+    def has_delete_permission(self, request, obj=None):
+        return False
+    @admin.display(description='صورة المشكلة')
+    def photo_preview(self, obj):
+        import base64
+        if not obj.photo:
+            return '—'
+        return format_html('<img style="max-width:320px;max-height:320px" alt="صورة المشكلة" src="data:image/jpeg;base64,{}">', base64.b64encode(bytes(obj.photo)).decode())

@@ -1,4 +1,5 @@
 import { ActionGate, useProductAction } from '@/components/product/ActionGate'
+import { ConsumerProtection } from '@/components/order/ConsumerProtection'
 import { BackButton } from '@/components/layout/BackButton'
 import { useQuote } from '@/stores/quote'
 import { useState } from 'react'
@@ -62,6 +63,7 @@ function CrystalDetail({ product }: { product: CrystalProduct }) {
                 : tr('متاح حسب الطلب', 'Available on request')}
           </p>
           <div className="kc-price"><span>{tr('السعر', 'Price')}</span><strong>{product.price === null ? tr('السعر عند الطلب', 'Price on request') : `${product.price.toLocaleString(lang)} ${tr('ج.م.', 'EGP')}`}</strong></div>
+          <ConsumerProtection />
           <div className="set-detail-actions" aria-describedby="crystal-actions-note">
             <ActionGate group="crystals" action="buy"><button type="button" className="k-btn k-btn-primary set-detail-buy" disabled={product.in_stock === false} onClick={() => {
               if (product.in_stock === false) return

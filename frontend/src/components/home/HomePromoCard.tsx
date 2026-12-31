@@ -60,7 +60,7 @@ export function HomePromoCard({
               }
             }}
             alt={lead?.name ?? featured?.title ?? ''}
-            loading="eager"
+            loading="lazy"
             decoding="async"
             sizes="(max-width: 640px) 100vw, 55vw"
           />

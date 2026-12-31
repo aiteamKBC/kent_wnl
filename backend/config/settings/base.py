@@ -245,6 +245,7 @@ BLENDER_PATH = env("BLENDER_PATH", default="")
 TRYON_RATE_LIMIT = env("TRYON_RATE_LIMIT", default="3/h")
 TRYON_TIMEOUT = env.int("TRYON_TIMEOUT", default=300)  # seconds per render
 TRYON_SAMPLES = env.int("TRYON_SAMPLES", default=64)
+TRYON_THREADS = env.int("TRYON_THREADS", default=2)  # leave capacity for the storefront
 TRYON_MAX_SIDE = env.int("TRYON_MAX_SIDE", default=1600)  # render size, longest side in px
 TRYON_KEEP_DAYS = env.int("TRYON_KEEP_DAYS", default=7)  # customer photos are deleted after this
 TRYON_WORK_DIR = env("TRYON_WORK_DIR", default="")  # temp folder for Blender; empty = system temp
@@ -363,6 +364,8 @@ UNFOLD_NAVIGATION = [
                 ),
                 "badge": "apps.orders.admin.new_orders_badge",
             },
+            _nav('طلبات الاستبدال والاسترجاع', 'admin:orders_returnrequest_changelist', 'assignment_return', 'orders.view_returnrequest'),
+            _nav('سياسة حماية المستهلك', 'admin:orders_consumerpolicy_changelist', 'verified_user', 'orders.view_consumerpolicy'),
             {
                 **_nav(
                     _("Customer reviews"),
@@ -524,10 +527,7 @@ UNFOLD = {
     "SITE_TITLE": "Kent Fine Touch",
     "SITE_HEADER": "Kent Fine Touch",
     "SITE_SUBHEADER": _("Admin panel"),
-    "SITE_LOGO": {
-        "light": lambda request: static("brand/kent-approved-on-dark-v1.svg"),
-        "dark": lambda request: static("brand/kent-approved-on-light-v1.svg"),
-    },
+    "SITE_LOGO": lambda request: static("brand/kent-home-sidebar-beige-v2.svg"),
     "SITE_ICON": lambda request: static("brand/kent-approved-icon-v1.svg"),
     "SITE_FAVICONS": [
         {"rel": "icon", "type": "image/svg+xml", "href": lambda request: static("brand/kent-approved-icon-v1.svg")},

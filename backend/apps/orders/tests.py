@@ -63,6 +63,7 @@ class OrderFixtures:
         )
         cls.product = Product.objects.create(
             slug="filora-desk-pad",
+            sold_individually=True,
             name_ar="دسك باد فيلورا",
             name_en="Filora Desk Pad",
             collection=cls.collection,
@@ -75,6 +76,7 @@ class OrderFixtures:
         cls.product.finishes.set([cls.walnut])
         cls.pen = Product.objects.create(
             slug="filora-pen-holder",
+            sold_individually=True,
             name_ar="حامل أقلام",
             name_en="Pen Holder",
             collection=cls.collection,

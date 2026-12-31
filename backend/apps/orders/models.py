@@ -99,6 +99,8 @@ class PaymentAttempt(TimeStampedModel):
 
 
 class Order(TimeStampedModel):
+    delivered_at = models.DateTimeField('تاريخ الاستلام الفعلي', null=True, blank=True)
+    consumer_policy = models.JSONField('شروط حماية المستهلك وقت الطلب', default=dict, blank=True, editable=False)
     reference = models.CharField(_("reference"), max_length=20, unique=True, editable=False)
 
     # Customer & delivery
@@ -205,6 +207,15 @@ class Order(TimeStampedModel):
         return max(self.total - self.cancel_fee, Decimal("0"))
 
     def save(self, *args, **kwargs):
+        if self._state.adding and not self.consumer_policy:
+            from .protection import current_policy
+            self.consumer_policy = current_policy()
+        if (self.fulfillment_status == 'DELIVERED' and not self.delivered_at
+                and (self._state.adding or not type(self).objects.filter(pk=self.pk, fulfillment_status='DELIVERED').exists())):
+            from django.utils import timezone
+            self.delivered_at = timezone.now()
+            if kwargs.get('update_fields') is not None:
+                kwargs['update_fields'] = set(kwargs['update_fields']) | {'delivered_at'}
         if not self.reference:
             self.reference = next_reference(REFERENCE_PREFIX)
         super().save(*args, **kwargs)
@@ -259,3 +270,44 @@ class OrderItem(TimeStampedModel):
     @property
     def line_total(self) -> Decimal:
         return (self.unit_price or Decimal("0")) * (self.qty or 0)
+
+
+class ConsumerPolicy(TimeStampedModel):
+    from .protection import POLICY_AR, POLICY_EN
+    days = models.PositiveSmallIntegerField('مدة الإرجاع العادي بالأيام', default=15, validators=[MinValueValidator(15), MaxValueValidator(365)])
+    inspection = models.BooleanField('تفعيل المعاينة بعد تأكيد الاتفاق مع شركة الشحن', default=False)
+    body_ar = models.TextField('الشروط بالعربية', default=POLICY_AR)
+    body_en = models.TextField('الشروط بالإنجليزية', default=POLICY_EN)
+    class Meta:
+        verbose_name = 'سياسة حماية المستهلك'
+        verbose_name_plural = 'سياسة حماية المستهلك'
+    def save(self, *args, **kwargs):
+        self.pk = 1
+        super().save(*args, **kwargs)
+    def snapshot(self):
+        return {'version': self.updated_at.isoformat(), 'days': self.days, 'inspection': self.inspection, 'body_ar': self.body_ar, 'body_en': self.body_en}
+    def __str__(self):
+        return 'حماية المستهلك والاستبدال والاسترجاع'
+
+
+class ReturnRequest(TimeStampedModel):
+    order = models.ForeignKey(Order, on_delete=models.PROTECT, related_name='return_requests', verbose_name='طلب الشراء')
+    item = models.ForeignKey(OrderItem, on_delete=models.PROTECT, verbose_name='القطعة')
+    quantity = models.PositiveSmallIntegerField('الكمية', validators=[MinValueValidator(1)])
+    kind = models.CharField('نوع الطلب', max_length=12, choices=[('RETURN', 'استرجاع'), ('EXCHANGE', 'استبدال')])
+    reason = models.CharField('السبب', max_length=20, choices=[('CHANGE_MIND', 'تغيير الرأي'), ('DEFECT', 'عيب'), ('WRONG_ITEM', 'غير مطابق'), ('WARRANTY', 'ضمان')])
+    description = models.TextField('وصف العميل')
+    photo = models.BinaryField('صورة المشكلة', null=True, blank=True, editable=False)
+    status = models.CharField('الحالة', max_length=16, default='NEW', choices=[('NEW', 'طلب جديد'), ('REVIEW', 'قيد المراجعة'), ('COLLECTION', 'ترتيب الاستلام'), ('EXCHANGED', 'تم الاستبدال'), ('REFUNDED', 'تم رد المبلغ'), ('DECLINED', 'تم الرفض مع توضيح السبب')])
+    customer_message = models.TextField('رسالة تظهر للعميل / سبب القرار', blank=True)
+    internal_notes = models.TextField('ملاحظات داخلية', blank=True, help_text='تحديث الحالة لا ينفذ رد المبلغ أو حركة المخزون. سجّل الإتمام بعد تنفيذه فعليًا.')
+    class Meta:
+        ordering = ['-created_at']
+        verbose_name = 'طلب استبدال أو استرجاع'
+        verbose_name_plural = 'طلبات الاستبدال والاسترجاع'
+    def __str__(self):
+        return f'{self.order.reference} — {self.get_kind_display()} #{self.pk}'
+    def clean(self):
+        from django.core.exceptions import ValidationError
+        if self.status == 'DECLINED' and not self.customer_message.strip():
+            raise ValidationError({'customer_message': 'اكتب سبب القرار للعميل.'})

@@ -4,12 +4,13 @@ FROM python:3.12-slim
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
     PIP_NO_CACHE_DIR=1 \
-    DJANGO_SETTINGS_MODULE=config.settings.prod
+    DJANGO_SETTINGS_MODULE=config.settings.prod \
+    BLENDER_PATH=/usr/bin/blender
 
 WORKDIR /app
 
 RUN apt-get update \
-    && apt-get install -y --no-install-recommends libjpeg62-turbo zlib1g libwebp7 curl \
+    && apt-get install -y --no-install-recommends libjpeg62-turbo zlib1g libwebp7 curl blender \
     && rm -rf /var/lib/apt/lists/*
 
 COPY requirements.txt .
@@ -24,4 +25,4 @@ USER kent
 EXPOSE 8000
 
 # migrate + collectstatic on start (spec §19.2); the worker service overrides the command.
-CMD ["sh", "-c", "python manage.py migrate --noinput && python manage.py createcachetable && python manage.py collectstatic --noinput && gunicorn config.wsgi:application --bind 0.0.0.0:8000 --workers ${GUNICORN_WORKERS:-5} --access-logfile -"]
+CMD ["sh", "-c", "python manage.py migrate --noinput && python manage.py createcachetable && python manage.py collectstatic --noinput && python manage.py verify_admin_assets && gunicorn config.wsgi:application --bind 0.0.0.0:8000 --workers ${GUNICORN_WORKERS:-5} --access-logfile -"]

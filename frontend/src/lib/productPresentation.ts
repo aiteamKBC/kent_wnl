@@ -42,7 +42,7 @@ export function stageAttributes(
   // Unknown/opaque uploads retain their existing presentation until reviewed.
   const ready = Boolean(source && studioImageUrl(source) !== source)
   const shadow = contactShadow(studioImageUrl(source))
-  const framing = stage === 'set' || stage === 'accessory' ? cardFraming(source) : undefined
+  const framing = stage === 'set' || stage === 'accessory' ? cardFraming(source, stage === 'accessory' ? .54 : .88) : undefined
   return {
     'data-product-stage': stage,
     'data-stage-ready': stage && ready ? 'true' : undefined,

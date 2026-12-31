@@ -3,7 +3,13 @@
 import sys
 
 from .base import *  # noqa: F403
-from .base import DATABASES, INSTALLED_APPS, MIDDLEWARE, Q_CLUSTER, REST_FRAMEWORK, TEMPLATES, env
+from .base import BASE_DIR, BLENDER_PATH, DATABASES, INSTALLED_APPS, MIDDLEWARE, Q_CLUSTER, REST_FRAMEWORK, TEMPLATES, env
+
+# The portable preview renderer stays inside this checkout; no system install needed.
+# An explicitly configured renderer always takes precedence.
+_portable_blender = BASE_DIR.parent / '.tools' / 'blender' / 'blender.exe'
+if not BLENDER_PATH and _portable_blender.is_file():
+    BLENDER_PATH = str(_portable_blender)
 
 # Opt in locally to Supabase transaction pooling when session slots are exhausted.
 # Keep session-dependent cursors and prepared statements disabled in this mode.

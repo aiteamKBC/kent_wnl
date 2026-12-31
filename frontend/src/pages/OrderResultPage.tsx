@@ -25,6 +25,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
 import { CancelPolicy } from '@/components/order/CancelPolicy'
+import { ReturnRequest } from '@/components/order/ReturnRequest'
 import { OrderReview } from '@/components/order/OrderReview'
 import { ORDER_STEPS, type Fulfillment } from '@/lib/orderTracking'
 import { ButtonLink } from '@/components/ui/Button'
@@ -53,6 +54,7 @@ export type OrderStatus = {
   currency: string
   created_at: string
   items: {
+    id: number
     product_slug: string
     kind?: 'product' | 'crystal'
     name: string
@@ -231,6 +233,7 @@ export default function OrderResultPage() {
             <div className="order-v2-main">
               <Link className="k-btn k-btn-outline" to={lp(lang, '/orders')}>{tr('كل طلباتي', 'All my orders')}</Link>
               {order.fulfillment_status === 'DELIVERED' && <OrderReview key={order.reference} reference={order.reference} token={token} name={order.delivery?.name} reviewed={order.has_review} />}
+              {order.fulfillment_status === 'DELIVERED' && <ReturnRequest order={order} token={token} />}
               <header className="order-v2-head">
                 <Link className="page-back-button order-result-back" to={lp(lang, '/sets')}>
                   {lang === 'ar' ? (

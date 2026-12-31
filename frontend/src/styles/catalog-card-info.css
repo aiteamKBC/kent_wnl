@@ -1,0 +1,85 @@
+/* Reference card typography and information hierarchy; product media keeps its framing. */
+html:root:root:root #root #main .catalog-reference-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 0;
+  background: var(--surface) !important;
+  border: 1px solid color-mix(in srgb, var(--gold) 48%, transparent) !important;
+  border-radius: 12px !important;
+  box-shadow: none;
+  overflow: hidden;
+  color: var(--fg);
+}
+html:root:root:root #root #main .catalog-reference-card :is(.kh-set-media, .kset-media, .tile) {
+  border-radius: 10px 10px 0 0;
+  overflow: hidden;
+}
+html:root:root:root #root #main .catalog-reference-card .catalog-info {
+  padding: 12px 8px 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+  min-width: 0;
+  text-align: start;
+}
+.catalog-info-top, .catalog-info-bottom {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 8px 12px;
+}
+.catalog-info-bottom {
+  padding-bottom: 6px;
+}
+html:root:root:root #root #main .catalog-info h3 {
+  margin: 0;
+  padding: 0;
+  font-size: 18px;
+  line-height: 1.5;
+  font-family: inherit;
+  color: var(--fg);
+  flex: 1;
+  min-width: 0;
+}
+.catalog-info-price { text-align: end; flex-shrink: 0; }
+.catalog-info-price del { display: block; font-size: 12px; color: var(--fg-muted); }
+html:root:root:root #root #main .catalog-info .k-price { font-size: 17px; color: var(--fg); }
+.catalog-info-detail { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; font-size: 12px; color: var(--fg-muted); }
+.catalog-info-detail > span:first-child:not(.k-avail) { padding-inline-end: 10px; border-inline-end: 1px solid var(--line); }
+html:root:root:root #root #main .catalog-info .k-avail { padding: 0; border: 0; background: transparent; font-size: 12px; white-space: nowrap; color: var(--fg-muted); }
+.catalog-info-colors { margin-inline-start: auto; align-self: end; }
+html:root:root:root #root #main .catalog-info :is(.kh-swatches, .kset-colors, .catalog-info-swatches) {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+html:root:root:root #root #main .catalog-info :is(.kh-swatch, .kset-color) { width: 16px; height: 16px; border-radius: 50%; }
+html:root:root:root #root #main .catalog-info-link {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  border-top: 1px solid var(--gold);
+  padding: 9px 0 5px;
+  margin-top: auto;
+  min-height: 40px;
+  color: var(--gold-text);
+  font-size: 14px;
+  text-decoration: none;
+}
+.catalog-info-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 600px) {
+  .catalog-info-top, .catalog-info-bottom { flex-wrap: wrap; gap: 5px 8px; }
+  .catalog-info-top { display: grid; grid-template-columns: minmax(0, 1fr); }
+  .catalog-info-price { text-align: start; }
+  html:root:root:root #root #main .catalog-info h3 { font-size: 15px; }
+  html:root:root:root #root #main .catalog-info .k-price { font-size: 14px; }
+  html:root:root:root #root #main .catalog-reference-card .catalog-info { padding-inline: 3px; }
+}

@@ -31,6 +31,8 @@ export function Footer() {
         to: url(item.url, lp(lang, '/legal/terms')),
       }))
     : [{ label: tr('شروط الاستخدام', 'Terms of use'), to: lp(lang, '/legal/terms') }]
+  const protectionPath = lp(lang, '/legal/consumer-protection')
+  if (!legal.some(item => item.to === protectionPath)) legal.push({ label: tr('حماية المستهلك', 'Consumer protection'), to: protectionPath })
   const contact = content?.items.find((item) => item.group === 'contact' && item.visible)
   const columns = [
     {

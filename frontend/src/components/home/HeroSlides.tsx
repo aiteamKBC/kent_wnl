@@ -41,6 +41,15 @@ export function HeroSlides({
   const [active, setActive] = useState(0)
   const [paused, setPaused] = useState(reducedMotion)
   const [completionVersion, setCompletionVersion] = useState(0)
+  const mediaContainer = useRef<HTMLDivElement>(null)
+  const [inView, setInView] = useState(true)
+  useEffect(() => {
+    const node = mediaContainer.current
+    if (!node) return
+    const observer = new IntersectionObserver(([entry]) => setInView(entry.isIntersecting))
+    observer.observe(node)
+    return () => observer.disconnect()
+  }, [video, items.length])
   const videos = useRef<(HTMLVideoElement | null)[]>([])
   const count = slides.length
   const current = slides[Math.min(active, count - 1)]
@@ -70,7 +79,7 @@ export function HeroSlides({
     const mountedVideos = [...videos.current]
     mountedVideos.forEach((video, i) => {
       if (!video) return
-      if (i === active && !paused) {
+      if (i === active && !paused && inView) {
         if (video.ended) video.currentTime = 0
         void video.play().catch(() => {
           // Cleanup interrupts an outstanding play() promise (including StrictMode's
@@ -88,7 +97,7 @@ export function HeroSlides({
       activeEffect = false
       mountedVideos.forEach((media) => media?.pause())
     }
-  }, [active, paused, count, introducing, completionVersion, current?.video])
+  }, [active, paused, inView, count, introducing, completionVersion, current?.video])
 
   if (!count) {
     return <img src={fallback} alt="" {...highPriority} width="1536" height="744" />
@@ -97,7 +106,7 @@ export function HeroSlides({
   const tr = (ar: string, en: string) => (lang === 'ar' ? ar : en)
   return (
     <>
-      <div className="kh-hero-media">
+      <div ref={mediaContainer} className="kh-hero-media">
         {slides.map((slide, i) => {
           const shown = i === active
           return (
@@ -111,12 +120,12 @@ export function HeroSlides({
                   ref={(el) => {
                     videos.current[i] = el
                   }}
-                  src={slide.video}
+                  src={shown ? slide.video : undefined}
                   poster={slide.image || fallback}
                   muted
                   playsInline
                   loop={count === 1 && !introducing}
-                  preload={i === 0 ? 'auto' : 'metadata'}
+                  preload={shown ? 'auto' : 'none'}
                   onLoadedMetadata={(event) => {
                     const media = event.currentTarget
                     if (shown && media.videoWidth && media.videoHeight) {

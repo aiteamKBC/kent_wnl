@@ -1,10 +1,13 @@
 from django.urls import path
 
 from . import views
+from .protection import ProtectionPolicyView, ReturnRequestView
 
 app_name = "orders"
 
 urlpatterns = [
+    path('consumer-protection/', ProtectionPolicyView.as_view(), name='consumer-protection'),
+    path('orders/<str:reference>/returns/', ReturnRequestView.as_view(), name='order-returns'),
     path("checkout-options/", views.CheckoutOptionsView.as_view(), name="checkout-options"),
     path("shipping-zones/", views.ShippingZoneListView.as_view(), name="shipping-zone-list"),
     path("orders/", views.OrderCreateView.as_view(), name="order-create"),

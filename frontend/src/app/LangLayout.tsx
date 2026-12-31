@@ -1,3 +1,4 @@
+import { useSettings } from '@/lib/queries'
 import { Suspense, useEffect } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Outlet, ScrollRestoration, useParams, useLocation, useNavigation } from 'react-router-dom'
@@ -19,6 +20,8 @@ import { SeoHead } from '@/components/SeoHead'
 
 /** Validates the locale prefix, keeps <html lang dir> and i18next in sync, renders the shell. */
 export function LangLayout() {
+  // One polling observer for the shared settings query, across all route consumers.
+  useSettings(true)
   useEffect(() => {
     try {
       document.documentElement.classList.toggle(

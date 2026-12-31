@@ -20,6 +20,7 @@ export default function CatalogPage() {
   const page = Math.max(1, Math.floor(Number(params.get('page')) || 1))
   const products = useProducts({
     piecesOnly: true,
+    standaloneOnly: true,
     groupColors: true,
     q: params.get('q') || undefined,
     type: params.get('type') || undefined,
@@ -70,6 +71,7 @@ export default function CatalogPage() {
           )}
         </p>
       </div>
+      {((products.data?.count ?? 0) > 9 || params.size > 0) && <>
       <div className="catalog-tools">
         <form
           className="catalog-search"
@@ -172,7 +174,7 @@ export default function CatalogPage() {
         <button aria-pressed={!params.get('type')} onClick={() => update('type', '')}>
           {tr('الكل', 'All')}
         </button>
-        {types?.map((type) => (
+        {types?.filter((type) => type.slug !== 'full-sets').map((type) => (
           <button
             key={type.slug}
             aria-pressed={params.get('type') === type.slug}
@@ -182,6 +184,7 @@ export default function CatalogPage() {
           </button>
         ))}
       </div>
+      </>}
       <div className="catalog-layout">
 
         <div className="catalog-results" aria-live="polite" aria-busy={products.isFetching}>

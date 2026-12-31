@@ -58,7 +58,8 @@ export const router = createBrowserRouter([
       { path: 'checkout/result', lazy: OrderResultPage },
       { path: 'orders', lazy: MyOrdersPage },
       later('legal/privacy', 'footer.privacy'), // Phase 5
-      later('legal/shipping-returns', 'footer.shippingReturns'), // Phase 5
+      { path: 'legal/consumer-protection', lazy: async () => ({ Component: (await import('@/pages/ConsumerProtectionPage')).default }) },
+      { path: 'legal/shipping-returns', lazy: async () => ({ Component: (await import('@/pages/ConsumerProtectionPage')).default }) },
       later('legal/terms', 'footer.terms'), // Phase 5
       { path: '*', element: <NotFoundPage /> },
     ],

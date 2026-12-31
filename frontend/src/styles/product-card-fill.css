@@ -13,6 +13,11 @@ html:root:root #root
 }
 
 /* Piece rows can contain taller text; keep their image frame square. */
+html:root:root #root
+  :is(.kh-piece-media, .piece-card-media, .catalog-product-card .tile)[data-product-stage='accessory'] {
+  --card-scale: .62;
+}
+
 html:root:root #root .piece-card-media[data-product-stage='accessory'] {
   width: 100%;
   align-self: start;

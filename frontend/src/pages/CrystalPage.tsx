@@ -1,4 +1,4 @@
-import { CrystalCardMedia } from '@/components/product/CrystalCardMedia'
+import { CrystalCard } from '@/components/product/CrystalCard'
 import { Link, useSearchParams } from 'react-router-dom'
 import { ChevronLeft, ChevronRight } from 'lucide-react'
 import { BackButton } from '@/components/layout/BackButton'
@@ -50,20 +50,7 @@ export default function CrystalPage() {
       {isError && <p role="alert">{tr('تعذر تحميل القطع.', 'Unable to load pieces.')} <button onClick={() => void refetch()}>{tr('إعادة المحاولة', 'Retry')}</button></p>}
       {!isPending && !isError && !productsData.length && <p role="status">{tr('لا توجد قطع متاحة حاليًا.', 'No pieces are currently available.')}</p>}
       <div className="kc-grid" aria-live="polite" aria-busy={isPending}>
-        {products.map(product => (
-          <Link className="kc-card" key={product.slug} to={lp(lang, `/crystal/${product.slug}`)}>
-            <CrystalCardMedia source={product.cover} alt={product.name[lang]} />
-            <div className="kc-card-body">
-              <h3>{product.name[lang]}</h3>
-              <p>{product.description[lang]}</p>
-              <div className="kc-card-meta">
-                <span className={`kc-color-tag kc-${product.color}`}>{product.color === 'gold' ? tr('ذهبي', 'Gold') : tr('فضي', 'Silver')}</span>
-                <span>{product.price === null ? tr('السعر عند الطلب', 'Price on request') : `${product.price.toLocaleString(lang)} ${tr('ج.م.', 'EGP')}`}</span>
-              </div>
-              <span className="kc-details-link">{tr('عرض التفاصيل', 'View details')} <Next size={16} /></span>
-            </div>
-          </Link>
-        ))}
+        {products.map(product => <CrystalCard key={product.slug} product={product} />)}
         {Array.from({ length: 6 - products.length }, (_, i) => <span key={i} className="kc-card kc-empty-slot" aria-hidden="true" />)}
       </div>
       <nav className="kc-pagination" aria-label={tr('صفحات الكريستال', 'Crystal pages')}>
