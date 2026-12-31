@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, useSyncExternalStore, useCallback, type CSSProperties } from 'react'
 import { Link } from 'react-router-dom'
-import { Expand, X } from 'lucide-react'
+import { ChevronLeft, ChevronRight, Expand, List, X } from 'lucide-react'
+import { Select } from '@/components/ui/Select'
 import { BackButton } from '@/components/layout/BackButton'
 import { useCatalogue } from '@/lib/queries'
 import { lp, useLang } from '@/lib/useLang'
@@ -162,39 +163,56 @@ export default function PdfCatalogueBook() {
     {query.isError ? <div role="alert">{tr('تعذّر تحميل الكتالوج.', 'Unable to load the catalogue.')} <button onClick={() => void query.refetch()}>{tr('إعادة المحاولة', 'Retry')}</button></div>
       : !pages.length ? <p role="status">{query.isLoading ? tr('جارٍ فتح الكتالوج…', 'Opening the catalogue…') : tr('الكتالوج غير متاح حاليًا.', 'The catalogue is currently unavailable.')}</p>
       : <>
-        <div className="pdf-book-toolbar">
-          <label>{tr('الصفحة', 'Page')} <select aria-label={tr('انتقل إلى صفحة', 'Go to page')} value={anchor} disabled={loading || Boolean(turn)} onChange={e => { setPage(Number(e.target.value)); setImageError(false) }}>
-            {pages.map((item, index) => <option key={item.id} value={index}>{index + 1} — {item.title}</option>)}
-          </select></label>
-          <button className="pdf-book-zoom" onClick={() => { setZoomPage(anchor); setZoomOpen(true); dialog.current?.showModal() }}><Expand size={17} />{tr('تكبير للقراءة', 'Enlarge to read')}</button>
-          <span role="status" aria-live="polite" dir="ltr">{visible.map(index => index + 1).join(' – ')} / {pages.length}</span>
-        </div>
-        <div className={`pdf-book-desk ${wide ? 'is-wide' : 'is-single'}`} style={{ '--book-page-ratio': pageRatio } as CSSProperties}>
-          <div className="pdf-book-binding" style={{
-            '--left-stack': `${8 + 12 * (1 - anchor / Math.max(1, pages.length - 1))}px`,
-            '--right-stack': `${8 + 12 * anchor / Math.max(1, pages.length - 1)}px`,
-          } as CSSProperties}>
-            <div className="pdf-book-cover" aria-hidden="true" />
-            <div className="pdf-paper-stack stack-left" aria-hidden="true">{Array.from({ length: 8 }, (_, index) => <i key={index} style={{ '--sheet': 8 - index } as CSSProperties} />)}</div>
-            <div className="pdf-paper-stack stack-right" aria-hidden="true">{Array.from({ length: 8 }, (_, index) => <i key={index} style={{ '--sheet': 8 - index } as CSSProperties} />)}</div>
-          <div className={`pdf-book ${turn ? 'is-turning' : ''}`} dir="ltr" tabIndex={0} role="group" aria-label={tr('صفحات الكتالوج؛ السهم الأيسر للتقدم والأيمن للرجوع', 'Catalogue pages; left arrow for next, right arrow for previous')} aria-busy={loading || Boolean(turn)} onKeyDown={e => {
-            if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); void navigate(e.key === 'ArrowLeft' ? 1 : -1) }
-          }} {...swipe}>
-            {wide ? <>
-              <button className="pdf-book-page is-left" disabled={loading || Boolean(turn) || turnBook(anchor,pages.length,true,1) === anchor} onClick={() => void navigate(1)} aria-label={tr('اقلب الصفحة للتالي', 'Turn page forward')}>{pageImage(left)}</button>
-              <button className="pdf-book-page is-right" disabled={loading || Boolean(turn) || anchor === 0} onClick={() => void navigate(-1)} aria-label={tr('اقلب الصفحة للسابق', 'Turn page backward')}>{pageImage(right)}</button>
-            </> : <div className="pdf-book-page single-page">
-              {pageImage(right)}
-              <button className="pdf-book-touch is-left" disabled={loading || Boolean(turn) || anchor === pages.length - 1} onClick={() => void navigate(1)} aria-label={tr('اقلب الصفحة للتالي', 'Turn page forward')} />
-              <button className="pdf-book-touch is-right" disabled={loading || Boolean(turn) || anchor === 0} onClick={() => void navigate(-1)} aria-label={tr('اقلب الصفحة للسابق', 'Turn page backward')} />
-            </div>}
-            {turn && <BookTurningLeaf key={`${turn.from}-${turn.to}`} forward={next} wide={wide} front={turn.front} back={turn.back} onFinish={finishTurn} />}
+        <div className="pdf-book-stage">
+          {wide && <button className="pdf-book-side-arrow side-prev" disabled={loading || Boolean(turn) || turnBook(anchor,pages.length,true,1) === anchor} onClick={() => void navigate(1)} aria-label={tr('الصفحة التالية', 'Next page')}><ChevronLeft size={32} /></button>}
+          <div className={`pdf-book-desk ${wide ? 'is-wide' : 'is-single'}`} style={{ '--book-page-ratio': pageRatio } as CSSProperties}>
+            <div className="pdf-book-binding" style={{
+              '--left-stack': `${8 + 12 * (1 - anchor / Math.max(1, pages.length - 1))}px`,
+              '--right-stack': `${8 + 12 * anchor / Math.max(1, pages.length - 1)}px`,
+            } as CSSProperties}>
+              <div className="pdf-book-cover" aria-hidden="true" />
+              <div className="pdf-paper-stack stack-left" aria-hidden="true">{Array.from({ length: 8 }, (_, index) => <i key={index} style={{ '--sheet': 8 - index } as CSSProperties} />)}</div>
+              <div className="pdf-paper-stack stack-right" aria-hidden="true">{Array.from({ length: 8 }, (_, index) => <i key={index} style={{ '--sheet': 8 - index } as CSSProperties} />)}</div>
+              <div className={`pdf-book ${turn ? 'is-turning' : ''}`} dir="ltr" tabIndex={0} role="group" aria-label={tr('صفحات الكتالوج؛ السهم الأيسر للتقدم والأيمن للرجوع', 'Catalogue pages; left arrow for next, right arrow for previous')} aria-busy={loading || Boolean(turn)} onKeyDown={e => {
+                if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); void navigate(e.key === 'ArrowLeft' ? 1 : -1) }
+              }} {...swipe}>
+                {wide ? <>
+                  <button className="pdf-book-page is-left" disabled={loading || Boolean(turn) || turnBook(anchor,pages.length,true,1) === anchor} onClick={() => void navigate(1)} aria-label={tr('اقلب الصفحة للتالي', 'Turn page forward')}>{pageImage(left)}</button>
+                  <button className="pdf-book-page is-right" disabled={loading || Boolean(turn) || anchor === 0} onClick={() => void navigate(-1)} aria-label={tr('اقلب الصفحة للسابق', 'Turn page backward')}>{pageImage(right)}</button>
+                </> : <div className="pdf-book-page single-page">
+                  {pageImage(right)}
+                  <button className="pdf-book-touch is-left" disabled={loading || Boolean(turn) || anchor === pages.length - 1} onClick={() => void navigate(1)} aria-label={tr('اقلب الصفحة للتالي', 'Turn page forward')} />
+                  <button className="pdf-book-touch is-right" disabled={loading || Boolean(turn) || anchor === 0} onClick={() => void navigate(-1)} aria-label={tr('اقلب الصفحة للسابق', 'Turn page backward')} />
+                </div>}
+                {turn && <BookTurningLeaf key={`${turn.from}-${turn.to}`} forward={next} wide={wide} front={turn.front} back={turn.back} onFinish={finishTurn} />}
+              </div>
+            </div>
+            <div className="pdf-book-bar" role="toolbar">
+              <div className="pdf-book-bar-group">
+                <button className="pdf-book-bar-btn" onClick={() => { setZoomPage(anchor); setZoomOpen(true); dialog.current?.showModal() }} aria-label={tr('تكبير', 'Enlarge')}><Expand size={16} /></button>
+              </div>
+              <span className="pdf-book-bar-pages" role="status" aria-live="polite" dir="ltr">
+                {wide ? `${visible[0] + 1} – ${visible[visible.length - 1] + 1}` : `${anchor + 1}`} / {pages.length}
+              </span>
+              <div className="pdf-book-bar-group">
+                {!wide && <>
+                  <button className="pdf-book-bar-btn" disabled={loading || Boolean(turn) || anchor === pages.length - 1} onClick={() => void navigate(1)} aria-label={tr('الصفحة التالية', 'Next page')}><ChevronLeft size={18} /></button>
+                  <button className="pdf-book-bar-btn" disabled={loading || Boolean(turn) || anchor === 0} onClick={() => void navigate(-1)} aria-label={tr('الصفحة السابقة', 'Previous page')}><ChevronRight size={18} /></button>
+                </>}
+                <div className="pdf-book-bar-index">
+                  <List size={16} />
+                  <span>{tr('الفهرس', 'Index')}</span>
+                  <Select aria-label={tr('انتقل إلى صفحة', 'Go to page')} value={anchor} disabled={loading || Boolean(turn)} onChange={e => { setPage(Number(e.target.value)); setImageError(false) }}>
+                    {pages.map((item, index) => <option key={item.id} value={index}>{index + 1} — {item.title}</option>)}
+                  </Select>
+                </div>
+              </div>
+            </div>
+            {loading && <p role="status" className="pdf-book-status">{tr('جارٍ تجهيز الصفحة…', 'Preparing the page…')}</p>}
+            {imageError && <p role="alert" className="pdf-book-status">{tr('تعذّر تحميل إحدى الصفحات.', 'A page could not load.')}</p>}
           </div>
-          </div>
+          {wide && <button className="pdf-book-side-arrow side-next" disabled={loading || Boolean(turn) || anchor === 0} onClick={() => void navigate(-1)} aria-label={tr('الصفحة السابقة', 'Previous page')}><ChevronRight size={32} /></button>}
         </div>
-        {loading && <p role="status" className="pdf-book-note">{tr('جارٍ تجهيز الصفحة…', 'Preparing the page…')}</p>}
-        {imageError && <p role="alert" className="pdf-book-note">{tr('تعذّر تحميل إحدى الصفحات. حاول تقليب الصفحة مرة أخرى أو أعد تحميل الكتالوج.', 'A page could not load. Try turning again or reload the catalogue.')}</p>}
-        <p className="pdf-book-note">{wide ? tr('للتقدم اضغط على يسار الكتاب، وللرجوع اضغط على يمينه.', 'Tap the left side to continue, or the right side to go back.') : tr('اسحب يسارًا للتقدم أو يمينًا للرجوع، أو اضغط على جانبي الصفحة.', 'Swipe left to go forward, right to go back, or tap the page sides.')}</p>
         <details className="pdf-book-transcript"><summary>{tr('قراءة نص الصفحات المعروضة', 'Read the displayed pages as text')}</summary>{visible.map(index => <section key={index} dir="rtl"><h2>{pages[index].title}</h2><p>{pages[index].subtitle}</p></section>)}</details>
       </>}
     <dialog className="pdf-book-dialog" ref={dialog} onClose={() => setZoomOpen(false)} onClick={e => { if (e.target === e.currentTarget) dialog.current?.close() }}>

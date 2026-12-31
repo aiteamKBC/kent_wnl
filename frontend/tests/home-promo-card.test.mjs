@@ -94,12 +94,12 @@ for (const lang of ['ar', 'en']) {
     )
   })
 }
-test('photo stays mounted and loads while the card is hidden during the video', () => {
+test('photo stays mounted but defers loading while hidden', () => {
   const { root, nodes } = render({ hidden: true })
   assert.equal(root.props.hidden, true)
   const image = nodes.find((n) => n.type === 'img')
   assert.equal(image.props.src, 'large.jpg')
-  assert.equal(image.props.loading, 'eager')
+  assert.equal(image.props.loading, 'lazy')
   assert.equal(
     nodes.some((n) => n.type === 'video'),
     false,

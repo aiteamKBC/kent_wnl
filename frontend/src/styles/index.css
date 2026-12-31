@@ -1,14 +1,9 @@
 /* Site fonts (official files, WOFF2, font-display: swap). Only the weights in use are loaded;
  * subsets download on demand by unicode-range. Engraving fonts load in lib/nameplate.ts. */
-@import '@fontsource/noto-sans-arabic/400.css';
-@import '@fontsource/noto-sans-arabic/500.css';
-@import '@fontsource/noto-sans-arabic/600.css';
 @import '@fontsource/noto-naskh-arabic/600.css';
 @import '@fontsource/noto-naskh-arabic/700.css';
-@import '@fontsource/inter/400.css';
-@import '@fontsource/inter/500.css';
-@import '@fontsource/inter/600.css';
 @import '@fontsource/lora/600.css';
+@import './site-variable-fonts.css';
 @import './tokens.css';
 
 @tailwind base;

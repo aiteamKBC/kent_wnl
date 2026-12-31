@@ -5,18 +5,46 @@
 .pdf-book-heading p { color:var(--fg-muted); }
 .pdf-book-eyebrow { font-size:11px; letter-spacing:.28em; }
 .pdf-book-heading a { white-space:nowrap; border-bottom:1px solid currentColor; }
-.pdf-book-toolbar { display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; margin:20px auto; max-width:1100px; }
-.pdf-book-toolbar label,.pdf-book-zoom { display:flex; align-items:center; gap:10px; }
-.pdf-book-toolbar select {
-  max-width:min(330px,50vw); background:var(--surface); border:1px solid var(--line);
-  border-radius:6px; padding:9px 32px 9px 12px; color:var(--fg);
-  appearance:none; -webkit-appearance:none; -moz-appearance:none;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='7' viewBox='0 0 12 7'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23a09080' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
-  background-repeat:no-repeat; background-position:right 10px center; background-size:12px;
-  cursor:pointer; font-size:14px;
+/* Stage: side arrows + desk in a row */
+.pdf-book-stage { display:flex; align-items:center; justify-content:center; gap:clamp(12px,2vw,32px); max-width:1500px; margin:0 auto; }
+
+/* Desktop side arrows */
+.pdf-book-side-arrow {
+  flex-shrink:0; display:flex; align-items:center; justify-content:center;
+  width:52px; height:52px; border-radius:50%; border:1px solid rgba(250,244,233,.18);
+  background:rgba(35,20,10,.5); color:#faf4e9; cursor:pointer;
+  backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px);
+  transition:background .2s, opacity .2s;
 }
-[dir='rtl'] .pdf-book-toolbar select,.pdf-book-toolbar select:dir(rtl) { padding:9px 12px 9px 32px; background-position:left 10px center; }
-.pdf-book-zoom { padding:10px 14px; border:1px solid var(--line); border-radius:6px; }
+.pdf-book-side-arrow:hover:not(:disabled) { background:rgba(35,20,10,.75); }
+.pdf-book-side-arrow:disabled { opacity:.2; cursor:default; }
+
+/* Bottom bar inside the desk */
+.pdf-book-bar {
+  display:flex; align-items:center; justify-content:space-between;
+  padding:8px 16px; margin-top:10px; border-radius:4px;
+  background:rgba(15,8,4,.55); color:#faf4e9; font-size:13px;
+  backdrop-filter:blur(4px); -webkit-backdrop-filter:blur(4px);
+}
+.pdf-book-bar-group { display:flex; align-items:center; gap:6px; }
+.pdf-book-bar-btn {
+  display:flex; align-items:center; justify-content:center;
+  width:32px; height:32px; border-radius:4px; border:0;
+  background:transparent; color:#faf4e9; cursor:pointer; transition:background .15s;
+}
+.pdf-book-bar-btn:hover:not(:disabled) { background:rgba(250,244,233,.12); }
+.pdf-book-bar-btn:disabled { opacity:.25; cursor:default; }
+.pdf-book-bar-pages { font-variant-numeric:tabular-nums; letter-spacing:.03em; }
+.pdf-book-bar-index {
+  display:flex; align-items:center; gap:5px; padding:4px 10px;
+  border-radius:4px; cursor:pointer; position:relative; color:#faf4e9;
+  transition:background .15s;
+}
+.pdf-book-bar-index:hover { background:rgba(250,244,233,.1); }
+
+.pdf-book-status {
+  text-align:center; padding:6px 0 2px; font-size:12px; color:#faf4e988;
+}
 
 /* The masks shape paper only, never the printed page. Its complete rectangle
    sits below the highest point of the gutter, with its own original ratio. */
@@ -27,13 +55,14 @@
   --paper-left:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath fill='white' d='M0 1.5 C30 1 76 -1 94 1 Q98 1.2 100 2.4 L100 99.6 Q96 99.2 90 99.3 C60 99.8 25 99.7 0 99.5Z'/%3E%3C/svg%3E");
   --paper-right:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath fill='white' d='M0 2.4 Q2 1.2 6 1 C24 -1 70 1 100 1.5 L100 99.5 C75 99.7 40 99.8 10 99.3 Q4 99.2 0 99.6Z'/%3E%3C/svg%3E");
   position:relative;
-  padding:clamp(26px,3vw,48px) clamp(24px,3vw,50px) 38px;
+  padding:clamp(26px,3vw,48px) clamp(24px,3vw,50px) 16px;
   border-radius:6px;
   background:radial-gradient(ellipse at 50% 40%,#39251a 0%,#20120c 65%,#130a06 100%);
   overflow:hidden;
+  flex:1; min-width:0;
 }
 .pdf-book-desk::after {
-  content:''; position:absolute; inset:auto 10% 14px; height:20px;
+  content:''; position:absolute; inset:auto 10% 54px; height:20px;
   border-radius:50%; background:#09050365; filter:blur(14px); pointer-events:none;
 }
 .pdf-book-binding {
@@ -118,26 +147,86 @@
 .pdf-book-dialog-tools button { padding:8px; }
 
 /* Mobile retains one readable page, with a returning leaf landing onto it. */
-.is-single .pdf-book-binding { width:min(100%,540px); --left-stack:7px!important; --right-stack:8px!important; }
+.is-single .pdf-book-binding { width:min(100%,540px); }
 .is-single .pdf-paper-stack { width:100%; }
 .is-single .pdf-book-page { width:100%; flex-basis:100%; }
 .single-page { --paper-mask:var(--paper-right); }
+.single-page::before { border-radius:0 3px 3px 0; }
 .single-page::after { content:''; position:absolute; top:2.4%; bottom:.6%; left:0; width:16px; background:linear-gradient(to right,#53361d20,transparent); pointer-events:none; }
 .pdf-book-touch { position:absolute; top:0; bottom:0; width:50%; background:transparent; border:0; cursor:pointer; }
 .pdf-book-touch.is-left { left:0; }
 .pdf-book-touch.is-right { right:0; }
+
 @media(max-width:759px) {
   .pdf-catalogue { padding-top:90px; }
   .pdf-book-heading { align-items:flex-start; gap:12px; }
   .pdf-book-heading a { font-size:12px; }
   .pdf-book-heading p { font-size:13px; }
-  .pdf-book-desk { padding:24px 18px 30px; margin-inline:-8px; }
+  .pdf-book-desk { padding:20px 14px 12px; margin-inline:-8px; }
   .pdf-book-desk::after { height:12px; bottom:8px; }
-  .pdf-book-toolbar { gap:10px; font-size:12px; }
-  .pdf-book-toolbar label { flex:1; }
-  .pdf-book-toolbar select { max-width:180px; }
-  .pdf-book-zoom { padding:8px; }
+  .pdf-book-bar { padding:6px 10px; margin-top:8px; font-size:12px; }
+  .pdf-book-bar-btn { width:28px; height:28px; }
+  .pdf-book-bar-index span { font-size:11px; }
 }
 @media(prefers-reduced-motion:reduce) {
   .pdf-book-desk * { scroll-behavior:auto; }
+}
+
+/* Desktop: keep the catalogue tools above the pages. */
+@media (min-width: 760px) {
+  .pdf-book-desk {
+    display: flex;
+    flex-direction: column;
+  }
+  .pdf-book-desk > .pdf-book-bar {
+    order: -1;
+    margin-top: 0;
+    margin-bottom: 20px;
+  }
+}
+
+/* Use the shared viewport-clamped select; keep its trigger inside the toolbar. */
+.pdf-book-bar-group, .pdf-book-bar-index { min-width: 0; }
+.pdf-book-bar-index { max-width: 280px; padding: 0; }
+.pdf-book-bar-index > svg { flex-shrink: 0; }
+.pdf-book-bar-index > span:not(.kent-select) { display: none; }
+.pdf-book-bar-index .kent-select { width: min(220px, 28vw); }
+html:root .pdf-book-bar-index .kent-select-trigger {
+  min-height: 40px; padding: 7px 10px; gap: 8px; font-size: 13px;
+}
+.pdf-book-bar-index .kent-select-trigger > span {
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+@media (max-width: 759px) {
+  .pdf-book-bar { gap: 6px; padding-inline: 6px; }
+  .pdf-book-bar-index .kent-select { width: clamp(100px, 32vw, 160px); }
+  .pdf-book-bar-index > svg { display: none; }
+  .pdf-book-bar-pages { white-space: nowrap; font-size: 11px; }
+}
+
+/* Pin physical arrow positions independently of the surrounding RTL flex order. */
+.pdf-book-stage { direction: ltr; }
+.pdf-book-stage > .pdf-book-desk { direction: rtl; }
+html:lang(en) .pdf-book-stage > .pdf-book-desk { direction: ltr; }
+
+/* Index icon and selected page share one rectangular trigger. */
+.pdf-book-bar-index {
+  position: relative;
+  gap: 0;
+  border-radius: 4px;
+  background: var(--select-field);
+}
+.pdf-book-bar-index > svg {
+  display: block;
+  position: absolute;
+  inset-inline-start: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+  color: var(--select-fg);
+  pointer-events: none;
+}
+html:root .pdf-book-bar-index .kent-select-trigger {
+  padding-inline-start: 34px;
+  border-radius: 4px;
 }

@@ -440,3 +440,78 @@
     display: none;
   }
 }
+
+
+/* Theme-aware floating contact buttons, isolated from the chat panel. */
+.floating-contact-actions {
+  --contact-bg: #fffaf2;
+  --contact-border: #e5d5bf;
+  --contact-chat: #3b2a20;
+  --contact-whatsapp: #2d7448;
+  --contact-shadow: 0 5px 16px rgb(65 42 22 / 16%);
+}
+html[data-theme='dark'] .floating-contact-actions {
+  --contact-bg: #38291f;
+  --contact-border: #9b8571;
+  --contact-chat: #f8dda4;
+  --contact-whatsapp: #83cc91;
+  --contact-shadow: 0 5px 18px rgb(0 0 0 / 30%);
+}
+html:root .floating-contact-actions .ka-launcher {
+  width: 56px;
+  height: 56px;
+  min-height: 56px;
+  padding: 0;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--contact-bg);
+  border: 1px solid var(--contact-border);
+  box-shadow: var(--contact-shadow);
+  color: var(--contact-chat);
+  transition: transform 160ms ease, border-color 160ms ease;
+}
+html:root .floating-contact-actions .whatsapp-fab { color: var(--contact-whatsapp); }
+html:root .floating-contact-actions .ka-launcher > svg {
+  width: 32px;
+  height: 32px;
+  filter: none;
+  flex-shrink: 0;
+}
+html:root .floating-contact-actions .ka-launcher:not(.whatsapp-fab) > svg {
+  stroke: currentColor;
+  stroke-width: 1.8;
+  fill: currentColor;
+}
+.floating-contact-actions .ka-launcher-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+html:root .floating-contact-actions .ka-launcher:focus-visible {
+  outline: 2px solid var(--contact-chat);
+  outline-offset: 3px;
+}
+@media (hover: hover) {
+  html:root .floating-contact-actions .ka-launcher:hover:not(:disabled) {
+    background: var(--contact-bg);
+    border-color: currentColor;
+    transform: translateY(-2px);
+  }
+}
+@media (max-width: 767px) {
+  html:root .floating-contact-actions .ka-launcher {
+    width: 50px;
+    height: 50px;
+    min-height: 50px;
+  }
+  html:root .floating-contact-actions .ka-launcher > svg { width: 29px; height: 29px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html:root .floating-contact-actions .ka-launcher { transition: none; transform: none; }
+}
+html:root .floating-contact-actions .ka-launcher > svg { color: inherit; }

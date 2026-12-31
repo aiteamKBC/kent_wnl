@@ -22,13 +22,14 @@ import {
   VolumeX,
   SkipForward,
 } from 'lucide-react'
-import { useCallback, useEffect, useId, useRef, useState } from 'react'
+import { lazy, Suspense, useCallback, useEffect, useId, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { HomeSetCard } from '@/components/home/HomeSetCard'
 import { HomeFaq } from '@/components/home/HomeFaq'
 import { HomePromoCard } from '@/components/home/HomePromoCard'
 import { HeroSlides } from '@/components/home/HeroSlides'
-import { NameplatePhoto } from '@/components/product/NameplatePhoto'
+import { DeferredPreview } from '@/components/home/DeferredPreview'
+const NameplatePhoto = lazy(() => import('@/components/product/NameplatePhoto').then(module => ({ default: module.NameplatePhoto })))
 import { useProducts, useProductTypes, useSettings } from '@/lib/queries'
 import { uniqueSetFamilies } from '@/lib/setColors'
 import { useCrystalProducts } from '@/lib/crystal'
@@ -106,7 +107,14 @@ export default function KentHomePage() {
       const obs = new IntersectionObserver(
         ([entry]) => {
           if (entry.isIntersecting && videoRef.current === node) {
-            obs.disconnect()
+            if (node.getAttribute('src')) {
+              void node.play().catch(() => {})
+              return
+            }
+            if (!node.getAttribute('src')) {
+              node.src = assetUrl('/images/promo-video-v1.mp4')
+              node.load()
+            }
             node.muted = false
             node.play().catch(() => {
               if (videoRef.current !== node) return
@@ -117,6 +125,8 @@ export default function KentHomePage() {
               })
             })
             setVideoMuted(false)
+          } else {
+            node.pause()
           }
         },
         { threshold: 0.3 },
@@ -187,7 +197,7 @@ export default function KentHomePage() {
         <HeroSlides
           onIntroChange={setHeroIntro}
           items={block('hero')?.items ?? []}
-          video={heroFromAdmin ? hero?.video : assetUrl('/images/hero-kent.webm')}
+          video={heroFromAdmin ? hero?.video : assetUrl(window.matchMedia('(max-width: 767px)').matches ? '/images/hero-mobile-v1.mp4' : '/images/hero-desktop-v1.mp4')}
           fallback={block('hero')?.image || slot('HERO_MAIN', assetUrl('/images/ref/hero-dark.webp'))}
         />
         <div className="kh-wrap kh-hero-inner">
@@ -280,10 +290,9 @@ export default function KentHomePage() {
             <video
               ref={videoContainerRef}
               className="kh-promo-video"
-              src={assetUrl('/images/kent-home-video.mp4')}
               muted
               playsInline
-              preload="auto"
+              preload="none"
               onEnded={finishPromoVideo}
               onError={finishPromoVideo}
             />
@@ -351,11 +360,11 @@ export default function KentHomePage() {
               </Link>
             </div>
           </form>
-          <NameplatePhoto
+          <DeferredPreview><Suspense fallback={null}><NameplatePhoto
             src={block('signature')?.image || undefined}
             name={name.trim()}
             engraving={engraving}
-          />
+          /></Suspense></DeferredPreview>
         </div>
       </HomeBlock>
       <HomeBlock

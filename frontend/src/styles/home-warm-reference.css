@@ -112,7 +112,7 @@ html #root :is(.k-btn, .kh-button, .btn, .kset-btn, .kh-help-button,
   .kh-text-link, .kc-details-link, .site-quote, .choice, .signature-buy,
   .font-picker-trigger, .kh-hero-personalize, .kh-hero-hint,
   .kh-promo-card-actions > a, .kh-promo-card-actions > button,
-  .kh-promo-card-request, .site-quote-btn, .ka-launcher:not(.whatsapp-fab),
+  .kh-promo-card-request, .site-quote-btn,
   .modal-actions button),
 html .kent-modal-layer :is(.k-btn, .btn, .choice) {
   border-radius: 6px !important;
