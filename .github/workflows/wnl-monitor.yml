@@ -1,0 +1,18 @@
+name: WNL public checks
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '9,39 * * * *'
+permissions:
+  contents: read
+jobs:
+  live:
+    if: github.repository == 'aiteamKBC/kent_wnl'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: backend/scripts
+          persist-credentials: false
+      - run: python3 backend/scripts/wnl_monitor.py

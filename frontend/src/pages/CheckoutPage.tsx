@@ -19,7 +19,8 @@ import {
   UserRound,
   Wallet,
 } from 'lucide-react'
-import { useState, type FormEvent } from 'react'
+import { useEffect, useRef, useState, type FormEvent } from 'react'
+import { markCheckout } from '@/lib/commerceEvents'
 import { Link, Navigate, useNavigate } from 'react-router-dom'
 import { apiGet, apiPost, ApiError, fieldErrors, formErrorMessage } from '@/lib/api'
 import { cx, formatPrice } from '@/lib/format'
@@ -74,7 +75,10 @@ export default function CheckoutPage() {
     queryKey: ['shipping-zones', lang],
     queryFn: () => apiGet<Zone[]>('shipping-zones/', lang),
   })
+  const submitting = useRef(false)
+  const alert = useRef<HTMLDivElement>(null)
   const mutation = useMutation({
+    onError: () => { submitting.current = false },
     mutationFn: (data: Record<string, unknown>) => apiPost<OrderCreated | PurchaseRequested>(
       'checkout' in data ? 'purchase-requests/' : 'orders/', data, lang),
     onSuccess: (order) => {
@@ -82,6 +86,7 @@ export default function CheckoutPage() {
         useCart.getState().clear()
         return
       }
+      markCheckout(order.reference)
       useMyOrders.getState().remember({
         reference: order.reference,
         token: order.token,
@@ -103,6 +108,9 @@ export default function CheckoutPage() {
     },
   })
 
+  useEffect(() => {
+    if (mutation.isError) alert.current?.focus()
+  }, [mutation.isError])
   // onSuccess clears the cart while a lazily loaded result route may still be opening.
   // Keep this page mounted during that handoff instead of redirecting it back to the cart.
   if (!lines.length && !mutation.isPending && !mutation.isSuccess) return <Navigate to={lp(lang, '/cart')} replace />
@@ -137,7 +145,7 @@ export default function CheckoutPage() {
 
   function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
-    if (!lines.length || onlineUnavailable) return
+    if (submitting.current || mutation.isPending || !lines.length || !zone || zones.isError || onlineUnavailable) return
     const form = new FormData(event.currentTarget)
     const value = (key: string) => String(form.get(key) ?? '').trim()
     const delivery = {
@@ -145,6 +153,7 @@ export default function CheckoutPage() {
       city: value('city'), address_line1: value('address_line1'), address_line2: value('address_line2'),
       notes: value('notes'), payment_method: method,
     }
+    submitting.current = true
     if (requestOnly) {
       mutation.mutate({
         name: value('name'), phone: value('phone'), email: value('email'), country: 'EG',
@@ -467,7 +476,7 @@ export default function CheckoutPage() {
               </div>
             </dl>
             {(itemErrors.length > 0 || formError) && (
-              <div role="alert" className="text-sm text-danger">
+              <div role="alert" ref={alert} tabIndex={-1} className="text-sm text-danger">
                 {itemErrors.length > 0 ? (
                   <ul>
                     {itemErrors.map((m, i) => (
@@ -479,6 +488,11 @@ export default function CheckoutPage() {
                 )}
               </div>
             )}
+            <p role="status" className="my-3 text-sm text-fg-muted">
+              {!zone ? tr('اختار المحافظة عشان تظهر تكلفة الشحن والإجمالي.', 'Select a governorate to see shipping and the order total.')
+                : requestOnly ? tr('هنأكد السعر قبل الدفع.', 'We will confirm the price before payment.')
+                : tr('مدة التوصيل المتوقعة ٤ أيام شاملة التجهيز.', 'Estimated delivery in 4 days including preparation.')}
+            </p>
             <CancelPolicy className="checkout-cancel-policy" />
             <ConsumerProtection />
             <label className="checkout-consent">

@@ -365,13 +365,15 @@ def metadata(path, *, show_reviews=False):
                 title = clean(getattr(collection, f"seo_title_{lang}")) or (
                     f"مجموعة {label} للمكاتب" if lang == "ar" else f"{label} desk collection"
                 )
-                description = (
-                    getattr(collection, f"seo_description_{lang}")
-                    or collection.descriptor
-                    or collection.story
-                    or (f"استكشف مجموعة {label} من كنت فاين تاتش وقارن تشطيبات القطع لتنسيق مكتبك."
-                        if lang == "ar" else f"Explore the {label} collection by Kent Fine Touch and compare finishes for your desk.")
-                )
+                description = clean(getattr(collection, f"seo_description_{lang}"))
+                if not description:
+                    detail = clean(collection.descriptor) or clean(collection.story)
+                    if detail:
+                        intro = f"مجموعة {label} للمكتب" if lang == "ar" else f"{label} desk collection"
+                        description = excerpt(f"{intro}. {detail}")
+                    else:
+                        description = (f"استكشف مجموعة {label} من كنت فاين تاتش وقارن تشطيبات القطع لتنسيق مكتبك."
+                                       if lang == "ar" else f"Explore the {label} collection by Kent Fine Touch and compare finishes for your desk.")
                 photo = collection.hero_image or collection.cover_image
                 if photo:
                     image = absolute(photo.url)

@@ -22,6 +22,7 @@ import {
   X,
 } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
+import { completedOrder } from '@/lib/commerceEvents'
 import { Link, useSearchParams } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
 import { CancelPolicy } from '@/components/order/CancelPolicy'
@@ -141,6 +142,9 @@ export default function OrderResultPage() {
   })
 
   const order = status.data
+  useEffect(() => {
+    if (order) completedOrder(order)
+  }, [order])
   const { remember } = useMyOrders()
   // Opening a previous order must not clear a new shopping cart.
   useEffect(() => {

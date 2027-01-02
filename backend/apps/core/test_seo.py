@@ -61,6 +61,15 @@ class SeoTests(TestCase):
         self.assertEqual(metadata("/ar/products/desk-pad")["description"], "وصف مخصص")
         self.assertIn("11-piece", metadata("/en/products/desk-pad")["title"])
 
+    def test_shared_materials_have_collection_specific_descriptions(self):
+        for slug in ("oak", "pine"):
+            Collection.objects.create(slug=slug, name_en=slug.title(), name_ar=slug,
+                                      descriptor_en="Wood and leather", descriptor_ar="خشب وجلد")
+        for lang in ("ar", "en"):
+            descriptions = [metadata(f"/{lang}/collections/{slug}")["description"] for slug in ("oak", "pine")]
+            self.assertNotEqual(*descriptions)
+            self.assertTrue(all(("خشب" if lang == "ar" else "Wood") in d for d in descriptions))
+
     def test_collection_overrides_remain_independent(self):
         self.collection.seo_title_en = "Custom Wood"
         self.collection.seo_description_ar = "مجموعة خاصة"

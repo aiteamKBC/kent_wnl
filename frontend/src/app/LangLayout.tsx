@@ -17,6 +17,9 @@ import { useHashScroll } from '@/lib/useHashScroll'
 import { useNavTrail } from '@/lib/navTrail'
 import NotFoundPage from '@/pages/NotFoundPage'
 import { SeoHead } from '@/components/SeoHead'
+import { useCart } from '@/stores/cart'
+import { cartEvent } from '@/lib/commerceEvents'
+import { useRef } from 'react'
 
 /** Validates the locale prefix, keeps <html lang dir> and i18next in sync, renders the shell. */
 export function LangLayout() {
@@ -35,6 +38,19 @@ export function LangLayout() {
   const { lang } = useParams()
   const navigation = useNavigation()
   const { pathname } = useLocation()
+  const lastPath = useRef('')
+  useEffect(() => {
+    if (lastPath.current !== pathname && /^\/(ar|en)\/checkout\/?$/.test(pathname))
+      cartEvent('begin_checkout', useCart.getState().lines)
+    lastPath.current = pathname
+  }, [pathname])
+  useEffect(() => useCart.subscribe((next, prev) => {
+    if (next.lines === prev.lines) return
+    const added = next.lines.map(line => ({
+      ...line, qty: line.qty - (prev.lines.find(old => old.key === line.key)?.qty ?? 0),
+    })).filter(line => line.qty > 0)
+    if (added.length) cartEvent('add_to_cart', added)
+  }), [])
   const home = pathname.replace(/\/$/, '') === `/${lang}`
   useEffect(() => {
     document.documentElement.classList.toggle('kent-home-route', home)
