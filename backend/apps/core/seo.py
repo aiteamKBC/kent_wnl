@@ -204,6 +204,36 @@ def product_copy(product, lang):
     return title, excerpt(f"{label}. {detail}")
 
 
+def product_images(product):
+    """Use the public gallery for the default finish, never the site-wide logo."""
+    visible = [photo for photo in product.images.all() if photo.is_visible]
+    preferred = [p for p in visible if p.finish_id in (None, product.default_finish_id)]
+    urls = []
+    for photo in sorted(preferred or visible, key=lambda p: not p.is_primary):
+        src = photo.get_url()
+        if src:
+            urls.append(src)
+    if product.card_image:
+        urls.append(product.card_image.url)
+    result = []
+    for src in urls:
+        try:
+            parts = urlsplit(src)
+            if parts.scheme and parts.scheme not in ("http", "https"):
+                continue
+            if parts.username or parts.password or src.startswith("//"):
+                continue
+            url = absolute(src)
+            parsed = urlsplit(url)
+            if not parsed.hostname or parsed.path.startswith("/media/private/"):
+                continue
+        except ValueError:
+            continue
+        if url not in result:
+            result.append(url)
+    return result[:8]
+
+
 def metadata(path):
     parts = urlsplit(path)
     match = re.fullmatch(r"/(ar|en)(?:/(.*?))?/?", parts.path)
@@ -232,36 +262,30 @@ def metadata(path):
             if product:
                 indexable = True
                 title, description = product_copy(product, lang)
-                photo = next((p for p in product.images.all() if p.is_primary), None) or next(
-                    iter(product.images.all()), None
-                )
-                if photo and photo.get_url():
-                    image = absolute(photo.get_url())
-                elif product.card_image:
-                    image = absolute(product.card_image.url)
+                gallery = product_images(product)
+                if gallery:
+                    image = gallery[0]
                 item = {
                     "@context": "https://schema.org",
                     "@type": "Product",
+                    "@id": canonical + "#product",
                     "name": product.name,
                     "description": clean(description),
                     "url": canonical,
                     "brand": {"@type": "Brand", "name": BRAND},
                 }
-                if image:
-                    item["image"] = [image]
+                if gallery:
+                    item["image"] = gallery
                 if product.code:
                     item["sku"] = product.code
-                if (
-                    product.show_price
-                    and product.is_purchasable
-                    and product.price_egp
-                    and product.price_egp > 0
-                ):
+                price = product.public_price
+                if product.can_buy_separately and price is not None and price > 0:
                     item["offers"] = {
                         "@type": "Offer",
+                        "@id": canonical + "#offer",
                         "url": canonical,
                         "priceCurrency": "EGP",
-                        "price": str(product.price_egp),
+                        "price": str(price),
                         "availability": "https://schema.org/"
                         + ("InStock" if product.in_stock else "OutOfStock"),
                     }
@@ -403,6 +427,11 @@ def robots(request):
     if settings.SEO_INDEXABLE:
         lines += [
             f"Disallow: /{settings.ADMIN_PATH}/",
+            "Allow: /api/seo/",
+            "Allow: /api/products/",
+            "Allow: /api/collections/",
+            "Allow: /api/product-types/",
+            "Allow: /api/finishes/",
             "Disallow: /api/",
             "Disallow: /media/private/",
             "Sitemap: " + absolute("/sitemap.xml"),

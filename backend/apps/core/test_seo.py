@@ -25,6 +25,7 @@ class SeoTests(TestCase):
             price_egp="500.00",
             show_price=True,
             is_purchasable=True,
+            sold_individually=True,
             track_stock=True,
             stock_quantity=0,
             seo_title_ar="عنوان مخصص",
@@ -105,10 +106,40 @@ class SeoTests(TestCase):
         self.assertEqual(item["offers"]["price"], "500.00")
         self.assertEqual(item["offers"]["availability"], "https://schema.org/OutOfStock")
         self.assertNotIn("aggregateRating", item)
+        self.product.stock_quantity = 2
+        self.product.save()
+        offer = metadata("/ar/products/desk-pad")["schema"][0]["offers"]
+        self.assertEqual(offer["availability"], "https://schema.org/InStock")
+        self.assertEqual(offer["priceCurrency"], "EGP")
+        self.product.sold_individually = False
+        self.product.save()
+        self.assertNotIn("offers", metadata("/en/products/desk-pad")["schema"][0])
+        self.product.is_full_set = True
+        self.product.save()
+        self.assertIn("offers", metadata("/en/products/desk-pad")["schema"][0])
         self.product.is_purchasable = False
         self.product.show_price = False
         self.product.save()
         self.assertNotIn("offers", metadata("/en/products/desk-pad")["schema"][0])
+
+    def test_product_gallery_uses_unique_public_images_primary_first(self):
+        for filename, primary, visible in [
+            ("hidden", True, False), ("side", False, True),
+            ("front", True, True), ("side", False, True),
+        ]:
+            ProductImage.objects.create(
+                product=self.product, image_url=f"https://example.com/{filename}.jpg",
+                is_primary=primary, is_visible=visible,
+            )
+        data = metadata("/en/products/desk-pad")
+        self.assertEqual(data["image"], "https://example.com/front.jpg")
+        self.assertEqual(data["schema"][0]["image"], [
+            "https://example.com/front.jpg", "https://example.com/side.jpg",
+        ])
+
+    def test_hidden_images_are_not_published(self):
+        ProductImage.objects.create(product=self.product, image_url="https://example.com/x.jpg", is_visible=False)
+        self.assertNotIn("image", metadata("/ar/products/desk-pad")["schema"][0])
 
     def test_inactive_product_and_collection_return_missing(self):
         self.product.is_active = False
@@ -138,6 +169,11 @@ class SeoTests(TestCase):
         self.assertEqual(metadata("/ar")["robots"], "noindex,follow")
 
     def test_public_robots_advertises_sitemap(self):
+        rules = self.client.get("/robots.txt").content.splitlines()
+        self.assertIn(b"Allow: /api/products/", rules)
+        self.assertIn(b"Allow: /api/seo/", rules)
+        self.assertIn(b"Disallow: /api/", rules)
+        self.assertNotIn(b"Allow: /api/orders/", rules)
         self.assertIn(
             b"Sitemap: https://kent.example/sitemap.xml", self.client.get("/robots.txt").content
         )
