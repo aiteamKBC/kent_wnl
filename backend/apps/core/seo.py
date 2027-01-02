@@ -261,6 +261,7 @@ def offer_terms(product, lang):
             "applicableCountry": "EG",
             "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
             "merchantReturnDays": policy["days"],
+            "returnFees": "https://schema.org/FreeReturn",
             "description": policy["body_" + lang],
         }
     return terms

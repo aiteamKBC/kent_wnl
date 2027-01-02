@@ -133,6 +133,9 @@ class SeoTests(TestCase):
             policy = offer(lang)["hasMerchantReturnPolicy"]
             self.assertEqual(policy["description"], current_policy()["body_" + lang])
             self.assertEqual(policy["applicableCountry"], "EG")
+            self.assertEqual(policy["returnFees"], "https://schema.org/FreeReturn")
+            self.assertNotIn("returnShippingFeesAmount", policy)
+            self.assertNotIn("ReturnInStore", str(policy.get("returnMethod", "")))
         self.assertEqual(offer("ar")["shippingDetails"]["shippingRate"]["maxValue"], "120.00")
         ShippingZone.objects.all().update(is_active=False)
         self.product.is_personalizable = False
