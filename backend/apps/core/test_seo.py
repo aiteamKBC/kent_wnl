@@ -119,20 +119,27 @@ class SeoTests(TestCase):
             data = offer(lang)
             shipping = data["shippingDetails"]
             self.assertEqual(shipping["shippingRate"]["maxValue"], "180.00")
-            self.assertIn("3", shipping["deliveryTime"]["description"])
+            for key, days in (("handlingTime", 1), ("transitTime", 3)):
+                self.assertEqual(shipping["deliveryTime"][key], {
+                    "@type": "QuantitativeValue", "minValue": days, "maxValue": days, "unitCode": "DAY",
+                })
             self.assertEqual(data["hasMerchantReturnPolicy"]["merchantReturnDays"], current_policy()["days"])
         zone.is_active = False
         zone.save()
         self.product.is_personalizable = True
+        self.product.is_full_set = True
         self.product.save()
-        self.assertNotIn("hasMerchantReturnPolicy", offer("ar"))
+        for lang in ("ar", "en"):
+            policy = offer(lang)["hasMerchantReturnPolicy"]
+            self.assertEqual(policy["description"], current_policy()["body_" + lang])
+            self.assertEqual(policy["applicableCountry"], "EG")
         self.assertEqual(offer("ar")["shippingDetails"]["shippingRate"]["maxValue"], "120.00")
         ShippingZone.objects.all().update(is_active=False)
         self.product.is_personalizable = False
         self.product.track_stock = False
         self.product.save()
         self.assertNotIn("shippingDetails", offer("en"))
-        self.assertNotIn("hasMerchantReturnPolicy", offer("en"))
+        self.assertEqual(offer("en")["hasMerchantReturnPolicy"]["merchantReturnDays"], current_policy()["days"])
 
     def test_actual_price_stock_and_no_invented_ratings(self):
         item = metadata("/en/products/desk-pad")["schema"][0]

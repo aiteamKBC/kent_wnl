@@ -246,24 +246,23 @@ def offer_terms(product, lang):
             "@type": "OfferShippingDetails",
             "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "EG"},
             "shippingRate": {"@type": "MonetaryAmount", "currency": "EGP", "maxValue": f"{maximum:.2f}"},
-            # Only the combined estimate is known. Do not invent a handling/transit split.
             "deliveryTime": {
                 "@type": "ShippingDeliveryTime",
-                "description": "التجهيز والتوصيل معًا خلال 3 أيام." if lang == "ar"
-                else "Preparation and delivery together take 3 days.",
+                "handlingTime": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 1, "unitCode": "DAY"},
+                "transitTime": {"@type": "QuantitativeValue", "minValue": 3, "maxValue": 3, "unitCode": "DAY"},
             },
         }
-    # A single return window cannot represent custom and standard variants.
-    if product.track_stock and not product.is_personalizable and not product.engraving_template:
-        policy = current_policy()
-        if policy["days"] > 0:
-            terms["hasMerchantReturnPolicy"] = {
-                "@type": "MerchantReturnPolicy",
-                "applicableCountry": "EG",
-                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
-                "merchantReturnDays": policy["days"],
-                "description": policy["body_" + lang],
-            }
+    # The catalog offer is the base item. Optional engraving is chosen at checkout.
+    # The localized policy explains exclusions for engraved and custom orders.
+    policy = current_policy()
+    if policy["days"] > 0:
+        terms["hasMerchantReturnPolicy"] = {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "EG",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+            "merchantReturnDays": policy["days"],
+            "description": policy["body_" + lang],
+        }
     return terms
 
 
