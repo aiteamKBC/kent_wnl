@@ -11,18 +11,52 @@ type Metadata = {
   image: string
   robots: string
   alternates: Partial<Record<'ar' | 'en', string>>
-  schema: Record<string, unknown>[]
+  schema: Array<{
+    '@type': string
+    aggregateRating?: { ratingValue: number; ratingCount: number }
+    review?: Array<{
+      author: { name: string }
+      reviewRating: { ratingValue: number }
+      reviewBody: string
+    }>
+  }>
 }
 
 /** Uses the same resolver as initial server HTML, including admin SEO overrides. */
-export function SeoHead() {
+function useMetadata() {
   const { pathname, search } = useLocation()
   const path = pathname + search
-  const { data } = useQuery({
+  return useQuery({
     queryKey: ['seo', path],
-    queryFn: () => apiGet<Metadata>(`seo/?path=${encodeURIComponent(path)}`),
+    queryFn: () => apiGet<Metadata>(`seo/?path=${encodeURIComponent(path)}&reviews=1`),
     staleTime: 30_000,
-  })
+  }).data
+}
+
+export function ProductReviews() {
+  const data = useMetadata()
+  const product = data?.schema.find(item => item['@type'] === 'Product')
+  const rating = product?.aggregateRating
+  if (!rating) return null
+  const ar = data?.lang === 'ar'
+  return (
+    <section className="section container-k border-t border-line" aria-labelledby="reviews-title">
+      <h2 id="reviews-title" className="t-h2">{ar ? 'تقييمات المنتج' : 'Product ratings'}</h2>
+      <p className="my-4">
+        <bdi>{rating.ratingValue} / 5</bdi> · {ar ? 'عدد التقييمات' : 'Ratings'} ({rating.ratingCount})
+      </p>
+      {product?.review?.map((review, index) => (
+        <article key={index} className="border-t border-line py-4">
+          <strong><bdi>{review.author.name}</bdi></strong> · <bdi>{review.reviewRating.ratingValue} / 5</bdi>
+          <p dir="auto" className="mt-2 whitespace-pre-line break-words">{review.reviewBody}</p>
+        </article>
+      ))}
+    </section>
+  )
+}
+
+export function SeoHead() {
+  const data = useMetadata()
   if (!data) return null
   const json = JSON.stringify(data.schema).replace(/</g, '\\u003c')
   return (

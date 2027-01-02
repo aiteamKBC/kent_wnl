@@ -101,6 +101,43 @@ class SeoTests(TestCase):
                 self.assertEqual(result["robots"], "noindex,follow")
                 self.assertFalse(result["alternates"])
 
+    def test_public_product_reviews(self):
+        from apps.reviews.models import Review
+
+        def item(lang="en", enabled="1"):
+            return self.client.get("/api/seo/", {
+                "path": f"/{lang}/products/desk-pad", "reviews": enabled,
+            }).json()["schema"][0]
+
+        def add(**changes):
+            return Review.objects.create(**{
+                "product": self.product, "author_name": "Sam", "rating": 4,
+                "comment": "Good", "is_published": True, "consent_display": True,
+                "author_email": "private@example.com", **changes,
+            })
+
+        add(is_published=False)
+        add(consent_display=False)
+        add(product=None)
+        add(kind="SITE")
+        self.assertNotIn("aggregateRating", item())
+        stars = add(comment=" ", rating=3)
+        self.assertNotIn("review", item())
+        review = add()
+        self.assertNotIn("aggregateRating", item(enabled="0"))
+        for lang in ("ar", "en"):
+            data = item(lang)
+            self.assertEqual(data["aggregateRating"]["ratingCount"], 2)
+            self.assertEqual(data["aggregateRating"]["ratingValue"], 3.5)
+            self.assertEqual([r["reviewBody"] for r in data["review"]], ["Good"])
+            self.assertNotIn("private@example.com", str(data))
+        review.is_published = False
+        review.save()
+        self.assertNotIn("review", item())
+        stars.consent_display = False
+        stars.save()
+        self.assertNotIn("aggregateRating", item())
+
     def test_offer_terms(self):
         from apps.orders.models import ShippingZone
         from apps.orders.protection import current_policy

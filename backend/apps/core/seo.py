@@ -267,7 +267,36 @@ def offer_terms(product, lang):
     return terms
 
 
-def metadata(path):
+def product_reviews(product):
+    from django.db.models import Avg, Count
+    from apps.reviews.models import ReviewKind
+
+    ratings = product.reviews.filter(
+        kind=ReviewKind.ORDER, is_published=True, consent_display=True, rating__range=(1, 5)
+    )
+    stats = ratings.aggregate(total=Count("pk"), mean=Avg("rating"))
+    if not stats["total"]:
+        return {}
+    result = {"aggregateRating": {
+        "@type": "AggregateRating", "ratingCount": stats["total"],
+        "ratingValue": round(stats["mean"], 2), "bestRating": 5, "worstRating": 1,
+    }}
+    comments = ratings.filter(comment__regex=r"\S", author_name__regex=r"\S").order_by(
+        "-created_at", "-pk"
+    ).values("author_name", "rating", "comment", "created_at")[:5]
+    reviews = [{
+        "@type": "Review",
+        "author": {"@type": "Person", "name": row["author_name"].strip()},
+        "datePublished": row["created_at"].date().isoformat(),
+        "reviewBody": row["comment"].strip(),
+        "reviewRating": {"@type": "Rating", "ratingValue": row["rating"], "bestRating": 5},
+    } for row in comments]
+    if reviews:
+        result["review"] = reviews
+    return result
+
+
+def metadata(path, *, show_reviews=False):
     parts = urlsplit(path)
     match = re.fullmatch(r"/(ar|en)(?:/(.*?))?/?", parts.path)
     lang, route = (
@@ -323,6 +352,8 @@ def metadata(path):
                         + ("InStock" if product.in_stock else "OutOfStock"),
                         **offer_terms(product, lang),
                     }
+                if show_reviews:
+                    item.update(product_reviews(product))
                 schema.append(item)
             else:
                 status = 404
@@ -452,7 +483,8 @@ def seo_api(request):
     path = request.GET.get("path", "/ar")
     if len(path) > 2048 or not path.startswith("/") or path.startswith("//"):
         return JsonResponse({"error": "Invalid public path"}, status=400)
-    return JsonResponse(metadata(path))
+    # Older storefront builds don't render the review section.
+    return JsonResponse(metadata(path, show_reviews=request.GET.get("reviews") == "1"))
 
 
 @require_safe

@@ -1,4 +1,5 @@
 import { ActionGate } from '@/components/product/ActionGate'
+import { ProductReviews } from '@/components/SeoHead'
 import { BackButton } from '@/components/layout/BackButton'
 import { Box, CreditCard, Gift, Lock, ShieldCheck, ShoppingCart, Trash2 } from 'lucide-react'
 import { useMemo, useRef, useState } from 'react'
@@ -308,6 +309,7 @@ export default function ProductDetailPage() {
         </div>
       </div>
 
+      <ProductReviews />
       {(originalProduct?.related ?? product.related).length > 0 && (
         <section
           className="section container-k border-t border-line"
