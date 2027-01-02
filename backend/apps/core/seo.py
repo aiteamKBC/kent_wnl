@@ -21,70 +21,70 @@ BRAND = "Kent Fine Touch"
 BRAND_TITLE = {"ar": "كنت فاين تاتش", "en": BRAND}
 PAGES = {
     "office-setup": (
-        ("جرّب الطقم على مكتبك", "Try a set on your desk"),
+        ("معاينة طقم المكتب على صورة مكتبك", "Preview a desk set on your own desk"),
         (
             "اختر طقم مكتب ثم التقط أو ارفع صورة مكتبك لمعاينة الطقم عليه، للأطقم المتاحة للتجربة.",
             "Choose an eligible desk set, then take or upload a desk photo to preview the set in your space.",
         ),
     ),
     "": (
-        ("أطقم وإكسسوارات مكاتب تنفيذية", "Executive desk sets and accessories"),
+        ("أطقم وإكسسوارات مكاتب في مصر", "Executive desk sets and accessories in Egypt"),
         (
-            "اكتشف أطقم وإكسسوارات المكاتب من كنت، وخصص لوحة اسمك بنقش ذهبي أو فضي أو أسود، مع طلبات الشركات في مصر.",
-            "Explore Kent desk sets and accessories, nameplates with gold, silver or black engraving, and corporate orders in Egypt.",
+            "اختر طقم مكتب متناسقًا أو قارن بين منظمات المكتب وحوامل الأقلام ولوحات الأسماء من كنت فاين تاتش في مصر. استكشف أيضًا خيارات الهدايا للشركات.",
+            "Find a matching desk set or compare individual organisers, pen holders and nameplates from Kent Fine Touch in Egypt. Explore corporate gift options.",
         ),
     ),
     "sets": (
-        ("أطقم المكاتب", "Desk sets"),
+        ("أطقم إكسسوارات مكاتب خشب وجلد", "Wood and leather desk accessory sets"),
         (
             "تصفح أطقم المكاتب الخشبية والجلدية من كنت، وقارن القطع والتشطيبات لاختيار الطقم المناسب لمساحة عملك.",
             "Browse Kent wood and leather desk sets. Compare pieces and finishes to find the right set for your workspace.",
         ),
     ),
     "products": (
-        ("إكسسوارات وقطع المكاتب", "Desk accessories"),
+        ("إكسسوارات مكتبية ومنظمات مكتب في مصر", "Desk accessories and organisers in Egypt"),
         (
             "اكتشف قطع المكاتب من كنت: قواعد المكتب وحوامل الأقلام ولوحات الأسماء والصواني، بتشطيبات متنوعة.",
             "Discover Kent desk pads, pen holders, nameplates and trays in a choice of coordinated finishes.",
         ),
     ),
     "collections": (
-        ("مجموعات كنت", "Kent collections"),
+        ("مجموعات أطقم المكاتب وإكسسواراتها", "Desk set and accessory collections"),
         (
             "استكشف مجموعات كنت للمكاتب التنفيذية وتعرف على خامات كل مجموعة وتشطيباتها وقطعها المتناسقة.",
             "Explore Kent executive desk collections, their materials, finishes and coordinating accessories.",
         ),
     ),
     "personalization": (
-        ("تخصيص لوحات الأسماء", "Personalized nameplates"),
+        ("لوحات أسماء مكتبية بالاسم أو الشعار", "Personalized desk nameplates and logos"),
         (
             "صمم لوحة اسمك مع كنت بنقش ذهبي أو فضي أو أسود على اللوحة الأصلية، واختر الاسم والمسمى أو الشعار مع مراجعة التصميم قبل التنفيذ.",
             "Personalize your Kent nameplate with gold, silver or black lettering on its original plate. Add your name, title or logo, with artwork reviewed before production.",
         ),
     ),
     "corporate": (
-        ("طلبات الشركات والمؤسسات", "Corporate orders"),
+        ("هدايا مكتبية للشركات في مصر", "Corporate desk gifts in Egypt"),
         (
-            "تواصل مع كنت لتنسيق أطقم المكاتب والهدايا المؤسسية وتخصيص لوحات الأسماء بما يناسب هوية شركتك.",
-            "Discuss executive desk sets, business gifts and personalized nameplates for your organization with Kent.",
+            "تبحث عن هدايا مكتبية لفريقك أو عملائك؟ حدّد عدد الأطقم المطلوبة وتواصل مع كنت لمناقشة التشطيبات وإضافة شعار الشركة إلى لوحات الأسماء.",
+            "Choose desk gifts for clients or staff in Egypt. Tell Kent how many sets you need and discuss finishes and custom nameplates with your company logo.",
         ),
     ),
     "about": (
-        ("عن كنت", "About Kent"),
+        ("عن كنت وصناعة إكسسوارات المكاتب", "About Kent and our desk accessories"),
         (
             "تعرف على كنت فاين تاتش ومجموعاتها من إكسسوارات المكاتب التنفيذية الخشبية والجلدية وتفاصيل التخصيص.",
             "Discover Kent Fine Touch and its wood and leather executive desk accessories and personalization options.",
         ),
     ),
     "catalogue": (
-        ("كتالوج أطقم كنت", "Kent catalogue"),
+        ("كتالوج أطقم المكاتب والإكسسوارات", "Desk set and accessory catalogue"),
         (
             "استعرض كتالوج أطقم كنت المكتبية: المجموعات والتشطيبات وتفاصيل القطع في مكان واحد.",
             "Browse the Kent desk set catalogue: collections, finishes and piece details in one place.",
         ),
     ),
     "contact": (
-        ("تواصل معنا", "Contact Kent"),
+        ("التواصل وطلبات المكاتب والشركات", "Contact Kent for desk sets and corporate orders"),
         (
             "تواصل مع فريق كنت للاستفسار عن أطقم المكاتب والقطع والتخصيص وطلبات الشركات في مصر.",
             "Contact Kent for help with desk sets, accessories, personalization and corporate orders in Egypt.",
@@ -116,6 +116,94 @@ def clean(text):
     return " ".join(strip_tags(text or "").split())
 
 
+def excerpt(text):
+    text = clean(text)
+    if len(text) <= 170:
+        return text
+    return (text[:169].rsplit(" ", 1)[0] or text[:169]).rstrip("،.,") + "…"
+
+
+def collection_label(collection, lang):
+    label = clean(collection.name)
+    # Distinguish collections with identical localized display names.
+    variants = {
+        "lilac-brown": "بني", "lilac": "أسود", "trust-black": "أسود",
+        "silver": "فضي", "trust": "زيتي", "trust-brown": "بني محمر",
+        "lilac-brown-clock": "بني بساعة", "lilac-clock": "أسود بساعة",
+    }
+    if lang == "ar" and label in ("تراست", "ليلك") and collection.slug in variants:
+        return f"{label} {variants[collection.slug]}"
+    if lang == "en" and collection.slug == "leyenda-brown-base" and label == "Leyenda Brown":
+        return "Leyenda Brown with Two Pens"
+    return label
+
+
+DESK_DETAILS = {
+    "desk-pads": ("قارن مساحة الكتابة بمقاس سطح مكتبك، ونسّق لون القاعدة مع باقي القطع.",
+                  "Compare the writing area with your desktop and match the finish to your other accessories."),
+    "nameplates": ("شاهد تصميم الحامل وكيف ينسجم مع بقية قطع المكتب.",
+                   "Explore the holder design and see how it pairs with the other pieces on your desk."),
+    "pen-holders": ("رتّب أدوات الكتابة في متناول يدك واختر تشطيبًا ينسجم مع مكتبك.",
+                    "Keep writing tools within reach and compare finishes with the rest of your desk set."),
+    "trays-files": ("نظّم الأوراق والمستندات على سطح المكتب وقارن بين تصاميم الصواني.",
+                    "Sort paperwork on your desk and compare document tray designs in the collection."),
+    "boxes": ("قارن تصميم القطعة وتشطيبها بباقي قطع المجموعة قبل اختيارها لمكتبك.",
+              "Compare the design and finish with the rest of the collection before choosing a piece for your desk."),
+}
+
+
+def product_copy(product, lang):
+    ar = lang == "ar"
+    name = clean(product.name)
+    suffix = " — " + product.collection.slug
+    if name.endswith(suffix):
+        name = name[:-len(suffix)]
+    group = collection_label(product.collection, lang)
+    if product.is_full_set:
+        stem = re.sub(r"^طقم (?:مكتب )?" if ar else r" (?:Desk )?Set$", "", name, flags=re.I)
+        if group.casefold().startswith(stem.casefold()):
+            stem = group
+        n = product.piece_count
+        if ar:
+            unit = "قطع" if n and 3 <= n <= 10 else "قطعة"
+            label = f"طقم مكتب {stem}" + (f" من {n} {unit}" if n else "")
+        else:
+            label = f"{stem} " + (f"{n}-piece " if n else "") + "Desk Set"
+    elif product.collection.slug == "reference-accessories":
+        label = name
+        if name in ("حامل اسم هاند ميد فاخر", "Luxury Handmade Nameplate") and product.slug in (
+            "handmade-gold-nameplate", "handmade-brown-nameplate"
+        ):
+            gold = product.slug == "handmade-gold-nameplate"
+            if ar:
+                label = "حامل اسم مكتبي يدوي باللون " + ("الذهبي" if gold else "البني")
+            else:
+                label = ("Gold-tone" if gold else "Brown") + " handmade desk nameplate"
+    elif group.casefold() in name.casefold():
+        label = name
+    else:
+        label = f"{name} من مجموعة {group}" if ar else f"{group} {name}"
+    title = clean(getattr(product, f"seo_title_{lang}")) or label
+    custom = clean(getattr(product, f"seo_description_{lang}"))
+    if custom:
+        return title, custom
+    detail = clean(product.short_description) or clean(product.description)
+    if product.can_personalize:
+        engraving = ("خصّص لوحة الاسم بنقش ذهبي أو فضي أو أسود." if ar else
+                     "Personalize the nameplate with gold, silver or black engraving.")
+        detail = f"{engraving} {detail}"
+    elif not detail:
+        if product.is_full_set:
+            detail = ("استعرض قطع الطقم وقارن تنسيقها مع مساحة مكتبك." if ar else
+                      "Explore the pieces in this set and see how they fit your desk layout.")
+        else:
+            detail = DESK_DETAILS.get(product.product_type.slug, (
+                "شاهد تفاصيل القطعة وقارنها بإكسسوارات المكتب من المجموعة نفسها.",
+                "See the details and compare matching desk accessories from the same collection.",
+            ))[0 if ar else 1]
+    return title, excerpt(f"{label}. {detail}")
+
+
 def metadata(path):
     parts = urlsplit(path)
     match = re.fullmatch(r"/(ar|en)(?:/(.*?))?/?", parts.path)
@@ -137,24 +225,13 @@ def metadata(path):
         if route.startswith("products/"):
             product = (
                 Product.objects.filter(slug=route[9:], is_active=True, collection__is_active=True)
+                .select_related("collection", "product_type")
                 .prefetch_related("images")
                 .first()
             )
             if product:
                 indexable = True
-                title = getattr(product, f"seo_title_{lang}") or product.name
-                description = (
-                    getattr(product, f"seo_description_{lang}")
-                    or product.short_description
-                    or product.description
-                    or product.name
-                )
-                if product.can_personalize:
-                    engraving_description = (
-                        'تخصيص لوحة الاسم بنقش ذهبي أو فضي أو أسود.'
-                        if lang == 'ar' else 'Nameplate personalization with gold, silver or black engraving.'
-                    )
-                    description = f'{engraving_description} {description}'
+                title, description = product_copy(product, lang)
                 photo = next((p for p in product.images.all() if p.is_primary), None) or next(
                     iter(product.images.all()), None
                 )
@@ -195,12 +272,16 @@ def metadata(path):
             collection = Collection.objects.filter(slug=route[12:], is_active=True).first()
             if collection:
                 indexable = True
-                title = getattr(collection, f"seo_title_{lang}") or collection.name
+                label = collection_label(collection, lang)
+                title = clean(getattr(collection, f"seo_title_{lang}")) or (
+                    f"مجموعة {label} للمكاتب" if lang == "ar" else f"{label} desk collection"
+                )
                 description = (
                     getattr(collection, f"seo_description_{lang}")
                     or collection.descriptor
                     or collection.story
-                    or collection.name
+                    or (f"استكشف مجموعة {label} من كنت فاين تاتش وقارن تشطيبات القطع لتنسيق مكتبك."
+                        if lang == "ar" else f"Explore the {label} collection by Kent Fine Touch and compare finishes for your desk.")
                 )
                 photo = collection.hero_image or collection.cover_image
                 if photo:
@@ -289,7 +370,7 @@ def metadata(path):
         )
     return {
         "title": clean(title) + " | " + BRAND_TITLE[lang],
-        "description": clean(description)[:170],
+        "description": excerpt(description),
         "canonical": canonical,
         "lang": lang,
         "image": image,

@@ -39,6 +39,34 @@ class SeoTests(TestCase):
         self.assertEqual(ar["alternates"], en["alternates"])
         self.assertEqual(en["canonical"], "https://kent.example/en/products/desk-pad")
 
+    def test_restock_does_not_change_copy_or_indexability(self):
+        self.product.is_purchasable = False
+        self.product.save()
+        before = metadata("/en/products/desk-pad")
+        self.product.stock_quantity = 7
+        self.product.is_purchasable = True
+        self.product.save()
+        after = metadata("/en/products/desk-pad")
+        for key in ("title", "description", "robots", "canonical"):
+            self.assertEqual(before[key], after[key])
+        self.assertTrue(before["robots"].startswith("index,"))
+        self.assertNotIn("offers", before["schema"][0])
+
+    def test_manual_description_beats_personalization(self):
+        self.product.is_full_set = self.product.is_personalizable = True
+        self.product.piece_count = 11
+        self.product.seo_description_ar = "وصف مخصص"
+        self.product.save()
+        self.assertEqual(metadata("/ar/products/desk-pad")["description"], "وصف مخصص")
+        self.assertIn("11-piece", metadata("/en/products/desk-pad")["title"])
+
+    def test_collection_overrides_remain_independent(self):
+        self.collection.seo_title_en = "Custom Wood"
+        self.collection.seo_description_ar = "مجموعة خاصة"
+        self.collection.save()
+        self.assertIn("Custom Wood", metadata("/en/collections/wood")["title"])
+        self.assertEqual(metadata("/ar/collections/wood")["description"], "مجموعة خاصة")
+
     def test_external_product_photo_does_not_break_metadata(self):
         ProductImage.objects.create(product=self.product, is_primary=True, image_url='https://example.com/plate.png')
         response = self.client.get('/api/seo/', {'path': '/ar/products/desk-pad'})
