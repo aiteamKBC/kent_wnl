@@ -32,6 +32,34 @@ class SeoTests(TestCase):
             short_description_en="A leather desk pad.",
         )
 
+    def test_wnl_box_correction(self):
+        from django.core.management import call_command
+        from django.core.management.base import CommandError
+        from apps.catalog.management.commands.wnl_boxes import BOXES, OLD, plan
+
+        for slug in BOXES:
+            box = Product.objects.create(slug=slug, name_ar=OLD[0], name_en=OLD[1],
+                                         collection=self.collection, product_type=self.product.product_type)
+            ProductImage.objects.create(product=box, alt_en=OLD[1], alt_ar="وصف خاص")
+        with tempfile.TemporaryDirectory() as folder:
+            backup = Path(folder) / "boxes.json"
+            call_command("wnl_boxes")
+            self.assertEqual(len(plan()), 8)
+            call_command("wnl_boxes", apply=backup)
+            self.assertEqual(plan(), [])
+            box.refresh_from_db()
+            self.assertEqual(box.name_en, BOXES[box.slug][1])
+            self.assertEqual(box.images.get().alt_ar, "وصف خاص")
+            self.assertEqual(box.images.get().alt_en, box.name_en)
+            self.assertIn(box.name_en, metadata("/en/products/" + box.slug)["title"])
+            Product.objects.filter(pk=box.pk).update(name_en="Manual change")
+            with self.assertRaises(CommandError):
+                call_command("wnl_boxes", restore=backup)
+            self.assertEqual(Product.objects.filter(name_en=OLD[1]).count(), 0)
+            Product.objects.filter(pk=box.pk).update(name_en=BOXES[box.slug][1])
+            call_command("wnl_boxes", restore=backup)
+            self.assertEqual(len(plan()), 8)
+
     def test_localized_titles_and_reciprocal_alternates(self):
         ar = metadata("/ar/products/desk-pad")
         en = metadata("/en/products/desk-pad")
