@@ -5,6 +5,10 @@ def ensure_column(apps, schema_editor):
     order = apps.get_model("orders", "Order")
     connection = schema_editor.connection
     if connection.vendor != "postgresql":
+        with connection.cursor() as cursor:
+            columns = connection.introspection.get_table_description(cursor, order._meta.db_table)
+        if any(column.name == "consumer_policy" for column in columns):
+            return
         schema_editor.add_field(order, order._meta.get_field("consumer_policy"))
         return
 
@@ -34,7 +38,7 @@ class Migration(migrations.Migration):
             migrations.AddField(
                 model_name="order",
                 name="consumer_policy",
-                field=models.JSONField(default=dict, db_default={}, editable=False, blank=True),
+                field=models.JSONField("شروط حماية المستهلك وقت الطلب", default=dict, db_default={}, editable=False, blank=True),
             ),
         ]),
         # Never drop pre-existing policy history on rollback.

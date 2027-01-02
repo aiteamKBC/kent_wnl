@@ -100,7 +100,9 @@ class PaymentAttempt(TimeStampedModel):
 
 class Order(TimeStampedModel):
     delivered_at = models.DateTimeField('تاريخ الاستلام الفعلي', null=True, blank=True)
-    consumer_policy = models.JSONField('شروط حماية المستهلك وقت الطلب', default=dict, blank=True, editable=False)
+    consumer_policy = models.JSONField(
+        'شروط حماية المستهلك وقت الطلب', default=dict, db_default={}, blank=True, editable=False
+    )
     reference = models.CharField(_("reference"), max_length=20, unique=True, editable=False)
 
     # Customer & delivery
@@ -184,8 +186,6 @@ class Order(TimeStampedModel):
         _("language"), max_length=2, choices=Language.choices, default=Language.AR
     )
     utm = models.JSONField(_("UTM parameters"), default=dict, blank=True)
-    # An empty snapshot does not assert consent. Preserve any existing policy data.
-    consumer_policy = models.JSONField(default=dict, db_default={}, editable=False, blank=True)
 
     class Meta:
         ordering = ["-created_at"]

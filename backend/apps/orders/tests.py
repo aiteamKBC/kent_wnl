@@ -175,7 +175,8 @@ class OrderCreateTests(OrderFixtures, TestCase):
         self.assertIsNone(body["checkout_url"])
 
         order = Order.objects.get(reference=body["reference"])
-        self.assertEqual(order.consumer_policy, {})
+        from .protection import current_policy
+        self.assertEqual(order.consumer_policy, current_policy())
         self.assertEqual(order.subtotal, Decimal("2800.00"))  # 2×1250 + 300
         self.assertEqual(order.shipping_fee, Decimal("45.00"))
         self.assertEqual(order.total, Decimal("2845.00"))
