@@ -179,6 +179,14 @@ def product_copy(product, lang):
                 label = "حامل اسم مكتبي يدوي باللون " + ("الذهبي" if gold else "البني")
             else:
                 label = ("Gold-tone" if gold else "Brown") + " handmade desk nameplate"
+    elif product.slug in ("leyenda-brown-oval-nameplate", "leyenda-brown-nameplate"):
+        oval = product.slug == "leyenda-brown-oval-nameplate"
+        if ar:
+            shape = "بيضاوية" if oval else "مستطيلة"
+            label = f"حامل لوحة اسم لييندا بني بقاعدة {shape}"
+        else:
+            base = "an oval" if oval else "a rectangular"
+            label = f"Leyenda Brown nameplate holder with {base} base"
     elif group.casefold() in name.casefold():
         label = name
     else:

@@ -115,6 +115,29 @@ class SeoTests(TestCase):
         self.assertEqual(product['images'][0]['src'], 'https://example.com/plate.png')
         self.assertEqual(product['image']['original'], 'https://example.com/plate.png')
 
+    def test_leyenda_nameplates_have_distinct_metadata_and_keep_overrides(self):
+        for slug, ar, en in (
+            ("leyenda-brown-oval-nameplate", "بيضاوية", "oval"),
+            ("leyenda-brown-nameplate", "مستطيلة", "rectangular"),
+        ):
+            plate = Product.objects.create(
+                slug=slug, collection=self.collection, product_type=self.product.product_type,
+                name_ar="حامل لوحة الاسم", name_en="Nameplate holder",
+            )
+            for lang, shape in (("ar", ar), ("en", en)):
+                path = f"/{lang}/products/{slug}"
+                data = metadata(path)
+                self.assertIn(shape, data["title"])
+                self.assertIn(shape, data["description"])
+                self.assertIn(shape, data["schema"][0]["description"])
+                self.assertEqual(data["canonical"], "https://kent.example" + path)
+            plate.seo_title_en = "Custom plate"
+            plate.seo_description_en = "Custom description"
+            plate.save()
+            data = metadata(f"/en/products/{slug}")
+            self.assertIn("Custom plate", data["title"])
+            self.assertEqual(data["description"], "Custom description")
+
     def test_nameplate_metadata_includes_all_engraving_colors(self):
         plate_type = ProductType.objects.create(slug="nameplates", name="Nameplates")
         self.product.product_type = plate_type
