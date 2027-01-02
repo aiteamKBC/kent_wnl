@@ -27,6 +27,8 @@ function page(query = '', products = {}, candidates = [], fee = null, snapshotFa
   const mocks = {
     'react/jsx-runtime': { jsx, jsxs: jsx },
     react: {
+      // This harness renders a desktop snapshot without mounting a browser DOM.
+      useEffect: () => {},
       useId: () => 'font',
       useState: (initial) => {
         const i = index++
@@ -193,18 +195,13 @@ test('virtual-keyboard input updates the preview and survives another field chan
 })
 
 test('logo and signature keep the name fields and lettering in their preview', () => {
-  const app = page('product=set&name=Mona', { set: product('set'), 'set-plate': product('set-plate', true) })
-  app
-    .nodes()
-    .find((node) => node.type === 'button' && node.props.children === 'Signature')
-    .props.onClick()
-  app.render()
+  const app = page('product=set&name=Mona&mode=signature', { set: product('set'), 'set-plate': product('set-plate', true) })
   assert.equal(app.preview().props.name, 'Mona')
   assert.equal(app.preview().props.title, '')
   assert.ok(app.nodes().find((node) => node.props?.name === 'engravingName'))
 })
 
-test('name and logo are submitted together; signature tab is preserved', async () => {
+test('name and logo are submitted together; signature URL mode is preserved', async () => {
   const app = page('name=Mona')
   app.find('RequestFiles').props.onChange([{ name: 'logo.svg' }])
   app.render()
@@ -212,14 +209,10 @@ test('name and logo are submitted together; signature tab is preserved', async (
   await new Promise(setImmediate)
   assert.equal(app.quotes[0].requestDetails.mode, 'name')
   assert.equal(app.quotes[0].files[0].name, 'logo.svg')
-  app
-    .nodes()
-    .find((node) => node.type === 'button' && node.props.children === 'Signature')
-    .props.onClick()
-  app.render()
-  app.find('form').props.onSubmit({ preventDefault() {} })
+  const signature = page('name=Mona&mode=signature')
+  signature.find('form').props.onSubmit({ preventDefault() {} })
   await new Promise(setImmediate)
-  assert.equal(app.quotes[1].requestDetails.mode, 'signature')
+  assert.equal(signature.quotes[0].requestDetails.mode, 'signature')
 })
 
 test('set engraving is free despite configured fees; custom notes go with the purchase request', async () => {

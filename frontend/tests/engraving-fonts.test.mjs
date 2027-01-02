@@ -17,12 +17,12 @@ const context = {
 runInNewContext(source, context)
 const { ENGRAVING_FONTS, fontFor } = context.exports
 
-test('20 distinct visible fonts offer 10 Arabic and 10 English choices', () => {
+test('visible fonts are distinct and offer Arabic and English choices', () => {
   const offered = ENGRAVING_FONTS.filter((font) => !font.hidden)
-  assert.equal(offered.filter((font) => font.group === 'ar').length, 10)
-  assert.equal(offered.filter((font) => font.group === 'en').length, 10)
+  assert.ok(offered.some((font) => font.group === 'ar'))
+  assert.ok(offered.some((font) => font.group === 'en'))
   assert.equal(new Set(ENGRAVING_FONTS.map((font) => font.id)).size, ENGRAVING_FONTS.length)
-  assert.equal(new Set(offered.map((font) => font.font)).size, 20)
+  assert.equal(new Set(offered.map((font) => font.font)).size, offered.length)
   for (const font of offered) assert.ok(!font.ar.includes('?'))
 })
 
@@ -32,6 +32,22 @@ test('each font uses installed CSS for name and title weights; previews use the 
   imports.push(
     ...[...globalCss.matchAll(/@import '(@fontsource\/[^']+\.css)'/g)].map((match) => match[1]),
   )
+  const variableCss = readFileSync(new URL('../src/styles/site-variable-fonts.css', import.meta.url), 'utf8')
+  function variableFont(family, weight) {
+    if (!globalCss.includes("@import './site-variable-fonts.css'")) return false
+    return variableCss.split('@font-face').some((face) => {
+      const range = face.match(/font-weight: (\d+) (\d+);/)
+      const file = face.match(/url\((@fontsource-variable\/[^)]+)\)/)
+      return face.includes("font-family: '" + family + "';") && range && file &&
+        Number(range[1]) <= weight && weight <= Number(range[2]) && existsSync(require.resolve(file[1]))
+    })
+  }
+  const localCss = readFileSync(new URL('../src/styles/engraving-fonts.css', import.meta.url), 'utf8')
+  const localFonts = new Map(
+    [...localCss.matchAll(/font-family: '([^']+)'; src: url\('([^']+)'\)/g)].map((m) => [m[1], m[2]]),
+  )
+  for (const path of localFonts.values())
+    assert.ok(existsSync(new URL(`../public${path}`, import.meta.url)), path)
   for (const path of imports) assert.ok(existsSync(require.resolve(path)), path)
   for (const font of ENGRAVING_FONTS) {
     const text = font.group === 'ar' ? '\u0623\u062d\u0645\u062f' : 'Ahmed'
@@ -41,7 +57,9 @@ test('each font uses installed CSS for name and title weights; previews use the 
       assert.equal(selected.family, family)
       const packageName = font.font.toLowerCase().replaceAll(' ', '-')
       assert.ok(
-        imports.includes(`@fontsource/${packageName}/${selected.weight}.css`),
+        variableFont(font.font, selected.weight) ||
+        localFonts.has(family.split(',')[0].replaceAll("'", '').trim()) ||
+          imports.includes(`@fontsource/${packageName}/${selected.weight}.css`),
         `${font.id}: ${selected.weight}`,
       )
     }

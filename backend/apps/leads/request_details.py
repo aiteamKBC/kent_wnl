@@ -11,6 +11,18 @@ from apps.orders.nameplate_ornaments import ORNAMENTS
 # Engraving lettering offered on the personalization page (frontend lib/nameplate.ts).
 # Arabic scripts, then the Latin typefaces (for a name written in English).
 ENGRAVING_STYLES = [
+    "af-jeddah",
+    "aga-abasan",
+    "aga-sindibad",
+    "al-homam",
+    "al-hor",
+    "alahram",
+    "arial-unicode",
+    "b-zar",
+    "bassam-ostorah",
+    "diwani-letter",
+    "mcs-topaz",
+    "tahoma",
     "classic",
     "naskh",
     "ruqaa",
