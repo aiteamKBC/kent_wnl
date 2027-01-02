@@ -101,6 +101,39 @@ class SeoTests(TestCase):
                 self.assertEqual(result["robots"], "noindex,follow")
                 self.assertFalse(result["alternates"])
 
+    def test_offer_terms(self):
+        from apps.orders.models import ShippingZone
+        from apps.orders.protection import current_policy
+
+        ShippingZone.objects.all().update(is_active=False)
+        zone = ShippingZone.objects.create(governorate="Test", fee_egp=180)
+        ShippingZone.objects.create(governorate="Other", fee_egp=120)
+        ShippingZone.objects.create(governorate="Disabled", fee_egp=250, is_active=False)
+        def offer(lang):
+            return metadata(f"/{lang}/products/desk-pad")["schema"][0]["offers"]
+
+        self.assertNotIn("shippingDetails", offer("en"))
+        self.product.stock_quantity = 1
+        self.product.save()
+        for lang in ("ar", "en"):
+            data = offer(lang)
+            shipping = data["shippingDetails"]
+            self.assertEqual(shipping["shippingRate"]["maxValue"], "180.00")
+            self.assertIn("3", shipping["deliveryTime"]["description"])
+            self.assertEqual(data["hasMerchantReturnPolicy"]["merchantReturnDays"], current_policy()["days"])
+        zone.is_active = False
+        zone.save()
+        self.product.is_personalizable = True
+        self.product.save()
+        self.assertNotIn("hasMerchantReturnPolicy", offer("ar"))
+        self.assertEqual(offer("ar")["shippingDetails"]["shippingRate"]["maxValue"], "120.00")
+        ShippingZone.objects.all().update(is_active=False)
+        self.product.is_personalizable = False
+        self.product.track_stock = False
+        self.product.save()
+        self.assertNotIn("shippingDetails", offer("en"))
+        self.assertNotIn("hasMerchantReturnPolicy", offer("en"))
+
     def test_actual_price_stock_and_no_invented_ratings(self):
         item = metadata("/en/products/desk-pad")["schema"][0]
         self.assertEqual(item["offers"]["price"], "500.00")

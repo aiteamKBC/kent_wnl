@@ -234,6 +234,39 @@ def product_images(product):
     return result[:8]
 
 
+def offer_terms(product, lang):
+    from django.db.models import Max
+    from apps.orders.models import ShippingZone
+    from apps.orders.protection import current_policy
+
+    terms = {}
+    maximum = ShippingZone.objects.filter(is_active=True).aggregate(cost=Max("fee_egp"))["cost"]
+    if maximum is not None and maximum >= 0 and product.in_stock:
+        terms["shippingDetails"] = {
+            "@type": "OfferShippingDetails",
+            "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "EG"},
+            "shippingRate": {"@type": "MonetaryAmount", "currency": "EGP", "maxValue": f"{maximum:.2f}"},
+            # Only the combined estimate is known. Do not invent a handling/transit split.
+            "deliveryTime": {
+                "@type": "ShippingDeliveryTime",
+                "description": "التجهيز والتوصيل معًا خلال 3 أيام." if lang == "ar"
+                else "Preparation and delivery together take 3 days.",
+            },
+        }
+    # A single return window cannot represent custom and standard variants.
+    if product.track_stock and not product.is_personalizable and not product.engraving_template:
+        policy = current_policy()
+        if policy["days"] > 0:
+            terms["hasMerchantReturnPolicy"] = {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "EG",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": policy["days"],
+                "description": policy["body_" + lang],
+            }
+    return terms
+
+
 def metadata(path):
     parts = urlsplit(path)
     match = re.fullmatch(r"/(ar|en)(?:/(.*?))?/?", parts.path)
@@ -288,6 +321,7 @@ def metadata(path):
                         "price": str(price),
                         "availability": "https://schema.org/"
                         + ("InStock" if product.in_stock else "OutOfStock"),
+                        **offer_terms(product, lang),
                     }
                 schema.append(item)
             else:
